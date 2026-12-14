@@ -43,12 +43,12 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT date, title\nFROM episode\nWHERE description CONTAINS \"Ukraine\"\nORDER BY date DESC\nLIMIT 10;",
     ),
     (
-        "Alle Bewertungen als Tabelle",
-        "SELECT person.name AS name, round, lr, la, ki, status, confidence\nFROM assessment\nORDER BY name\nLIMIT 50;",
+        "Aktuelle Bewertungen (Runde 3) als Tabelle",
+        "SELECT person.name AS name, lr, la, ki, status, confidence\nFROM assessment\nWHERE round = \"web_r3\"\nORDER BY name\nLIMIT 50;",
     ),
     (
-        "Wie viele Quellen stecken in der Recherche?",
-        "SELECT count() AS bewertungen, math::sum(array::len(sources)) AS quellen\nFROM assessment\nGROUP ALL;",
+        "Wie viele Quellen stecken in der aktuellen Runde?",
+        "SELECT count() AS bewertungen, math::sum(array::len(sources)) AS quellen\nFROM assessment\nWHERE round = \"web_r3\"\nGROUP ALL;",
     ),
     (
         "Belege und Quellen einer Person",
@@ -73,5 +73,9 @@ pub const GALLERY: &[(&str, &str)] = &[
     (
         "Folgen pro Podcast im Korpus",
         "SELECT podcast, count() AS folgen\nFROM episode\nGROUP BY podcast;",
+    ),
+    (
+        "Achsen-Mittelwerte: Ronzheimer vs. {ungeskriptet}",
+        "RETURN {\n  ronzheimer: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0 GROUP ALL)[0],\n  ungeskriptet: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0 GROUP ALL)[0]\n};",
     ),
 ];

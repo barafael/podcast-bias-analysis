@@ -31,6 +31,13 @@ pub enum Podcast {
 #[derive(Clone, Copy)]
 pub struct Selection(pub RwSignal<Option<String>>);
 
+/// Steuert das bedarfsweise Nachladen der beiden Podcast-Bundles.
+#[derive(Clone, Copy)]
+pub struct BundleTriggers {
+    pub need_rz: RwSignal<bool>,
+    pub need_ug: RwSignal<bool>,
+}
+
 /// Sofort geladener Datensatz für Ronzheimer (`data/viewer.json`).
 #[derive(Clone, Copy)]
 pub struct ViewerData(pub LocalResource<Result<ViewerBundle, String>>);
@@ -60,6 +67,7 @@ fn App() -> impl IntoView {
     provide_context(Router(route));
     let need_rz = RwSignal::new(false);
     let need_ug = RwSignal::new(false);
+    provide_context(BundleTriggers { need_rz, need_ug });
     Effect::new(move |_| match route.get() {
         Route::Ungeskriptet | Route::UngeskriptetPerson(_) => need_ug.set(true),
         Route::About => {
@@ -225,15 +233,15 @@ fn LoadStatus() -> impl IntoView {
 
 #[component]
 fn About() -> impl IntoView {
-    let kb = expect_context::<Kb>();
     let vd = expect_context::<ViewerData>();
+    let ud = expect_context::<UngeskriptetData>();
     view! {
         <article class="about prose">
             <div class="page-head">
                 <h1>"Über diese Karte"</h1>
                 <p class="lede">
-                    "Die Gäste des Podcasts von Paul Ronzheimer und Filipp Piatov, eingeordnet auf drei Achsen — "
-                    "und als Datenbank, die man selbst befragen kann."
+                    "Die Gäste von RONZHEIMER. und {ungeskriptet}, eingeordnet auf drei kontinuierlichen Achsen — "
+                    "und als gemeinsame Datenbank, die man selbst im Browser befragen kann."
                 </p>
             </div>
 
@@ -300,14 +308,19 @@ fn About() -> impl IntoView {
                 "Kein Server sieht deine Abfragen. Gebaut mit Leptos."
             </p>
             <h2>"Datenstand"</h2>
+            <p class="small muted">"RONZHEIMER."</p>
             <div class="chips wide">
                 {move || {
-                    let t = vd
-                        .0
-                        .get()
-                        .and_then(Result::ok)
-                        .map(|b| b.tables)
-                        .unwrap_or_else(|| kb.tables.get());
+                    let t = vd.0.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default();
+                    t.into_iter().map(|(table, n)| view! {
+                        <span class="chip">{format!("{table} {n}")}</span>
+                    }).collect_view()
+                }}
+            </div>
+            <p class="small muted">"{ungeskriptet}"</p>
+            <div class="chips wide">
+                {move || {
+                    let t = ud.0.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default();
                     t.into_iter().map(|(table, n)| view! {
                         <span class="chip">{format!("{table} {n}")}</span>
                     }).collect_view()

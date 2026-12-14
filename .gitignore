@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 
-# SurrealDB-WAL wächst im laufenden Betrieb (Container ronzheimer-surrealdb).
-# Daten-Snapshot: `docker stop ronzheimer-surrealdb` (flusht WAL in sstables),
-# dann `git add -A db && git commit`, danach `docker start ronzheimer-surrealdb`.
-db/ronzheimer.db/wal/
+# Lokale SurrealDB-Binärdaten (SSTables/WAL/VLog): der gesamte Korpus liegt als diffbarer
+# Klartext unter schema.surql + web/crates/rzapp/public/data/ (und ist jederzeit aus
+# schema.surql + import_r1.py + import_round.py r2/r3 + import_ungeskriptet.py reproduzierbar).
+db/ronzheimer.db/

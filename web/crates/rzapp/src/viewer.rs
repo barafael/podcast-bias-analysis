@@ -390,7 +390,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                                 </div>
                                 <div class="inspector-body">
                                     <h2 class="dossier-title">{name}</h2>
-                                    <Dossier person=p link=false show_notebook=show_nb />
+                                    <Dossier person=p link=false show_notebook=show_nb podcast=podcast />
                                 </div>
                             }.into_any()
                         }

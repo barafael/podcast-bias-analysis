@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Prüft die JSONL-Dateien einer Recherche-Runde, bevor sie in SurrealDB importiert werden.
+"""Prüft die JSONL-Dateien einer Recherche-Runde bzw. von {ungeskriptet}.
 
-    python3 research/check_round.py r2   # ganzzahlige Achsen -2 .. +2
-    python3 research/check_round.py r3   # kontinuierliche Float-Achsen -2.0 .. +2.0
+    python3 research/check_round.py r2   # Ronzheimer Runde 2: ganzzahlige Achsen -2 .. +2
+    python3 research/check_round.py r3   # Ronzheimer Runde 3: Float-Achsen -2.0 .. +2.0
+    python3 research/check_round.py ug   # {ungeskriptet}: Float-Achsen -2.0 .. +2.0
 
-Exit 1 bei Strukturfehlern. Die inhaltliche Prüfung ist bewusst konservativ: Achsenwerte
-brauchen eine Quelle, Stances brauchen Thema und Position. Sie ersetzt keine Quellenprüfung.
+Exit 1 bei Strukturfehlern, abgelaufenen Weiterleitungslinks oder Quellenduplizierung.
 """
 import glob
 import json
@@ -13,8 +13,9 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-if len(sys.argv) != 2 or sys.argv[1] not in ('r2', 'r3'):
-    sys.exit('Nutzung: python3 research/check_round.py r2|r3')
+ROOT = os.path.dirname(HERE)
+if len(sys.argv) != 2 or sys.argv[1] not in ('r2', 'r3', 'ug'):
+    sys.exit('Nutzung: python3 research/check_round.py r2|r3|ug')
 RN = sys.argv[1]
 FLOAT = RN != 'r2'
 TOPICS = {
@@ -36,13 +37,25 @@ def is_axis(v):
 
 
 def url(v):
-    return isinstance(v, str) and v.startswith(('http://', 'https://'))
+    return (
+        isinstance(v, str)
+        and v.startswith(('http://', 'https://'))
+        and 'vertexaisearch.cloud.google.com' not in v
+    )
 
 
-for path in sorted(glob.glob(os.path.join(HERE, RN, f'batch_*_{RN}.jsonl'))):
-    batch = os.path.basename(path).split('_')[1]
-    inp = os.path.join(HERE, f'batch_{batch}.jsonl')
-    expected = [json.loads(line)['name'] for line in open(inp, encoding='utf-8') if line.strip()]
+if RN == 'ug':
+    ug_inp = json.load(open(os.path.join(ROOT, 'ungeskriptet', 'guests_input.json'), encoding='utf-8'))
+    file_specs = [('ug', os.path.join(ROOT, 'ungeskriptet', 'research', 'guests_all.jsonl'), [g['name'] for g in ug_inp['guests']])]
+else:
+    file_specs = []
+    for path in sorted(glob.glob(os.path.join(HERE, RN, f'batch_*_{RN}.jsonl'))):
+        batch = os.path.basename(path).split('_')[1]
+        inp = os.path.join(HERE, f'batch_{batch}.jsonl')
+        exp = [json.loads(line)['name'] for line in open(inp, encoding='utf-8') if line.strip()]
+        file_specs.append((batch, path, exp))
+
+for batch, path, expected in file_specs:
     got = []
     stats = {'batch': batch, 'people': 0, 'with_axis': 0, 'stances': 0, 'axis_stances': 0,
              'by_axis': {a: 0 for a in AXES}}
@@ -65,8 +78,10 @@ for path in sorted(glob.glob(os.path.join(HERE, RN, f'batch_*_{RN}.jsonl'))):
             if r.get('confidence') not in CONF:
                 errors.append(f'{batch}:{n} {r.get("name")}: confidence={r.get("confidence")!r}')
             if not isinstance(r.get('sources'), list) or any(not url(s) for s in r.get('sources') or []):
-                errors.append(f'{batch}:{n} {r.get("name")}: sources müssen http(s)-URLs sein')
+                errors.append(f'{batch}:{n} {r.get("name")}: sources müssen kanonische http(s)-URLs sein')
             sources = r.get('sources') or []
+            if len(sources) != len(set(sources)):
+                errors.append(f'{batch}:{n} {r.get("name")}: doppelte URL in sources')
             vals = {}
             for a in AXES:
                 v = r.get(a)
@@ -114,8 +129,11 @@ for path in sorted(glob.glob(os.path.join(HERE, RN, f'batch_*_{RN}.jsonl'))):
                         errors.append(f'{batch}:{n} {r.get("name")} stance {j}: axis ohne gültigen Wert')
                 elif s.get('value') is not None:
                     warnings.append(f'{batch}:{n} {r.get("name")} stance {j}: value ohne axis')
-                if s.get('source') is not None and not url(s.get('source')):
-                    errors.append(f'{batch}:{n} {r.get("name")} stance {j}: source keine URL')
+                if s.get('source') is not None:
+                    if not url(s.get('source')):
+                        errors.append(f'{batch}:{n} {r.get("name")} stance {j}: source keine kanonische URL')
+                    elif FLOAT and s.get('source') not in sources:
+                        errors.append(f'{batch}:{n} {r.get("name")} stance {j}: source fehlt in person.sources')
     if got != expected:
         missing = [x for x in expected if x not in got]
         extra = [x for x in got if x not in expected]

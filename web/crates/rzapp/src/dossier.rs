@@ -3,6 +3,7 @@
 
 use leptos::prelude::*;
 
+use crate::Podcast;
 use crate::data::{Person, axis_short, axis_word, signed, topic_label};
 use crate::router::{Route, href};
 
@@ -54,15 +55,6 @@ fn axis_row(
     }
 }
 
-/// Google-Grounding-Weiterleitungen, die sich nicht mehr auflösen ließen (HTTP 404).
-/// Alle auflösbaren wurden in den Rohdaten durch ihre Ziel-URL ersetzt.
-fn is_expired_redirect(url: &str) -> bool {
-    url.starts_with("https://vertexaisearch.cloud.google.com/grounding-api-redirect/")
-}
-
-const EXPIRED_TITLE: &str =
-    "Ursprünglicher Suchlink (Google-Grounding-Weiterleitung) ist abgelaufen und nicht mehr auflösbar";
-
 fn short_source_label(url: &str) -> String {
     let stripped = url
         .trim_start_matches("https://")
@@ -86,6 +78,7 @@ pub fn Dossier(
     person: Person,
     #[prop(default = true)] link: bool,
     #[prop(default = true)] show_notebook: bool,
+    #[prop(default = Podcast::Ronzheimer)] podcast: Podcast,
 ) -> impl IntoView {
     let conf = person.conf_label();
     let status = person.status_label();
@@ -147,12 +140,8 @@ pub fn Dossier(
                                         <span class="topic-tag">{topic}</span>
                                         {ax_badge.map(|b| view! { <span class="ax-pill">{b}</span> })}
                                         {st.date.map(|d| view! { <span class="stance-date">{d}</span> })}
-                                        {src.map(|u| if is_expired_redirect(&u) {
-                                            view! { <span class="stance-src expired" title=EXPIRED_TITLE>"Quelle abgelaufen"</span> }.into_any()
-                                        } else {
-                                            view! {
-                                                <a class="stance-src" href=u target="_blank" rel="noopener noreferrer">"Quelle ↗"</a>
-                                            }.into_any()
+                                        {src.map(|u| view! {
+                                            <a class="stance-src" href=u target="_blank" rel="noopener noreferrer">"Quelle ↗"</a>
                                         })}
                                     </div>
                                     <p class="stance-pos">{st.position}</p>
@@ -171,19 +160,20 @@ pub fn Dossier(
                     <h4>{format!("Quellen ({})", sources.len())}</h4>
                     <ul>
                         {sources.into_iter().map(|s| {
-                            if is_expired_redirect(&s) {
-                                return view! { <li class="expired" title=EXPIRED_TITLE>"Suchlink abgelaufen"</li> }.into_any();
-                            }
                             let label = short_source_label(&s);
-                            view! { <li><a href=s.clone() title=s.clone() target="_blank" rel="noopener noreferrer">{label}</a></li> }.into_any()
+                            view! { <li><a href=s.clone() title=s.clone() target="_blank" rel="noopener noreferrer">{label}</a></li> }
                         }).collect_view()}
                     </ul>
                 </div>
             })}
             {(link || show_notebook).then(|| view! {
                 <p class="dossier-links">
-                    {link.then(|| view! {
-                        <a href=href(&Route::Person(person.key.clone()))>"Eigene Seite"</a>
+                    {link.then(|| {
+                        let r = match podcast {
+                            Podcast::Ronzheimer => Route::Person(person.key.clone()),
+                            Podcast::Ungeskriptet => Route::UngeskriptetPerson(person.key.clone()),
+                        };
+                        view! { <a href=href(&r)>"Eigene Seite"</a> }
                     })}
                     {(link && show_notebook).then(|| " · ")}
                     {show_notebook.then(|| view! {

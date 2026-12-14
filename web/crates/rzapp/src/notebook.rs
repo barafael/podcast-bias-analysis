@@ -64,24 +64,31 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                         <span class="small muted">"Beispiele rechts anklicken — sie ersetzen den Editor und laufen sofort."</span>
                     </div>
                     <div class="results">
-                        {move || result.get().map(|r| {
-                            let ms = r.ms;
-                            let err = r.error.clone();
-                            let n = r.statements.len();
-                            view! {
-                                <p class="small muted">{format!("{n} Anweisung(en) · {ms:.1} ms")}</p>
-                                {err.map(|e| view! { <p class="error">{e}</p> })}
-                                {r.statements.into_iter().enumerate().map(|(i, s)| view! {
-                                    <div class="statement">
-                                        {(n > 1).then(|| view! { <p class="small muted">{format!("Anweisung {}", i + 1)}</p> })}
-                                        {match s.error {
-                                            Some(e) => view! { <p class="error">{e}</p> }.into_any(),
-                                            None => value_view(&s.result),
-                                        }}
-                                    </div>
-                                }).collect_view()}
+                        {move || {
+                            if !kb.ready.get() {
+                                return view! {
+                                    <p class="loading">"SurrealDB-Engine lädt im Hintergrund … die Abfrage startet automatisch, sobald der Korpus bereit ist."</p>
+                                }.into_any();
                             }
-                        })}
+                            result.get().map(|r| {
+                                let ms = r.ms;
+                                let err = r.error.clone();
+                                let n = r.statements.len();
+                                view! {
+                                    <p class="small muted">{format!("{n} Anweisung(en) · {ms:.1} ms")}</p>
+                                    {err.map(|e| view! { <p class="error">{e}</p> })}
+                                    {r.statements.into_iter().enumerate().map(|(i, s)| view! {
+                                        <div class="statement">
+                                            {(n > 1).then(|| view! { <p class="small muted">{format!("Anweisung {}", i + 1)}</p> })}
+                                            {match s.error {
+                                                Some(e) => view! { <p class="error">{e}</p> }.into_any(),
+                                                None => value_view(&s.result),
+                                            }}
+                                        </div>
+                                    }).collect_view()}
+                                }
+                            }).into_any()
+                        }}
                     </div>
                 </div>
                 <aside class="gallery panel">
