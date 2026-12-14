@@ -18,10 +18,9 @@ const CONFS: [(&str, &str); 4] = [
     ("ohne", "ohne Beleg"),
 ];
 
-const STATUSES: [(&str, &str); 3] = [
+const STATUSES: [(&str, &str); 2] = [
     ("eingeordnet", "eingeordnet"),
     ("teilweise", "teilweise"),
-    ("n.e.", "n. e."),
 ];
 
 const MODES: [(&str, &str, &str); 4] = [
@@ -48,7 +47,7 @@ struct ViewData {
     matched: Vec<Person>,
     total: usize,
     conf_counts: [usize; 4],
-    status_counts: [usize; 3],
+    status_counts: [usize; 2],
 }
 
 #[derive(Serialize)]
@@ -68,11 +67,11 @@ fn conf_idx(c: &str) -> usize {
     }
 }
 
-fn status_idx(s: &str) -> usize {
+fn status_idx(s: &str) -> Option<usize> {
     match s {
-        "eingeordnet" => 0,
-        "teilweise" => 1,
-        _ => 2,
+        "eingeordnet" => Some(0),
+        "teilweise" => Some(1),
+        _ => None,
     }
 }
 
@@ -160,7 +159,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
     let selection = expect_context::<Selection>();
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
-    let status = RwSignal::new([true; 3]);
+    let status = RwSignal::new([true; 2]);
     let mode = RwSignal::new("lr_la");
     let jitter = RwSignal::new(true);
     let labels = RwSignal::new(true);
@@ -194,11 +193,17 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
 
         for p in &people {
             v.conf_counts[conf_idx(&p.confidence)] += 1;
-            v.status_counts[status_idx(&p.status)] += 1;
+            if let Some(si) = status_idx(&p.status) {
+                v.status_counts[si] += 1;
+            }
             if !q.is_empty() && !p.haystack().contains(&q) {
                 continue;
             }
-            if !cf[conf_idx(&p.confidence)] || !sf[status_idx(&p.status)] {
+            let status_ok = match status_idx(&p.status) {
+                Some(si) => sf[si],
+                None => sf[0] && sf[1],
+            };
+            if !cf[conf_idx(&p.confidence)] || !status_ok {
                 continue;
             }
             if visible_in_mode(p, m) {
@@ -236,7 +241,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
     let reset_filters = move |_| {
         search.set(String::new());
         conf.set([true; 4]);
-        status.set([true; 3]);
+        status.set([true; 2]);
     };
 
     let (page_title, page_lede, show_nb) = match podcast {
