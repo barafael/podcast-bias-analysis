@@ -1,24 +1,25 @@
 #!/usr/bin/env python3
-"""Den Korpus für die Browser-Karte bereitstellen: crates/rzapp/public/data/.
+"""Export the corpus for the browser map: crates/rzapp/public/data/.
 
-Liest die laufende SurrealDB (db/ronzheimer.db, Container ronzheimer-surrealdb) über HTTP und
-schreibt daraus SurrealQL-Dateien, die der Web-Worker beim Seitenaufruf lädt:
+Reads the running SurrealDB (db/ronzheimer.db, container ronzheimer-surrealdb) over HTTP and
+writes SurrealQL files that the web worker loads on page load:
 
-    schema.surql            das Schema aus ../schema.surql (nur SELECT-Rechte für Gäste)
-    data/person.surql       493 Personen (beide Podcasts)
-    data/episode.surql      963 Folgen (Feld podcast: ronzheimer | ungeskriptet)
-    data/appeared_in.surql  844 Auftritte
-    data/assessment.surql   1107 Bewertungen (Runde 1–3)
-    data/stance.surql       1716 belegte Einzelpositionen
-    manifest.json           Ladereihenfolge, Größen, Inhaltsversion
+    schema.surql            schema from ../schema.surql (guest SELECT permissions only)
+    data/person.surql       people (all podcasts)
+    data/episode.surql      episodes (podcast field: ronzheimer | ungeskriptet | jungundnaiv)
+    data/appeared_in.surql  appearances
+    data/assessment.surql   assessments (rounds 1-3)
+    data/stance.surql       sourced stances
+    manifest.json           load order, sizes, content version
 
-Dazu die beiden sofort geladenen Bundles für Karte und Dossiers (je Podcast, aktuelle Runde web_r3):
+Also writes the three eagerly loaded bundles for map and dossiers (one per podcast, current round web_r3):
 
     viewer.json             RONZHEIMER.
     ungeskriptet.json       {ungeskriptet}
+    jungundnaiv.json        Jung & Naiv
 
-    python3 web/export.py            # Datensatz schreiben
-    python3 web/export.py --check    # Exit 1, wenn der Datensatz veraltet ist
+    python3 web/export.py            # write dataset
+    python3 web/export.py --check    # exit 1 if dataset is stale
 """
 import hashlib
 import json
@@ -50,7 +51,7 @@ def query(sql):
 
 
 def rid(value):
-    """'person:ahmad_mansour' -> person:`ahmad_mansour` (sicher als Record-ID)."""
+    """'person:ahmad_mansour' -> person:`ahmad_mansour` (safe as a record ID)."""
     table, key = value.split(":", 1)
     key = key.strip("`")
     return f"{table}:`{key}`"
@@ -74,7 +75,7 @@ def rows_to_surql(table):
                 continue
             parts.append(f"{json.dumps(key, ensure_ascii=False)}: {value_literal(table, key, row[key])}")
         if "in" in row and "out" in row:
-            # Relationen entstehen nur mit RELATE; CREATE ... CONTENT verweigert in/out.
+            # Relations must be created with RELATE; CREATE ... CONTENT rejects in/out.
             extra = [p for p in parts if not p.startswith(('"in":', '"out":'))]
             stmt = f"RELATE {rid(row['in'])}->{rid(row['id'])}->{rid(row['out'])}"
             if extra:
@@ -106,8 +107,8 @@ def manifest(entries):
         "load": [f["path"] for f in files],
         "files": files,
         "attribution": (
-            "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte (Runde 2), Stand 7. Dezember 2026. "
-            "Folgen: offizieller RSS-Feed. Läuft mit SurrealDB (Business Source License 1.1)."
+            "Gäste und Einordnungen: Recherche zur Podcast-Gästekarte (RONZHEIMER., {ungeskriptet}, Jung & Naiv; Runde 3), "
+            "Stand 15. Dezember 2026. Folgen: offizielle RSS-Feeds. Läuft mit SurrealDB (Business Source License 1.1)."
         ),
     }
 
@@ -201,9 +202,10 @@ def main():
         }
         viewer_json = json.dumps(build_podcast_bundle("ronzheimer"), ensure_ascii=False, separators=(",", ":"))
         ug_json = json.dumps(build_podcast_bundle("ungeskriptet"), ensure_ascii=False, separators=(",", ":"))
+        jn_json = json.dumps(build_podcast_bundle("jungundnaiv"), ensure_ascii=False, separators=(",", ":"))
     except Exception as e:  # noqa: BLE001
         sys.exit(
-            f"SurrealDB nicht erreichbar ({e}).\n"
+            f"SurrealDB not reachable ({e}).\n"
             "Starte den Container: docker start ronzheimer-surrealdb\n"
             "oder prüfe ../.surreal-credentials."
         )
@@ -227,14 +229,18 @@ def main():
         f.write(viewer_json)
     with open(os.path.join(OUT, "ungeskriptet.json"), "w", encoding="utf-8") as f:
         f.write(ug_json)
+    with open(os.path.join(OUT, "jungundnaiv.json"), "w", encoding="utf-8") as f:
+        f.write(jn_json)
     with open(mpath, "w", encoding="utf-8") as f:
         json.dump(m, f, indent=1, ensure_ascii=False)
         f.write("\n")
 
     counts = ", ".join(f"{table} {n}" for table, n in counts_map.items())
     print(
-        f"{len(entries) + 2} Dateien, Version {m['version']} -> {os.path.relpath(OUT)}\n"
-        f"viewer.json {len(viewer_json.encode()) // 1024} KiB | ungeskriptet.json {len(ug_json.encode()) // 1024} KiB\n"
+        f"{len(entries) + 3} files, version {m['version']} -> {os.path.relpath(OUT)}\n"
+        f"viewer.json {len(viewer_json.encode()) // 1024} KiB | "
+        f"ungeskriptet.json {len(ug_json.encode()) // 1024} KiB | "
+        f"jungundnaiv.json {len(jn_json.encode()) // 1024} KiB\n"
         f"{counts}"
     )
 

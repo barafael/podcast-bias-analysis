@@ -1,5 +1,5 @@
-//! Ein Personendossier: Identität, Einordnung, Belege und Quellen. Wird in der Seitenleiste der
-//! Punktwolke und auf der eigenen Personenseite benutzt.
+//! A person dossier: identity, classification, evidence, and sources. Used in the sidebar of the
+//! point cloud and on the dedicated person page.
 
 use leptos::prelude::*;
 
@@ -172,6 +172,7 @@ pub fn Dossier(
                         let r = match podcast {
                             Podcast::Ronzheimer => Route::Person(person.key.clone()),
                             Podcast::Ungeskriptet => Route::UngeskriptetPerson(person.key.clone()),
+                            Podcast::JungUndNaiv => Route::JungUndNaivPerson(person.key.clone()),
                         };
                         view! { <a href=href(&r)>"Eigene Seite"</a> }
                     })}

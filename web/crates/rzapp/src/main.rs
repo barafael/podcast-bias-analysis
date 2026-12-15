@@ -1,6 +1,6 @@
-//! Die Ronzheimer-Gästekarte. Eine statische, clientseitige Seite: der Korpus läuft als SurrealDB
-//! (WebAssembly) in einem Web-Worker (crates/rzworker); diese Krate ist die Leptos-Oberfläche.
-//! Aufgebaut nach dem Omdurman-Archiv und dem bavovniatko-Knowledge-Base-Explorer.
+//! The Ronzheimer guest map. A static, client-side app: the corpus runs as SurrealDB
+//! (WebAssembly) in a web worker (crates/rzworker); this crate is the Leptos UI.
+//! Built after the Omdurman Archive and the bavovniatko knowledge-base explorer.
 
 mod data;
 mod dossier;
@@ -25,26 +25,42 @@ use viewer::Viewer as CloudPage;
 pub enum Podcast {
     Ronzheimer,
     Ungeskriptet,
+    JungUndNaiv,
 }
 
-/// Die aktuell angeklickte Person; `plot3d.js` setzt sie über `window.rzOnSelect`.
+impl Podcast {
+    pub fn label(self) -> &'static str {
+        match self {
+            Podcast::Ronzheimer => "Ronzheimer",
+            Podcast::Ungeskriptet => "{ungeskriptet}",
+            Podcast::JungUndNaiv => "Jung & Naiv",
+        }
+    }
+}
+
+/// The currently selected person; `plot3d.js` sets it via `window.rzOnSelect`.
 #[derive(Clone, Copy)]
 pub struct Selection(pub RwSignal<Option<String>>);
 
-/// Steuert das bedarfsweise Nachladen der beiden Podcast-Bundles.
+/// Controls on-demand loading of podcast bundles.
 #[derive(Clone, Copy)]
 pub struct BundleTriggers {
     pub need_rz: RwSignal<bool>,
     pub need_ug: RwSignal<bool>,
+    pub need_jn: RwSignal<bool>,
 }
 
-/// Sofort geladener Datensatz für Ronzheimer (`data/viewer.json`).
+/// Eagerly loaded dataset for Ronzheimer (`data/viewer.json`).
 #[derive(Clone, Copy)]
 pub struct ViewerData(pub LocalResource<Result<ViewerBundle, String>>);
 
-/// Sofort geladener Datensatz für {ungeskriptet} (`data/ungeskriptet.json`).
+/// Eagerly loaded dataset for {ungeskriptet} (`data/ungeskriptet.json`).
 #[derive(Clone, Copy)]
 pub struct UngeskriptetData(pub LocalResource<Result<ViewerBundle, String>>);
+
+/// Eagerly loaded dataset for Jung & Naiv (`data/jungundnaiv.json`).
+#[derive(Clone, Copy)]
+pub struct JungUndNaivData(pub LocalResource<Result<ViewerBundle, String>>);
 
 fn main() {
     console_error_panic_hook::set_once();
@@ -67,12 +83,19 @@ fn App() -> impl IntoView {
     provide_context(Router(route));
     let need_rz = RwSignal::new(false);
     let need_ug = RwSignal::new(false);
-    provide_context(BundleTriggers { need_rz, need_ug });
+    let need_jn = RwSignal::new(false);
+    provide_context(BundleTriggers {
+        need_rz,
+        need_ug,
+        need_jn,
+    });
     Effect::new(move |_| match route.get() {
         Route::Ungeskriptet | Route::UngeskriptetPerson(_) => need_ug.set(true),
+        Route::JungUndNaiv | Route::JungUndNaivPerson(_) => need_jn.set(true),
         Route::About => {
             need_rz.set(true);
             need_ug.set(true);
+            need_jn.set(true);
         }
         _ => need_rz.set(true),
     });
@@ -98,6 +121,17 @@ fn App() -> impl IntoView {
         }
     });
     provide_context(UngeskriptetData(ungeskriptet_data));
+    let jungundnaiv_data = LocalResource::new(move || {
+        let go = need_jn.get();
+        async move {
+            if go {
+                data::fetch_jungundnaiv_bundle(BUILD).await
+            } else {
+                Err(String::new())
+            }
+        }
+    });
+    provide_context(JungUndNaivData(jungundnaiv_data));
     let selected = RwSignal::new(None::<String>);
     provide_context(Selection(selected));
     install_select_callback(selected);
@@ -110,7 +144,7 @@ fn App() -> impl IntoView {
         <header class="site-header">
             <a class="brand" href="#/">
                 <span class="title">"Podcast-Gästekarte"</span>
-                <span class="subtitle">"Drei Achsen · Ronzheimer & {ungeskriptet}"</span>
+                <span class="subtitle">"Drei Achsen · Ronzheimer, {ungeskriptet} & Jung & Naiv"</span>
             </a>
             <nav>
                 <a class="tab" class:active=move || matches!(route.get(), Route::Home | Route::Person(_)) href="#/">
@@ -118,6 +152,9 @@ fn App() -> impl IntoView {
                 </a>
                 <a class="tab" class:active=move || matches!(route.get(), Route::Ungeskriptet | Route::UngeskriptetPerson(_)) href="#/ungeskriptet">
                     "{ungeskriptet}"
+                </a>
+                <a class="tab" class:active=move || matches!(route.get(), Route::JungUndNaiv | Route::JungUndNaivPerson(_)) href="#/jungundnaiv">
+                    "Jung & Naiv"
                 </a>
                 <a class="tab" class:active=move || matches!(route.get(), Route::Notebook(_)) href="#/notebook">
                     "Notizbuch"
@@ -134,6 +171,8 @@ fn App() -> impl IntoView {
                 Route::Person(key) => view! { <PersonPage slug=key podcast=Podcast::Ronzheimer /> }.into_any(),
                 Route::Ungeskriptet => view! { <article class="podcast-ungeskriptet"><CloudPage podcast=Podcast::Ungeskriptet /></article> }.into_any(),
                 Route::UngeskriptetPerson(key) => view! { <PersonPage slug=key podcast=Podcast::Ungeskriptet /> }.into_any(),
+                Route::JungUndNaiv => view! { <article class="podcast-jungundnaiv"><CloudPage podcast=Podcast::JungUndNaiv /></article> }.into_any(),
+                Route::JungUndNaivPerson(key) => view! { <PersonPage slug=key podcast=Podcast::JungUndNaiv /> }.into_any(),
                 Route::Notebook(q) => view! { <NotebookPage initial=q /> }.into_any(),
                 Route::About => view! { <About /> }.into_any(),
             }}
@@ -141,22 +180,26 @@ fn App() -> impl IntoView {
         <footer class="site-footer">
             <div>
                 {move || {
-                    let is_ug = matches!(route.get(), Route::Ungeskriptet | Route::UngeskriptetPerson(_));
-                    let t = if is_ug {
-                        ungeskriptet_data
-                            .get()
-                            .and_then(Result::ok)
-                            .map(|b| b.tables)
-                            .unwrap_or_default()
-                    } else {
-                        viewer_data
-                            .get()
-                            .and_then(Result::ok)
-                            .map(|b| b.tables)
-                            .unwrap_or_else(|| kb.tables.get())
+                    let (pod, t) = match route.get() {
+                        Route::Ungeskriptet | Route::UngeskriptetPerson(_) => (
+                            Podcast::Ungeskriptet,
+                            ungeskriptet_data.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default(),
+                        ),
+                        Route::JungUndNaiv | Route::JungUndNaivPerson(_) => (
+                            Podcast::JungUndNaiv,
+                            jungundnaiv_data.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default(),
+                        ),
+                        _ => (
+                            Podcast::Ronzheimer,
+                            viewer_data
+                                .get()
+                                .and_then(Result::ok)
+                                .map(|b| b.tables)
+                                .unwrap_or_else(|| kb.tables.get()),
+                        ),
                     };
                     let n = |k: &str| t.get(k).copied().unwrap_or(0);
-                    let label = if is_ug { "{ungeskriptet}: " } else { "Ronzheimer: " };
+                    let label = format!("{}: ", pod.label());
                     view! {
                         <span>{format!(
                             "{label}{} Gäste · {} Folgen · {} Auftritte · {} Positionen",
@@ -164,7 +207,7 @@ fn App() -> impl IntoView {
                         )}</span>
                     }
                 }}
-                " · Datenstand 9. Dezember 2026 · "
+                " · Datenstand 15. Dezember 2026 · "
                 <a href=href(&Route::About)>"Methode und Grenzen"</a>
             </div>
             <div class="fine">
@@ -181,11 +224,13 @@ fn LoadStatus() -> impl IntoView {
     let kb = expect_context::<Kb>();
     let vd = expect_context::<ViewerData>();
     let ud = expect_context::<UngeskriptetData>();
+    let jd = expect_context::<JungUndNaivData>();
     let Router(route) = expect_context::<Router>();
     move || match kb.status.get() {
         Status::Idle => {
             let active = match route.get() {
                 Route::Ungeskriptet | Route::UngeskriptetPerson(_) => ud.0.get(),
+                Route::JungUndNaiv | Route::JungUndNaivPerson(_) => jd.0.get(),
                 _ => vd.0.get(),
             };
             match active {
@@ -235,22 +280,24 @@ fn LoadStatus() -> impl IntoView {
 fn About() -> impl IntoView {
     let vd = expect_context::<ViewerData>();
     let ud = expect_context::<UngeskriptetData>();
+    let jd = expect_context::<JungUndNaivData>();
     view! {
         <article class="about prose">
             <div class="page-head">
                 <h1>"Über diese Karte"</h1>
                 <p class="lede">
-                    "Die Gäste von RONZHEIMER. und {ungeskriptet}, eingeordnet auf drei kontinuierlichen Achsen — "
+                    "Die Gäste von RONZHEIMER., {ungeskriptet} und Jung & Naiv, eingeordnet auf drei kontinuierlichen Achsen — "
                     "und als gemeinsame Datenbank, die man selbst im Browser befragen kann."
                 </p>
             </div>
 
             <h2>"Was hier steht"</h2>
             <p>
-                "Die Gästekarte erfasst zwei deutsche Politik- und Gesellschaftspodcasts im Zeitraum 2025/2026 auf derselben "
-                "dreiachsigen Skala: "<b>"RONZHEIMER."</b>" (Paul Ronzheimer & Filipp Piatov: 714 Folgen, 307 Gäste, 588 Auftritte) "
-                "sowie "<b>"{ungeskriptet}"</b>" (Ben Berndt: 249 Folgen, 198 Gäste, 256 Auftritte; 12 Gäste traten in beiden Podcasts auf). "
-                "Alle 493 Personen, 963 Folgen, Bewertungen und belegten Einzelpositionen (Stances) liegen vereint in einer "
+                "Die Gästekarte erfasst drei deutsche Politik- und Gesellschaftspodcasts im Zeitraum 2025/2026 auf derselben "
+                "dreiachsigen Skala: "<b>"RONZHEIMER."</b>" (Paul Ronzheimer & Filipp Piatov: 714 Folgen, 307 Gäste, 588 Auftritte), "
+                <b>"{ungeskriptet}"</b>" (Ben Berndt: 249 Folgen, 198 Gäste, 256 Auftritte) sowie "
+                <b>"Jung & Naiv"</b>" (Tilo Jung: 157 Folgen, 143 Gäste, 185 Auftritte; Gäste können in mehreren Podcasts auftreten). "
+                "Alle Personen, Folgen, Bewertungen und belegten Einzelpositionen (Stances) liegen vereint in einer "
                 "SurrealDB-Datenbank, die im Notizbuch direkt im Browser abgefragt werden kann."
             </p>
 
@@ -267,12 +314,12 @@ fn About() -> impl IntoView {
                 "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>
 
-            <h2>"Qualitätssicherung & Blind-Audit"</h2>
+            <h2>"Qualitätssicherung & Audit"</h2>
             <p>
-                "Alle eingeordneten Gäste beider Podcasts wurden nach der Recherche einem unabhängigen "<b>"Blind-Audit"</b>" unterzogen "
-                "(Recherche-Agenten ohne Einsicht in bestehende Werte oder Belege). Die Übereinstimmung lag über alle Achsen bei "
-                "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); alle größeren Abweichungen wurden "
-                "anhand von Primärquellen abgeglichen und dokumentiert."
+                "Alle eingeordneten Gäste wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
+                "Prüfer ohne Einsicht in bestehende Werte/Belege, wo anwendbar). Die Übereinstimmung lag über die Achsen bei "
+                "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); größere Abweichungen wurden "
+                "anhand von Primärquellen abgeglichen und dokumentiert (siehe Audit-Dateien im Repository)."
             </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>
@@ -295,7 +342,7 @@ fn About() -> impl IntoView {
 
             <h2>"Was hier fehlt"</h2>
             <ul>
-                <li>"Nicht jeder Gast hat alle drei Achsen (31 von 307 bei Ronzheimer, 39 von 198 bei {ungeskriptet}). Auf den drei 2D-Projektionen erscheinen alle Gäste mit dem jeweiligen Achsenpaar; alle übrigen sind über Suche, Filter und die Gästeliste erreichbar."</li>
+                <li>"Nicht jeder Gast hat alle drei Achsen (z. B. 31 von 307 bei Ronzheimer, 39 von 198 bei {ungeskriptet}, 28 von 143 bei Jung & Naiv ohne belegte Achse). Auf den drei 2D-Projektionen erscheinen alle Gäste mit dem jeweiligen Achsenpaar; alle übrigen sind über Suche, Filter und die Gästeliste erreichbar."</li>
                 <li>"Fehlende Werte werden nie als 0,0 behandelt."</li>
                 <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>
             </ul>
@@ -321,6 +368,15 @@ fn About() -> impl IntoView {
             <div class="chips wide">
                 {move || {
                     let t = ud.0.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default();
+                    t.into_iter().map(|(table, n)| view! {
+                        <span class="chip">{format!("{table} {n}")}</span>
+                    }).collect_view()
+                }}
+            </div>
+            <p class="small muted">"Jung & Naiv"</p>
+            <div class="chips wide">
+                {move || {
+                    let t = jd.0.get().and_then(Result::ok).map(|b| b.tables).unwrap_or_default();
                     t.into_iter().map(|(table, n)| view! {
                         <span class="chip">{format!("{table} {n}")}</span>
                     }).collect_view()

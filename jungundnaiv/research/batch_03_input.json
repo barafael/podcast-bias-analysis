@@ -1,0 +1,156 @@
+[
+ {
+  "name": "Charlotte Becker",
+  "slug": "charlotte_becker",
+  "snippet": "Vorständin der Entwicklungs- und Nothilfeorganisation Oxfam Deutschland; spricht über globale Ungleichheit.",
+  "episodes": [
+   {
+    "date": "2026-01-22",
+    "title": "#805 - Oxfam-Chefin Charlotte Becker über Ungleichheitsbekämpfung"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Christian Drosten",
+  "slug": "christian_drosten",
+  "snippet": "Virologe sowie Direktor des Instituts für Virologie an der Charité Berlin.",
+  "episodes": [
+   {
+    "date": "2025-01-03",
+    "title": "#744 - Virologe Christian Drosten"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Christian Huberts",
+  "slug": "christian_huberts",
+  "snippet": "Kultur- und Medienwissenschaftler sowie Publizist zu digitalen Spielen; spricht über GTA 6 und Ideologie in Computerspielen.",
+  "episodes": [
+   {
+    "date": "2026-11-24",
+    "title": "#866 - Christian Huberts über GTA 6 & Ideologie in Computerspielen"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Christian Neuhäuser",
+  "slug": "christian_neuhaeuser",
+  "snippet": "Professor für Praktische Philosophie an der TU Dortmund; forscht zu Wirtschaftsethik, Reichtumskritik und Kapitalismus.",
+  "episodes": [
+   {
+    "date": "2025-08-05",
+    "title": "#776 - Philosoph Christian Neuhäuser über Reichtum, Herrschaft & Kapitalismus"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Christina Morina",
+  "slug": "christina_morina",
+  "snippet": "Zeithistorikerin und Professorin für Allgemeine Geschichte an der Universität Bielefeld; spricht über liberale Demokratie in BRD und USA.",
+  "episodes": [
+   {
+    "date": "2026-05-27",
+    "title": "#828 - Historikerin Christina Morina über liberale Demokratie, BRD & USA"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Christoph Safferling",
+  "slug": "christoph_safferling",
+  "snippet": "Professor für Straf- und Völkerrecht (FAU Erlangen-Nürnberg) und Direktor der Internationalen Akademie Nürnberger Prinzipien.",
+  "episodes": [
+   {
+    "date": "2026-05-13",
+    "title": "#826 - Christoph Safferling über die Nürnberger Prozesse, Völkerrecht & Altnazis"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Clara Mattei",
+  "slug": "clara_mattei",
+  "snippet": "Italienische Ökonomin und Hochschullehrerin in den USA; forscht zur politischen Ökonomie und Geschichte der Austeritätspolitik.",
+  "episodes": [
+   {
+    "date": "2026-04-21",
+    "title": "#822 - Economist Clara Mattei on the history of austerity politics"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Claudia Roth",
+  "slug": "claudia_roth",
+  "snippet": "Bundestagsabgeordnete und frühere Kulturstaatsministerin sowie Parteivorsitzende (Bündnis 90/Die Grünen); spricht über Rechtsruck, Kulturpolitik und Nahost.",
+  "episodes": [
+   {
+    "date": "2026-11-04",
+    "title": "#862 - Claudia Roth (Grüne) über Rechtsruck, Weimer, Berlinale & Kritik an Israel"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Collien Fernandes",
+  "slug": "collien_fernandes",
+  "snippet": "Fernsehmoderatorin, Schauspielerin und Autorin; engagiert sich gegen sexualisierte digitale Gewalt.",
+  "episodes": [
+   {
+    "date": "2026-06-18",
+    "title": "#833 - Collien Fernandes über digitale Gewalt, Männerherrschaft & Feminismus"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Constanze Janda",
+  "slug": "constanze_janda",
+  "snippet": "Rechtswissenschaftlerin an der Universität Speyer und Mitglied der Rentenkommission; spricht über die Zukunft der Rente.",
+  "episodes": [
+   {
+    "date": "2026-11-17",
+    "title": "#865 - Constanze Janda über die Zukunft der Rente & die Rentenkommission"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Constanze Kurz",
+  "slug": "constanze_kurz",
+  "snippet": "Informatikerin, Sachbuchautorin (netzpolitik.org) und langjährige Sprecherin des Chaos Computer Clubs (CCC).",
+  "episodes": [
+   {
+    "date": "2026-05-21",
+    "title": "#827 - Constanze Kurz (Chaos Computer Club) über Palantir & KI-Modelle"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ }
+]

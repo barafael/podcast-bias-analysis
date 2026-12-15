@@ -1,5 +1,5 @@
-//! Beispielabfragen für das Notizbuch und den nativen Check (`rzcheck`): jede Abfrage läuft als
-//! Gast gegen den versiegelten Korpus.
+//! Example queries for the notebook and native check (`rzcheck`): each query runs as
+//! guest against the sealed corpus.
 
 pub const GALLERY: &[(&str, &str)] = &[
     (
@@ -71,11 +71,15 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0\n  AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0\nORDER BY name;",
     ),
     (
+        "Gäste bei Jung & Naiv (mit Achsen)",
+        "SELECT name, lr, la, ki, confidence, affiliation\nFROM person\nWHERE count(->appeared_in->episode[WHERE podcast = \"jungundnaiv\"]) > 0 AND lr != NONE\nORDER BY lr DESC, name;",
+    ),
+    (
         "Folgen pro Podcast im Korpus",
         "SELECT podcast, count() AS folgen\nFROM episode\nGROUP BY podcast;",
     ),
     (
-        "Achsen-Mittelwerte: Ronzheimer vs. {ungeskriptet}",
-        "RETURN {\n  ronzheimer: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0 GROUP ALL)[0],\n  ungeskriptet: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0 GROUP ALL)[0]\n};",
+        "Achsen-Mittelwerte je Podcast",
+        "RETURN {\n  ronzheimer: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0 GROUP ALL)[0],\n  ungeskriptet: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0 GROUP ALL)[0],\n  jungundnaiv: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"jungundnaiv\"]) > 0 GROUP ALL)[0]\n};",
     ),
 ];

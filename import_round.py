@@ -1,7 +1,7 @@
 """Importiert die Ergebnisse einer Recherche-Runde (research/rN/batch_XX_rN.jsonl) in SurrealDB.
 
-    python3 -I import_round.py r2   # Runde 2: ganzzahlige Achsen -2 .. +2
-    python3 -I import_round.py r3   # Runde 3: kontinuierliche Float-Achsen -2.0 .. +2.0
+    python3 -I import_round.py r2   # round 2: integer axes -2 .. +2
+    python3 -I import_round.py r3   # round 3: continuous float axes -2.0 .. +2.0
 
 Reihenfolge für einen vollständigen Neuaufbau: import_r1.py, import_round.py r2,
 import_round.py r3, import_ungeskriptet.py. Die zuletzt importierte Runde bestimmt die Werte am
@@ -20,8 +20,8 @@ R = os.path.join(HERE, 'research')
 TOPICS = {'ukraine_russland', 'usa_trump', 'nato_bundeswehr', 'israel_nahost', 'china', 'eu_integration', 'migration',
           'innere_sicherheit', 'buergerrechte', 'sozialstaat', 'steuern_finanzen', 'wirtschaft_markt', 'klima_energie',
           'gesellschaft_identitaet', 'afd_brandmauer', 'sonstiges'}
-# Außen- und Sicherheitspolitik ist keine eigene Achse, sondern fließt als Faktor in diese
-# drei Achsen ein. Stances zu Außenpolitik bleiben ohne Achsenwert, wenn sie sich nicht zuordnen lassen.
+# Foreign and security policy is not a separate axis; it feeds into these
+# three axes. Foreign-policy stances stay without an axis value when they don't map cleanly.
 AXES = ('lr', 'ki', 'la')
 CONF = {'hoch', 'mittel', 'niedrig'}
 
@@ -34,7 +34,7 @@ if len(sys.argv) != 2 or sys.argv[1] not in ('r2', 'r3'):
     sys.exit('Nutzung: python3 -I import_round.py r2|r3')
 RN = sys.argv[1]
 ROUND = f'web_{RN}'
-FLOAT = RN != 'r2'  # Runde 2 kennt nur ganze Zahlen
+FLOAT = RN != 'r2'  # round 2 uses integers only
 
 
 def axis_ok(v):
@@ -95,7 +95,7 @@ for i in range(1, 11):
             'identity_uncertain': bool(r.get('identity_uncertain')), 'affiliation': r.get('affiliation'),
             'evidence': r.get('evidence'), 'note': note, 'sources': sources,
             **{a: r.get(a) for a in AXES}})
-        # Achsen, die jetzt NONE sind, müssen am Personen-Datensatz explizit entfernt werden
+        # Axes that are now NONE must be explicitly removed from the person record
         unset = ', '.join(f'{a} = NONE' for a in AXES if r.get(a) is None)
         stmts.append(f"UPSERT {rec} MERGE {json.dumps(person, ensure_ascii=False)};")
         if unset:

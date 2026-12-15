@@ -1,12 +1,12 @@
-//! Gemeinsame Bausteine: Ergebnisdarstellung mit Personen-Links und das SurrealQL-Highlighting
-//! des Notizbuchs.
+//! Shared building blocks: result rendering with person links and SurrealQL highlighting
+//! for the notebook.
 
 use leptos::prelude::*;
 use serde_json::Value;
 
 use crate::router::{Route, href};
 
-// ------------------------------------------------------------------ Werte
+// ------------------------------------------------------------------ values
 
 pub fn text(v: &Value) -> String {
     match v {
@@ -18,7 +18,7 @@ pub fn text(v: &Value) -> String {
     }
 }
 
-// ------------------------------------------------------------------ Links und Ergebnisse
+// ------------------------------------------------------------------ links and results
 
 fn person_key(rid: &str) -> Option<&str> {
     rid.strip_prefix("person:")
@@ -45,8 +45,8 @@ fn label_of(v: &Value) -> Option<String> {
         .find_map(|k| o.get(*k)?.as_str().map(String::from))
 }
 
-/// Jedes Abfrageergebnis: Tabellen (Arrays von Objekten), Chips (Arrays von Skalaren) oder
-/// Schlüssel/Wert-Listen. Personen-IDs werden zu Links.
+/// Renders any query result: tables (arrays of objects), chips (arrays of scalars), or
+/// key/value lists. Person IDs become links.
 pub fn value_view(v: &Value) -> AnyView {
     match v {
         Value::Null => view! { <span class="null">"NONE"</span> }.into_any(),

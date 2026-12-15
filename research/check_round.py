@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Prüft die JSONL-Dateien einer Recherche-Runde bzw. von {ungeskriptet}.
+"""Validates JSONL files for a research round or for {ungeskriptet} / Jung & Naiv.
 
-    python3 research/check_round.py r2   # Ronzheimer Runde 2: ganzzahlige Achsen -2 .. +2
-    python3 research/check_round.py r3   # Ronzheimer Runde 3: Float-Achsen -2.0 .. +2.0
-    python3 research/check_round.py ug   # {ungeskriptet}: Float-Achsen -2.0 .. +2.0
+    python3 research/check_round.py r2   # Ronzheimer round 2: integer axes -2 .. +2
+    python3 research/check_round.py r3   # Ronzheimer round 3: float axes -2.0 .. +2.0
+    python3 research/check_round.py ug   # {ungeskriptet}: float axes -2.0 .. +2.0
+    python3 research/check_round.py jn   # Jung & Naiv: float axes -2.0 .. +2.0
 
-Exit 1 bei Strukturfehlern, abgelaufenen Weiterleitungslinks oder Quellenduplizierung.
+Exit 1 on structural errors, expired redirect links, or duplicate sources.
 """
 import glob
 import json
@@ -14,8 +15,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-if len(sys.argv) != 2 or sys.argv[1] not in ('r2', 'r3', 'ug'):
-    sys.exit('Nutzung: python3 research/check_round.py r2|r3|ug')
+if len(sys.argv) != 2 or sys.argv[1] not in ('r2', 'r3', 'ug', 'jn'):
+    sys.exit('Usage: python3 research/check_round.py r2|r3|ug|jn')
 RN = sys.argv[1]
 FLOAT = RN != 'r2'
 TOPICS = {
@@ -47,6 +48,9 @@ def url(v):
 if RN == 'ug':
     ug_inp = json.load(open(os.path.join(ROOT, 'ungeskriptet', 'guests_input.json'), encoding='utf-8'))
     file_specs = [('ug', os.path.join(ROOT, 'ungeskriptet', 'research', 'guests_all.jsonl'), [g['name'] for g in ug_inp['guests']])]
+elif RN == 'jn':
+    jn_inp = json.load(open(os.path.join(ROOT, 'jungundnaiv', 'guests_input.json'), encoding='utf-8'))
+    file_specs = [('jn', os.path.join(ROOT, 'jungundnaiv', 'research', 'guests_all.jsonl'), [g['name'] for g in jn_inp['guests']])]
 else:
     file_specs = []
     for path in sorted(glob.glob(os.path.join(HERE, RN, f'batch_*_{RN}.jsonl'))):
@@ -62,31 +66,31 @@ for batch, path, expected in file_specs:
     with open(path, encoding='utf-8') as f:
         for n, line in enumerate(f, 1):
             if not line.strip():
-                errors.append(f'{batch}:{n}: Leerzeile')
+                errors.append(f'{batch}:{n}: empty line')
                 continue
             try:
                 r = json.loads(line)
             except Exception as e:
-                errors.append(f'{batch}:{n}: ungültiges JSON ({e})')
+                errors.append(f'{batch}:{n}: invalid JSON ({e})')
                 continue
             got.append(r.get('name'))
             stats['people'] += 1
             totals['people'] += 1
             for key in ('name', 'identity', 'affiliation', 'confidence', 'evidence', 'note', 'verified', 'sources', 'stances'):
                 if key not in r:
-                    errors.append(f'{batch}:{n} {r.get("name")}: Feld {key} fehlt')
+                    errors.append(f'{batch}:{n} {r.get("name")}: missing field {key}')
             if r.get('confidence') not in CONF:
                 errors.append(f'{batch}:{n} {r.get("name")}: confidence={r.get("confidence")!r}')
             if not isinstance(r.get('sources'), list) or any(not url(s) for s in r.get('sources') or []):
-                errors.append(f'{batch}:{n} {r.get("name")}: sources müssen kanonische http(s)-URLs sein')
+                errors.append(f'{batch}:{n} {r.get("name")}: sources must be canonical http(s) URLs')
             sources = r.get('sources') or []
             if len(sources) != len(set(sources)):
-                errors.append(f'{batch}:{n} {r.get("name")}: doppelte URL in sources')
+                errors.append(f'{batch}:{n} {r.get("name")}: duplicate URL in sources')
             vals = {}
             for a in AXES:
                 v = r.get(a)
                 if not is_axis(v):
-                    errors.append(f'{batch}:{n} {r.get("name")}: {a}={v!r} ungültig')
+                    errors.append(f'{batch}:{n} {r.get("name")}: invalid {a}={v!r}')
                 vals[a] = v
             nvals = sum(v is not None for v in vals.values())
             if nvals:
@@ -95,20 +99,20 @@ for batch, path, expected in file_specs:
             if nvals == 3:
                 totals['all3'] += 1
             if FLOAT and nvals == 0 and r.get('confidence') is not None:
-                errors.append(f'{batch}:{n} {r.get("name")}: n.e. aber confidence={r.get("confidence")!r}')
+                errors.append(f'{batch}:{n} {r.get("name")}: n.e. but confidence={r.get("confidence")!r}')
             for a, v in vals.items():
                 if v is not None:
                     stats['by_axis'][a] += 1
                     totals['by_axis'][a] += 1
                     if not sources:
-                        errors.append(f'{batch}:{n} {r.get("name")}: {a} gesetzt, aber keine Quelle')
+                        errors.append(f'{batch}:{n} {r.get("name")}: {a} set but no source')
                     if not (r.get('evidence') or '').strip():
-                        errors.append(f'{batch}:{n} {r.get("name")}: {a} gesetzt, aber evidence leer')
+                        errors.append(f'{batch}:{n} {r.get("name")}: {a} set but evidence is empty')
             if not FLOAT and not (r.get('note') or '').strip() and nvals == 0:
-                warnings.append(f'{batch}:{n} {r.get("name")}: n.e. ohne note')
+                warnings.append(f'{batch}:{n} {r.get("name")}: n.e. without note')
             stances = r.get('stances')
             if not isinstance(stances, list):
-                errors.append(f'{batch}:{n} {r.get("name")}: stances ist keine Liste')
+                errors.append(f'{batch}:{n} {r.get("name")}: stances is not a list')
                 stances = []
             for j, s in enumerate(stances, 1):
                 stats['stances'] += 1
@@ -160,4 +164,4 @@ if errors:
     for e in errors[:80]:
         print('  X', e)
     sys.exit(1)
-print('\nStruktur ok.')
+print('\nStructure OK.')

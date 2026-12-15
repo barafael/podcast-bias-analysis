@@ -1,5 +1,5 @@
-//! Das Notizbuch: SurrealQL gegen den Korpus (schreibgeschützt), mit einer Galerie von
-//! Beispielabfragen. Strg+Enter führt aus.
+//! The notebook: SurrealQL against the corpus (read-only), with a gallery of
+//! example queries. Ctrl+Enter executes.
 
 use leptos::prelude::*;
 use leptos::task::spawn_local;
@@ -108,15 +108,15 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                     <h2>"Der Korpus"</h2>
                     <dl class="tiny-schema">
                         <dt>"person"</dt>
-                        <dd>"493 Gäste (beide Podcasts): name, identity, affiliation, status, lr, la, ki, confidence"</dd>
+                        <dd>"Gäste aller Podcasts: name, identity, affiliation, status, lr, la, ki, confidence"</dd>
                         <dt>"episode"</dt>
-                        <dd>"963 Folgen (podcast: ronzheimer | ungeskriptet): date, title, description, url"</dd>
+                        <dd>"Folgen (podcast: ronzheimer | ungeskriptet | jungundnaiv): date, title, description, url"</dd>
                         <dt>"appeared_in"</dt>
-                        <dd>"844 Kanten: in → person, out → episode"</dd>
+                        <dd>"Kanten: in → person, out → episode"</dd>
                         <dt>"assessment"</dt>
-                        <dd>"1107 Bewertungen (Runde 1–3): evidence, note, sources, Float-Achsen"</dd>
+                        <dd>"Bewertungen (Runde 1–3): evidence, note, sources, Float-Achsen"</dd>
                         <dt>"stance"</dt>
-                        <dd>"1716 Einzelpositionen: person, round, topic, axis, value, position, date, source"</dd>
+                        <dd>"Einzelpositionen: person, round, topic, axis, value, position, date, source"</dd>
                     </dl>
                     <p class="small muted">
                         "Welche Tabellen geladen sind, zeigt die Fußzeile. Die Einordnung erklärt die "

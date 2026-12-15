@@ -1,5 +1,5 @@
-//! Die Gästekarte: 2D-Projektionen und 3D-Punktwolke der drei Einordnungsachsen,
-//! filterbar nach Suche, Konfidenz und Status, mit live durchsuchbarer Gästeliste und Dossier.
+//! The guest map: 2D projections and a 3D point cloud of the three rating axes,
+//! filterable by search, confidence, and status, with a live-searchable guest list and dossier.
 
 use leptos::prelude::*;
 use serde::Serialize;
@@ -9,7 +9,7 @@ use wasm_bindgen::prelude::*;
 use crate::data::{Person, axis_word, signed};
 use crate::dossier::Dossier;
 use crate::router::{Route, href};
-use crate::{Podcast, Selection, UngeskriptetData, ViewerData};
+use crate::{JungUndNaivData, Podcast, Selection, UngeskriptetData, ViewerData};
 
 const CONFS: [(&str, &str); 4] = [
     ("hoch", "hoch"),
@@ -18,15 +18,20 @@ const CONFS: [(&str, &str); 4] = [
     ("ohne", "ohne Beleg"),
 ];
 
-const STATUSES: [(&str, &str); 2] = [
-    ("eingeordnet", "eingeordnet"),
-    ("teilweise", "teilweise"),
-];
+const STATUSES: [(&str, &str); 2] = [("eingeordnet", "eingeordnet"), ("teilweise", "teilweise")];
 
 const MODES: [(&str, &str, &str); 4] = [
     ("lr_la", "L–R × L–A", "Links–Rechts gegen Liberal–Autoritär"),
-    ("lr_ki", "L–R × K–I", "Links–Rechts gegen Kollektiv–Individualistisch"),
-    ("la_ki", "L–A × K–I", "Liberal–Autoritär gegen Kollektiv–Individualistisch"),
+    (
+        "lr_ki",
+        "L–R × K–I",
+        "Links–Rechts gegen Kollektiv–Individualistisch",
+    ),
+    (
+        "la_ki",
+        "L–A × K–I",
+        "Liberal–Autoritär gegen Kollektiv–Individualistisch",
+    ),
     ("3d", "3D-Raum", "Alle drei Achsen im drehbaren Raum"),
 ];
 
@@ -156,6 +161,7 @@ fn truncate(s: &str, max: usize) -> String {
 pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl IntoView {
     let vd = expect_context::<ViewerData>();
     let ud = expect_context::<UngeskriptetData>();
+    let jd = expect_context::<JungUndNaivData>();
     let selection = expect_context::<Selection>();
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
@@ -167,6 +173,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
     let bundle = move || match podcast {
         Podcast::Ronzheimer => vd.0.get(),
         Podcast::Ungeskriptet => ud.0.get(),
+        Podcast::JungUndNaiv => jd.0.get(),
     };
 
     let has_active_filter = Memo::new(move |_| {
@@ -213,7 +220,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                 off_chart.push(p.clone());
             }
         }
-        // Show guests visible in the active projection first, then partial/n.e.
+        // Show guests visible in the active projection first, then partial/not rated.
         on_chart.extend(off_chart);
         v.matched = on_chart;
         v
@@ -252,7 +259,12 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
         ),
         Podcast::Ungeskriptet => (
             "{ungeskriptet} — 198 Gäste",
-            "Politische Einordnung der Gäste von Ben Berndt ({ungeskriptet}, 2025/2026) auf denselben drei Achsen — unabhängig recherchiert und blind-auditiert.",
+            "Politische Einordnung der Gäste von Ben Berndt ({ungeskriptet}, 2025/2026) auf denselben drei Achsen — unabhängig recherchiert und audit-geprüft.",
+            true,
+        ),
+        Podcast::JungUndNaiv => (
+            "Jung & Naiv — 143 Gäste",
+            "Politische Einordnung der Gäste von Tilo Jung (Jung & Naiv, 2025/2026) auf denselben drei Achsen — recherchiert und qualitätsgeprüft.",
             true,
         ),
     };
@@ -385,6 +397,7 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                             let person_href = match podcast {
                                 Podcast::Ronzheimer => href(&Route::Person(key)),
                                 Podcast::Ungeskriptet => href(&Route::UngeskriptetPerson(key)),
+                                Podcast::JungUndNaiv => href(&Route::JungUndNaivPerson(key)),
                             };
                             view! {
                                 <div class="inspector-nav">

@@ -1,5 +1,5 @@
-//! Client für den Korpus-Worker (crates/rzworker): startet ihn bei Bedarf (z. B. im Notizbuch),
-//! verfolgt das Laden und macht aus seinen Antworten Futures.
+//! Client for the corpus worker (crates/rzworker): starts it on demand (e.g. in the notebook),
+//! tracks loading and turns worker replies into futures.
 
 use std::cell::RefCell;
 use std::collections::HashMap;
@@ -27,9 +27,9 @@ pub enum Status {
 #[derive(Clone, Copy)]
 pub struct Kb {
     pub status: RwSignal<Status>,
-    /// Ob der Korpus geladen ist; ändert sich genau einmal.
+    /// Whether the corpus is loaded; flips exactly once.
     pub ready: Memo<bool>,
-    /// Datensatzzahlen je Tabelle, sobald geladen.
+    /// Row counts per table once loaded.
     pub tables: RwSignal<Tables>,
 }
 
@@ -39,7 +39,7 @@ struct Inner {
     pending: HashMap<u64, oneshot::Sender<QueryResult>>,
 }
 
-/// Von web/build.sh gesetzt (Datensatzversion); „dev“ bei lokalen Builds.
+/// Set by web/build.sh (dataset version); "dev" for local builds.
 pub const BUILD: &str = match option_env!("RZ_BUILD") {
     Some(b) => b,
     None => "dev",
@@ -50,7 +50,7 @@ thread_local! {
 }
 
 impl Kb {
-    /// Erzeugt das Handle im Zustand `Idle`, ohne den schweren SurrealDB-Worker sofort zu starten.
+    /// Creates the handle in `Idle` state without starting the heavy SurrealDB worker immediately.
     pub fn new() -> Kb {
         let status = RwSignal::new(Status::Idle);
         Kb {
@@ -60,7 +60,7 @@ impl Kb {
         }
     }
 
-    /// Startet den SurrealDB-Worker genau einmal (idempotent).
+    /// Starts the SurrealDB worker exactly once (idempotent).
     pub fn ensure_started(&self) {
         let already = INNER.with(|i| i.borrow().is_some());
         if already {

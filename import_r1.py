@@ -6,7 +6,7 @@ from sdb import query
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
-# --- Gast-Erkennung (wie in archive/r1/build.py) ---
+# --- Guest detection (as in archive/r1/build.py) ---
 src = open(os.path.join(HERE, 'archive', 'r1', 'build.py')).read()
 ns = {}
 exec(src.split('years={')[0].replace("r=ET.parse(sys.argv[1]).getroot()", "r=None"), ns)
@@ -51,7 +51,7 @@ for it in root.findall('./channel/item'):
     for g in guests_of(t):
         appearances.append((slug(clean_name(g)), eid))
 
-# --- Recherche-Runde 1 ---
+# --- Research round 1 ---
 r1 = []
 for i in range(1, 11):
     for line in open(os.path.join(HERE, 'research', f'batch_{i:02d}.jsonl')):

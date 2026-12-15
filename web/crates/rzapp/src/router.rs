@@ -1,5 +1,6 @@
-//! Hash-Routen: jede Ansicht ist ein teilbarer Link, die Seite bleibt reines Static Hosting.
-//! `#/`, `#/person/<key>`, `#/ungeskriptet`, `#/ungeskriptet/person/<key>`, `#/notebook?q=…`, `#/about`.
+//! Hash routes: each view is a shareable link, the site stays static hosting.
+//! `#/`, `#/person/<key>`, `#/ungeskriptet`, `#/ungeskriptet/person/<key>`, `#/jungundnaiv`,
+//! `#/jungundnaiv/person/<key>`, `#/notebook?q=…`, `#/about`.
 
 use leptos::prelude::*;
 use wasm_bindgen::prelude::*;
@@ -10,6 +11,8 @@ pub enum Route {
     Person(String),
     Ungeskriptet,
     UngeskriptetPerson(String),
+    JungUndNaiv,
+    JungUndNaivPerson(String),
     Notebook(Option<String>),
     About,
 }
@@ -25,7 +28,7 @@ fn encode(s: &str) -> String {
     js_sys::encode_uri_component(s).into()
 }
 
-/// Personenschlüssel, die gefahrlos in eine SurrealQL-Record-ID passen.
+/// Person keys that are safe to use in a SurrealQL record ID.
 pub fn valid_key(s: &str) -> bool {
     !s.is_empty() && s.chars().all(|c| c.is_ascii_alphanumeric() || c == '_')
 }
@@ -51,6 +54,13 @@ pub fn parse(hash: &str) -> Route {
             },
             None => Route::Ungeskriptet,
         },
+        "jungundnaiv" => match arg.as_deref() {
+            Some(rest) => match rest.strip_prefix("person/") {
+                Some(k) if valid_key(k) => Route::JungUndNaivPerson(k.to_string()),
+                _ => Route::JungUndNaiv,
+            },
+            None => Route::JungUndNaiv,
+        },
         "notebook" => Route::Notebook(query.strip_prefix("q=").map(decode)),
         "about" => Route::About,
         _ => Route::Home,
@@ -63,6 +73,8 @@ pub fn href(r: &Route) -> String {
         Route::Person(k) => format!("#/person/{}", encode(k)),
         Route::Ungeskriptet => "#/ungeskriptet".into(),
         Route::UngeskriptetPerson(k) => format!("#/ungeskriptet/person/{}", encode(k)),
+        Route::JungUndNaiv => "#/jungundnaiv".into(),
+        Route::JungUndNaivPerson(k) => format!("#/jungundnaiv/person/{}", encode(k)),
         Route::Notebook(None) => "#/notebook".into(),
         Route::Notebook(Some(q)) => format!("#/notebook?q={}", encode(q)),
         Route::About => "#/about".into(),
@@ -75,7 +87,7 @@ fn current_hash() -> String {
         .unwrap_or_default()
 }
 
-/// Die aktuelle Route, synchron mit `hashchange`.
+/// The current route, kept in sync with `hashchange`.
 #[derive(Clone, Copy)]
 pub struct Router(pub RwSignal<Route>);
 
@@ -97,7 +109,7 @@ impl Router {
     }
 }
 
-/// URL aktualisieren, ohne Routenwechsel oder Verlaufseintrag.
+/// Update the URL without navigation or a history entry.
 pub fn replace(r: &Route) {
     if let Some(w) = web_sys::window() {
         let _ = w

@@ -23,8 +23,8 @@ def query(sql, vars=None):
     c = _cfg()
     url = c['SURREAL_URL'] + '/sql'
     if vars:
-        # Variablen als URL-Parameter werden nicht für komplexe Werte genutzt;
-        # stattdessen LET-Statements voranstellen.
+        # URL params are not used for complex values;
+        # prepend LET statements instead.
         sql = ''.join(f'LET ${k} = {json.dumps(v, ensure_ascii=False)};\n' for k, v in vars.items()) + sql
     req = urllib.request.Request(url, data=sql.encode('utf-8'), method='POST')
     auth = base64.b64encode(f"{c['SURREAL_USER']}:{c['SURREAL_PASS']}".encode()).decode()

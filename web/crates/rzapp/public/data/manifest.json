@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "71504dd50a0c91ef",
+ "version": "42ab085f9f771d41",
  "load": [
   "schema.surql",
   "data/person.surql",
@@ -16,24 +16,24 @@
   },
   {
    "path": "data/person.surql",
-   "bytes": 237697
+   "bytes": 304187
   },
   {
    "path": "data/episode.surql",
-   "bytes": 1723279
+   "bytes": 1971228
   },
   {
    "path": "data/appeared_in.surql",
-   "bytes": 93316
+   "bytes": 113132
   },
   {
    "path": "data/assessment.surql",
-   "bytes": 1844216
+   "bytes": 2048816
   },
   {
    "path": "data/stance.surql",
-   "bytes": 855036
+   "bytes": 993177
   }
  ],
- "attribution": "Gäste und Einordnungen: Recherche zur Ronzheimer-Gästekarte (Runde 2), Stand 7. Dezember 2026. Folgen: offizieller RSS-Feed. Läuft mit SurrealDB (Business Source License 1.1)."
+ "attribution": "Gäste und Einordnungen: Recherche zur Podcast-Gästekarte (RONZHEIMER., {ungeskriptet}, Jung & Naiv; Runde 3), Stand 15. Dezember 2026. Folgen: offizielle RSS-Feeds. Läuft mit SurrealDB (Business Source License 1.1)."
 }

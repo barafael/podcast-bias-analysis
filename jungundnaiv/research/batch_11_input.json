@@ -1,0 +1,146 @@
+[
+ {
+  "name": "Stephan Detjen",
+  "slug": "stephan_detjen",
+  "snippet": "Chefkorrespondent und Leiter des Hauptstadtstudios des Deutschlandradios.",
+  "episodes": [
+   {
+    "date": "2025-12-11",
+    "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Stephan Lessenich",
+  "slug": "stephan_lessenich",
+  "snippet": "Soziologe und Direktor des Instituts für Sozialforschung (IfS) in Frankfurt am Main.",
+  "episodes": [
+   {
+    "date": "2025-01-23",
+    "title": "#749 - Soziologe Stephan Lessenich über die großen Illusionen der Deutschen"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Sven Beckert",
+  "slug": "sven_beckert",
+  "snippet": "Historiker und Professor für amerikanische Geschichte an der Harvard University; erforscht die globale Geschichte des Kapitalismus.",
+  "episodes": [
+   {
+    "date": "2026-01-08",
+    "title": "#802 - Historiker Sven Beckert über die Geschichte des Kapitalismus"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Tankred Stöbe",
+  "slug": "tankred_stoebe",
+  "snippet": "Internist, Notfallmediziner und ehemaliger Präsident der deutschen Sektion von Ärzte ohne Grenzen.",
+  "episodes": [
+   {
+    "date": "2026-12-01",
+    "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Thomas Biebricher",
+  "slug": "thomas_biebricher",
+  "snippet": "Politikwissenschaftler (Goethe-Universität Frankfurt) mit Schwerpunkt Politische Theorie, Konservatismus und Neoliberalismus.",
+  "episodes": [
+   {
+    "date": "2026-11-03",
+    "title": "#861 - Thomas Biebricher über die Krise der Konservativen & Neoliberalismus"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Thomas Schüller",
+  "slug": "thomas_schueller",
+  "snippet": "Römisch-katholischer Theologe und Direktor des Instituts für Kanonisches Recht an der Universität Münster.",
+  "episodes": [
+   {
+    "date": "2025-10-16",
+    "title": "#787 - Theologe Thomas Schüller über die Trennung von Staat & Kirche"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Thomas Wiegold",
+  "slug": "thomas_wiegold",
+  "snippet": "Fachjournalist für Sicherheits- und Verteidigungspolitik sowie Militär und Bundeswehr (Augen geradeaus!).",
+  "episodes": [
+   {
+    "date": "2026-04-13",
+    "title": "#819 - Militärexperte Thomas Wiegold über Bundeswehr, NATO, Iran & Ukraine"
+   },
+   {
+    "date": "2025-03-04",
+    "title": "#756 - Militärexperte Thomas Wiegold über das Ende der NATO & die neue Weltordnung"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Tilman Reitz",
+  "slug": "tilman_reitz",
+  "snippet": "Professor für Wissenssoziologie und Gesellschaftstheorie an der Universität Jena; spricht über Eigentums- und Herrschaftsverhältnisse.",
+  "episodes": [
+   {
+    "date": "2026-11-12",
+    "title": "#864 - Soziologe Tilman Reitz über die Eigentums- & Herrschaftsverhältnisse"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Tilo Wesche",
+  "slug": "tilo_wesche",
+  "snippet": "Professor für Praktische Philosophie an der Universität Oldenburg; forscht zu Rechten der Natur und Eigentumstheorie.",
+  "episodes": [
+   {
+    "date": "2026-05-28",
+    "title": "#829 - Philosoph Tilo Wesche über die Rechte der Natur, Eigentum & Kolonialismus"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Tom Høyem",
+  "slug": "tom_hyem",
+  "snippet": "Dänisch-deutscher Politiker (Centrum-Demokraterne / FDP), früherer dänischer Grönlandminister (1982–1987).",
+  "episodes": [
+   {
+    "date": "2026-02-19",
+    "title": "#809 - Ex-Grönlandminister Dänemarks, Tom Høyem"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ }
+]

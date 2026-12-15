@@ -1,5 +1,5 @@
-//! Lädt den ausgestellten Datensatz genau so wie der Browser-Worker, versiegelt ihn und prüft:
-//! alle Tabellen sind da, jede Beispielabfrage läuft als Gast, und Schreibversuche scheitern.
+//! Loads the exported dataset exactly like the browser worker, seals it, and verifies:
+//! all tables are present, every example query runs as guest, and write attempts fail.
 
 use std::path::PathBuf;
 use std::time::Instant;
@@ -25,12 +25,12 @@ async fn main() {
         .map(PathBuf::from)
         .unwrap_or_else(|| PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../rzapp/public/data"));
     let dir = dir.canonicalize().unwrap_or(dir);
-    println!("Datensatz: {}", dir.display());
+    println!("Dataset: {}", dir.display());
 
     let t0 = Instant::now();
     let mut kb = match Kb::open().await {
         Ok(kb) => kb,
-        Err(e) => fail(&format!("Datenbank öffnen: {e}")),
+        Err(e) => fail(&format!("open database: {e}")),
     };
     let (manifest, tables): (Manifest, _) = match kb
         .load(&Files(dir), |p| {
@@ -41,10 +41,10 @@ async fn main() {
         .await
     {
         Ok(x) => x,
-        Err(e) => fail(&format!("Datensatz laden: {e}")),
+        Err(e) => fail(&format!("load dataset: {e}")),
     };
     println!(
-        "geladen in {:.2} s, Version {}",
+        "loaded in {:.2} s, version {}",
         t0.elapsed().as_secs_f64(),
         manifest.version
     );
@@ -52,25 +52,25 @@ async fn main() {
         println!("  {t:<12} {n}");
     }
     let expected = [
-        ("person", 493u64),
-        ("episode", 963),
-        ("appeared_in", 844),
-        ("assessment", 1107),
-        ("stance", 1716),
+        ("person", 617u64),
+        ("episode", 1120),
+        ("appeared_in", 1029),
+        ("assessment", 1231),
+        ("stance", 2011),
     ];
     for (t, n) in expected {
         if tables.get(t).copied() != Some(n) {
             fail(&format!(
-                "Tabelle {t}: {} statt {n} Datensätze",
+                "table {t}: {} instead of {n} records",
                 tables.get(t).copied().unwrap_or(0)
             ));
         }
     }
 
     if let Err(e) = kb.seal().await {
-        fail(&format!("versiegeln: {e}"));
+        fail(&format!("seal: {e}"));
     }
-    println!("versiegelt (Gast, nur SELECT)");
+    println!("sealed (guest, SELECT only)");
 
     let mut failed = 0;
     for (i, (title, sql)) in GALLERY.iter().enumerate() {
@@ -78,29 +78,29 @@ async fn main() {
         match r.first_error() {
             Some(e) => {
                 failed += 1;
-                println!("  ✗ {}. {title}: {e}", i + 1);
+                println!("  x {}. {title}: {e}", i + 1);
             }
             None => {
                 let n = match &r.statements.last().map(|s| &s.result) {
-                    Some(serde_json::Value::Array(a)) => format!("{} Zeilen", a.len()),
+                    Some(serde_json::Value::Array(a)) => format!("{} rows", a.len()),
                     Some(serde_json::Value::Null) => "NONE".into(),
-                    Some(_) => "1 Wert".into(),
-                    None => "leer".into(),
+                    Some(_) => "1 value".into(),
+                    None => "empty".into(),
                 };
-                println!("  ✓ {}. {title} ({n})", i + 1);
+                println!("  ok {}. {title} ({n})", i + 1);
             }
         }
     }
     if failed > 0 {
-        fail(&format!("{failed} Beispielabfragen fehlgeschlagen"));
+        fail(&format!("{failed} example queries failed"));
     }
 
-    // Ein Schreibversuch, den die Tabellenrechte verweigern, liefert kein Ergebnis ([] oder
-    // NONE), aber keinen Fehler. Deshalb zählt der Vergleich des Datenbestands davor/danach.
+    // A write attempt denied by table permissions yields no result ([] or
+    // NONE) but no error. So we compare the dataset fingerprint before/after.
     let before = snapshot(&kb).await;
     let probes = [
-        "CREATE person CONTENT { name: \"Sollte nicht entstehen\", status: \"n.e.\" };",
-        "UPDATE person SET name = \"geändert\";",
+        "CREATE person CONTENT { name: \"Should not exist\", status: \"n.e.\" };",
+        "UPDATE person SET name = \"changed\";",
         "DELETE person;",
         "RELATE person:`ahmad_mansour`->appeared_in->episode:`e_697bbfba65c54ec9195f2062`;",
         "DEFINE TABLE probe SCHEMAFULL;",
@@ -117,14 +117,14 @@ async fn main() {
             }),
         };
         if !refused {
-            fail(&format!("Schreibversuch hat Daten geliefert: {q}"));
+            fail(&format!("write attempt returned data: {q}"));
         }
-        println!("  ✓ abgewiesen: {q}");
+        println!("  ok denied: {q}");
     }
     let after = snapshot(&kb).await;
     if before != after {
         fail(&format!(
-            "Schreibversuche haben den Datenbestand verändert:\n  vorher: {before}\n  nachher: {after}"
+            "write attempts changed the dataset:\n  before: {before}\n  after:  {after}"
         ));
     }
     let n = after
@@ -132,13 +132,13 @@ async fn main() {
         .and_then(|v| v.get("n"))
         .and_then(|v| v.as_u64())
         .unwrap_or(0);
-    if n != 493 {
-        fail(&format!("Personenzahl nach Schreibversuchen: {n}"));
+    if n != 617 {
+        fail(&format!("person count after write attempts: {n}"));
     }
-    println!("fertig: {n} Personen unverändert.");
+    println!("done: {n} persons unchanged.");
 }
 
-/// Ein Fingerabdruck des Bestands: Anzahl und Summen der drei Achsen.
+/// A fingerprint of the dataset: count and sums of the three axes.
 async fn snapshot(kb: &Kb) -> serde_json::Value {
     let r = kb
         .query(

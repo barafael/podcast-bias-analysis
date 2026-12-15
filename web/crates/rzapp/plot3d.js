@@ -55,7 +55,7 @@
     const parts = String(full || "").trim().split(/\s+/);
     if (parts.length <= 1) return full;
     const last = parts[parts.length - 1];
-    // Handle particles like "zu Guttenberg", "von der Leyen", "de Masi"
+    // Handle name particles like "zu Guttenberg", "von der Leyen", "de Masi"
     if (parts.length >= 3 && /^(zu|von|van|de|la|der|graf)$/i.test(parts[parts.length - 2])) {
       return parts[parts.length - 2] + " " + last;
     }

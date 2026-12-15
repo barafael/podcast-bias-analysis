@@ -1,7 +1,7 @@
-"""Importiert den {ungeskriptet}-Korpus (Folgen, Auftritte, neue Gäste, Assessments & Stances)
-in dieselbe SurrealDB wie RONZHEIMER., damit das Notizbuch beide Podcasts gemeinsam abfragen kann.
+"""Imports the {ungeskriptet} corpus (episodes, appearances, new guests, assessments, and stances)
+into the same SurrealDB as RONZHEIMER., so the notebook can query both podcasts together.
 
-Idempotent: Kann mehrfach ausgeführt werden.
+Idempotent: safe to run multiple times.
 """
 import hashlib
 import json

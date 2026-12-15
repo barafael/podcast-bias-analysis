@@ -1,0 +1,158 @@
+[
+ {
+  "name": "Tom Krebs",
+  "slug": "tom_krebs",
+  "snippet": "Professor für Makroökonomik an der Universität Mannheim und Mitglied der Mindestlohnkommission; spricht über Wirtschaftspolitik.",
+  "episodes": [
+   {
+    "date": "2026-09-24",
+    "title": "#853 - Ökonom Tom Krebs über Wege aus der Krise & neoliberale Märchen"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Ulrike Herrmann",
+  "slug": "ulrike_herrmann",
+  "snippet": "Wirtschaftskorrespondentin der taz und Sachbuchautorin; Stammgast bei „Der Entscheidende Punkt“.",
+  "episodes": [
+   {
+    "date": "2026-05-06",
+    "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+   },
+   {
+    "date": "2026-01-20",
+    "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+   },
+   {
+    "date": "2025-06-22",
+    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+   },
+   {
+    "date": "2025-05-07",
+    "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+   },
+   {
+    "date": "2025-02-24",
+    "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Ussama Makdisi",
+  "slug": "ussama_makdisi",
+  "snippet": "Palästinensisch-US-amerikanischer Historiker und Professor für Geschichte des modernen Nahen Ostens an der UC Berkeley.",
+  "episodes": [
+   {
+    "date": "2025-05-13",
+    "title": "#762 - Palestinian American historian Ussama Makdisi on Gaza, Palestine & Israel"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Werner Graf",
+  "slug": "werner_graf",
+  "snippet": "Co-Vorsitzender und Fraktionschef der Berliner Grünen sowie Spitzenkandidat (Bündnis 90/Die Grünen) zur Berlin-Wahl 2026.",
+  "episodes": [
+   {
+    "date": "2026-08-17",
+    "title": "#846 - Werner Graf, Spitzenkandidat der Grünen | Berlin-Wahl 2026"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Wolfgang Benz",
+  "slug": "wolfgang_benz",
+  "snippet": "Zeithistoriker und emeritierter Leiter des Zentrums für Antisemitismusforschung der TU Berlin.",
+  "episodes": [
+   {
+    "date": "2025-07-10",
+    "title": "#771 - Historiker Wolfgang Benz über Faschismus, Demokratie & Parallelen zu früher"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Wolfgang Kaleck",
+  "slug": "wolfgang_kaleck",
+  "snippet": "Straf- und Menschenrechtsanwalt sowie Gründer und Generalsekretär des European Center for Constitutional and Human Rights (ECCHR).",
+  "episodes": [
+   {
+    "date": "2025-02-20",
+    "title": "#755 - Menschenrechtsanwalt Wolfgang Kaleck (ECCHR)"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Xavier Abu Eid",
+  "slug": "xavier_abu_eid",
+  "snippet": "Palästinensischer Politikwissenschaftler und früherer Berater der PLO-Verhandlungsabteilung aus Beit Jala.",
+  "episodes": [
+   {
+    "date": "2026-07-28",
+    "title": "#841 - Xavier Abu Eid, palästinensischer Politikwissenschaftler"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Yisrael Medad",
+  "slug": "yisrael_medad",
+  "snippet": "In den USA geborener israelischer Publizist, Aktivist und langjähriger Siedler in Shiloh (Westjordanland).",
+  "episodes": [
+   {
+    "date": "2026-07-24",
+    "title": "#840 - Yisrael Medad, jüdischer Siedler in der illegal besetzten Westbank"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Yonatan Zeigen",
+  "slug": "yonatan_zeigen",
+  "snippet": "Israelischer Friedensaktivist, Sozialarbeiter und Mediator (Sohn der am 7. Oktober ermordeten Friedensaktivistin Vivian Silver).",
+  "episodes": [
+   {
+    "date": "2026-07-09",
+    "title": "#837 - Yonatan Zeigen über Israels neue Partei (\"A Place For Us All\")"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Yuli Novak",
+  "slug": "yuli_novak",
+  "snippet": "Israelische Menschenrechtsaktivistin, Geschäftsführerin von B'Tselem und frühere Leiterin von Breaking the Silence.",
+  "episodes": [
+   {
+    "date": "2025-10-09",
+    "title": "#785 - Yuli Novak, Leiterin von B'Tselem (Israelische Menschenrechtsorganisation)"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ }
+]

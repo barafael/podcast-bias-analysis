@@ -1,5 +1,5 @@
-//! Der Datensatz für Karte & Dossiers (`data/viewer.json`, sofort geladen ohne SurrealDB-WASM):
-//! Personen samt ihrer Runde-3-Bewertung (kontinuierliche Float-Achsen −2.0 … +2.0) und Stances.
+//! Dataset for the map and dossiers (`data/viewer.json`, loaded immediately without SurrealDB WASM):
+//! People with their round-3 assessment (continuous float axes -2.0..+2.0) and stances.
 
 use std::collections::BTreeMap;
 
@@ -63,7 +63,7 @@ impl Person {
         }
     }
 
-    /// Suchtext über alle Felder, die in der Oberfläche vorkommen (inkl. Stances).
+    /// Search text across all fields shown in the UI (including stances).
     pub fn haystack(&self) -> String {
         let mut s = format!(
             "{} {} {} {} {} {}",
@@ -92,6 +92,10 @@ pub async fn fetch_viewer_bundle(build: &str) -> Result<ViewerBundle, String> {
 
 pub async fn fetch_ungeskriptet_bundle(build: &str) -> Result<ViewerBundle, String> {
     fetch_bundle("ungeskriptet.json", build).await
+}
+
+pub async fn fetch_jungundnaiv_bundle(build: &str) -> Result<ViewerBundle, String> {
+    fetch_bundle("jungundnaiv.json", build).await
 }
 
 pub fn topic_label(topic: &str) -> &'static str {

@@ -1,0 +1,166 @@
+[
+ {
+  "name": "Hazim Lulu",
+  "slug": "hazim_lulu",
+  "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+  "episodes": [
+   {
+    "date": "2025-06-22",
+    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Hüseyin Doğru",
+  "slug": "hueseyin_dogru",
+  "snippet": "Journalist und Gründer der Plattform Red Media, der im Mai 2025 von der EU sanktioniert wurde.",
+  "episodes": [
+   {
+    "date": "2026-06-04",
+    "title": "#831 - Von der EU sanktioniert: Journalist Hüseyin Doğru"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Ines Schwerdtner",
+  "slug": "ines_schwerdtner",
+  "snippet": "Publizistin, Bundestagsabgeordnete und seit Oktober 2024 Bundesvorsitzende der Partei Die Linke.",
+  "episodes": [
+   {
+    "date": "2025-07-15",
+    "title": "#772 - Ines Schwerdtner, Parteivorsitzende von Die Linke"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Irene Khan",
+  "slug": "irene_khan",
+  "snippet": "Juristin aus Bangladesch, UN-Sonderberichterstatterin für Meinungsfreiheit und frühere Generalsekretärin von Amnesty International.",
+  "episodes": [
+   {
+    "date": "2026-02-06",
+    "title": "#808 - UN-Sonderberichterstatterin für Meinungsfreiheit, Irene Khan"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Isabel Cademartori",
+  "slug": "isabel_cademartori",
+  "snippet": "Bundestagsabgeordnete (SPD) aus Mannheim und verkehrspolitische Sprecherin der SPD-Bundestagsfraktion.",
+  "episodes": [
+   {
+    "date": "2026-01-13",
+    "title": "#803 - Isabel Cademartori (SPD) über Verkehrs- & Außenpolitik"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Isabella Weber",
+  "slug": "isabella_weber",
+  "snippet": "Ökonomin und Professorin für Volkswirtschaftslehre an der University of Massachusetts Amherst; spricht über antifaschistische Wirtschaftspolitik und Energiekrise.",
+  "episodes": [
+   {
+    "date": "2026-10-13",
+    "title": "#856 - Isabella Weber über antifaschistische Wirtschaftspolitik"
+   },
+   {
+    "date": "2026-03-27",
+    "title": "#816 - Ökonomin Isabella Weber zur Energiekrise & Auswirkung des Irankriegs"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Jason Stanley",
+  "slug": "jason_stanley",
+  "snippet": "US-amerikanischer Philosoph (University of Toronto, zuvor Yale) und Faschismusforscher.",
+  "episodes": [
+   {
+    "date": "2025-11-27",
+    "title": "#795 - Philosoph Jason Stanley über Faschismus in den USA"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Jean Asselborn",
+  "slug": "jean_asselborn",
+  "snippet": "Luxemburgischer Politiker (LSAP) und langjähriger Außen- sowie Migrationsminister Luxemburgs (2004–2023).",
+  "episodes": [
+   {
+    "date": "2025-07-01",
+    "title": "#768 - Jean Asselborn, Ex-Außenminister Luxemburgs über Europa, USA & Israel"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Jekaterina Schulmann",
+  "slug": "jekaterina_schulmann",
+  "snippet": "Russische Politikwissenschaftlerin im Berliner Exil; analysiert das politische System Russlands und den Ukrainekrieg.",
+  "episodes": [
+   {
+    "date": "2025-12-04",
+    "title": "#796 - Russische Politologin Jekaterina Schulmann über Putin & den Ukrainekrieg"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ },
+ {
+  "name": "Jens Brodersen",
+  "slug": "jens_brodersen",
+  "snippet": "Nachhaltigkeitsexperte und Podcaster („2045 – Design or Disaster“); regelmäßiger Gast im Wirtschaftsbriefing.",
+  "episodes": [
+   {
+    "date": "2025-06-30",
+    "title": "WIRTSCHAFTSBRIEFING | 30. Juni 2025 | Mindestlohn, Haushalt, Nato-Ziel"
+   },
+   {
+    "date": "2025-05-26",
+    "title": "WIRTSCHAFTSBRIEFING | 26. Mai 2025 | Gaskraftwerke, Zolldrohung, Asylstopp"
+   },
+   {
+    "date": "2025-04-28",
+    "title": "WIRTSCHAFTSBRIEFING | 28. April 2025 | Ministerposten, Handelskrieg, Stagnation"
+   },
+   {
+    "date": "2025-03-25",
+    "title": "WIRTSCHAFTSBRIEFING | 24. März 2025 | Klimabericht, Finanzpaket, Elterngeld"
+   },
+   {
+    "date": "2025-02-17",
+    "title": "WIRTSCHAFTSBRIEFING | 17. Februar 2025 | Subventionen, Wahlkampf, Sicherheitskonferenz"
+   },
+   {
+    "date": "2025-01-26",
+    "title": "WIRTSCHAFTSBRIEFING | 26. Januar 2025 | Milliardäre, Strommix, Klimaabkommen"
+   }
+  ],
+  "in_ronzheimer_r3": false,
+  "in_ungeskriptet": false,
+  "in_existing_db": false
+ }
+]

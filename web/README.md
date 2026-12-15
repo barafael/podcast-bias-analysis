@@ -9,7 +9,7 @@ belegter Stances sowie einem SurrealQL-Notizbuch auf Basis von [SurrealDB 3.3](h
 ```
 web/
 ├── Cargo.toml                  Workspace (opt-level="s", lto="thin", strip="debuginfo")
-├── export.py                   Exportiert SurrealQL + viewer.json + ungeskriptet.json
+├── export.py                   Exportiert SurrealQL + viewer.json + ungeskriptet.json + jungundnaiv.json
 ├── build.sh                    trunk build --release -> crates/rzapp/dist/
 └── crates/
     ├── rzcore/                 Protokoll, In-Memory-SurrealDB-Engine, Beispielabfragen
