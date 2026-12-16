@@ -1,18 +1,15 @@
 //! Hash routes: each view is a shareable link, the site stays static hosting.
-//! `#/`, `#/person/<key>`, `#/ungeskriptet`, `#/ungeskriptet/person/<key>`, `#/jungundnaiv`,
-//! `#/jungundnaiv/person/<key>`, `#/notebook?q=…`, `#/about`.
+//! `#/` (first podcast), `#/<podcast>`, `#/person/<key>`, `#/notebook?q=…`, `#/about`.
+//! Older links `#/<podcast>/person/<key>` lead to the one page of that person.
 
 use leptos::prelude::*;
 use wasm_bindgen::prelude::*;
 
 #[derive(Debug, Clone, PartialEq)]
 pub enum Route {
-    Home,
+    /// A podcast's map; `None` is the first podcast.
+    Podcast(Option<String>),
     Person(String),
-    Ungeskriptet,
-    UngeskriptetPerson(String),
-    JungUndNaiv,
-    JungUndNaivPerson(String),
     Notebook(Option<String>),
     About,
 }
@@ -36,45 +33,28 @@ pub fn valid_key(s: &str) -> bool {
 pub fn parse(hash: &str) -> Route {
     let h = hash.trim_start_matches('#').trim_start_matches('/');
     let (path, query) = h.split_once('?').unwrap_or((h, ""));
-    let (page, arg) = path
-        .split_once('/')
-        .map(|(p, a)| (p, Some(decode(a))))
-        .unwrap_or((path, None));
-    let arg = arg.filter(|a| !a.is_empty());
-    match page {
-        "" => Route::Home,
-        "person" => arg
-            .filter(|a| valid_key(a))
-            .map(Route::Person)
-            .unwrap_or(Route::Home),
-        "ungeskriptet" => match arg.as_deref() {
-            Some(rest) => match rest.strip_prefix("person/") {
-                Some(k) if valid_key(k) => Route::UngeskriptetPerson(k.to_string()),
-                _ => Route::Ungeskriptet,
-            },
-            None => Route::Ungeskriptet,
-        },
-        "jungundnaiv" => match arg.as_deref() {
-            Some(rest) => match rest.strip_prefix("person/") {
-                Some(k) if valid_key(k) => Route::JungUndNaivPerson(k.to_string()),
-                _ => Route::JungUndNaiv,
-            },
-            None => Route::JungUndNaiv,
-        },
-        "notebook" => Route::Notebook(query.strip_prefix("q=").map(decode)),
-        "about" => Route::About,
-        _ => Route::Home,
+    let parts: Vec<String> = path
+        .split('/')
+        .filter(|p| !p.is_empty())
+        .map(decode)
+        .collect();
+    let parts: Vec<&str> = parts.iter().map(String::as_str).collect();
+    match parts[..] {
+        ["person", key] | [_, "person", key] if valid_key(key) => Route::Person(key.to_string()),
+        ["notebook"] => Route::Notebook(query.strip_prefix("q=").map(decode)),
+        ["about"] => Route::About,
+        [podcast] if podcast != "person" && valid_key(podcast) => {
+            Route::Podcast(Some(podcast.to_string()))
+        }
+        _ => Route::Podcast(None),
     }
 }
 
 pub fn href(r: &Route) -> String {
     match r {
-        Route::Home => "#/".into(),
+        Route::Podcast(None) => "#/".into(),
+        Route::Podcast(Some(k)) => format!("#/{}", encode(k)),
         Route::Person(k) => format!("#/person/{}", encode(k)),
-        Route::Ungeskriptet => "#/ungeskriptet".into(),
-        Route::UngeskriptetPerson(k) => format!("#/ungeskriptet/person/{}", encode(k)),
-        Route::JungUndNaiv => "#/jungundnaiv".into(),
-        Route::JungUndNaivPerson(k) => format!("#/jungundnaiv/person/{}", encode(k)),
         Route::Notebook(None) => "#/notebook".into(),
         Route::Notebook(Some(q)) => format!("#/notebook?q={}", encode(q)),
         Route::About => "#/about".into(),
@@ -87,15 +67,25 @@ fn current_hash() -> String {
         .unwrap_or_default()
 }
 
+/// The route in the address bar. A person's older links are rewritten to the current form.
+fn current() -> Route {
+    let hash = current_hash();
+    let route = parse(&hash);
+    if matches!(route, Route::Person(_)) && hash != href(&route) {
+        replace(&route);
+    }
+    route
+}
+
 /// The current route, kept in sync with `hashchange`.
 #[derive(Clone, Copy)]
 pub struct Router(pub RwSignal<Route>);
 
 impl Router {
     pub fn start() -> Router {
-        let route = RwSignal::new(parse(&current_hash()));
+        let route = RwSignal::new(current());
         let on_change = Closure::<dyn FnMut()>::new(move || {
-            route.set(parse(&current_hash()));
+            route.set(current());
             if let Some(w) = web_sys::window() {
                 w.scroll_to_with_x_and_y(0.0, 0.0);
             }

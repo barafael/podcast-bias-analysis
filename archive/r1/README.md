@@ -5,10 +5,10 @@ aktuellen Korpus nicht mehr gebraucht und sind nur zur Nachvollziehbarkeit aufbe
 
 | Datei | Zweck |
 |---|---|
-| `build.py` | Gast-Erkennung aus dem RSS-Feed → `ronzheimer_folgen_2025_2026.md`. **Wird noch von `../../import_r1.py` als Text eingelesen** (Regeln der Gast-Erkennung). |
+| `build.py` | Gast-Erkennung aus dem RSS-Feed → `ronzheimer_folgen_2025_2026.md`. Wurde von `../importers/import_r1.py` als Text eingelesen (Regeln der Gast-Erkennung). |
 | `parse.py`, `parse2.py`, `roles.py` | Erste Parser-Versuche für Gästenamen und Rollen |
 | `g.txt`, `nog.txt`, `out.txt`, `lists.txt`, `roles.txt` | Zwischenausgaben dieser Parser |
-| `merge.py` | Führt `research/batch_XX.jsonl` (Runde 1) zu den beiden `ronzheimer_gaeste_einordnung_recherchiert.*` zusammen |
+| `merge.py` | Führt `../research/ronzheimer/batch_XX.jsonl` (Runde 1) zu den beiden `ronzheimer_gaeste_einordnung_recherchiert.*` zusammen |
 | `ronzheimer_gaeste_einordnung*.md/.json` | Ergebnis von Runde 1 (ganzzahlige Achsen, 24 vollständig eingeordnete Gäste) – überholt durch Runde 3 in SurrealDB |
 
 Die Skripte erwarten, aus diesem Ordner heraus gestartet zu werden (`build.py`, `roles.py` nutzen relative Pfade).

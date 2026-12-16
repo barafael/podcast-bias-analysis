@@ -3,83 +3,79 @@
 
 pub const GALLERY: &[(&str, &str)] = &[
     (
-        "Wie viele Gäste sind auf allen drei Achsen eingeordnet?",
-        "SELECT count() AS n FROM person\nWHERE lr IS NOT NONE AND la IS NOT NONE AND ki IS NOT NONE\nGROUP ALL;",
-    ),
-    (
-        "Die Verteilung der Links-Rechts-Achse (gerundet)",
-        "SELECT math::round(lr) AS lr_band, count() AS gaeste\nFROM person\nWHERE lr IS NOT NONE\nGROUP BY lr_band\nORDER BY lr_band;",
+        "Wie viele Personen sind auf allen drei Achsen eingeordnet?",
+        "SELECT count() AS n\nFROM person\nWHERE fn::current_standing(id).status = \"eingeordnet\"\nGROUP ALL;",
     ),
     (
         "Wer steht am rechten Rand (lr ≥ 1.5)?",
-        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE lr >= 1.5\nORDER BY lr DESC, name;",
+        "SELECT name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.lr >= 1.5\nORDER BY lr DESC, name;",
     ),
     (
-        "Vollständig eingeordnete Gäste, nach Autoritarismus",
-        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE lr IS NOT NONE AND la IS NOT NONE AND ki IS NOT NONE\nORDER BY la DESC, lr DESC;",
+        "Verteilung der Links-Rechts-Achse (gerundet)",
+        "SELECT math::round(s.lr) AS lr_band, count() AS personen\nFROM (SELECT fn::current_standing(id) AS s FROM person)\nWHERE s.lr != NONE\nGROUP BY lr_band\nORDER BY lr_band;",
     ),
     (
-        "Hohe Konfidenz: die sichersten Einordnungen",
-        "SELECT name, lr, la, ki\nFROM person\nWHERE confidence = \"hoch\"\nORDER BY la DESC;",
+        "Vollständig eingeordnet, nach Autoritarismus",
+        "SELECT name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.status = \"eingeordnet\"\nORDER BY la DESC, lr DESC;",
+    ),
+    (
+        "Alles zu einer Person",
+        "SELECT name, identity, affiliation,\n  fn::current_standing(id) AS einordnung,\n  ->wrote->publication.title AS werke,\n  ->hosts->podcast.name AS eigene_podcasts,\n  ->appeared_in->episode.title AS folgen\nFROM person:jana_hensel;",
+    ),
+    (
+        "Wessen Einordnung hat sich zwischen den Runden am stärksten verschoben?",
+        "SELECT person.name AS name, lr AS lr_r3, alt AS lr_r1, math::abs(lr - alt) AS verschiebung\nFROM (SELECT person, lr, type::record(\"standing\", string::concat(record::id(person), \"__r1\")).lr AS alt\n  FROM standing WHERE round = \"r3\")\nWHERE lr != NONE AND alt != NONE\nORDER BY verschiebung DESC, name\nLIMIT 20;",
+    ),
+    (
+        "Hosts und ihre Podcasts",
+        "SELECT name, ->hosts->podcast.name AS podcasts, fn::current_standing(id).status AS status\nFROM person\nWHERE count(->hosts) > 0;",
+    ),
+    (
+        "Welche Hosts waren selbst zu Gast?",
+        "SELECT name, ->appeared_in->episode.title AS folgen\nFROM person\nWHERE count(->hosts) > 0 AND count(->appeared_in) > 0;",
+    ),
+    (
+        "Wer war in mehr als einem Podcast?",
+        "SELECT name, array::distinct(->appeared_in->episode.podcast.name) AS podcasts\nFROM person\nWHERE count(array::distinct(->appeared_in->episode.podcast)) > 1\nORDER BY name;",
     ),
     (
         "Die häufigsten Gäste",
-        "SELECT in.name AS gast, count() AS auftritte\nFROM appeared_in\nGROUP BY gast\nORDER BY auftritte DESC\nLIMIT 10;",
+        "SELECT in.name AS gast, count() AS auftritte\nFROM appeared_in\nGROUP BY gast\nORDER BY auftritte DESC, gast\nLIMIT 10;",
     ),
     (
-        "Folgen des Jahres 2026",
-        "SELECT date, title\nFROM episode\nWHERE date >= d\"2026-01-01\"\nORDER BY date DESC\nLIMIT 20;",
+        "Werke aus dem Jahr 2026",
+        "SELECT title, kind, publisher, <-wrote<-person.name AS von\nFROM publication\nWHERE year = 2026\nORDER BY title;",
+    ),
+    (
+        "Gemeinsame Werke",
+        "SELECT title, year, <-wrote<-person.name AS von\nFROM publication\nWHERE count(<-wrote) > 1;",
+    ),
+    (
+        "Achsen-Mittelwerte je Podcast",
+        "SELECT podcast, count() AS gaeste, math::mean(s.lr) AS lr, math::mean(s.la) AS la, math::mean(s.ki) AS ki\nFROM (SELECT podcast.name AS podcast, fn::current_standing(gast) AS s\n  FROM array::distinct(SELECT in AS gast, out.podcast AS podcast FROM appeared_in))\nWHERE s.status = \"eingeordnet\"\nGROUP BY podcast;",
+    ),
+    (
+        "Folgen pro Podcast",
+        "SELECT podcast.name AS podcast, count() AS folgen\nFROM episode\nGROUP BY podcast;",
     ),
     (
         "Wer sprach in Folgen mit „Trump“ im Titel?",
         "SELECT out.title AS folge, in.name AS gast\nFROM appeared_in\nWHERE out.title CONTAINS \"Trump\"\nORDER BY folge\nLIMIT 20;",
     ),
     (
-        "Gäste mit AfD-Bezug in Rolle oder Umfeld",
+        "Personen mit AfD-Bezug in Rolle oder Umfeld",
         "SELECT name, identity, affiliation\nFROM person\nWHERE identity CONTAINS \"AfD\" OR affiliation CONTAINS \"AfD\";",
     ),
     (
-        "Ukraine in den Folgenbeschreibungen",
-        "SELECT date, title\nFROM episode\nWHERE description CONTAINS \"Ukraine\"\nORDER BY date DESC\nLIMIT 10;",
-    ),
-    (
-        "Aktuelle Bewertungen (Runde 3) als Tabelle",
-        "SELECT person.name AS name, lr, la, ki, status, confidence\nFROM assessment\nWHERE round = \"web_r3\"\nORDER BY name\nLIMIT 50;",
-    ),
-    (
-        "Wie viele Quellen stecken in der aktuellen Runde?",
-        "SELECT count() AS bewertungen, math::sum(array::len(sources)) AS quellen\nFROM assessment\nWHERE round = \"web_r3\"\nGROUP ALL;",
-    ),
-    (
-        "Belege und Quellen einer Person",
-        "SELECT person.name AS gast, evidence, note, sources\nFROM assessment\nWHERE person.name = \"Michel Abdollahi\";",
-    ),
-    (
-        "Welche Achsen-Kombinationen kommen vor?",
-        "SELECT lr, la, ki, count() AS n\nFROM person\nGROUP BY lr, la, ki\nORDER BY n DESC\nLIMIT 15;",
-    ),
-    (
         "Welche Themen haben die meisten belegten Positionen?",
-        "SELECT topic, count() AS n\nFROM stance\nWHERE round = \"web_r3\"\nGROUP BY topic\nORDER BY n DESC;",
+        "SELECT topic, count() AS n\nFROM stance\nWHERE standing.round = \"r3\"\nGROUP BY topic\nORDER BY n DESC;",
     ),
     (
         "Belegte Positionen zu Ukraine und Russland",
-        "SELECT person.name AS gast, position, date, source\nFROM stance\nWHERE round = \"web_r3\" AND topic = \"ukraine_russland\"\nORDER BY date DESC\nLIMIT 20;",
+        "SELECT person.name AS name, position, date, source\nFROM stance\nWHERE standing.round = \"r3\" AND topic = \"ukraine_russland\"\nORDER BY date DESC\nLIMIT 20;",
     ),
     (
-        "Gäste in beiden Podcasts (Ronzheimer & {ungeskriptet})",
-        "SELECT name, lr, la, ki, confidence\nFROM person\nWHERE count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0\n  AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0\nORDER BY name;",
-    ),
-    (
-        "Gäste bei Jung & Naiv (mit Achsen)",
-        "SELECT name, lr, la, ki, confidence, affiliation\nFROM person\nWHERE count(->appeared_in->episode[WHERE podcast = \"jungundnaiv\"]) > 0 AND lr != NONE\nORDER BY lr DESC, name;",
-    ),
-    (
-        "Folgen pro Podcast im Korpus",
-        "SELECT podcast, count() AS folgen\nFROM episode\nGROUP BY podcast;",
-    ),
-    (
-        "Achsen-Mittelwerte je Podcast",
-        "RETURN {\n  ronzheimer: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ronzheimer\"]) > 0 GROUP ALL)[0],\n  ungeskriptet: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"ungeskriptet\"]) > 0 GROUP ALL)[0],\n  jungundnaiv: (SELECT count() AS gaeste, math::mean(lr) AS lr_mean, math::mean(la) AS la_mean, math::mean(ki) AS ki_mean FROM person WHERE lr != NONE AND la != NONE AND ki != NONE AND count(->appeared_in->episode[WHERE podcast = \"jungundnaiv\"]) > 0 GROUP ALL)[0]\n};",
+        "Begründung, geprüfte Fakten und Quellen einer Person",
+        "SELECT person.name AS name, round, evidence, note, verified, sources\nFROM standing\nWHERE person = person:michel_abdollahi\nORDER BY assessed_at DESC;",
     ),
 ];

@@ -278,7 +278,7 @@
       font: { size: 10.5, color: "rgba(148, 163, 184, 0.58)" },
     }));
 
-    if (points.length === 0) {
+    if (points.length === 0 && !opts.loading) {
       annotations.push({
         text: "Keine Gäste mit diesen Filtern auf dieser Projektion",
         x: 0.5, y: 0.5, xref: "paper", yref: "paper",
@@ -404,7 +404,7 @@
       },
     };
 
-    if (points.length === 0) {
+    if (points.length === 0 && !opts.loading) {
       lay.annotations = [{
         text: "Keine Gäste mit allen drei Achsen in dieser Auswahl",
         x: 0.5, y: 0.5, xref: "paper", yref: "paper",

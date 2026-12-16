@@ -1,11 +1,8 @@
-//! Dataset for the map and dossiers (`data/viewer.json`, loaded immediately without SurrealDB WASM):
-//! People with their round-3 assessment (continuous float axes -2.0..+2.0) and stances.
+//! What the queries in `rzcore::queries` return, and how values are worded.
 
-use std::collections::BTreeMap;
+use serde::Deserialize;
 
-use serde::{Deserialize, Serialize};
-
-#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+#[derive(Clone, Debug, PartialEq, Deserialize)]
 pub struct Stance {
     pub topic: String,
     pub axis: Option<String>,
@@ -16,86 +13,178 @@ pub struct Stance {
     pub source: Option<String>,
 }
 
-#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
-pub struct Person {
-    pub id: String,
-    pub key: String,
-    pub name: String,
-    pub identity: String,
-    pub affiliation: String,
-    pub status: String,
-    pub confidence: String,
-    pub identity_uncertain: bool,
+/// One judgement of a person, from one research round.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Standing {
+    pub round: String,
+    pub assessed_at: String,
     pub lr: Option<f64>,
     pub ki: Option<f64>,
     pub la: Option<f64>,
-    pub evidence: String,
-    pub note: String,
+    pub status: String,
+    pub confidence: Option<String>,
+    pub evidence: Option<String>,
+    pub note: Option<String>,
+    #[serde(default)]
+    pub verified: Vec<String>,
+    #[serde(default)]
     pub sources: Vec<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Publication {
+    pub title: String,
+    pub kind: String,
+    pub year: Option<i32>,
+    pub publisher: Option<String>,
+    pub url: Option<String>,
+}
+
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Appearance {
+    pub title: String,
+    pub date: String,
+    pub url: Option<String>,
+    /// Key of the podcast.
+    pub podcast: String,
+}
+
+/// Key and name of a linked record.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Named {
+    pub key: String,
+    pub name: String,
+}
+
+/// `queries::person`: a person and everything attached to them.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Person {
+    pub key: String,
+    pub name: String,
+    pub identity: Option<String>,
+    pub identity_uncertain: bool,
+    pub affiliation: Option<String>,
+    /// Newest first; empty when not researched yet.
+    pub standings: Vec<Standing>,
+    /// Positions behind the current standing.
     pub stances: Vec<Stance>,
+    pub publications: Vec<Publication>,
+    pub hosts: Vec<Named>,
+    pub appearances: Vec<Appearance>,
 }
 
-#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
-pub struct ViewerBundle {
-    pub tables: BTreeMap<String, u64>,
-    pub people: Vec<Person>,
+/// `queries::map_points`.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct MapPoint {
+    pub key: String,
+    pub name: String,
+    pub lr: Option<f64>,
+    pub la: Option<f64>,
+    pub ki: Option<f64>,
+    pub confidence: Option<String>,
 }
 
-impl Person {
-    pub fn complete(&self) -> bool {
-        self.lr.is_some() && self.ki.is_some() && self.la.is_some()
-    }
+/// `queries::guest_list`.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Guest {
+    pub key: String,
+    pub name: String,
+    pub identity: Option<String>,
+    pub lr: Option<f64>,
+    pub la: Option<f64>,
+    pub ki: Option<f64>,
+    pub confidence: Option<String>,
+    pub on_map: bool,
+}
 
-    pub fn conf_label(&self) -> &'static str {
-        match self.confidence.as_str() {
-            "hoch" => "hoch",
-            "mittel" => "mittel",
-            "niedrig" => "niedrig",
-            _ => "ohne",
+/// `queries::filter_counts`.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct FilterCount {
+    pub confidence: String,
+    pub status: String,
+    pub n: usize,
+}
+
+/// `queries::podcasts`.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Podcast {
+    pub key: String,
+    pub name: String,
+    pub description: Option<String>,
+    pub hosts: Vec<Named>,
+    pub episodes: u64,
+    pub first: Option<String>,
+    pub last: Option<String>,
+    pub appearances: u64,
+    pub guests: u64,
+    pub unrated: u64,
+}
+
+impl Podcast {
+    /// `2025–2026`
+    pub fn period(&self) -> String {
+        let year = |d: &Option<String>| {
+            d.as_deref()
+                .unwrap_or("")
+                .chars()
+                .take(4)
+                .collect::<String>()
+        };
+        let (first, last) = (year(&self.first), year(&self.last));
+        if first == last {
+            first
+        } else {
+            format!("{first}–{last}")
         }
     }
+}
 
-    pub fn status_label(&self) -> &'static str {
-        match self.status.as_str() {
-            "eingeordnet" => "eingeordnet",
-            "teilweise" => "teilweise",
-            _ => "nicht eingeordnet",
-        }
-    }
-
-    /// Search text across all fields shown in the UI (including stances).
-    pub fn haystack(&self) -> String {
-        let mut s = format!(
-            "{} {} {} {} {} {}",
-            self.name, self.identity, self.affiliation, self.evidence, self.note, self.status
-        );
-        for st in &self.stances {
-            s.push(' ');
-            s.push_str(topic_label(&st.topic));
-            s.push(' ');
-            s.push_str(&st.position);
-        }
-        s.to_lowercase()
+/// The CSS and display name of a confidence.
+pub fn conf_label(confidence: Option<&str>) -> &'static str {
+    match confidence {
+        Some("hoch") => "hoch",
+        Some("mittel") => "mittel",
+        Some("niedrig") => "niedrig",
+        _ => "ohne",
     }
 }
 
-pub async fn fetch_bundle(file: &str, build: &str) -> Result<ViewerBundle, String> {
-    let win = web_sys::window().ok_or_else(|| "kein Browser-Fenster".to_string())?;
-    let url = format!("./data/{file}?v={build}");
-    let text = rzcore::web::response_text(win.fetch_with_str(&url), file).await?;
-    serde_json::from_str(&text).map_err(|e| format!("{file}: {e}"))
+/// `2026-12-14T07:19:29Z` -> `14.12.2026`
+pub fn german_date(iso: &str) -> String {
+    let mut parts = iso.get(..10).unwrap_or(iso).split('-');
+    match (parts.next(), parts.next(), parts.next()) {
+        (Some(y), Some(m), Some(d)) => format!("{d}.{m}.{y}"),
+        _ => iso.to_string(),
+    }
 }
 
-pub async fn fetch_viewer_bundle(build: &str) -> Result<ViewerBundle, String> {
-    fetch_bundle("viewer.json", build).await
-}
+const TOPICS: [&str; 16] = [
+    "ukraine_russland",
+    "usa_trump",
+    "nato_bundeswehr",
+    "israel_nahost",
+    "china",
+    "eu_integration",
+    "migration",
+    "innere_sicherheit",
+    "buergerrechte",
+    "sozialstaat",
+    "steuern_finanzen",
+    "wirtschaft_markt",
+    "klima_energie",
+    "gesellschaft_identitaet",
+    "afd_brandmauer",
+    "sonstiges",
+];
 
-pub async fn fetch_ungeskriptet_bundle(build: &str) -> Result<ViewerBundle, String> {
-    fetch_bundle("ungeskriptet.json", build).await
-}
-
-pub async fn fetch_jungundnaiv_bundle(build: &str) -> Result<ViewerBundle, String> {
-    fetch_bundle("jungundnaiv.json", build).await
+/// Topics whose display name contains the search text.
+pub fn topics_matching(search: &str) -> Vec<String> {
+    let q = search.trim().to_lowercase();
+    TOPICS
+        .iter()
+        .filter(|t| !q.is_empty() && topic_label(t).to_lowercase().contains(&q))
+        .map(|t| t.to_string())
+        .collect()
 }
 
 pub fn topic_label(topic: &str) -> &'static str {

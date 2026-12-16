@@ -7,13 +7,13 @@ use leptos::task::spawn_local;
 use rzcore::gallery::GALLERY;
 
 use crate::kb::{Kb, QueryResult};
+use crate::loading::LoadSteps;
 use crate::router::{Route, href, replace};
 use crate::ui::{highlight, value_view};
 
 #[component]
 pub fn Notebook(initial: Option<String>) -> impl IntoView {
     let kb = expect_context::<Kb>();
-    kb.ensure_started();
     let src = RwSignal::new(initial.unwrap_or_else(|| GALLERY[0].1.to_string()));
     let result: RwSignal<Option<QueryResult>> = RwSignal::new(None);
     let busy = RwSignal::new(false);
@@ -66,9 +66,7 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                     <div class="results">
                         {move || {
                             if !kb.ready.get() {
-                                return view! {
-                                    <p class="loading">"SurrealDB-Engine lädt im Hintergrund … die Abfrage startet automatisch, sobald der Korpus bereit ist."</p>
-                                }.into_any();
+                                return view! { <LoadSteps /> }.into_any();
                             }
                             result.get().map(|r| {
                                 let ms = r.ms;
@@ -77,7 +75,10 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                                 view! {
                                     <p class="small muted">{format!("{n} Anweisung(en) · {ms:.1} ms")}</p>
                                     {err.map(|e| view! { <p class="error">{e}</p> })}
-                                    {r.statements.into_iter().enumerate().map(|(i, s)| view! {
+                                    {r.statements.into_iter().enumerate()
+                                        // LET statements have no result worth a row.
+                                        .filter(|(i, s)| i + 1 == n || s.error.is_some() || !s.result.is_null())
+                                        .map(|(i, s)| view! {
                                         <div class="statement">
                                             {(n > 1).then(|| view! { <p class="small muted">{format!("Anweisung {}", i + 1)}</p> })}
                                             {match s.error {
@@ -108,18 +109,22 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                     <h2>"Der Korpus"</h2>
                     <dl class="tiny-schema">
                         <dt>"person"</dt>
-                        <dd>"Gäste aller Podcasts: name, identity, affiliation, status, lr, la, ki, confidence"</dd>
-                        <dt>"episode"</dt>
-                        <dd>"Folgen (podcast: ronzheimer | ungeskriptet | jungundnaiv): date, title, description, url"</dd>
-                        <dt>"appeared_in"</dt>
-                        <dd>"Kanten: in → person, out → episode"</dd>
-                        <dt>"assessment"</dt>
-                        <dd>"Bewertungen (Runde 1–3): evidence, note, sources, Float-Achsen"</dd>
+                        <dd>"Gäste und Hosts: name, identity, affiliation. Alles andere hängt an der Person."</dd>
+                        <dt>"standing"</dt>
+                        <dd>"Einordnungen je Runde: person, round, lr, la, ki, status, confidence, evidence, note, verified, sources"</dd>
+                        <dt>"fn::current_standing(id)"</dt>
+                        <dd>"Die jüngste Einordnung einer Person"</dd>
                         <dt>"stance"</dt>
-                        <dd>"Einzelpositionen: person, round, topic, axis, value, position, date, source"</dd>
+                        <dd>"Einzelpositionen: person, standing, topic, axis, value, position, quote, date, source"</dd>
+                        <dt>"publication"</dt>
+                        <dd>"Werke: title, kind, year, publisher · person->wrote->publication"</dd>
+                        <dt>"podcast"</dt>
+                        <dd>"name, description · person->hosts->podcast"</dd>
+                        <dt>"episode"</dt>
+                        <dd>"Folgen: podcast, date, title, description, url · person->appeared_in->episode"</dd>
                     </dl>
                     <p class="small muted">
-                        "Welche Tabellen geladen sind, zeigt die Fußzeile. Die Einordnung erklärt die "
+                        "Wie die Einordnungen entstehen, erklärt die "
                         <a href=href(&Route::About)>"Über-Seite"</a>"."
                     </p>
                 </aside>

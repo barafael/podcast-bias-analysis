@@ -1,48 +1,44 @@
 # Podcast-Gästekarte — Web-App (`web/`)
 
-Statische, clientseitige Leptos-App für **RONZHEIMER.** (`#/`, 307 Gäste) und **{ungeskriptet}**
-(`#/ungeskriptet`, 198 Gäste) mit 2D-Projektionen, 3D-Punktwolke (Plotly `gl3d`), Personendossiers inkl.
-belegter Stances sowie einem SurrealQL-Notizbuch auf Basis von [SurrealDB 3.3](https://surrealdb.com) (WASM).
+Statische, clientseitige Leptos-App: Karten je Podcast (2D-Projektionen und 3D-Punktwolke mit Plotly `gl3d`), eine Seite
+je Person und ein SurrealQL-Notizbuch, alles auf Basis von [SurrealDB 3.3](https://surrealdb.com) (WASM) im Browser.
 
 ## Aufbau
 
 ```
 web/
-├── Cargo.toml                  Workspace (opt-level="s", lto="thin", strip="debuginfo")
-├── export.py                   Exportiert SurrealQL + viewer.json + ungeskriptet.json + jungundnaiv.json
 ├── build.sh                    trunk build --release -> crates/rzapp/dist/
 └── crates/
-    ├── rzcore/                 Protokoll, In-Memory-SurrealDB-Engine, Beispielabfragen
-    ├── rzworker/               Web-Worker (startet bei Bedarf im Notizbuch)
-    ├── rzapp/                  Leptos-Frontend (CSR)
-    │   ├── src/viewer.rs       2D/3D-Ansicht, Filterleiste, Gästeliste & Dossier
-    │   ├── src/dossier.rs      Achsen-Tracks, Belege, Stances & kanonische Quellen
-    │   ├── src/notebook.rs     SurrealQL-Notizbuch über beide Podcasts
-    │   ├── plot3d.js           Plotly-gl3d-Brücke (2D-Kompass + 3D-Raum)
-    │   └── public/data/        Ausgestellter Korpus (viewer.json, ungeskriptet.json, *.surql)
-    └── rzcheck/                Nativer Check: laden, versiegeln, Galerie-Abfragen, Schreibschutz
+    ├── rzcore/
+    │   ├── src/queries.rs      alle Abfragen hinter den Seiten
+    │   ├── src/gallery.rs      Beispielabfragen fürs Notizbuch
+    │   └── src/engine.rs       Datensatz laden, versiegeln, abfragen
+    ├── rzworker/               Web-Worker mit der Datenbank
+    ├── rzapp/
+    │   ├── src/kb.rs           Verbindung zum Worker; `live` hält Seiten und Abfragen synchron
+    │   ├── src/loading.rs      Ladeanzeige
+    │   ├── src/viewer.rs       Karte, Filter und Gästeliste eines Podcasts
+    │   ├── src/dossier.rs      eine Person mit allem, was an ihr hängt
+    │   ├── src/notebook.rs     Notizbuch
+    │   ├── plot3d.js           Plotly-Brücke
+    │   ├── rzworker_loader.js  lädt die Engine mit Fortschritt und behält sie im Browser-Speicher
+    │   └── public/data/        Export der Datenbank (`python3 db.py export`)
+    └── rzcheck/                nativer Check: laden, versiegeln, alle Abfragen, Schreibschutz
 ```
+
+Routen: `#/` (erster Podcast), `#/<podcast>`, `#/person/<key>`, `#/notebook?q=…`, `#/about`. Ältere Links der Form
+`#/<podcast>/person/<key>` führen auf die Seite der Person. Tabs entstehen aus den Podcasts in der Datenbank.
+
+## Laden
+
+Beim Öffnen lädt der Worker die Engine (gut 26 MB, komprimiert rund 7 MB) und den Datensatz (komprimiert rund 1,3 MB).
+Gemessen bei 16 Mbit/s: etwa 7,5 s beim ersten Besuch, knapp 3 s danach. Der Speicher-Schlüssel ist ein Hash über
+Datensatz und Engine-Quellen (`build.sh`); lokale `trunk serve`-Builds nutzen den Speicher nicht.
 
 ## Entwickeln
 
 ```bash
-# Datensatz aus laufender SurrealDB aktualisieren
-docker start ronzheimer-surrealdb
-python3 web/export.py
-
-# Nativer Check (lädt denselben Korpus wie der Browser-Worker)
 cd web && cargo run -p rzcheck --release
-
-# Lokal mit Trunk servieren (http://127.0.0.1:8772)
-(cd crates/rzapp && trunk serve --release)
+(cd crates/rzapp && trunk serve --release)      # http://127.0.0.1:8772
+PUBLIC_URL=/podcast-bias-analysis/ ./build.sh   # wie auf GitHub Pages
 ```
-
-## Veröffentlichen
-
-```bash
-./web/build.sh
-# oder für eine GitHub-Pages-Projektseite:
-PUBLIC_URL=/ronzheimer-gaestekarte/ ./web/build.sh
-```
-
-`.github/workflows/pages.yml` baut und veröffentlicht automatisch bei jedem Push auf `main`.

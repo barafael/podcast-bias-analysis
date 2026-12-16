@@ -1,6 +1,6 @@
 [package]
 name = "rzapp"
-description = "Die Ronzheimer-Gästekarte — 3D-Punktwolke und SurrealQL-Notizbuch (Leptos, clientseitig)"
+description = "Die Podcast-Gästekarte — Karten, Dossiers und SurrealQL-Notizbuch (Leptos, clientseitig)"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
@@ -18,5 +18,5 @@ futures = "0.3"
 web-sys = { workspace = true, features = [
   "Worker", "MessageEvent", "Window", "Location", "History", "Document", "Element",
   "HtmlElement", "HtmlDivElement", "HtmlTextAreaElement", "HtmlInputElement",
-  "KeyboardEvent", "Storage", "Node", "Event", "CustomEvent",
+  "KeyboardEvent", "Storage", "Node", "Event", "CustomEvent", "Performance",
 ] }

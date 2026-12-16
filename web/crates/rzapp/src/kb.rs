@@ -1,45 +1,48 @@
-//! Client for the corpus worker (crates/rzworker): starts it on demand (e.g. in the notebook),
-//! tracks loading and turns worker replies into futures.
+//! Client for the corpus worker (crates/rzworker): starts it, tracks loading, and runs the queries
+//! behind every page.
 
 use std::cell::RefCell;
 use std::collections::HashMap;
 
 use futures::channel::oneshot;
 use leptos::prelude::*;
+use leptos::task::spawn_local;
 pub use rzcore::QueryResult;
-use rzcore::{Manifest, Progress, Reply, Request, Tables};
+use rzcore::{Manifest, Phase, Progress, Reply, Request};
+use serde::de::DeserializeOwned;
 use wasm_bindgen::JsCast;
 use wasm_bindgen::prelude::*;
 use web_sys::{MessageEvent, Worker};
 
 #[derive(Debug, Clone, PartialEq)]
 pub enum Status {
-    Idle,
     Loading(Progress),
-    Ready {
-        manifest: Manifest,
-        tables: Tables,
-        ms: f64,
-    },
-    Failed(String),
+    Ready { records: u64, ms: f64 },
+    Failed { phase: Phase, error: String },
 }
 
 #[derive(Clone, Copy)]
 pub struct Kb {
     pub status: RwSignal<Status>,
-    /// Whether the corpus is loaded; flips exactly once.
+    /// Whether the corpus is loaded.
     pub ready: Memo<bool>,
-    /// Row counts per table once loaded.
-    pub tables: RwSignal<Tables>,
+    /// `performance.now()` when loading began.
+    pub started: RwSignal<f64>,
 }
 
 struct Inner {
     worker: Worker,
     next_id: u64,
     pending: HashMap<u64, oneshot::Sender<QueryResult>>,
+    /// Kept alive as long as the worker.
+    _onmessage: Closure<dyn FnMut(MessageEvent)>,
+    _onerror: Closure<dyn FnMut(web_sys::Event)>,
 }
 
-/// Set by web/build.sh (dataset version); "dev" for local builds.
+/// What a page shows of a query: nothing yet, its rows, or an error.
+pub type Live<T> = RwSignal<Option<Result<T, String>>>;
+
+/// Set by web/build.sh (hash of dataset and engine); "dev" for local builds.
 pub const BUILD: &str = match option_env!("RZ_BUILD") {
     Some(b) => b,
     None => "dev",
@@ -49,81 +52,103 @@ thread_local! {
     static INNER: RefCell<Option<Inner>> = const { RefCell::new(None) };
 }
 
+pub fn now() -> f64 {
+    web_sys::window()
+        .and_then(|w| w.performance())
+        .map_or(0.0, |p| p.now())
+}
+
+/// Podcast list and dates for the navigation, available long before the database.
+pub async fn fetch_manifest() -> Result<Manifest, String> {
+    let win = web_sys::window().ok_or_else(|| "kein Browser-Fenster".to_string())?;
+    let url = format!("./data/manifest.json?v={BUILD}");
+    let text = rzcore::web::response_text(win.fetch_with_str(&url), "manifest.json").await?;
+    serde_json::from_str(&text).map_err(|e| format!("manifest.json: {e}"))
+}
+
 impl Kb {
-    /// Creates the handle in `Idle` state without starting the heavy SurrealDB worker immediately.
-    pub fn new() -> Kb {
-        let status = RwSignal::new(Status::Idle);
-        Kb {
+    /// Starts the worker right away: every page needs the database.
+    pub fn start() -> Kb {
+        let status = RwSignal::new(Status::Loading(Progress::new(Phase::Engine, 0, 0)));
+        let kb = Kb {
             status,
             ready: Memo::new(move |_| status.with(|s| matches!(s, Status::Ready { .. }))),
-            tables: RwSignal::new(Tables::new()),
-        }
+            started: RwSignal::new(now()),
+        };
+        kb.spawn_worker();
+        kb
     }
 
-    /// Starts the SurrealDB worker exactly once (idempotent).
-    pub fn ensure_started(&self) {
-        let already = INNER.with(|i| i.borrow().is_some());
-        if already {
-            return;
+    /// Starts over after a failure.
+    pub fn retry(&self) {
+        if let Some(old) = INNER.with(|i| i.borrow_mut().take()) {
+            old.worker.set_onmessage(None);
+            old.worker.set_onerror(None);
+            old.worker.terminate();
         }
+        self.started.set(now());
+        self.status
+            .set(Status::Loading(Progress::new(Phase::Engine, 0, 0)));
+        self.spawn_worker();
+    }
+
+    /// Reports an error against the step that was running.
+    fn fail(&self, error: String) {
+        let phase = match self.status.get_untracked() {
+            Status::Loading(p) => p.phase,
+            Status::Failed { .. } => return,
+            Status::Ready { .. } => Phase::Records,
+        };
+        self.status.set(Status::Failed { phase, error });
+    }
+
+    fn spawn_worker(&self) {
         let kb = *self;
-        kb.status.set(Status::Loading(Progress {
-            file: "wasm".into(),
-            done_bytes: 0,
-            total_bytes: 1,
-            ms: 0.0,
-        }));
-        let worker = Worker::new(&format!("./rzworker_loader.js?v={BUILD}"))
-            .expect("Datenbank-Worker starten");
+        let worker = match Worker::new(&format!("./rzworker_loader.js?v={BUILD}")) {
+            Ok(w) => w,
+            Err(e) => return kb.fail(format!("Datenbank-Worker startet nicht: {e:?}")),
+        };
         let onmessage = Closure::<dyn FnMut(MessageEvent)>::new(move |ev: MessageEvent| {
             let Some(text) = ev.data().as_string() else {
                 return;
             };
-            let reply = match serde_json::from_str::<Reply>(&text) {
-                Ok(r) => r,
-                Err(e) => {
-                    return kb
-                        .status
-                        .set(Status::Failed(format!("ungültige Antwort vom Worker: {e}")));
-                }
-            };
-            match reply {
-                Reply::Progress(p) => kb.status.set(Status::Loading(p)),
-                Reply::Ready {
-                    manifest,
-                    tables,
-                    ms,
-                } => {
-                    kb.tables.set(tables.clone());
-                    kb.status.set(Status::Ready {
-                        manifest,
-                        tables,
-                        ms,
-                    });
-                }
-                Reply::Failed { error } => kb.status.set(Status::Failed(error)),
-                Reply::Result { id, result } => {
-                    if let Some(tx) =
-                        INNER.with(|i| i.borrow_mut().as_mut().and_then(|i| i.pending.remove(&id)))
-                    {
+            match serde_json::from_str::<Reply>(&text) {
+                Err(e) => kb.fail(format!("ungültige Antwort vom Worker: {e}")),
+                Ok(Reply::Progress(p)) => kb.status.set(Status::Loading(p)),
+                Ok(Reply::Ready { tables, .. }) => kb.status.set(Status::Ready {
+                    records: tables.values().sum(),
+                    ms: now() - kb.started.get_untracked(),
+                }),
+                Ok(Reply::Failed { error }) => kb.fail(error),
+                Ok(Reply::Result { id, result }) => {
+                    let tx = INNER.with(|i| i.borrow_mut().as_mut()?.pending.remove(&id));
+                    if let Some(tx) = tx {
                         let _ = tx.send(result);
                     }
                 }
             }
         });
+        let onerror = Closure::<dyn FnMut(web_sys::Event)>::new(move |ev: web_sys::Event| {
+            let message = js_sys::Reflect::get(&ev, &JsValue::from_str("message"))
+                .ok()
+                .and_then(|m| m.as_string())
+                .unwrap_or_else(|| "Datei nicht erreichbar".into());
+            kb.fail(message);
+        });
         worker.set_onmessage(Some(onmessage.as_ref().unchecked_ref()));
-        onmessage.forget();
+        worker.set_onerror(Some(onerror.as_ref().unchecked_ref()));
         INNER.with(|i| {
             *i.borrow_mut() = Some(Inner {
                 worker,
                 next_id: 1,
                 pending: HashMap::new(),
+                _onmessage: onmessage,
+                _onerror: onerror,
             })
         });
     }
 
     pub async fn query(&self, q: String) -> QueryResult {
-        self.ensure_started();
         let rx = INNER.with(|i| {
             let mut i = i.borrow_mut();
             let inner = i.as_mut()?;
@@ -141,5 +166,35 @@ impl Kb {
                 .unwrap_or_else(|_| QueryResult::failed("der Worker wurde beendet")),
             None => QueryResult::failed("der Worker läuft nicht"),
         }
+    }
+
+    /// Runs `sql` once the database is up and again whenever it changes. The previous rows stay
+    /// until the new ones arrive; replies overtaken by a newer query are dropped.
+    pub fn live<T>(&self, sql: impl Fn() -> String + Send + Sync + 'static) -> Live<T>
+    where
+        T: DeserializeOwned + Send + Sync + 'static,
+    {
+        let kb = *self;
+        let out: Live<T> = RwSignal::new(None);
+        let sql = Memo::new(move |_| sql());
+        let latest = StoredValue::new(0u64);
+        Effect::new(move |_| {
+            let q = sql.get();
+            if !kb.ready.get() {
+                return;
+            }
+            let turn = latest.get_value() + 1;
+            latest.set_value(turn);
+            spawn_local(async move {
+                let rows = kb.query(q).await.into_last().and_then(|v| {
+                    serde_json::from_value(v).map_err(|e| format!("unerwartetes Ergebnis: {e}"))
+                });
+                // The page may be gone by now.
+                if latest.try_get_value() == Some(turn) {
+                    let _ = out.try_set(Some(rows));
+                }
+            });
+        });
+        out
     }
 }

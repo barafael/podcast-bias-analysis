@@ -13,16 +13,26 @@ use surrealdb::opt::capabilities::Capabilities;
 use surrealdb::types::Value;
 use web_time::Instant;
 
-use crate::{Manifest, Progress, QueryResult, StatementResult, Tables};
+use crate::{Manifest, Phase, Progress, QueryResult, StatementResult, Tables};
 
-const NS: &str = "ronzheimer";
-const DB: &str = "gaeste";
+const NS: &str = "gaestekarte";
+const DB: &str = "personen";
 
 /// The tables the corpus defines; counted once after loading.
-const TABLES: [&str; 5] = ["person", "episode", "appeared_in", "assessment", "stance"];
+pub const TABLES: [&str; 9] = [
+    "person",
+    "standing",
+    "stance",
+    "publication",
+    "wrote",
+    "podcast",
+    "hosts",
+    "episode",
+    "appeared_in",
+];
 
 /// Statements per request while loading the data files (one `CREATE` per line).
-const LINES_PER_BATCH: usize = 250;
+const LINES_PER_BATCH: usize = 100;
 
 #[derive(Debug, thiserror::Error)]
 pub enum Error {
@@ -97,32 +107,39 @@ impl Kb {
         if self.sealed {
             return Err(Error::Sealed);
         }
-        let t0 = Instant::now();
         let manifest: Manifest =
             serde_json::from_str(&src.text("manifest.json").await.map_err(Error::Source)?)?;
-        let total: u64 = manifest.load.iter().map(|p| manifest.bytes(p)).sum();
-        let mut done = 0;
-        for path in &manifest.load {
-            let text = src.text(path).await.map_err(Error::Source)?;
+
+        let total_bytes = manifest.files.iter().map(|f| f.bytes).sum();
+        let mut done_bytes = 0;
+        progress(Progress::new(Phase::Data, 0, total_bytes));
+        let mut texts = Vec::with_capacity(manifest.files.len());
+        for f in &manifest.files {
+            texts.push(src.text(&f.path).await.map_err(Error::Source)?);
+            done_bytes += f.bytes;
+            progress(Progress::new(Phase::Data, done_bytes, total_bytes));
+        }
+
+        let total_records = manifest.files.iter().map(|f| f.records).sum();
+        let mut done_records = 0;
+        progress(Progress::new(Phase::Records, 0, total_records));
+        for (f, text) in manifest.files.iter().zip(texts) {
             let in_file = |e| Error::File {
-                path: path.clone(),
+                path: f.path.clone(),
                 source: Box::new(e),
             };
-            if path.starts_with("data/") && !text.trim().is_empty() {
-                let lines: Vec<&str> = text.lines().filter(|l| !l.trim().is_empty()).collect();
-                for chunk in lines.chunks(LINES_PER_BATCH) {
-                    self.exec(&chunk.join("\n")).await.map_err(in_file)?;
+            if f.records == 0 {
+                if !text.trim().is_empty() {
+                    self.exec(&text).await.map_err(in_file)?;
                 }
-            } else if !text.trim().is_empty() {
-                self.exec(&text).await.map_err(in_file)?;
+                continue;
             }
-            done += manifest.bytes(path);
-            progress(Progress {
-                file: path.clone(),
-                done_bytes: done,
-                total_bytes: total,
-                ms: ms_since(t0),
-            });
+            let lines: Vec<&str> = text.lines().filter(|l| !l.is_empty()).collect();
+            for chunk in lines.chunks(LINES_PER_BATCH) {
+                self.exec(&chunk.join("\n")).await.map_err(in_file)?;
+                done_records += chunk.len() as u64;
+                progress(Progress::new(Phase::Records, done_records, total_records));
+            }
         }
         let mut tables = Tables::new();
         for t in TABLES {

@@ -1,4 +1,4 @@
-/* Die Ronzheimer-Gästekarte — calm editorial dark workspace. */
+/* Die Podcast-Gästekarte — calm editorial dark workspace. */
 :root {
   --bg: #080d17;
   --bg-2: #0c1424;
@@ -206,6 +206,30 @@ main { padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1rem, 2.8vw, 2.2rem) 2.5rem; ma
   border: 1px solid rgba(30, 44, 68, 0.75);
   background: radial-gradient(65% 65% at 50% 48%, rgba(28, 43, 72, 0.34), rgba(6, 10, 19, 0.72));
 }
+.cloud-wrap { position: relative; }
+.list-count:empty { display: none; }
+.load-steps ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.load-steps {
+  max-width: 400px;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: rgba(12, 20, 36, 0.94);
+  font-size: 0.88rem;
+}
+.cloud-wrap .load-steps { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(400px, 90%); }
+.load-steps li { margin: 0; color: var(--muted); }
+.load-steps li::before { content: "○"; float: left; width: 1.4rem; }
+.load-steps li.done::before { content: "✓"; color: var(--green); }
+.load-steps li.active { color: var(--ink); }
+.load-steps li.active::before { content: "●"; color: var(--accent); }
+.load-steps li.failed { color: var(--red); }
+.load-steps li.failed::before { content: "✕"; }
+.step-line { display: flex; justify-content: space-between; gap: 0.8rem; }
+.step-amount { font-family: var(--mono); font-size: 0.78rem; white-space: nowrap; }
+.load-steps progress { display: block; width: calc(100% - 1.4rem); height: 5px; margin: 0.35rem 0 0 1.4rem; accent-color: var(--accent); }
+.load-steps p { margin: 0.9rem 0 0; }
+.load-steps .reset-btn { margin-top: 0.7rem; }
 .modebar { background: transparent !important; }
 .modebar-btn path { fill: #93a3ba !important; }
 .modebar-btn:hover path { fill: #e6edf7 !important; }
@@ -354,7 +378,7 @@ main { padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1rem, 2.8vw, 2.2rem) 2.5rem; ma
 .axis-poles { display: flex; justify-content: space-between; font-size: 0.68rem; color: rgba(148, 163, 184, 0.7); margin-top: 0.2rem; }
 .axis-row.missing .axis-value b { color: var(--muted); }
 
-.evidence h4, .stances h4, .note h4, .sources h4 {
+.dossier h4 {
   font-family: var(--sans);
   font-size: 0.71rem;
   text-transform: uppercase;
@@ -394,6 +418,12 @@ main { padding: clamp(0.9rem, 2vw, 1.5rem) clamp(1rem, 2.8vw, 2.2rem) 2.5rem; ma
 }
 .sources ul { margin: 0.15rem 0 0; padding-left: 1rem; }
 .sources li { font-size: 0.78rem; margin: 0.2rem 0; overflow-wrap: anywhere; }
+.publications ul, .appearances ul, .verified ul { margin: 0.15rem 0 0; padding-left: 1rem; }
+.publications li, .appearances li, .verified li { font-size: 0.82rem; margin: 0.25rem 0; }
+.appearance-podcast { font-size: 0.82rem; margin: 0.45rem 0 0; }
+.own-podcasts { font-size: 0.86rem; }
+.own-podcasts .k { color: var(--muted); }
+.history { font-size: 0.8rem; }
 .dossier-links { margin-top: 0.95rem; font-size: 0.78rem; color: var(--muted); }
 
 /* ------------------------------------------------------------------ person page */

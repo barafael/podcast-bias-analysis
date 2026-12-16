@@ -1,74 +1,105 @@
--- Schema für die RONZHEIMER.-Gästerecherche (SurrealDB 3.x)
+-- Schema der Podcast-Gästekarte (SurrealDB 3.x). Im Mittelpunkt stehen Personen; alles andere hängt an ihnen:
+--
+--   person -appeared_in-> episode, episode.podcast -> podcast
+--   person -hosts-> podcast
+--   person -wrote-> publication
+--   standing.person -> person          eine Einordnung je Person und Runde (Historie bleibt erhalten)
+--   stance.person, stance.standing     eine belegte Einzelposition aus dieser Einordnung
+--
 -- Drei Achsen, jeweils -2.0 … +2.0 (NONE = nicht belegbar)
 --   lr  links (-2) … rechts (+2)
 --   ki  kollektivistisch (-2) … individualistisch (+2)          (Wirtschaft/Soziales)
 --   la  liberal (-2) … autoritär/ordnungsorientiert (+2)         (Gesellschaft)
 -- Außen- und Sicherheitspolitik ist keine eigene Achse. Sie ist ein Faktor, der in lr, ki und la
 -- einfließt, wo er für die jeweilige Einordnung aussagekräftig ist.
+--
+-- Die aktuelle Einordnung steht bewusst nicht an der Person: fn::current_standing(person) findet sie.
 
 DEFINE TABLE IF NOT EXISTS person SCHEMAFULL
   PERMISSIONS FOR select FULL
-  COMMENT 'Ein Podcast-Gast mit aktuellem Einordnungsstand';
+  COMMENT 'Eine Person: Gast, Host oder beides';
 DEFINE FIELD IF NOT EXISTS name               ON person TYPE string;
+DEFINE FIELD IF NOT EXISTS aliases            ON person TYPE array<string> DEFAULT [];
 DEFINE FIELD IF NOT EXISTS identity           ON person TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS identity_uncertain ON person TYPE bool DEFAULT false;
 DEFINE FIELD IF NOT EXISTS affiliation        ON person TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS status             ON person TYPE string
-  ASSERT $value IN ['eingeordnet', 'teilweise', 'n.e.'];
-DEFINE FIELD IF NOT EXISTS lr ON person TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS ki ON person TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS la ON person TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS confidence         ON person TYPE option<string>
-  ASSERT $value = NONE OR $value IN ['hoch', 'mittel', 'niedrig'];
-DEFINE FIELD IF NOT EXISTS current_round      ON person TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS researched         ON person TYPE bool DEFAULT false
-  COMMENT 'true, sobald mindestens eine Quelle vorliegt';
-DEFINE FIELD IF NOT EXISTS updated_at         ON person TYPE datetime VALUE time::now();
 DEFINE INDEX IF NOT EXISTS person_name ON person FIELDS name UNIQUE;
+
+DEFINE TABLE IF NOT EXISTS podcast SCHEMAFULL
+  PERMISSIONS FOR select FULL;
+DEFINE FIELD IF NOT EXISTS name        ON podcast TYPE string;
+DEFINE FIELD IF NOT EXISTS description ON podcast TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS feed_url    ON podcast TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS position    ON podcast TYPE int
+  COMMENT 'Reihenfolge der Tabs';
 
 DEFINE TABLE IF NOT EXISTS episode SCHEMAFULL
   PERMISSIONS FOR select FULL
   COMMENT 'Eine Folge aus dem offiziellen RSS-Feed';
 DEFINE FIELD IF NOT EXISTS guid        ON episode TYPE string;
-DEFINE FIELD IF NOT EXISTS podcast     ON episode TYPE string DEFAULT 'ronzheimer';
+DEFINE FIELD IF NOT EXISTS podcast     ON episode TYPE record<podcast>;
 DEFINE FIELD IF NOT EXISTS date        ON episode TYPE datetime;
 DEFINE FIELD IF NOT EXISTS title       ON episode TYPE string;
 DEFINE FIELD IF NOT EXISTS url         ON episode TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS description ON episode TYPE option<string>;
 DEFINE INDEX IF NOT EXISTS episode_guid ON episode FIELDS guid UNIQUE;
-DEFINE INDEX IF NOT EXISTS episode_date ON episode FIELDS date;
 DEFINE INDEX IF NOT EXISTS episode_podcast ON episode FIELDS podcast;
+
+DEFINE TABLE IF NOT EXISTS publication SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'Ein Werk: Buch, Artikel, Film …';
+DEFINE FIELD IF NOT EXISTS title        ON publication TYPE string;
+DEFINE FIELD IF NOT EXISTS kind         ON publication TYPE string
+  ASSERT $value IN ['buch', 'artikel', 'film', 'sonstiges'];
+DEFINE FIELD IF NOT EXISTS year         ON publication TYPE option<int>;
+DEFINE FIELD IF NOT EXISTS publisher    ON publication TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS url          ON publication TYPE option<string>;
 
 DEFINE TABLE IF NOT EXISTS appeared_in TYPE RELATION IN person OUT episode SCHEMAFULL
   PERMISSIONS FOR select FULL
-  COMMENT 'person -> appeared_in -> episode';
+  COMMENT 'person -> appeared_in -> episode (als Gast)';
 DEFINE INDEX IF NOT EXISTS appeared_unique ON appeared_in FIELDS in, out UNIQUE;
 
-DEFINE TABLE IF NOT EXISTS assessment SCHEMAFULL
+DEFINE TABLE IF NOT EXISTS hosts TYPE RELATION IN person OUT podcast SCHEMAFULL
   PERMISSIONS FOR select FULL
-  COMMENT 'Eine Bewertungsrunde für eine Person (Historie bleibt erhalten)';
-DEFINE FIELD IF NOT EXISTS person      ON assessment TYPE record<person>;
-DEFINE FIELD IF NOT EXISTS round       ON assessment TYPE string
-  COMMENT 'web_r1 = 1. Web-Recherche (Außenpolitik nur als Kontext); web_r2 = 2. Runde, in der Außenpolitik in die drei Achsen einfließt';
-DEFINE FIELD IF NOT EXISTS lr ON assessment TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS ki ON assessment TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS la ON assessment TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
-DEFINE FIELD IF NOT EXISTS status      ON assessment TYPE string;
-DEFINE FIELD IF NOT EXISTS confidence  ON assessment TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS identity    ON assessment TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS identity_uncertain ON assessment TYPE bool DEFAULT false;
-DEFINE FIELD IF NOT EXISTS affiliation ON assessment TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS evidence    ON assessment TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS note        ON assessment TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS sources     ON assessment TYPE array<string> DEFAULT [];
-DEFINE FIELD IF NOT EXISTS created_at  ON assessment TYPE datetime DEFAULT time::now();
-DEFINE INDEX IF NOT EXISTS assessment_person_round ON assessment FIELDS person, round UNIQUE;
+  COMMENT 'person -> hosts -> podcast';
+DEFINE INDEX IF NOT EXISTS hosts_unique ON hosts FIELDS in, out UNIQUE;
+
+DEFINE TABLE IF NOT EXISTS standing SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'Die Einordnung einer Person in einer Recherche-Runde';
+DEFINE FIELD IF NOT EXISTS person      ON standing TYPE record<person>;
+DEFINE FIELD IF NOT EXISTS round       ON standing TYPE string
+  COMMENT 'r1 = erste Web-Recherche (Außenpolitik nur als Kontext); ab r2 fließt Außenpolitik in die drei Achsen ein; ab r3 Float-Werte';
+DEFINE FIELD IF NOT EXISTS assessed_at ON standing TYPE datetime;
+DEFINE FIELD IF NOT EXISTS lr ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
+DEFINE FIELD IF NOT EXISTS ki ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
+DEFINE FIELD IF NOT EXISTS la ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
+DEFINE FIELD IF NOT EXISTS status      ON standing COMPUTED
+  IF lr != NONE AND ki != NONE AND la != NONE { 'eingeordnet' }
+  ELSE IF lr != NONE OR ki != NONE OR la != NONE { 'teilweise' }
+  ELSE { 'n.e.' };
+DEFINE FIELD IF NOT EXISTS confidence  ON standing TYPE option<string>
+  ASSERT $value = NONE OR $value IN ['hoch', 'mittel', 'niedrig'];
+DEFINE FIELD IF NOT EXISTS evidence    ON standing TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS note        ON standing TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS verified    ON standing TYPE array<string> DEFAULT []
+  COMMENT 'Bei der Recherche geprüfte Fakten';
+DEFINE FIELD IF NOT EXISTS sources     ON standing TYPE array<string> DEFAULT [];
+DEFINE INDEX IF NOT EXISTS standing_person_round ON standing FIELDS person, round UNIQUE;
+
+DEFINE TABLE IF NOT EXISTS wrote TYPE RELATION IN person OUT publication SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'person -> wrote -> publication (mehrere Kanten bei gemeinsamen Werken)';
+DEFINE FIELD IF NOT EXISTS mentioned_in ON wrote TYPE option<record<standing>>
+  COMMENT 'Einordnung, deren Text das Werk nennt';
+DEFINE INDEX IF NOT EXISTS wrote_unique ON wrote FIELDS in, out UNIQUE;
 
 DEFINE TABLE IF NOT EXISTS stance SCHEMAFULL
   PERMISSIONS FOR select FULL
   COMMENT 'Eine einzelne, belegte Position einer Person zu einem Thema';
 DEFINE FIELD IF NOT EXISTS person   ON stance TYPE record<person>;
-DEFINE FIELD IF NOT EXISTS round    ON stance TYPE string;
+DEFINE FIELD IF NOT EXISTS standing ON stance TYPE record<standing>;
 DEFINE FIELD IF NOT EXISTS topic    ON stance TYPE string
   ASSERT $value IN ['ukraine_russland', 'usa_trump', 'nato_bundeswehr', 'israel_nahost', 'china', 'eu_integration',
                     'migration', 'innere_sicherheit', 'buergerrechte', 'sozialstaat', 'steuern_finanzen',
@@ -80,4 +111,8 @@ DEFINE FIELD IF NOT EXISTS quote    ON stance TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS date     ON stance TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS source   ON stance TYPE option<string>;
 DEFINE INDEX IF NOT EXISTS stance_person ON stance FIELDS person;
-DEFINE INDEX IF NOT EXISTS stance_topic  ON stance FIELDS topic;
+DEFINE INDEX IF NOT EXISTS stance_standing ON stance FIELDS standing;
+
+DEFINE FUNCTION IF NOT EXISTS fn::current_standing($person: record<person>) {
+  RETURN (SELECT * FROM standing WHERE person = $person ORDER BY assessed_at DESC LIMIT 1)[0];
+} COMMENT 'Die jüngste Einordnung einer Person, oder NONE (noch nicht recherchiert)' PERMISSIONS FULL;

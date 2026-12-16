@@ -1,39 +1,71 @@
 {
- "format": 1,
- "version": "42ab085f9f771d41",
- "load": [
-  "schema.surql",
-  "data/person.surql",
-  "data/episode.surql",
-  "data/appeared_in.surql",
-  "data/assessment.surql",
-  "data/stance.surql"
+ "format": 2,
+ "version": "07f6675c8f975dbd",
+ "as_of": "2026-12-15",
+ "podcasts": [
+  {
+   "key": "ronzheimer",
+   "name": "RONZHEIMER."
+  },
+  {
+   "key": "ungeskriptet",
+   "name": "{ungeskriptet}"
+  },
+  {
+   "key": "jungundnaiv",
+   "name": "Jung & Naiv"
+  }
  ],
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 5842
+   "bytes": 7290,
+   "records": 0
+  },
+  {
+   "path": "data/podcast.surql",
+   "bytes": 408,
+   "records": 3
   },
   {
    "path": "data/person.surql",
-   "bytes": 304187
+   "bytes": 214680,
+   "records": 620
   },
   {
    "path": "data/episode.surql",
-   "bytes": 1971228
+   "bytes": 1969486,
+   "records": 1120
   },
   {
-   "path": "data/appeared_in.surql",
-   "bytes": 113132
+   "path": "data/publication.surql",
+   "bytes": 36860,
+   "records": 249
   },
   {
-   "path": "data/assessment.surql",
-   "bytes": 2048816
+   "path": "data/standing.surql",
+   "bytes": 1838721,
+   "records": 1231
   },
   {
    "path": "data/stance.surql",
-   "bytes": 993177
+   "bytes": 1023827,
+   "records": 2011
+  },
+  {
+   "path": "data/appeared_in.surql",
+   "bytes": 139828,
+   "records": 1029
+  },
+  {
+   "path": "data/hosts.surql",
+   "bytes": 348,
+   "records": 4
+  },
+  {
+   "path": "data/wrote.surql",
+   "bytes": 55751,
+   "records": 253
   }
- ],
- "attribution": "Gäste und Einordnungen: Recherche zur Podcast-Gästekarte (RONZHEIMER., {ungeskriptet}, Jung & Naiv; Runde 3), Stand 15. Dezember 2026. Folgen: offizielle RSS-Feeds. Läuft mit SurrealDB (Business Source License 1.1)."
+ ]
 }

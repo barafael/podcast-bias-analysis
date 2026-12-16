@@ -2,7 +2,7 @@
 __pycache__/
 *.pyc
 
-# Lokale SurrealDB-Binärdaten (SSTables/WAL/VLog): der gesamte Korpus liegt als diffbarer
-# Klartext unter schema.surql + web/crates/rzapp/public/data/ (und ist jederzeit aus
-# schema.surql + import_r1.py + import_round.py r2/r3 + import_ungeskriptet.py reproduzierbar).
+# Binärdaten der lokalen SurrealDB. Der Inhalt liegt als diffbarer Klartext unter
+# web/crates/rzapp/public/data/ (python3 db.py export) und lässt sich daraus mit
+# python3 db.py restore wiederherstellen.
 db/ronzheimer.db/

@@ -1,24 +1,25 @@
-//! The guest map: 2D projections and a 3D point cloud of the three rating axes,
-//! filterable by search, confidence, and status, with a live-searchable guest list and dossier.
+//! A podcast's guest map: 2D projections and a 3D point cloud of the three axes, filter buttons, and
+//! the guest list with dossier. Everything shown is the result of a query in `rzcore::queries`.
+
+use std::time::Duration;
 
 use leptos::prelude::*;
+use rzcore::queries::{self, CONFIDENCES, Filter};
 use serde::Serialize;
 use wasm_bindgen::JsCast;
 use wasm_bindgen::prelude::*;
 
-use crate::data::{Person, axis_word, signed};
-use crate::dossier::Dossier;
+use crate::Selection;
+use crate::data::{
+    FilterCount, Guest, MapPoint, Podcast, axis_word, conf_label, signed, topics_matching,
+};
+use crate::dossier::PersonDossier;
+use crate::kb::{Kb, Live};
+use crate::loading::LoadSteps;
 use crate::router::{Route, href};
-use crate::{JungUndNaivData, Podcast, Selection, UngeskriptetData, ViewerData};
 
-const CONFS: [(&str, &str); 4] = [
-    ("hoch", "hoch"),
-    ("mittel", "mittel"),
-    ("niedrig", "niedrig"),
-    ("ohne", "ohne Beleg"),
-];
-
-const STATUSES: [(&str, &str); 2] = [("eingeordnet", "eingeordnet"), ("teilweise", "teilweise")];
+const CONF_NAMES: [&str; 4] = ["hoch", "mittel", "niedrig", "ohne Beleg"];
+const STATUSES: [&str; 2] = ["eingeordnet", "teilweise"];
 
 const MODES: [(&str, &str, &str); 4] = [
     ("lr_la", "L–R × L–A", "Links–Rechts gegen Liberal–Autoritär"),
@@ -46,51 +47,27 @@ struct PlotPoint {
     hover: String,
 }
 
-#[derive(Clone, PartialEq, Default)]
-struct ViewData {
-    points: Vec<PlotPoint>,
-    matched: Vec<Person>,
-    total: usize,
-    conf_counts: [usize; 4],
-    status_counts: [usize; 2],
-}
-
 #[derive(Serialize)]
 struct Opts {
     mode: &'static str,
     jitter: bool,
     labels: bool,
     selected: Option<String>,
+    /// No result yet: draw the empty axes without "no guests".
+    loading: bool,
 }
 
-fn conf_idx(c: &str) -> usize {
-    match c {
-        "hoch" => 0,
-        "mittel" => 1,
-        "niedrig" => 2,
-        _ => 3,
-    }
-}
-
-fn status_idx(s: &str) -> Option<usize> {
-    match s {
-        "eingeordnet" => Some(0),
-        "teilweise" => Some(1),
-        _ => None,
-    }
-}
-
-fn visible_in_mode(p: &Person, mode: &str) -> bool {
+/// The axes a guest must have a value on to appear in a projection.
+fn axes_of(mode: &str) -> &'static [&'static str] {
     match mode {
-        "lr_la" => p.lr.is_some() && p.la.is_some(),
-        "lr_ki" => p.lr.is_some() && p.ki.is_some(),
-        "la_ki" => p.la.is_some() && p.ki.is_some(),
-        "3d" => p.complete(),
-        _ => p.complete(),
+        "lr_la" => &["lr", "la"],
+        "lr_ki" => &["lr", "ki"],
+        "la_ki" => &["la", "ki"],
+        _ => &["lr", "la", "ki"],
     }
 }
 
-fn hover_for(p: &Person) -> String {
+fn hover_for(p: &MapPoint) -> String {
     let val = |axis: &str, v: Option<f64>| match v {
         Some(v) => format!("{} ({})", signed(v), axis_word(axis, v)),
         None => "—".to_string(),
@@ -100,30 +77,23 @@ fn hover_for(p: &Person) -> String {
         val("lr", p.lr),
         val("la", p.la),
         val("ki", p.ki),
-        p.conf_label(),
+        conf_label(p.confidence.as_deref()),
     )
 }
 
-fn plot_point(p: &Person) -> PlotPoint {
+fn plot_point(p: &MapPoint) -> PlotPoint {
     PlotPoint {
-        id: p.id.clone(),
+        id: p.key.clone(),
         name: p.name.clone(),
         x: p.lr.unwrap_or(0.0),
         y: p.la.unwrap_or(0.0),
         z: p.ki.unwrap_or(0.0),
-        conf: p.conf_label(),
+        conf: conf_label(p.confidence.as_deref()),
         hover: hover_for(p),
     }
 }
 
-fn render_cloud(
-    el: &web_sys::HtmlDivElement,
-    points: &[PlotPoint],
-    mode: &'static str,
-    selected: Option<String>,
-    jitter: bool,
-    labels: bool,
-) {
+fn render_cloud(el: &web_sys::HtmlDivElement, points: &[PlotPoint], opts: &Opts) {
     let Some(win) = web_sys::window() else { return };
     let Ok(f) = js_sys::Reflect::get(&win, &JsValue::from_str("rzCloudRender")) else {
         return;
@@ -132,13 +102,7 @@ fn render_cloud(
         return;
     };
     let points = serde_json::to_string(points).unwrap_or_else(|_| "[]".into());
-    let opts = serde_json::to_string(&Opts {
-        mode,
-        jitter,
-        labels,
-        selected,
-    })
-    .unwrap_or_else(|_| "{}".into());
+    let opts = serde_json::to_string(opts).unwrap_or_else(|_| "{}".into());
     let _ = f.call3(
         &JsValue::NULL,
         el.as_ref(),
@@ -157,12 +121,43 @@ fn truncate(s: &str, max: usize) -> String {
     }
 }
 
+fn guest_row(g: Guest, selection: RwSignal<Option<String>>) -> impl IntoView {
+    let role = truncate(g.identity.as_deref().unwrap_or(""), 68);
+    let pill = |label: &str, v: Option<f64>| {
+        v.map(|v| view! { <span class="ax-pill">{format!("{label} {}", signed(v))}</span> })
+    };
+    let rated = g.lr.or(g.la).or(g.ki).is_some();
+    let key = g.key;
+    view! {
+        <button class="guest-row" class:on-map=g.on_map on:click=move |_| selection.set(Some(key.clone()))>
+            <div class="guest-row-top">
+                <span class=format!("dot dot-{}", conf_label(g.confidence.as_deref()))></span>
+                <span class="guest-name">{g.name}</span>
+                <span class="guest-axes">
+                    {pill("LR", g.lr)}
+                    {pill("LA", g.la)}
+                    {pill("KI", g.ki)}
+                    {(!rated).then(|| view! { <span class="ax-pill muted-pill">"n. e."</span> })}
+                </span>
+            </div>
+            {(!role.is_empty()).then(|| view! { <div class="guest-role">{role}</div> })}
+        </button>
+    }
+}
+
+fn rows<T: Clone + Send + Sync + 'static>(live: Live<Vec<T>>) -> Vec<T> {
+    live.get().and_then(Result::ok).unwrap_or_default()
+}
+
 #[component]
-pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl IntoView {
-    let vd = expect_context::<ViewerData>();
-    let ud = expect_context::<UngeskriptetData>();
-    let jd = expect_context::<JungUndNaivData>();
-    let selection = expect_context::<Selection>();
+pub fn Viewer(
+    /// Key and name of the podcast.
+    podcast: String,
+    name: String,
+) -> impl IntoView {
+    let kb = expect_context::<Kb>();
+    let selected = expect_context::<Selection>().0;
+    let podcasts = expect_context::<Live<Vec<Podcast>>>();
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
     let status = RwSignal::new([true; 2]);
@@ -170,110 +165,92 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
     let jitter = RwSignal::new(true);
     let labels = RwSignal::new(true);
 
-    let bundle = move || match podcast {
-        Podcast::Ronzheimer => vd.0.get(),
-        Podcast::Ungeskriptet => ud.0.get(),
-        Podcast::JungUndNaiv => jd.0.get(),
+    let has_active_filter = Memo::new(move |_| {
+        !search.get().trim().is_empty() || conf.get() != [true; 4] || status.get() != [true; 2]
+    });
+
+    let key = podcast.clone();
+    let filter = Memo::new(move |_| {
+        let search = search.get();
+        let chosen = |names: &[&'static str], on: &[bool]| {
+            on.contains(&false).then(|| {
+                names
+                    .iter()
+                    .zip(on)
+                    .filter(|(_, on)| **on)
+                    .map(|(n, _)| *n)
+                    .collect::<Vec<_>>()
+            })
+        };
+        Filter {
+            podcast: key.clone(),
+            axes: axes_of(mode.get()),
+            topics: topics_matching(&search),
+            search,
+            confidences: chosen(&CONFIDENCES, &conf.get()),
+            statuses: chosen(&STATUSES, &status.get()),
+        }
+    });
+    let points: Live<Vec<MapPoint>> = kb.live(move || queries::map_points(&filter.get()));
+    let guests: Live<Vec<Guest>> = kb.live(move || queries::guest_list(&filter.get()));
+    let key = podcast.clone();
+    let counts: Live<Vec<FilterCount>> = kb.live(move || queries::filter_counts(&key));
+    // `None` until the counts are in.
+    let count = move |pick: &dyn Fn(&FilterCount) -> bool| -> Option<usize> {
+        let all = counts.get()?.ok()?;
+        Some(all.iter().filter(|c| pick(c)).map(|c| c.n).sum())
     };
 
-    let has_active_filter = Memo::new(move |_| {
-        !search.get().trim().is_empty()
-            || conf.get().iter().any(|&b| !b)
-            || status.get().iter().any(|&b| !b)
-    });
-
-    let view = Memo::new(move |_| {
-        let people = bundle()
-            .and_then(Result::ok)
-            .map(|b| b.people)
-            .unwrap_or_default();
-        let q = search.get().trim().to_lowercase();
-        let cf = conf.get();
-        let sf = status.get();
-        let m = mode.get();
-        let mut v = ViewData {
-            total: people.len(),
-            ..Default::default()
-        };
-        let mut on_chart = Vec::new();
-        let mut off_chart = Vec::new();
-
-        for p in &people {
-            v.conf_counts[conf_idx(&p.confidence)] += 1;
-            if let Some(si) = status_idx(&p.status) {
-                v.status_counts[si] += 1;
-            }
-            if !q.is_empty() && !p.haystack().contains(&q) {
-                continue;
-            }
-            let status_ok = match status_idx(&p.status) {
-                Some(si) => sf[si],
-                None => sf[0] && sf[1],
-            };
-            if !cf[conf_idx(&p.confidence)] || !status_ok {
-                continue;
-            }
-            if visible_in_mode(p, m) {
-                v.points.push(plot_point(p));
-                on_chart.push(p.clone());
-            } else {
-                off_chart.push(p.clone());
-            }
-        }
-        // Show guests visible in the active projection first, then partial/not rated.
-        on_chart.extend(off_chart);
-        v.matched = on_chart;
-        v
-    });
-
-    let selected_person = Memo::new(move |_| {
-        let id = selection.0.get()?;
-        let people = bundle()?.ok()?.people;
-        people.into_iter().find(|p| p.id == id)
-    });
-
     let cloud_ref = NodeRef::<leptos::html::Div>::new();
-    let cloud_ref2 = cloud_ref;
     Effect::new(move |_| {
-        let v = view.get();
-        let m = mode.get();
-        let sel = selection.0.get();
-        let jit = jitter.get();
-        let lbl = labels.get();
-        if let Some(el) = cloud_ref2.get() {
-            render_cloud(&el, &v.points, m, sel, jit, lbl);
+        let plot: Vec<PlotPoint> = rows(points).iter().map(plot_point).collect();
+        let opts = Opts {
+            mode: mode.get(),
+            jitter: jitter.get(),
+            labels: labels.get(),
+            selected: selected.get(),
+            loading: points.with(Option::is_none),
+        };
+        if let Some(el) = cloud_ref.get() {
+            render_cloud(&el, &plot, &opts);
         }
     });
 
+    let set_search = debounce(Duration::from_millis(180), move |text: String| {
+        let _ = search.try_set(text);
+    });
+    let search_box = NodeRef::<leptos::html::Input>::new();
     let reset_filters = move |_| {
+        if let Some(el) = search_box.get() {
+            el.set_value("");
+        }
         search.set(String::new());
         conf.set([true; 4]);
         status.set([true; 2]);
     };
 
-    let (page_title, page_lede, show_nb) = match podcast {
-        Podcast::Ronzheimer => (
-            "Ronzheimer — 307 Gäste",
-            "Politische Einordnung der Gäste von Paul Ronzheimer und Filipp Piatov (2025/2026) — mit Quellen, Begründung und eigener Datenbank im Browser.",
-            true,
-        ),
-        Podcast::Ungeskriptet => (
-            "{ungeskriptet} — 198 Gäste",
-            "Politische Einordnung der Gäste von Ben Berndt ({ungeskriptet}, 2025/2026) auf denselben drei Achsen — unabhängig recherchiert und audit-geprüft.",
-            true,
-        ),
-        Podcast::JungUndNaiv => (
-            "Jung & Naiv — 143 Gäste",
-            "Politische Einordnung der Gäste von Tilo Jung (Jung & Naiv, 2025/2026) auf denselben drei Achsen — recherchiert und qualitätsgeprüft.",
-            true,
-        ),
-    };
+    let key = podcast.clone();
+    let about = Memo::new(move |_| rows(podcasts).into_iter().find(|p| p.key == key));
+    let map_error = move || points.get().and_then(Result::err);
 
     view! {
         <section class="viewer-page">
             <div class="page-head compact">
-                <h1>{page_title}</h1>
-                <p class="lede">{page_lede}</p>
+                <h1>{name}</h1>
+                <p class="lede">
+                    {move || about.get().map(|p| {
+                        let period = p.period();
+                        let n = p.hosts.len();
+                        view! {
+                            {format!("{} Gäste in {} Folgen ({period}), eingeordnet auf drei Achsen. ", p.guests, p.episodes)}
+                            {if n == 1 { "Host: " } else { "Hosts: " }}
+                            {p.hosts.into_iter().enumerate().map(|(i, h)| view! {
+                                {(i > 0).then_some(", ")}
+                                <a href=href(&Route::Person(h.key))>{h.name}</a>
+                            }).collect_view()}
+                        }
+                    })}
+                </p>
             </div>
 
             <div class="toolbar panel">
@@ -281,13 +258,16 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                     <input
                         type="search"
                         placeholder="Name, Rolle, Partei …"
-                        prop:value=move || search.get()
-                        on:input=move |ev| search.set(event_target_value(&ev))
+                        node_ref=search_box
+                        on:input={
+                            let mut set_search = set_search;
+                            move |ev| set_search(event_target_value(&ev))
+                        }
                     />
                 </div>
                 <div class="filter-group" role="group" aria-label="Konfidenz filtern">
                     <span class="group-label">"Konfidenz"</span>
-                    {CONFS.into_iter().enumerate().map(|(i, (key, label))| view! {
+                    {CONFIDENCES.into_iter().zip(CONF_NAMES).enumerate().map(|(i, (key, label))| view! {
                         <button
                             class="pill-toggle"
                             class:on=move || conf.get()[i]
@@ -295,20 +275,20 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                         >
                             <span class=format!("dot dot-{key}")></span>
                             <span>{label}</span>
-                            <b>{move || view.get().conf_counts[i].to_string()}</b>
+                            <b>{move || count(&|c| c.confidence == key)}</b>
                         </button>
                     }).collect_view()}
                 </div>
                 <div class="filter-group" role="group" aria-label="Status filtern">
                     <span class="group-label">"Status"</span>
-                    {STATUSES.into_iter().enumerate().map(|(i, (_, label))| view! {
+                    {STATUSES.into_iter().enumerate().map(|(i, label)| view! {
                         <button
                             class="pill-toggle"
                             class:on=move || status.get()[i]
                             on:click=move |_| status.update(|s| s[i] = !s[i])
                         >
                             <span>{label}</span>
-                            <b>{move || view.get().status_counts[i].to_string()}</b>
+                            <b>{move || count(&|c| c.status == label)}</b>
                         </button>
                     }).collect_view()}
                 </div>
@@ -350,16 +330,18 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                                 "Entzerren"
                             </button>
                             <span class="chart-count">
-                                {move || {
-                                    let v = view.get();
+                                {move || points.get().and_then(Result::ok).map(|p| {
                                     let unit = if mode.get() == "3d" { "im 3D-Raum" } else { "auf Karte" };
-                                    format!("{} {}", v.points.len(), unit)
-                                }}
+                                    format!("{} {unit}", p.len())
+                                })}
                             </span>
                         </div>
                     </div>
 
-                    <div id="cloud" class="cloud" node_ref=cloud_ref></div>
+                    <div class="cloud-wrap">
+                        <div id="cloud" class="cloud" node_ref=cloud_ref></div>
+                        {move || points.with(Option::is_none).then(|| view! { <LoadSteps /> })}
+                    </div>
 
                     <div class="chart-foot small muted">
                         <span>
@@ -371,107 +353,50 @@ pub fn Viewer(#[prop(default = Podcast::Ronzheimer)] podcast: Podcast) -> impl I
                         </span>
                         <span class="foot-note">
                             {move || {
-                                let v = view.get();
-                                let off = v.matched.len().saturating_sub(v.points.len());
-                                if off > 0 {
-                                    format!("{off} weitere Treffer rechts in der Liste")
-                                } else {
-                                    String::new()
-                                }
+                                let off = rows(guests).iter().filter(|g| !g.on_map).count();
+                                (off > 0).then(|| format!("{off} weitere Treffer in der Liste · "))
                             }}
+                            <a
+                                href=move || href(&Route::Notebook(Some(queries::map_points(&filter.get()))))
+                                title="Die Abfrage hinter dieser Karte im Notizbuch öffnen"
+                            >
+                                "Abfrage ansehen"
+                            </a>
                         </span>
                     </div>
-
-                    {move || match bundle() {
-                        Some(Err(e)) if !e.is_empty() => view! { <p class="error">{e}</p> }.into_any(),
-                        _ => ().into_any(),
-                    }}
+                    {move || map_error().map(|e| view! { <p class="error">{e}</p> })}
                 </div>
 
                 <aside class="panel inspector-panel">
-                    {move || match selected_person.get() {
-                        Some(p) => {
-                            let name = p.name.clone();
-                            let key = p.key.clone();
-                            let count = view.get().matched.len();
-                            let person_href = match podcast {
-                                Podcast::Ronzheimer => href(&Route::Person(key)),
-                                Podcast::Ungeskriptet => href(&Route::UngeskriptetPerson(key)),
-                                Podcast::JungUndNaiv => href(&Route::JungUndNaivPerson(key)),
-                            };
-                            view! {
-                                <div class="inspector-nav">
-                                    <button class="back-btn" on:click=move |_| selection.0.set(None)>
-                                        {format!("← Alle Gäste ({count})")}
-                                    </button>
-                                    <a class="ext-link" href=person_href>"Eigene Seite ↗"</a>
+                    {move || match selected.get() {
+                        Some(key) => view! {
+                            <div class="inspector-nav">
+                                <button class="back-btn" on:click=move |_| selected.set(None)>
+                                    {move || format!("← Alle Gäste ({})", rows(guests).len())}
+                                </button>
+                                <a class="ext-link" href=href(&Route::Person(key.clone()))>"Eigene Seite ↗"</a>
+                            </div>
+                            <div class="inspector-body"><PersonDossier key /></div>
+                        }.into_any(),
+                        None => view! {
+                            <div class="list-head">
+                                <div>
+                                    <h2>"Gäste"</h2>
+                                    <p class="small muted">"Punkt oder Eintrag anklicken für Begründung & Quellen."</p>
                                 </div>
-                                <div class="inspector-body">
-                                    <h2 class="dossier-title">{name}</h2>
-                                    <Dossier person=p link=false show_notebook=show_nb podcast=podcast />
-                                </div>
-                            }.into_any()
-                        }
-                        None => {
-                            let v = view.get();
-                            let m = mode.get();
-                            let shown = v.matched.len();
-                            let total = v.total;
-                            view! {
-                                <div class="list-head">
-                                    <div>
-                                        <h2>"Gäste"</h2>
-                                        <p class="small muted">"Punkt oder Eintrag anklicken für Begründung & Quellen."</p>
-                                    </div>
-                                    <span class="list-count">{format!("{shown} / {total}")}</span>
-                                </div>
-                                <div class="guest-list">
-                                    {if v.matched.is_empty() {
-                                        view! { <p class="empty-state small muted">"Keine Gäste für diese Filter."</p> }.into_any()
-                                    } else {
-                                        v.matched.into_iter().map(|p| {
-                                            let id = p.id.clone();
-                                            let name = p.name.clone();
-                                            let role = truncate(&p.identity, 68);
-                                            let conf_k = p.conf_label();
-                                            let on_map = visible_in_mode(&p, m);
-                                            let lr = p.lr;
-                                            let la = p.la;
-                                            let ki = p.ki;
-                                            let has_any = lr.is_some() || la.is_some() || ki.is_some();
-                                            view! {
-                                                <button
-                                                    class="guest-row"
-                                                    class:on-map=on_map
-                                                    on:click=move |_| selection.0.set(Some(id.clone()))
-                                                >
-                                                    <div class="guest-row-top">
-                                                        <span class=format!("dot dot-{conf_k}")></span>
-                                                        <span class="guest-name">{name}</span>
-                                                        <span class="guest-axes">
-                                                            {if has_any {
-                                                                view! {
-                                                                    <>
-                                                                        {lr.map(|v| view! { <span class="ax-pill">{format!("LR {}", signed(v))}</span> })}
-                                                                        {la.map(|v| view! { <span class="ax-pill">{format!("LA {}", signed(v))}</span> })}
-                                                                        {ki.map(|v| view! { <span class="ax-pill">{format!("KI {}", signed(v))}</span> })}
-                                                                    </>
-                                                                }.into_any()
-                                                            } else {
-                                                                view! { <span class="ax-pill muted-pill">"n. e."</span> }.into_any()
-                                                            }}
-                                                        </span>
-                                                    </div>
-                                                    {(!role.is_empty()).then(|| view! {
-                                                        <div class="guest-role">{role}</div>
-                                                    })}
-                                                </button>
-                                            }
-                                        }).collect_view().into_any()
-                                    }}
-                                </div>
-                            }.into_any()
-                        }
+                                <span class="list-count">
+                                    {move || guests.get().and_then(Result::ok).zip(count(&|_| true)).map(|(g, all)| format!("{} / {all}", g.len()))}
+                                </span>
+                            </div>
+                            <div class="guest-list">
+                                {move || match guests.get() {
+                                    None => view! { <p class="loading small">"Die Gästeliste erscheint, sobald die Datenbank bereit ist."</p> }.into_any(),
+                                    Some(Err(e)) => view! { <p class="error">{e}</p> }.into_any(),
+                                    Some(Ok(g)) if g.is_empty() => view! { <p class="empty-state small muted">"Keine Gäste für diese Filter."</p> }.into_any(),
+                                    Some(Ok(g)) => g.into_iter().map(|g| guest_row(g, selected)).collect_view().into_any(),
+                                }}
+                            </div>
+                        }.into_any(),
                     }}
                 </aside>
             </div>

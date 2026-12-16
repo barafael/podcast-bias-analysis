@@ -1,10 +1,17 @@
-//! A person dossier: identity, classification, evidence, and sources. Used in the sidebar of the
-//! point cloud and on the dedicated person page.
+//! A person and everything attached to them: current standing with evidence, positions,
+//! publications, podcasts, appearances and earlier standings. Used beside the maps and on the page
+//! of a person.
 
 use leptos::prelude::*;
+use rzcore::Manifest;
+use rzcore::queries;
 
-use crate::Podcast;
-use crate::data::{Person, axis_short, axis_word, signed, topic_label};
+use crate::data::{
+    Appearance, Person, Publication, Stance, Standing, axis_short, axis_word, conf_label,
+    german_date, signed, topic_label,
+};
+use crate::kb::{Kb, Live};
+use crate::loading::LoadSteps;
 use crate::router::{Route, href};
 
 fn axis_row(
@@ -73,115 +80,243 @@ fn short_source_label(url: &str) -> String {
     }
 }
 
-#[component]
-pub fn Dossier(
-    person: Person,
-    #[prop(default = true)] link: bool,
-    #[prop(default = true)] show_notebook: bool,
-    #[prop(default = Podcast::Ronzheimer)] podcast: Podcast,
-) -> impl IntoView {
-    let conf = person.conf_label();
-    let status = person.status_label();
-    let identity = person.identity.clone();
-    let affiliation = person.affiliation.clone();
-    let evidence = person.evidence.clone();
-    let note = person.note.clone();
-    let stances = person.stances.clone();
-    let sources = person
-        .sources
+fn is_link(url: &str) -> bool {
+    url.starts_with("http://") || url.starts_with("https://")
+}
+
+fn external(url: String, label: String) -> impl IntoView {
+    view! { <a href=url.clone() title=url target="_blank" rel="noopener noreferrer">{label}</a> }
+}
+
+/// The current standing: badges and axes.
+fn standing_view(s: &Standing) -> impl IntoView + use<> {
+    let conf = conf_label(s.confidence.as_deref());
+    let status = if s.status == "n.e." {
+        "nicht eingeordnet".to_string()
+    } else {
+        s.status.clone()
+    };
+    view! {
+        <div class="badges">
+            <span class=format!("badge status-{}", s.status.replace('.', ""))>{status}</span>
+            <span class=format!("badge conf-{conf}")>
+                <span class=format!("dot dot-{conf}")></span>
+                {format!("Konfidenz: {conf}")}
+            </span>
+        </div>
+        <div class="axes">
+            {axis_row("Links ↔ Rechts", "links (−2)", "rechts (+2)", "lr", s.lr)}
+            {axis_row("Liberal ↔ Autoritär", "liberal (−2)", "autoritär (+2)", "la", s.la)}
+            {axis_row("Kollektiv ↔ Individualistisch", "kollektiv (−2)", "individualistisch (+2)", "ki", s.ki)}
+        </div>
+    }
+}
+
+fn stance_item(st: Stance) -> impl IntoView {
+    let badge = st
+        .axis
+        .as_deref()
+        .zip(st.value)
+        .map(|(a, v)| format!("{} {}", axis_short(a), signed(v)));
+    view! {
+        <li class="stance-item">
+            <div class="stance-meta">
+                <span class="topic-tag">{topic_label(&st.topic)}</span>
+                {badge.map(|b| view! { <span class="ax-pill">{b}</span> })}
+                {st.date.map(|d| view! { <span class="stance-date">{d}</span> })}
+                {st.source.filter(|u| is_link(u)).map(|u| view! {
+                    <a class="stance-src" href=u target="_blank" rel="noopener noreferrer">"Quelle ↗"</a>
+                })}
+            </div>
+            <p class="stance-pos">{st.position}</p>
+            {st.quote.map(|q| view! { <blockquote class="stance-quote">{format!("„{q}“")}</blockquote> })}
+        </li>
+    }
+}
+
+fn publication_item(p: Publication) -> impl IntoView {
+    let kind = match p.kind.as_str() {
+        "artikel" => Some("Artikel"),
+        "film" => Some("Film/Doku"),
+        "sonstiges" => Some("Studie/Audio"),
+        _ => None,
+    };
+    let details: Vec<String> = [
+        kind.map(String::from),
+        p.publisher,
+        p.year.map(|y| y.to_string()),
+    ]
+    .into_iter()
+    .flatten()
+    .collect();
+    let title = match p.url.filter(|u| is_link(u)) {
+        Some(u) => external(u, p.title).into_any(),
+        None => p.title.into_any(),
+    };
+    view! {
+        <li>
+            <cite>{title}</cite>
+            {(!details.is_empty()).then(|| view! { <span class="muted">{format!(" — {}", details.join(", "))}</span> })}
+        </li>
+    }
+}
+
+/// Appearances grouped by podcast, in the order of the tabs.
+fn appearances_view(all: Vec<Appearance>, manifest: &Manifest) -> impl IntoView + use<> {
+    manifest
+        .podcasts
         .iter()
-        .filter(|s| s.starts_with("http"))
-        .cloned()
-        .collect::<Vec<_>>();
-    let key = person.key.clone();
-    let query = format!(
-        "SELECT * FROM person:`{key}`;\nSELECT * FROM assessment WHERE person = person:`{key}`;\nSELECT * FROM stance WHERE person = person:`{key}`;"
-    );
-    let notebook = href(&Route::Notebook(Some(query)));
+        .filter_map(|p| {
+            let episodes: Vec<Appearance> =
+                all.iter().filter(|a| a.podcast == p.key).cloned().collect();
+            (!episodes.is_empty()).then(|| {
+                view! {
+                    <p class="appearance-podcast">
+                        <a href=href(&Route::Podcast(Some(p.key.clone())))>{p.name.clone()}</a>
+                        <span class="muted">{format!(" · {}", episodes.len())}</span>
+                    </p>
+                    <ul>
+                        {episodes.into_iter().map(|e| view! {
+                            <li>
+                                <span class="stance-date">{german_date(&e.date)}</span>
+                                " "
+                                {match e.url.filter(|u| is_link(u)) {
+                                    Some(u) => external(u, e.title).into_any(),
+                                    None => e.title.into_any(),
+                                }}
+                            </li>
+                        }).collect_view()}
+                    </ul>
+                }
+            })
+        })
+        .collect_view()
+}
+
+/// All rounds side by side, newest first.
+fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
+    let cell = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "—".into());
+    view! {
+        <table class="result history">
+            <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"L–R"</th><th>"L–A"</th><th>"K–I"</th><th>"Konfidenz"</th></tr></thead>
+            <tbody>
+                {standings.iter().map(|s| view! {
+                    <tr>
+                        <td>{s.round.trim_start_matches('r').to_string()}</td>
+                        <td>{german_date(&s.assessed_at)}</td>
+                        <td class="num">{cell(s.lr)}</td>
+                        <td class="num">{cell(s.la)}</td>
+                        <td class="num">{cell(s.ki)}</td>
+                        <td>{s.confidence.clone().unwrap_or_else(|| "—".into())}</td>
+                    </tr>
+                }).collect_view()}
+            </tbody>
+        </table>
+    }
+}
+
+fn section(class: &'static str, title: String, body: AnyView) -> AnyView {
+    view! { <div class=class><h4>{title}</h4>{body}</div> }.into_any()
+}
+
+fn dossier_view(p: Person, full: bool, manifest: &Manifest) -> impl IntoView + use<> {
+    let notebook = href(&Route::Notebook(Some(queries::person(&p.key))));
+    let current = p.standings.first().cloned();
+    let filled = |s: Option<String>| s.filter(|s| !s.trim().is_empty());
+    let evidence = current.as_ref().and_then(|s| filled(s.evidence.clone()));
+    let note = current.as_ref().and_then(|s| filled(s.note.clone()));
+    let verified = current
+        .as_ref()
+        .map(|s| s.verified.clone())
+        .unwrap_or_default();
+    let sources: Vec<String> = current
+        .iter()
+        .flat_map(|s| s.sources.iter().filter(|u| is_link(u)).cloned())
+        .collect();
+    let history = (p.standings.len() > 1).then(|| history_view(&p.standings).into_any());
+    let appearances = (!p.appearances.is_empty()).then(|| {
+        (
+            p.appearances.len(),
+            appearances_view(p.appearances, manifest).into_any(),
+        )
+    });
+    let title = if full {
+        view! { <h1>{p.name}</h1> }.into_any()
+    } else {
+        view! { <h2 class="dossier-title">{p.name}</h2> }.into_any()
+    };
 
     view! {
+        {title}
         <div class="dossier">
-            <div class="badges">
-                <span class=format!("badge status-{}", person.status.replace('.', ""))>{status}</span>
-                <span class=format!("badge conf-{conf}")>
-                    <span class=format!("dot dot-{conf}")></span>
-                    {format!("Konfidenz: {conf}")}
-                </span>
-                {person.identity_uncertain.then(|| view! { <span class="badge warn">"Identität unsicher"</span> })}
-            </div>
-            <p class="identity">{identity}</p>
-            {(!affiliation.is_empty()).then(|| view! {
-                <p class="affiliation"><span class="k">"Partei / Umfeld"</span> {affiliation}</p>
-            })}
-            <div class="axes">
-                {axis_row("Links ↔ Rechts", "links (−2)", "rechts (+2)", "lr", person.lr)}
-                {axis_row("Liberal ↔ Autoritär", "liberal (−2)", "autoritär (+2)", "la", person.la)}
-                {axis_row("Kollektiv ↔ Individualistisch", "kollektiv (−2)", "individualistisch (+2)", "ki", person.ki)}
-            </div>
-            {(!evidence.is_empty()).then(|| view! {
-                <div class="evidence">
-                    <h4>"Begründung"</h4>
-                    <p>{evidence}</p>
-                </div>
-            })}
-            {(!stances.is_empty()).then(|| view! {
-                <div class="stances">
-                    <h4>{format!("Belegte Positionen ({})", stances.len())}</h4>
-                    <ul class="stance-list">
-                        {stances.into_iter().map(|st| {
-                            let topic = topic_label(&st.topic);
-                            let ax_badge = st.axis.as_deref().zip(st.value).map(|(a, v)| {
-                                format!("{} {}", axis_short(a), signed(v))
-                            });
-                            let src = st.source.filter(|u| u.starts_with("http"));
-                            view! {
-                                <li class="stance-item">
-                                    <div class="stance-meta">
-                                        <span class="topic-tag">{topic}</span>
-                                        {ax_badge.map(|b| view! { <span class="ax-pill">{b}</span> })}
-                                        {st.date.map(|d| view! { <span class="stance-date">{d}</span> })}
-                                        {src.map(|u| view! {
-                                            <a class="stance-src" href=u target="_blank" rel="noopener noreferrer">"Quelle ↗"</a>
-                                        })}
-                                    </div>
-                                    <p class="stance-pos">{st.position}</p>
-                                    {st.quote.map(|q| view! { <blockquote class="stance-quote">{format!("„{q}“")}</blockquote> })}
-                                </li>
-                            }
-                        }).collect_view()}
-                    </ul>
-                </div>
-            })}
-            {(!note.is_empty()).then(|| view! {
-                <div class="note"><h4>"Anmerkung"</h4><p>{note}</p></div>
-            })}
-            {(!sources.is_empty()).then(|| view! {
-                <div class="sources">
-                    <h4>{format!("Quellen ({})", sources.len())}</h4>
-                    <ul>
-                        {sources.into_iter().map(|s| {
-                            let label = short_source_label(&s);
-                            view! { <li><a href=s.clone() title=s.clone() target="_blank" rel="noopener noreferrer">{label}</a></li> }
-                        }).collect_view()}
-                    </ul>
-                </div>
-            })}
-            {(link || show_notebook).then(|| view! {
-                <p class="dossier-links">
-                    {link.then(|| {
-                        let r = match podcast {
-                            Podcast::Ronzheimer => Route::Person(person.key.clone()),
-                            Podcast::Ungeskriptet => Route::UngeskriptetPerson(person.key.clone()),
-                            Podcast::JungUndNaiv => Route::JungUndNaivPerson(person.key.clone()),
-                        };
-                        view! { <a href=href(&r)>"Eigene Seite"</a> }
-                    })}
-                    {(link && show_notebook).then(|| " · ")}
-                    {show_notebook.then(|| view! {
-                        <a href=notebook>"Im Notizbuch abfragen"</a>
-                    })}
+            {(!p.hosts.is_empty()).then(|| view! {
+                <p class="own-podcasts">
+                    <span class="k">"Eigener Podcast"</span>
+                    {p.hosts.into_iter().map(|h| view! {
+                        " "<a href=href(&Route::Podcast(Some(h.key)))>{h.name}</a>
+                    }).collect_view()}
                 </p>
             })}
+            {filled(p.identity).map(|t| view! { <p class="identity">{t}</p> })}
+            {p.identity_uncertain.then(|| view! { <p><span class="badge warn">"Identität unsicher"</span></p> })}
+            {filled(p.affiliation).map(|t| view! {
+                <p class="affiliation"><span class="k">"Partei / Umfeld"</span> {t}</p>
+            })}
+            {match &current {
+                Some(s) => standing_view(s).into_any(),
+                None => view! {
+                    <div class="badges"><span class="badge status-ne">"noch nicht recherchiert"</span></div>
+                    <p class="small muted">"Für diese Person gibt es noch keine Einordnung."</p>
+                }.into_any(),
+            }}
+            {evidence.map(|t| section("evidence", "Begründung".into(), view! { <p>{t}</p> }.into_any()))}
+            {(!p.stances.is_empty()).then(|| section(
+                "stances",
+                format!("Belegte Positionen ({})", p.stances.len()),
+                view! { <ul class="stance-list">{p.stances.into_iter().map(stance_item).collect_view()}</ul> }.into_any(),
+            ))}
+            {(!p.publications.is_empty()).then(|| section(
+                "publications",
+                format!("Werke ({})", p.publications.len()),
+                view! { <ul>{p.publications.into_iter().map(publication_item).collect_view()}</ul> }.into_any(),
+            ))}
+            {appearances.map(|(n, body)| section("appearances", format!("Auftritte ({n})"), body))}
+            {note.map(|t| section("note", "Anmerkung".into(), view! { <p>{t}</p> }.into_any()))}
+            {history.map(|body| section("standings", "Einordnungen im Verlauf".into(), body))}
+            {(full && !verified.is_empty()).then(|| section(
+                "verified",
+                format!("Geprüfte Fakten ({})", verified.len()),
+                view! { <ul>{verified.into_iter().map(|f| view! { <li>{f}</li> }).collect_view()}</ul> }.into_any(),
+            ))}
+            {(!sources.is_empty()).then(|| section(
+                "sources",
+                format!("Quellen ({})", sources.len()),
+                view! {
+                    <ul>{sources.into_iter().map(|u| {
+                        let label = short_source_label(&u);
+                        view! { <li>{external(u, label)}</li> }
+                    }).collect_view()}</ul>
+                }.into_any(),
+            ))}
+            <p class="dossier-links"><a href=notebook>"Abfrage ansehen"</a></p>
         </div>
+    }
+}
+
+/// Loads and shows one person. `full` adds the page heading and the checked facts.
+#[component]
+pub fn PersonDossier(key: String, #[prop(default = false)] full: bool) -> impl IntoView {
+    let kb = expect_context::<Kb>();
+    let manifest = expect_context::<RwSignal<Option<Manifest>>>();
+    let sql = queries::person(&key);
+    let person: Live<Option<Person>> = kb.live(move || sql.clone());
+    move || match (person.get(), manifest.get()) {
+        (Some(Ok(Some(p))), Some(m)) => dossier_view(p, full, &m).into_any(),
+        (Some(Ok(None)), _) => {
+            view! { <p class="error">{format!("Person „{key}“ nicht gefunden")}</p> }.into_any()
+        }
+        (Some(Err(e)), _) => view! { <p class="error">{e}</p> }.into_any(),
+        _ if full && !kb.ready.get() => view! { <LoadSteps /> }.into_any(),
+        _ => view! { <p class="loading">"Dossier lädt …"</p> }.into_any(),
     }
 }

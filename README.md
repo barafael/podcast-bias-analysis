@@ -1,61 +1,87 @@
-# Podcast-Gästekarte (Ronzheimer, {ungeskriptet} & Jung & Naiv)
+# Podcast-Gästekarte
 
-Politische Einordnung der Gäste von **RONZHEIMER.** (Paul Ronzheimer & Filipp Piatov, 307 Gäste, 714 Folgen),
-**{ungeskriptet}** (Ben Berndt, 198 Gäste, 249 Folgen) und **Jung & Naiv** (Tilo Jung, 143 Gäste, 157 Folgen)
-im Zeitraum 2025/2026 auf drei kontinuierlichen Achsen (`−2.0 … +2.0`): **links–rechts**,
-**liberal–autoritär** und **kollektivistisch–individualistisch** — mit 2D-Projektionen, 3D-Raum,
-Personendossiers (inkl. belegter Einzelpositionen/Stances) und einem SurrealQL-Notizbuch direkt im Browser.
+Eine Datenbank von **Personen** aus deutschen Politik- und Gesellschaftspodcasts. An jeder Person hängen ihre
+politischen Einordnungen mit Begründung und Quellen, belegte Einzelpositionen, Werke, eigene Podcasts und die Folgen,
+in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}** und **Jung & Naiv** im Zeitraum 2025/2026.
 
-**Website:** <https://barafael.github.io/ronzheimer-gaestekarte/>
+Eingeordnet wird auf drei kontinuierlichen Achsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und
+**kollektivistisch–individualistisch**.
 
-Die Seite ist reines Static Hosting: Karte und Dossiers laden sofort aus kompakten JSON-Bundles
-(`viewer.json`, `ungeskriptet.json`, `jungundnaiv.json`); für das SurrealQL-Notizbuch startet SurrealDB 3.3
-bei Bedarf als WebAssembly in einem Web-Worker und wird schreibgeschützt versiegelt. Abfragen verlassen den Browser nicht.
+**Website:** <https://barafael.github.io/podcast-bias-analysis/>
+
+Die Seite ist reines Static Hosting. SurrealDB 3.3 läuft als WebAssembly im Browser; jede Karte und jede Liste ist das
+Ergebnis einer Abfrage, die man im Notizbuch ansehen und ändern kann. Abfragen verlassen den Browser nicht.
+
+## Datenmodell
+
+```
+person ──appeared_in──> episode ──podcast──> podcast
+person ──hosts────────> podcast
+person ──wrote────────> publication
+standing.person                 eine Einordnung je Person und Recherche-Runde
+stance.person, stance.standing  eine belegte Einzelposition daraus
+```
+
+Die aktuelle Einordnung wird nicht kopiert, sondern gefunden: `fn::current_standing(person)` liefert die jüngste,
+frühere bleiben als Verlauf erhalten. Keine Einordnung (`NONE`) heißt „noch nicht recherchiert“, Status `n.e.` heißt
+„recherchiert, aber nicht belegbar“. Details: [`schema.surql`](schema.surql).
 
 ## Inhalt
 
-- `web/` — Leptos-Frontend, Worker, Datensatz-Export und nativer Check ([`web/README.md`](web/README.md))
-- `schema.surql` — SurrealDB-Schema (`option<float>`-Achsen, `podcast`-Feld auf `episode`, `SELECT`-Rechte für Gäste)
-- `research/` — Ronzheimer-Recherche (Runden 1–3), Validierer (`check_round.py r2|r3|ug|jn`) und Blind-Audit (`AUDIT_R3_BLIND.md`)
-- `ungeskriptet/` — `{ungeskriptet}`-RSS-Feed, Gäste-Extraktion, Recherche (`guests_all.jsonl`) und Blind-Audit (`AUDIT_BLIND.md`)
-- `jungundnaiv/` — Jung-&-Naiv-Episoden/Extraktion, Recherche (`research/guests_all.jsonl`) und Audit (`AUDIT_BLIND.md`)
-- `sdb.py`, `import_r1.py`, `import_round.py r2|r3`, `import_ungeskriptet.py`, `import_jungundnaiv.py` — SurrealDB-Client und Importer
-- `archive/r1/` — frühe Runde-0/1-Skripte und Zwischenausgaben (siehe dortiges README)
+- `schema.surql` — Datenbankschema
+- `db.py` — das eine Werkzeug für die Datenbank: Export, Wiederherstellung, Import, Podcasts, Werke
+- `web/` — Website, Abfragen und nativer Check ([`web/README.md`](web/README.md));
+  der Datenbank-Export liegt in `web/crates/rzapp/public/data/`
+- `archive/research/` — Rohdaten der Recherche, Anleitungen und Blind-Audits je Podcast
+  ([Ronzheimer](archive/research/ronzheimer/AUDIT_R3_BLIND.md),
+  [{ungeskriptet}](archive/research/ungeskriptet/AUDIT_BLIND.md),
+  [Jung & Naiv](archive/research/jungundnaiv/AUDIT_BLIND.md);
+  aktuelle Anleitung: [`INSTRUCTIONS_JN.md`](archive/research/jungundnaiv/INSTRUCTIONS_JN.md))
+- `archive/publications/` — übernommene Werke und was weggelassen wurde
+- `archive/importers/`, `archive/r1/`, `archive/migrate_people_first.py` — frühere Skripte, nicht mehr in Gebrauch
 
-## Lokal entwickeln & bauen
+## Mit den Daten arbeiten
+
+Maßgeblich ist die SurrealDB-Datenbank. Git enthält davon einen vollständigen Text-Export, den die Website ausliefert.
+Nach jeder Änderung: `python3 db.py export`, dann committen.
 
 ```bash
-# 1. Datenbank starten (nur zum Importieren/Exportieren nötig)
-docker start ronzheimer-surrealdb
-python3 -I research/check_round.py r3
-python3 -I research/check_round.py ug
-python3 -I research/check_round.py jn
-python3 -I import_round.py r3          # vollständiger Neuaufbau: sdb.py -f schema.surql, import_r1.py, import_round.py r2, … r3
-python3 -I import_ungeskriptet.py
-python3 -I import_jungundnaiv.py
-python3 web/export.py
+docker start ronzheimer-surrealdb        # Zugang: .surreal-credentials, SURREAL_DB=personen
 
-# 2. Nativer Check: laden, versiegeln, alle Beispielabfragen, Schreibschutz
-(cd web && cargo run -p rzcheck --release)
+python3 db.py export                     # Datenbank -> Export in Git
+python3 db.py export --check             # ist der Export aktuell?
+python3 db.py restore                    # Export -> leere Datenbank (überschreibt nichts)
 
-# 3. Lokal mit Trunk ausliefern (http://127.0.0.1:8772)
-(cd web/crates/rzapp && trunk serve --release)
+# Neue oder überarbeitete Einordnungen als eigene Runde; erst prüfen, dann laden
+python3 db.py import --round r4 --guests guests.jsonl --changed-only --dry-run
+python3 db.py import --round r4 --guests guests.jsonl --changed-only
 
-# 4. Produktions-Build nach web/crates/rzapp/dist/
-./web/build.sh
+# Neuer Podcast
+python3 db.py add-podcast KEY "Name" --host "Name"
+python3 db.py import --round r5 --guests guests.jsonl --podcast KEY --episodes episodes.json
 ```
 
-## Veröffentlichen
+`import` prüft Wertebereiche, Themen, Begründungen und Quellen und lädt entweder alles oder nichts. Eine neue Runde
+ergänzt den Verlauf einer Person und überschreibt keine frühere Einordnung.
 
-`.github/workflows/pages.yml` baut bei jedem Push auf `main` mit Trunk (`PUBLIC_URL=/<repo>/`) und
-veröffentlicht `web/crates/rzapp/dist/` über GitHub Pages.
+## Website bauen
+
+```bash
+(cd web && cargo run -p rzcheck --release)            # alle Abfragen und der Schreibschutz, ohne Browser
+(cd web/crates/rzapp && trunk serve --release)        # http://127.0.0.1:8772
+./web/build.sh                                        # Produktions-Build nach web/crates/rzapp/dist/
+```
+
+`.github/workflows/pages.yml` baut bei jedem Push auf `main` aus dem Export in Git (`PUBLIC_URL=/<repo>/`) und
+veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
 
 ## Daten und Methodik
 
 - Alle Quellen sind kanonische, aufgelöste Direkt-URLs ohne duplizierte oder abgelaufene Weiterleitungslinks.
 - Alle Achsen laufen von `−2.0` bis `+2.0` (1 Nachkommastelle); `0.0` heißt Mitte, `NONE` heißt „nicht belegbar“.
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
-  Dokumentation: `research/AUDIT_R3_BLIND.md`, `ungeskriptet/AUDIT_BLIND.md`, `jungundnaiv/AUDIT_BLIND.md`.
+  Dokumentation: die Audits unter `archive/research/`.
+- Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.
 
 ## Lizenzen
 

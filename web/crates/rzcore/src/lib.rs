@@ -15,44 +15,73 @@ use serde_json::Value;
 #[cfg(feature = "engine")]
 mod engine;
 #[cfg(feature = "engine")]
-pub use engine::{Error, Kb, Source};
+pub use engine::{Error, Kb, Source, TABLES};
 #[cfg(feature = "web")]
 pub mod web;
 
 pub mod gallery;
+pub mod queries;
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct FileEntry {
     pub path: String,
     pub bytes: u64,
+    /// Statements in the file, one per line (0 for the schema).
+    pub records: u64,
 }
 
-/// `data/manifest.json`, written by `web/export.py`.
+/// A podcast as the navigation needs it, before the database is up.
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct PodcastEntry {
+    pub key: String,
+    pub name: String,
+}
+
+/// `data/manifest.json`, written by `db.py export`. Files are listed in load order.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Manifest {
     pub format: u32,
     pub version: String,
-    pub load: Vec<String>,
+    /// Date of the newest standing, `YYYY-MM-DD`.
+    pub as_of: String,
+    pub podcasts: Vec<PodcastEntry>,
     pub files: Vec<FileEntry>,
-    pub attribution: String,
 }
 
-impl Manifest {
-    pub fn bytes(&self, path: &str) -> u64 {
-        self.files
-            .iter()
-            .find(|f| f.path == path)
-            .map_or(0, |f| f.bytes)
-    }
+/// The steps of loading, in order.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum Phase {
+    /// Downloading the WebAssembly engine (bytes; reported by `rzworker_loader.js`).
+    Engine,
+    /// Starting the engine.
+    Start,
+    /// Downloading the dataset (bytes).
+    Data,
+    /// Inserting the dataset (records).
+    Records,
 }
 
-/// Loading progress, reported after each file.
+/// Loading progress within one step. `total` is 0 when unknown.
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Progress {
-    pub file: String,
-    pub done_bytes: u64,
-    pub total_bytes: u64,
-    pub ms: f64,
+    pub phase: Phase,
+    pub done: u64,
+    pub total: u64,
+    /// The engine came from the browser's cache.
+    #[serde(default)]
+    pub cached: bool,
+}
+
+impl Progress {
+    pub fn new(phase: Phase, done: u64, total: u64) -> Self {
+        Progress {
+            phase,
+            done,
+            total,
+            cached: false,
+        }
+    }
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]

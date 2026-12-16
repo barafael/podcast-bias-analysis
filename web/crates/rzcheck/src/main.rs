@@ -5,7 +5,7 @@ use std::path::PathBuf;
 use std::time::Instant;
 
 use rzcore::gallery::GALLERY;
-use rzcore::{Kb, Manifest, Source};
+use rzcore::{Kb, Manifest, Source, TABLES, queries};
 
 struct Files(PathBuf);
 
@@ -32,14 +32,7 @@ async fn main() {
         Ok(kb) => kb,
         Err(e) => fail(&format!("open database: {e}")),
     };
-    let (manifest, tables): (Manifest, _) = match kb
-        .load(&Files(dir), |p| {
-            if p.file.ends_with("manifest.json") {
-                println!("  {} ({} B)", p.file, p.total_bytes);
-            }
-        })
-        .await
-    {
+    let (manifest, tables): (Manifest, _) = match kb.load(&Files(dir), |_| {}).await {
         Ok(x) => x,
         Err(e) => fail(&format!("load dataset: {e}")),
     };
@@ -51,18 +44,16 @@ async fn main() {
     for (t, n) in &tables {
         println!("  {t:<12} {n}");
     }
-    let expected = [
-        ("person", 617u64),
-        ("episode", 1120),
-        ("appeared_in", 1029),
-        ("assessment", 1231),
-        ("stance", 2011),
-    ];
-    for (t, n) in expected {
-        if tables.get(t).copied() != Some(n) {
+    for f in manifest.files.iter().filter(|f| f.records > 0) {
+        let table = f
+            .path
+            .trim_start_matches("data/")
+            .trim_end_matches(".surql");
+        if tables.get(table).copied() != Some(f.records) {
             fail(&format!(
-                "table {t}: {} instead of {n} records",
-                tables.get(t).copied().unwrap_or(0)
+                "table {table}: {:?} instead of {} records",
+                tables.get(table),
+                f.records
             ));
         }
     }
@@ -73,37 +64,48 @@ async fn main() {
     println!("sealed (guest, SELECT only)");
 
     let mut failed = 0;
-    for (i, (title, sql)) in GALLERY.iter().enumerate() {
-        let r = kb.query(sql).await;
-        match r.first_error() {
-            Some(e) => {
+    let gallery = GALLERY.iter().map(|(t, q)| (t.to_string(), q.to_string()));
+    for (title, sql) in queries::samples(&manifest.podcasts)
+        .into_iter()
+        .chain(gallery)
+    {
+        let r = kb.query(&sql).await;
+        let ms = r.ms;
+        match r.into_last() {
+            Err(e) => {
                 failed += 1;
-                println!("  x {}. {title}: {e}", i + 1);
+                println!("  x {title}: {e}");
             }
-            None => {
-                let n = match &r.statements.last().map(|s| &s.result) {
-                    Some(serde_json::Value::Array(a)) => format!("{} rows", a.len()),
-                    Some(serde_json::Value::Null) => "NONE".into(),
-                    Some(_) => "1 value".into(),
-                    None => "empty".into(),
+            Ok(v) => {
+                let n = match &v {
+                    serde_json::Value::Array(a) => format!("{} rows", a.len()),
+                    serde_json::Value::Null => "NONE".into(),
+                    _ => "1 value".into(),
                 };
-                println!("  ok {}. {title} ({n})", i + 1);
+                println!("  ok {title} ({n}, {ms:.0} ms)");
+                if std::env::var_os("RZCHECK_DUMP").is_some() {
+                    println!("{v}");
+                }
             }
         }
     }
     if failed > 0 {
-        fail(&format!("{failed} example queries failed"));
+        fail(&format!("{failed} queries failed"));
     }
 
     // A write attempt denied by table permissions yields no result ([] or
     // NONE) but no error. So we compare the dataset fingerprint before/after.
     let before = snapshot(&kb).await;
     let probes = [
-        "CREATE person CONTENT { name: \"Should not exist\", status: \"n.e.\" };",
+        "CREATE person CONTENT { name: \"Should not exist\" };",
         "UPDATE person SET name = \"changed\";",
+        "UPDATE standing SET lr = 0;",
+        "DELETE standing;",
+        "DELETE publication;",
         "DELETE person;",
-        "RELATE person:`ahmad_mansour`->appeared_in->episode:`e_697bbfba65c54ec9195f2062`;",
+        "RELATE person:ahmad_mansour->hosts->podcast:ronzheimer;",
         "DEFINE TABLE probe SCHEMAFULL;",
+        "DEFINE FUNCTION OVERWRITE fn::current_standing($p: any) { RETURN NONE; };",
         "REMOVE TABLE person;",
     ];
     for q in probes {
@@ -127,28 +129,22 @@ async fn main() {
             "write attempts changed the dataset:\n  before: {before}\n  after:  {after}"
         ));
     }
-    let n = after
-        .get(0)
-        .and_then(|v| v.get("n"))
-        .and_then(|v| v.as_u64())
-        .unwrap_or(0);
-    if n != 617 {
-        fail(&format!("person count after write attempts: {n}"));
-    }
-    println!("done: {n} persons unchanged.");
+    println!("done: dataset unchanged.");
 }
 
-/// A fingerprint of the dataset: count and sums of the three axes.
+/// A fingerprint of the dataset: rows per table and the sums of the three axes.
 async fn snapshot(kb: &Kb) -> serde_json::Value {
-    let r = kb
-        .query(
-            "SELECT count() AS n, math::sum(lr) AS lr, math::sum(ki) AS ki, math::sum(la) AS la \
-             FROM person GROUP ALL;",
-        )
-        .await;
-    match r.into_last() {
+    let counts: String = TABLES
+        .iter()
+        .map(|t| format!("{t}: count(SELECT id FROM {t}), "))
+        .collect();
+    let q = format!(
+        "RETURN {{ {counts} names: crypto::md5(<string>(SELECT VALUE name FROM person ORDER BY name)), \
+         axes: (SELECT math::sum(lr) AS lr, math::sum(ki) AS ki, math::sum(la) AS la FROM standing GROUP ALL)[0] }};"
+    );
+    match kb.query(&q).await.into_last() {
         Ok(v) => v,
-        Err(e) => fail(&format!("Bestandsaufnahme: {e}")),
+        Err(e) => fail(&format!("snapshot: {e}")),
     }
 }
 

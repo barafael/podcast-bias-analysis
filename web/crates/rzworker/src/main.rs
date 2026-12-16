@@ -52,8 +52,8 @@ impl Source for Fetcher {
         if path == "manifest.json" {
             let m: Manifest = serde_json::from_str(&text).map_err(|e| e.to_string())?;
             let mut pending = self.pending.borrow_mut();
-            for f in &m.load {
-                pending.insert(f.clone(), self.start(f));
+            for f in &m.files {
+                pending.insert(f.path.clone(), self.start(&f.path));
             }
         }
         Ok(text)
