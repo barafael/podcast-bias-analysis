@@ -33,7 +33,7 @@ const MODES: [(&str, &str, &str); 4] = [
         "L–A × K–I",
         "Liberal–Autoritär gegen Kollektiv–Individualistisch",
     ),
-    ("3d", "3D-Raum", "Alle drei Achsen im drehbaren Raum"),
+    ("3d", "3D-Raum", "Die drei Kernachsen im drehbaren Raum"),
 ];
 
 #[derive(Clone, PartialEq, Serialize)]
@@ -73,10 +73,11 @@ fn hover_for(p: &MapPoint) -> String {
         None => "—".to_string(),
     };
     format!(
-        "Links–Rechts: {}<br>Liberal–Autoritär: {}<br>Kollektiv–Individualistisch: {}<br>Konfidenz: {}",
+        "Links–Rechts: {}<br>Liberal–Autoritär: {}<br>Kollektiv–Individualistisch: {}<br>Israel/Palästina: {}<br>Konfidenz: {}",
         val("lr", p.lr),
         val("la", p.la),
         val("ki", p.ki),
+        val("ip", p.ip),
         conf_label(p.confidence.as_deref()),
     )
 }
@@ -242,7 +243,7 @@ pub fn Viewer(
                         let period = p.period();
                         let n = p.hosts.len();
                         view! {
-                            {format!("{} Gäste in {} Folgen ({period}), eingeordnet auf drei Achsen. ", p.guests, p.episodes)}
+                            {format!("{} Gäste in {} Folgen ({period}), eingeordnet auf drei Kernachsen, wo belegbar auch zu Israel/Palästina. ", p.guests, p.episodes)}
                             {if n == 1 { "Host: " } else { "Hosts: " }}
                             {p.hosts.into_iter().enumerate().map(|(i, h)| view! {
                                 {(i > 0).then_some(", ")}

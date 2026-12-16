@@ -21,6 +21,8 @@ pub struct Standing {
     pub lr: Option<f64>,
     pub ki: Option<f64>,
     pub la: Option<f64>,
+    /// Israel/Palestine; optional and not part of `status` or `confidence`.
+    pub ip: Option<f64>,
     pub status: String,
     pub confidence: Option<String>,
     pub evidence: Option<String>,
@@ -81,6 +83,7 @@ pub struct MapPoint {
     pub lr: Option<f64>,
     pub la: Option<f64>,
     pub ki: Option<f64>,
+    pub ip: Option<f64>,
     pub confidence: Option<String>,
 }
 
@@ -213,6 +216,7 @@ pub fn axis_short(axis: &str) -> &'static str {
         "lr" => "L–R",
         "la" => "L–A",
         "ki" => "K–I",
+        "ip" => "I–P",
         _ => "",
     }
 }
@@ -244,7 +248,13 @@ pub fn axis_word(axis: &str, v: f64) -> &'static str {
         ("ki", -1) => "eher kollektivistisch",
         ("ki", 0) => "Mitte",
         ("ki", 1) => "eher individualistisch",
-        _ => "individualistisch",
+        ("ki", _) => "individualistisch",
+        ("ip", -2) => "pro-palästinensisch",
+        ("ip", -1) => "eher pro-palästinensisch",
+        ("ip", 0) => "ausgewogen",
+        ("ip", 1) => "eher pro-israelisch",
+        ("ip", _) => "pro-israelisch",
+        _ => "",
     }
 }
 

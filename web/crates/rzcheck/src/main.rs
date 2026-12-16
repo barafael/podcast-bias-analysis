@@ -140,7 +140,7 @@ async fn snapshot(kb: &Kb) -> serde_json::Value {
         .collect();
     let q = format!(
         "RETURN {{ {counts} names: crypto::md5(<string>(SELECT VALUE name FROM person ORDER BY name)), \
-         axes: (SELECT math::sum(lr) AS lr, math::sum(ki) AS ki, math::sum(la) AS la FROM standing GROUP ALL)[0] }};"
+         axes: (SELECT math::sum(lr) AS lr, math::sum(ki) AS ki, math::sum(la) AS la, math::sum(ip) AS ip FROM standing GROUP ALL)[0] }};"
     );
     match kb.query(&q).await.into_last() {
         Ok(v) => v,

@@ -406,7 +406,7 @@
 
     if (points.length === 0 && !opts.loading) {
       lay.annotations = [{
-        text: "Keine Gäste mit allen drei Achsen in dieser Auswahl",
+        text: "Keine Gäste mit allen drei Kernachsen in dieser Auswahl",
         x: 0.5, y: 0.5, xref: "paper", yref: "paper",
         showarrow: false,
         font: { color: "#94a3b8", size: 14 },

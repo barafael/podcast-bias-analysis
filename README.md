@@ -4,8 +4,9 @@ Eine Datenbank von **Personen** aus deutschen Politik- und Gesellschaftspodcasts
 politischen Einordnungen mit Begründung und Quellen, belegte Einzelpositionen, Werke, eigene Podcasts und die Folgen,
 in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}** und **Jung & Naiv** im Zeitraum 2025/2026.
 
-Eingeordnet wird auf drei kontinuierlichen Achsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und
-**kollektivistisch–individualistisch**.
+Eingeordnet wird auf drei kontinuierlichen Kernachsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und
+**kollektivistisch–individualistisch**. Dazu kommt, wo eine Position erfasst ist, eine optionale vierte Achse
+**Israel/Palästina** (`ip`).
 
 **Website:** <https://barafael.github.io/podcast-bias-analysis/>
 
@@ -79,6 +80,9 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
 
 - Alle Quellen sind kanonische, aufgelöste Direkt-URLs ohne duplizierte oder abgelaufene Weiterleitungslinks.
 - Alle Achsen laufen von `−2.0` bis `+2.0` (1 Nachkommastelle); `0.0` heißt Mitte, `NONE` heißt „nicht belegbar“.
+- `ip` (−2 palästinensisch-solidarisch bzw. scharf israel-kritisch … +2 pro-israelisch) ist meist `NONE`, zählt nicht für
+  Status und Konfidenz und war nicht Teil der Blind-Audits. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
+  stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.
 - Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.

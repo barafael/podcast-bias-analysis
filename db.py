@@ -36,7 +36,8 @@ LINKS = {"person", "podcast", "standing", "mentioned_in", "in", "out"}
 DATETIMES = {("episode", "date"), ("standing", "assessed_at")}
 COMPUTED = {("standing", "status")}
 
-AXES = ("lr", "ki", "la")
+CORE_AXES = ("lr", "ki", "la")  # status and confidence are about these
+AXES = (*CORE_AXES, "ip")
 CONFIDENCES = {"hoch", "mittel", "niedrig"}
 TOPICS = {
     "ukraine_russland", "usa_trump", "nato_bundeswehr", "israel_nahost", "china", "eu_integration",
@@ -244,7 +245,7 @@ def validate_guest(r):
         return ["Eintrag ohne Namen"]
     errors = [
         f"Feld {k} fehlt"
-        for k in ("identity", "affiliation", "confidence", "evidence", "note", "verified", "sources", "stances", *AXES)
+        for k in ("identity", "affiliation", "confidence", "evidence", "note", "verified", "sources", "stances", *CORE_AXES)
         if k not in r
     ]
     sources = r.get("sources") or []
@@ -257,11 +258,12 @@ def validate_guest(r):
         errors.append("verified ist keine Liste")
     errors += [f"ungültiger Wert {a}={r.get(a)!r}" for a in AXES if not is_axis(r.get(a))]
     rated = [a for a in AXES if r.get(a) is not None]
+    core_rated = any(r.get(a) is not None for a in CORE_AXES)
     confidence = r.get("confidence")
     if confidence is not None and confidence not in CONFIDENCES:
         errors.append(f"confidence={confidence!r}")
-    if bool(rated) != (confidence is not None):
-        errors.append("confidence muss genau dann gesetzt sein, wenn eine Achse gesetzt ist")
+    if core_rated != (confidence is not None):
+        errors.append("confidence muss genau dann gesetzt sein, wenn eine Kernachse gesetzt ist")
     if rated and not sources:
         errors.append("Achsenwerte ohne Quelle")
     if rated and not (r.get("evidence") or "").strip():
@@ -319,6 +321,20 @@ def comparable(r):
     )
 
 
+def keep_ip(r, previous):
+    """A record without the field `ip` did not assess that axis, so the previous value stands, and so
+    do the marks on unchanged positions. An explicit null removes it."""
+    if "ip" in r or not previous:
+        return r
+    marked = {s["position"]: s["value"] for s in previous["stances"] if s.get("axis") == "ip"}
+    stances = [
+        {**s, "axis": "ip", "value": marked[s["position"]]}
+        if s.get("axis") is None and s["position"] in marked else s
+        for s in r.get("stances") or []
+    ]
+    return {**r, "ip": previous.get("ip"), "stances": stances}
+
+
 def people_by_slug():
     """Known people by the slug of their name and of every alias."""
     out = {}
@@ -350,12 +366,10 @@ def cmd_import(args):
                 guests.append(r)
 
     known = people_by_slug()
-    current = {}
-    if args.changed_only:
-        rows = query(
-            "SELECT *, (SELECT * FROM stance WHERE standing = $parent.id) AS stances "
-            "FROM standing ORDER BY assessed_at;")[0]
-        current = {key_of(s["person"]): s for s in rows}
+    rows = query(
+        "SELECT *, (SELECT * FROM stance WHERE standing = $parent.id) AS stances "
+        "FROM standing ORDER BY assessed_at;")[0]
+    current = {key_of(s["person"]): s for s in rows}
     taken = set(query(f"SELECT VALUE person FROM standing WHERE round = {json.dumps(args.round)};")[0])
     newest = {key_of(s["person"]): s["at"] for s in query(
         "SELECT person, math::max(time::unix(assessed_at)) AS at FROM standing GROUP BY person;")[0]}
@@ -370,7 +384,8 @@ def cmd_import(args):
             continue
         seen.add(key)
         is_new = key not in known.values()
-        if key in current and comparable(current[key]) == comparable(r):
+        r = keep_ip(r, current.get(key))
+        if args.changed_only and key in current and comparable(current[key]) == comparable(r):
             counts["unverändert"] += 1
             continue
         if f"person:{key}" in taken:

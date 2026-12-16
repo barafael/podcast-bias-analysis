@@ -149,7 +149,7 @@ fn About() -> impl IntoView {
             <div class="page-head">
                 <h1>"Über diese Karte"</h1>
                 <p class="lede">
-                    "Menschen in deutschen Politik- und Gesellschaftspodcasts, eingeordnet auf drei kontinuierlichen Achsen — "
+                    "Menschen in deutschen Politik- und Gesellschaftspodcasts, eingeordnet auf drei Kernachsen und, wo belegbar, zu Israel/Palästina — "
                     "als Datenbank, die man selbst im Browser befragen kann."
                 </p>
             </div>
@@ -165,7 +165,7 @@ fn About() -> impl IntoView {
                 <table class="result">
                     <thead><tr>
                         <th>"Podcast"</th><th>"Hosts"</th><th>"Zeitraum"</th><th>"Folgen"</th><th>"Gäste"</th>
-                        <th>"Auftritte"</th><th>"ohne belegte Achse"</th>
+                        <th>"Auftritte"</th><th>"ohne belegte Kernachse"</th>
                     </tr></thead>
                     <tbody>
                         {move || rows().into_iter().map(|p| {
@@ -187,16 +187,18 @@ fn About() -> impl IntoView {
             </div>
             <p class="small muted">"Gäste können in mehreren Podcasts auftreten. Hosts sind ebenfalls als Personen erfasst, aber zum Teil noch nicht recherchiert."</p>
 
-            <h2>"Die drei Achsen"</h2>
+            <h2>"Die Achsen"</h2>
             <p>"Jede Achse läuft kontinuierlich von −2,0 bis +2,0 (auf eine Nachkommastelle kalibriert). 0,0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
             <ul class="axis-help wide">
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
                 <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2,0 kollektivistisch, +2,0 individualistisch, vor allem Wirtschaft und Soziales."</li>
+                <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen."</li>
             </ul>
             <p class="small muted">
-                "Außen- und Sicherheitspolitik ist keine eigene Achse. Sie ist ein Faktor, der in die drei Achsen "
-                "einfließt, wo er für die Einordnung aussagekräftig ist; sonstige außen- und innenpolitische "
+                "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
+                "eigenen, späteren Durchsicht der erfassten Positionen und waren nicht Teil des Blind-Audits. Sonstige Außen- und "
+                "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
                 "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>
 
@@ -229,7 +231,7 @@ fn About() -> impl IntoView {
 
             <h2>"Was hier fehlt"</h2>
             <ul>
-                <li>"Nicht jeder Gast hat alle drei Achsen. Auf einer Karte erscheint, wer auf den gezeigten Achsen einen Wert hat; alle übrigen sind über Suche, Filter und die Gästeliste erreichbar."</li>
+                <li>"Nicht jeder Gast hat alle drei Kernachsen. Auf einer Karte erscheint, wer auf den gezeigten Achsen einen Wert hat; alle übrigen sind über Suche, Filter und die Gästeliste erreichbar."</li>
                 <li>"Werke sind nur erfasst, soweit sie bei der Recherche zur Einordnung genannt wurden. Die Listen sind nicht vollständig."</li>
                 <li>"Fehlende Werte werden nie als 0,0 behandelt."</li>
                 <li>"Ein Podcast-Gast zu sein, heißt nicht, dass jemand zu jedem Thema spricht. Die Achsen fassen zusammen, was öffentlich belegt ist."</li>

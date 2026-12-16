@@ -3,7 +3,7 @@
 
 pub const GALLERY: &[(&str, &str)] = &[
     (
-        "Wie viele Personen sind auf allen drei Achsen eingeordnet?",
+        "Wie viele Personen sind auf allen drei Kernachsen eingeordnet?",
         "SELECT count() AS n\nFROM person\nWHERE fn::current_standing(id).status = \"eingeordnet\"\nGROUP ALL;",
     ),
     (
@@ -17,6 +17,10 @@ pub const GALLERY: &[(&str, &str)] = &[
     (
         "Vollständig eingeordnet, nach Autoritarismus",
         "SELECT name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.status = \"eingeordnet\"\nORDER BY la DESC, lr DESC;",
+    ),
+    (
+        "Wer hat eine belegte Position zu Israel/Palästina?",
+        "SELECT name, s.ip AS ip, s.lr AS lr, s.la AS la,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"israel_nahost\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ip != NONE\nORDER BY ip DESC, name;",
     ),
     (
         "Alles zu einer Person",

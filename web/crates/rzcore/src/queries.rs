@@ -89,7 +89,7 @@ pub fn map_points(f: &Filter) -> String {
     let (lets, mut conds) = conditions(f);
     conds.insert(0, on_map(f.axes));
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence
+        "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.confidence AS confidence
 FROM $people
 WHERE {}
 ORDER BY name;",

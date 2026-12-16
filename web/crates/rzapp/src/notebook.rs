@@ -111,7 +111,7 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                         <dt>"person"</dt>
                         <dd>"Gäste und Hosts: name, identity, affiliation. Alles andere hängt an der Person."</dd>
                         <dt>"standing"</dt>
-                        <dd>"Einordnungen je Runde: person, round, lr, la, ki, status, confidence, evidence, note, verified, sources"</dd>
+                        <dd>"Einordnungen je Runde: person, round, lr, la, ki, ip, status, confidence, evidence, note, verified, sources"</dd>
                         <dt>"fn::current_standing(id)"</dt>
                         <dd>"Die jüngste Einordnung einer Person"</dd>
                         <dt>"stance"</dt>
