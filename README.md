@@ -159,7 +159,7 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
 - Alle Quellen sind kanonische, aufgelöste Direkt-URLs ohne duplizierte oder abgelaufene Weiterleitungslinks.
 - Alle Achsen laufen von `−2.0` bis `+2.0` (1 Nachkommastelle); `0.0` heißt Mitte, `NONE` heißt „nicht belegbar“.
 - `ip` (−2 palästinensisch-solidarisch bzw. scharf israel-kritisch … +2 pro-israelisch) ist meist `NONE`, zählt nicht für
-  Status und Konfidenz und ist erst für 11 von 73 Personen blind auditiert. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
+  Status und Konfidenz und wurde blind gegengeprüft, bei 62 von 73 Personen aber nur mit begrenzter Suche; einige Werte sind vorläufig. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
   stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.
