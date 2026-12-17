@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "eb5e30b1e55f9b88",
+ "version": "5c805914801bf99b",
  "as_of": "2026-12-17",
  "podcasts": [
   {
@@ -29,7 +29,7 @@
   },
   {
    "path": "data/person.surql",
-   "bytes": 214680,
+   "bytes": 214641,
    "records": 620
   },
   {
@@ -44,13 +44,13 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 1871723,
-   "records": 1241
+   "bytes": 1880824,
+   "records": 1250
   },
   {
    "path": "data/stance.surql",
-   "bytes": 1055030,
-   "records": 2074
+   "bytes": 1064194,
+   "records": 2096
   },
   {
    "path": "data/appeared_in.surql",
