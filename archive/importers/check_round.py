@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Validates JSONL files for a research round or for {ungeskriptet} / Jung & Naiv.
 
-    python3 research/check_round.py r2   # Ronzheimer round 2: integer axes -2 .. +2
-    python3 research/check_round.py r3   # Ronzheimer round 3: float axes -2.0 .. +2.0
-    python3 research/check_round.py ug   # {ungeskriptet}: float axes -2.0 .. +2.0
-    python3 research/check_round.py jn   # Jung & Naiv: float axes -2.0 .. +2.0
+    python3 archive/importers/check_round.py r2   # Ronzheimer round 2: integer axes -2 .. +2
+    python3 archive/importers/check_round.py r3   # Ronzheimer round 3: float axes -2.0 .. +2.0
+    python3 archive/importers/check_round.py ug   # {ungeskriptet}: float axes -2.0 .. +2.0
+    python3 archive/importers/check_round.py jn   # Jung & Naiv: float axes -2.0 .. +2.0
 
-Exit 1 on structural errors, expired redirect links, or duplicate sources.
+Exit 1 on missing files, structural errors, expired redirect links, or duplicate sources.
 """
 
 import glob
@@ -15,9 +15,10 @@ import os
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(HERE)
+RESEARCH = os.path.join(os.path.dirname(HERE), "research")
+RONZHEIMER = os.path.join(RESEARCH, "ronzheimer")
 if len(sys.argv) != 2 or sys.argv[1] not in ("r2", "r3", "ug", "jn"):
-    sys.exit("Usage: python3 research/check_round.py r2|r3|ug|jn")
+    sys.exit("Usage: python3 archive/importers/check_round.py r2|r3|ug|jn")
 RN = sys.argv[1]
 FLOAT = RN != "r2"
 TOPICS = {
@@ -70,37 +71,45 @@ def url(v):
 
 if RN == "ug":
     ug_inp = json.load(
-        open(os.path.join(ROOT, "ungeskriptet", "guests_input.json"), encoding="utf-8")
+        open(
+            os.path.join(RESEARCH, "ungeskriptet", "guests_input.json"),
+            encoding="utf-8",
+        )
     )
     file_specs = [
         (
             "ug",
-            os.path.join(ROOT, "ungeskriptet", "research", "guests_all.jsonl"),
+            os.path.join(RESEARCH, "ungeskriptet", "guests_all.jsonl"),
             [g["name"] for g in ug_inp["guests"]],
         )
     ]
 elif RN == "jn":
     jn_inp = json.load(
-        open(os.path.join(ROOT, "jungundnaiv", "guests_input.json"), encoding="utf-8")
+        open(
+            os.path.join(RESEARCH, "jungundnaiv", "guests_input.json"), encoding="utf-8"
+        )
     )
     file_specs = [
         (
             "jn",
-            os.path.join(ROOT, "jungundnaiv", "research", "guests_all.jsonl"),
+            os.path.join(RESEARCH, "jungundnaiv", "guests_all.jsonl"),
             [g["name"] for g in jn_inp["guests"]],
         )
     ]
 else:
     file_specs = []
-    for path in sorted(glob.glob(os.path.join(HERE, RN, f"batch_*_{RN}.jsonl"))):
+    for path in sorted(glob.glob(os.path.join(RONZHEIMER, RN, f"batch_*_{RN}.jsonl"))):
         batch = os.path.basename(path).split("_")[1]
-        inp = os.path.join(HERE, f"batch_{batch}.jsonl")
+        inp = os.path.join(RONZHEIMER, f"batch_{batch}.jsonl")
         exp = [
             json.loads(line)["name"]
             for line in open(inp, encoding="utf-8")
             if line.strip()
         ]
         file_specs.append((batch, path, exp))
+
+if not file_specs:
+    sys.exit(f"No research files found for {RN} under {RESEARCH}")
 
 for batch, path, expected in file_specs:
     got = []
