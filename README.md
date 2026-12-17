@@ -41,29 +41,83 @@ frühere bleiben als Verlauf erhalten. Keine Einordnung (`NONE`) heißt „noch 
 - `archive/publications/` — übernommene Werke und was weggelassen wurde
 - `archive/importers/`, `archive/r1/`, `archive/migrate_people_first.py` — frühere Skripte, nicht mehr in Gebrauch
 
-## Mit den Daten arbeiten
+## Mit der Datenbank arbeiten
 
-Maßgeblich ist die SurrealDB-Datenbank. Git enthält davon einen vollständigen Text-Export, den die Website ausliefert.
-Nach jeder Änderung: `python3 db.py export`, dann committen.
+Für Menschen und Coding-Agenten (opencode, Claude Code …). Maßgeblich ist die SurrealDB-Datenbank; Git enthält davon einen
+vollständigen Text-Export, den die Website ausliefert. Alles läuft über `python3 db.py` im Hauptverzeichnis (nur
+Standardbibliothek, `--help` zeigt alle Befehle).
+
+**Regeln**
+
+- Daten nie direkt in `web/crates/rzapp/public/data/` ändern: Der nächste Export überschreibt das.
+- Nach jeder Änderung `python3 db.py export` ausführen und den Export mit committen. Ein Push auf `main` veröffentlicht die Seite.
+- Einordnungen nicht per `UPDATE` ändern, sondern als neue Runde importieren, damit der Verlauf erhalten bleibt.
+- `.surreal-credentials` enthält das Passwort: nicht ausgeben, nicht committen.
+- Die Datenbank `gaeste` ist der Stand vor dem Umbau. Nur `personen` benutzen.
+
+### Verbinden
 
 ```bash
-docker start ronzheimer-surrealdb        # Zugang: .surreal-credentials, SURREAL_DB=personen
-
-python3 db.py export                     # Datenbank -> Export in Git
-python3 db.py export --check             # ist der Export aktuell?
-python3 db.py restore                    # Export -> leere Datenbank (überschreibt nichts)
-
-# Neue oder überarbeitete Einordnungen als eigene Runde; erst prüfen, dann laden
-python3 db.py import --round r4 --guests guests.jsonl --changed-only --dry-run
-python3 db.py import --round r4 --guests guests.jsonl --changed-only
-
-# Neuer Podcast
-python3 db.py add-podcast KEY "Name" --host "Name"
-python3 db.py import --round r5 --guests guests.jsonl --podcast KEY --episodes episodes.json
+docker start ronzheimer-surrealdb        # SurrealDB auf 127.0.0.1:8000, Daten in db/
+python3 db.py export --check             # Verbindung in Ordnung, Export aktuell?
 ```
 
-`import` prüft Wertebereiche, Themen, Begründungen und Quellen und lädt entweder alles oder nichts. Eine neue Runde
-ergänzt den Verlauf einer Person und überschreibt keine frühere Einordnung.
+`.surreal-credentials` liegt im Hauptverzeichnis und hat die Zeilen `SURREAL_URL`, `SURREAL_USER`, `SURREAL_PASS`,
+`SURREAL_NS=ronzheimer` und `SURREAL_DB=personen`. `python3 db.py --db NAME …` benutzt eine andere Datenbank, zum Beispiel
+zum Ausprobieren.
+
+### Abfragen
+
+`query` führt beliebiges SurrealQL aus, auch schreibendes, und gibt je Anweisung ein Ergebnis als JSON aus. Schlüssel einer
+Person ist ihr Name klein, ohne Umlaute, mit Unterstrichen: `person:jana_hensel`.
+
+```bash
+# Person suchen, mit aktueller Einordnung
+python3 db.py query 'SELECT id, name, fn::current_standing(id).{lr, la, ki, ip, status, confidence} AS s
+                     FROM person WHERE string::lowercase(name) CONTAINS "gysi";'
+
+# Alle Einordnungen einer Person, neueste zuerst, und ihre belegten Einzelpositionen
+python3 db.py query 'SELECT * FROM standing WHERE person = person:gregor_gysi ORDER BY assessed_at DESC;
+                     SELECT topic, axis, value, position, source, standing.round AS runde FROM stance WHERE person = person:gregor_gysi;'
+
+# Auftritte und Werke
+python3 db.py query 'SELECT out.date AS datum, out.title AS folge, out.podcast.name AS podcast
+                     FROM appeared_in WHERE in = person:jana_hensel ORDER BY datum;
+                     SELECT VALUE ->wrote->publication.{title, year} FROM person:jana_hensel;'
+```
+
+Weitere Beispiele stehen in `web/crates/rzcore/src/gallery.rs`, die Abfragen der Website in
+`web/crates/rzcore/src/queries.rs`.
+
+### Einordnungen ergänzen oder ändern
+
+Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip` und `identity_uncertain` sind Pflicht:
+
+```json
+{"name": "…", "identity": "…", "affiliation": null, "lr": -1.2, "ki": null, "la": -0.8, "ip": null, "confidence": "mittel", "evidence": "Begründung der Werte", "note": "", "verified": ["geprüfter Fakt"], "sources": ["https://…"], "stances": [{"topic": "migration", "axis": "la", "value": -0.8, "position": "Ein Satz.", "quote": null, "date": "2026-03", "source": "https://…"}]}
+```
+
+```bash
+python3 db.py import --round r4 --guests guests.jsonl --changed-only --dry-run   # nur prüfen
+python3 db.py import --round r4 --guests guests.jsonl --changed-only
+python3 db.py export
+```
+
+- Immer den vollständigen Datensatz angeben; die neue Runde ersetzt die bisherige als aktuelle Einordnung.
+- `null` heißt „nicht belegbar“, `0.0` heißt „belegt in der Mitte“. `confidence` ist genau dann gesetzt, wenn `lr`, `ki` oder
+  `la` gesetzt ist. Jede `source` einer Position muss auch in `sources` stehen.
+- Fehlt `ip`, bleibt der bisherige Wert stehen; `null` entfernt ihn.
+- Der Import prüft alles und lädt entweder die ganze Datei oder nichts. Eine Person kann je Runde nur einmal vorkommen.
+
+### Podcasts, Folgen, Werke, Wiederherstellung
+
+```bash
+python3 db.py add-podcast KEY "Name" --host "Name"
+python3 db.py import --round r5 --guests guests.jsonl --podcast KEY --episodes episodes.json
+                                         # episodes.json: [{guid, date, title, url, description, guests: [{name}]}]
+python3 db.py publications FILE.json     # [{title, kind, year, publisher, url, authors: [Personenschlüssel]}]
+python3 db.py restore                    # Export -> leere Datenbank (überschreibt nichts)
+```
 
 ## Website bauen
 
@@ -81,7 +135,7 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
 - Alle Quellen sind kanonische, aufgelöste Direkt-URLs ohne duplizierte oder abgelaufene Weiterleitungslinks.
 - Alle Achsen laufen von `−2.0` bis `+2.0` (1 Nachkommastelle); `0.0` heißt Mitte, `NONE` heißt „nicht belegbar“.
 - `ip` (−2 palästinensisch-solidarisch bzw. scharf israel-kritisch … +2 pro-israelisch) ist meist `NONE`, zählt nicht für
-  Status und Konfidenz und war nicht Teil der Blind-Audits. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
+  Status und Konfidenz und ist erst für 11 von 73 Personen blind auditiert. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
   stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.

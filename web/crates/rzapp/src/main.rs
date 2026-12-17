@@ -197,7 +197,7 @@ fn About() -> impl IntoView {
             </ul>
             <p class="small muted">
                 "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
-                "eigenen, späteren Durchsicht der erfassten Positionen und waren nicht Teil des Blind-Audits. Sonstige Außen- und "
+                "eigenen, späteren Durchsicht der erfassten Positionen und sind erst zum kleinen Teil unabhängig geprüft. Sonstige Außen- und "
                 "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
                 "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>
