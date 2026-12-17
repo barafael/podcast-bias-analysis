@@ -1,142 +1,142 @@
 [
- {
-  "name": "Quinn Slobodian",
-  "slug": "quinn_slobodian",
-  "snippet": "Kanadischer Zeithistoriker und Professor an der Boston University; forscht zur Geschichte des Neoliberalismus und Rechtslibertarismus.",
-  "episodes": [
-   {
-    "date": "2026-03-09",
-    "title": "#813 - Historian Quinn Slobodian on Elon Musk & techno kings"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Rainer Mühlhoff",
-  "slug": "rainer_muehlhoff",
-  "snippet": "Philosoph und Mathematiker, Professor für Ethik der Künstlichen Intelligenz an der Universität Osnabrück.",
-  "episodes": [
-   {
-    "date": "2026-04-02",
-    "title": "#818 - Philosoph Rainer Mühlhoff über Künstliche Intelligenz & Faschismus"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Robin Celikates",
-  "slug": "robin_celikates",
-  "snippet": "Professor für Praktische Philosophie und Sozialphilosophie (FU Berlin); spricht über AfD, Faschismus und Demokratiekrisen.",
-  "episodes": [
-   {
-    "date": "2026-10-06",
-    "title": "#855 - Philosoph Robin Celikates über AfD, Faschismus, Kampf gegen Links & die Krise des Systems"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Rosa Burç",
-  "slug": "rosa_burc",
-  "snippet": "Soziologin und Politikwissenschaftlerin am Deutschen Zentrum für Integrations- und Migrationsforschung (DeZIM); forscht zu Kurdistan und Rojava.",
-  "episodes": [
-   {
-    "date": "2026-03-31",
-    "title": "#817 - Soziologin Rosa Burç über Kurden, Kurdistan & Rojava"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Sabine Nuss",
-  "slug": "sabine_nuss",
-  "snippet": "Politikwissenschaftlerin, Publizistin und frühere Geschäftsführerin des Karl Dietz Verlags Berlin; forscht zu Privateigentum und Gemeingütern.",
-  "episodes": [
-   {
-    "date": "2025-10-01",
-    "title": "#782 - Sabine Nuss über Privateigentum und Vergesellschaftung"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Sari Nusseibeh",
-  "slug": "sari_nusseibeh",
-  "snippet": "Palästinensischer Philosoph, früherer Präsident der Al-Quds-Universität und ehemaliger PLO-Vertreter in Jerusalem.",
-  "episodes": [
-   {
-    "date": "2026-07-30",
-    "title": "#842 - Philosoph Sari Nusseibeh über Frieden zwischen Israelis & Palästinensern"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Sebastian Huhnholz",
-  "slug": "sebastian_huhnholz",
-  "snippet": "Politikwissenschaftler (LMU München / Hamburger Institut für Sozialforschung); forscht zu Fiskal- und Ideengeschichte.",
-  "episodes": [
-   {
-    "date": "2025-12-16",
-    "title": "#799 - Politologe Sebastian Huhnholz über Herrschaft, Steuern, Schulden & den Fiskus"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Stefan Kühl",
-  "slug": "stefan_kuehl",
-  "snippet": "Professor für Organisationssoziologie an der Universität Bielefeld und Organisationsberater.",
-  "episodes": [
-   {
-    "date": "2026-06-23",
-    "title": "#834 - Soziologe Stefan Kühl über Management, Organisation & Herrschaft"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Steffen Krach",
-  "slug": "steffen_krach",
-  "snippet": "Regionspräsident von Hannover und SPD-Spitzenkandidat für Berlin; früherer Berliner Staatssekretär für Wissenschaft.",
-  "episodes": [
-   {
-    "date": "2026-08-13",
-    "title": "#845 - Steffen Krach, Spitzenkandidat der SPD | Berlin"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Steffi Lemke",
-  "slug": "steffi_lemke",
-  "snippet": "Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und Bundesumweltministerin (2021–2025).",
-  "episodes": [
-   {
-    "date": "2025-01-28",
-    "title": "#750 - Bundesumweltministerin Steffi Lemke (Die Grünen)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Quinn Slobodian",
+    "slug": "quinn_slobodian",
+    "snippet": "Kanadischer Zeithistoriker und Professor an der Boston University; forscht zur Geschichte des Neoliberalismus und Rechtslibertarismus.",
+    "episodes": [
+      {
+        "date": "2026-03-09",
+        "title": "#813 - Historian Quinn Slobodian on Elon Musk & techno kings"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Rainer Mühlhoff",
+    "slug": "rainer_muehlhoff",
+    "snippet": "Philosoph und Mathematiker, Professor für Ethik der Künstlichen Intelligenz an der Universität Osnabrück.",
+    "episodes": [
+      {
+        "date": "2026-04-02",
+        "title": "#818 - Philosoph Rainer Mühlhoff über Künstliche Intelligenz & Faschismus"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Robin Celikates",
+    "slug": "robin_celikates",
+    "snippet": "Professor für Praktische Philosophie und Sozialphilosophie (FU Berlin); spricht über AfD, Faschismus und Demokratiekrisen.",
+    "episodes": [
+      {
+        "date": "2026-10-06",
+        "title": "#855 - Philosoph Robin Celikates über AfD, Faschismus, Kampf gegen Links & die Krise des Systems"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Rosa Burç",
+    "slug": "rosa_burc",
+    "snippet": "Soziologin und Politikwissenschaftlerin am Deutschen Zentrum für Integrations- und Migrationsforschung (DeZIM); forscht zu Kurdistan und Rojava.",
+    "episodes": [
+      {
+        "date": "2026-03-31",
+        "title": "#817 - Soziologin Rosa Burç über Kurden, Kurdistan & Rojava"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Sabine Nuss",
+    "slug": "sabine_nuss",
+    "snippet": "Politikwissenschaftlerin, Publizistin und frühere Geschäftsführerin des Karl Dietz Verlags Berlin; forscht zu Privateigentum und Gemeingütern.",
+    "episodes": [
+      {
+        "date": "2025-10-01",
+        "title": "#782 - Sabine Nuss über Privateigentum und Vergesellschaftung"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Sari Nusseibeh",
+    "slug": "sari_nusseibeh",
+    "snippet": "Palästinensischer Philosoph, früherer Präsident der Al-Quds-Universität und ehemaliger PLO-Vertreter in Jerusalem.",
+    "episodes": [
+      {
+        "date": "2026-07-30",
+        "title": "#842 - Philosoph Sari Nusseibeh über Frieden zwischen Israelis & Palästinensern"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Sebastian Huhnholz",
+    "slug": "sebastian_huhnholz",
+    "snippet": "Politikwissenschaftler (LMU München / Hamburger Institut für Sozialforschung); forscht zu Fiskal- und Ideengeschichte.",
+    "episodes": [
+      {
+        "date": "2025-12-16",
+        "title": "#799 - Politologe Sebastian Huhnholz über Herrschaft, Steuern, Schulden & den Fiskus"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Stefan Kühl",
+    "slug": "stefan_kuehl",
+    "snippet": "Professor für Organisationssoziologie an der Universität Bielefeld und Organisationsberater.",
+    "episodes": [
+      {
+        "date": "2026-06-23",
+        "title": "#834 - Soziologe Stefan Kühl über Management, Organisation & Herrschaft"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Steffen Krach",
+    "slug": "steffen_krach",
+    "snippet": "Regionspräsident von Hannover und SPD-Spitzenkandidat für Berlin; früherer Berliner Staatssekretär für Wissenschaft.",
+    "episodes": [
+      {
+        "date": "2026-08-13",
+        "title": "#845 - Steffen Krach, Spitzenkandidat der SPD | Berlin"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Steffi Lemke",
+    "slug": "steffi_lemke",
+    "snippet": "Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und Bundesumweltministerin (2021–2025).",
+    "episodes": [
+      {
+        "date": "2025-01-28",
+        "title": "#750 - Bundesumweltministerin Steffi Lemke (Die Grünen)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

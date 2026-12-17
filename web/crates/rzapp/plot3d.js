@@ -11,13 +11,19 @@
   const AXIS_META = {
     lr: { title: "Links ↔ Rechts", low: "links", high: "rechts" },
     la: { title: "Liberal ↔ Autoritär", low: "liberal", high: "autoritär" },
-    ki: { title: "Kollektiv ↔ Individualistisch", low: "kollektiv", high: "individualistisch" },
+    ki: {
+      title: "Kollektiv ↔ Individualistisch",
+      low: "kollektiv",
+      high: "individualistisch",
+    },
   };
 
   const MODE_2D = {
     lr_la: {
-      xKey: "x", yKey: "y",
-      xAxis: AXIS_META.lr, yAxis: AXIS_META.la,
+      xKey: "x",
+      yKey: "y",
+      xAxis: AXIS_META.lr,
+      yAxis: AXIS_META.la,
       quadrants: [
         { x: -2.52, y: -2.48, text: "links · liberal", align: "left" },
         { x: 2.52, y: -2.48, text: "rechts · liberal", align: "right" },
@@ -26,37 +32,64 @@
       ],
     },
     lr_ki: {
-      xKey: "x", yKey: "z",
-      xAxis: AXIS_META.lr, yAxis: AXIS_META.ki,
+      xKey: "x",
+      yKey: "z",
+      xAxis: AXIS_META.lr,
+      yAxis: AXIS_META.ki,
       quadrants: [
         { x: -2.52, y: -2.48, text: "links · kollektiv", align: "left" },
         { x: 2.52, y: -2.48, text: "rechts · kollektiv", align: "right" },
         { x: -2.52, y: 2.48, text: "links · individualistisch", align: "left" },
-        { x: 2.52, y: 2.48, text: "rechts · individualistisch", align: "right" },
+        {
+          x: 2.52,
+          y: 2.48,
+          text: "rechts · individualistisch",
+          align: "right",
+        },
       ],
     },
     la_ki: {
-      xKey: "y", yKey: "z",
-      xAxis: AXIS_META.la, yAxis: AXIS_META.ki,
+      xKey: "y",
+      yKey: "z",
+      xAxis: AXIS_META.la,
+      yAxis: AXIS_META.ki,
       quadrants: [
         { x: -2.52, y: -2.48, text: "liberal · kollektiv", align: "left" },
         { x: 2.52, y: -2.48, text: "autoritär · kollektiv", align: "right" },
-        { x: -2.52, y: 2.48, text: "liberal · individualistisch", align: "left" },
-        { x: 2.52, y: 2.48, text: "autoritär · individualistisch", align: "right" },
+        {
+          x: -2.52,
+          y: 2.48,
+          text: "liberal · individualistisch",
+          align: "left",
+        },
+        {
+          x: 2.52,
+          y: 2.48,
+          text: "autoritär · individualistisch",
+          align: "right",
+        },
       ],
     },
   };
 
   function esc(s) {
-    return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    return String(s).replace(
+      /[&<>"]/g,
+      (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
+    );
   }
 
   function shortName(full) {
-    const parts = String(full || "").trim().split(/\s+/);
+    const parts = String(full || "")
+      .trim()
+      .split(/\s+/);
     if (parts.length <= 1) return full;
     const last = parts[parts.length - 1];
     // Handle name particles like "zu Guttenberg", "von der Leyen", "de Masi"
-    if (parts.length >= 3 && /^(zu|von|van|de|la|der|graf)$/i.test(parts[parts.length - 2])) {
+    if (
+      parts.length >= 3 &&
+      /^(zu|von|van|de|la|der|graf)$/i.test(parts[parts.length - 2])
+    ) {
       return parts[parts.length - 2] + " " + last;
     }
     return last;
@@ -65,7 +98,12 @@
   // Gentle proximity nudging for continuous float coordinates (keeps distinct points exact,
   // only nudges near-identical pairs apart so markers and labels stay readable).
   function spread2D(points, xKey, yKey, spread) {
-    const arr = points.map((p) => ({ id: p.id, name: p.name, x: p[xKey], y: p[yKey] }));
+    const arr = points.map((p) => ({
+      id: p.id,
+      name: p.name,
+      x: p[xKey],
+      y: p[yKey],
+    }));
     if (spread && arr.length > 1) {
       const minDist = 0.14;
       for (let iter = 0; iter < 12; iter++) {
@@ -84,8 +122,10 @@
               const push = (minDist - d) * 0.5;
               const ux = (dx / d) * push;
               const uy = (dy / d) * push;
-              arr[i].x -= ux; arr[i].y -= uy;
-              arr[j].x += ux; arr[j].y += uy;
+              arr[i].x -= ux;
+              arr[i].y -= uy;
+              arr[j].x += ux;
+              arr[j].y += uy;
             }
           }
         }
@@ -94,7 +134,9 @@
     const pos = new Map();
     for (let i = 0; i < arr.length; i++) {
       // Point label away from nearest neighbor cluster
-      let nx = 0, ny = 0, wsum = 0;
+      let nx = 0,
+        ny = 0,
+        wsum = 0;
       for (let j = 0; j < arr.length; j++) {
         if (i === j) continue;
         const dx = arr[j].x - arr[i].x;
@@ -137,11 +179,22 @@
             let dz = arr[j].z - arr[i].z;
             let d = Math.hypot(dx, dy, dz);
             if (d < minDist) {
-              if (d < 1e-4) { dx = 0.01; dy = 0.01; dz = 0.01; d = 0.0173; }
+              if (d < 1e-4) {
+                dx = 0.01;
+                dy = 0.01;
+                dz = 0.01;
+                d = 0.0173;
+              }
               const push = (minDist - d) * 0.5;
-              const ux = (dx / d) * push, uy = (dy / d) * push, uz = (dz / d) * push;
-              arr[i].x -= ux; arr[i].y -= uy; arr[i].z -= uz;
-              arr[j].x += ux; arr[j].y += uy; arr[j].z += uz;
+              const ux = (dx / d) * push,
+                uy = (dy / d) * push,
+                uz = (dz / d) * push;
+              arr[i].x -= ux;
+              arr[i].y -= uy;
+              arr[i].z -= uz;
+              arr[j].x += ux;
+              arr[j].y += uy;
+              arr[j].z += uz;
             }
           }
         }
@@ -154,7 +207,11 @@
 
   function axis2D(meta) {
     return {
-      title: { text: meta.title, font: { size: 12, color: "#cbd5e1" }, standoff: 10 },
+      title: {
+        text: meta.title,
+        font: { size: 12, color: "#cbd5e1" },
+        standoff: 10,
+      },
       range: [-2.6, 2.6],
       tickvals: [-2, -1, 0, 1, 2],
       ticktext: [`−2 ${meta.low}`, "−1", "0", "+1", `+2 ${meta.high}`],
@@ -186,11 +243,14 @@
 
   // Crisp 3D coordinate crosshairs through (0,0,0) — far clearer than opaque intersecting planes.
   function zeroCrosshairs3D() {
-    const lo = -2.35, hi = 2.35;
+    const lo = -2.35,
+      hi = 2.35;
     const line = (x, y, z) => ({
       type: "scatter3d",
       mode: "lines",
-      x, y, z,
+      x,
+      y,
+      z,
       line: { color: "rgba(148, 163, 184, 0.45)", width: 2.5 },
       hoverinfo: "skip",
       showlegend: false,
@@ -205,7 +265,15 @@
   function render2D(el, points, opts, cfg) {
     const positions = spread2D(points, cfg.xKey, cfg.yKey, opts.jitter);
     const ids = [];
-    const xs = [], ys = [], labels = [], textpos = [], colors = [], sizes = [], hover = [], lineColors = [], lineWidths = [];
+    const xs = [],
+      ys = [],
+      labels = [],
+      textpos = [],
+      colors = [],
+      sizes = [],
+      hover = [],
+      lineColors = [],
+      lineWidths = [];
 
     for (const p of points) {
       const pt = positions.get(p.id);
@@ -281,7 +349,10 @@
     if (points.length === 0 && !opts.loading) {
       annotations.push({
         text: "Keine Gäste mit diesen Filtern auf dieser Projektion",
-        x: 0.5, y: 0.5, xref: "paper", yref: "paper",
+        x: 0.5,
+        y: 0.5,
+        xref: "paper",
+        yref: "paper",
         showarrow: false,
         font: { color: "#94a3b8", size: 14 },
       });
@@ -324,7 +395,14 @@
   function render3D(el, points, opts) {
     const positions = spread3D(points, opts.jitter);
     const ids = [];
-    const xs = [], ys = [], zs = [], labels = [], colors = [], sizes = [], hover = [], lineColors = [];
+    const xs = [],
+      ys = [],
+      zs = [],
+      labels = [],
+      colors = [],
+      sizes = [],
+      hover = [],
+      lineColors = [];
 
     for (const p of points) {
       const pt = positions.get(p.id);
@@ -345,7 +423,9 @@
       type: "scatter3d",
       mode: opts.labels ? "markers+text" : "markers",
       name: "Gäste",
-      x: xs, y: ys, z: zs,
+      x: xs,
+      y: ys,
+      z: zs,
       text: labels,
       textposition: "top center",
       textfont: { size: 10, color: "#cbd5e1" },
@@ -366,7 +446,9 @@
           type: "scatter3d",
           mode: "markers",
           hoverinfo: "skip",
-          x: [pt.x], y: [pt.y], z: [pt.z],
+          x: [pt.x],
+          y: [pt.y],
+          z: [pt.z],
           marker: {
             size: 18,
             color: "rgba(227, 179, 65, 0.14)",
@@ -405,12 +487,17 @@
     };
 
     if (points.length === 0 && !opts.loading) {
-      lay.annotations = [{
-        text: "Keine Gäste mit allen drei Kernachsen in dieser Auswahl",
-        x: 0.5, y: 0.5, xref: "paper", yref: "paper",
-        showarrow: false,
-        font: { color: "#94a3b8", size: 14 },
-      }];
+      lay.annotations = [
+        {
+          text: "Keine Gäste mit allen drei Kernachsen in dieser Auswahl",
+          x: 0.5,
+          y: 0.5,
+          xref: "paper",
+          yref: "paper",
+          showarrow: false,
+          font: { color: "#94a3b8", size: 14 },
+        },
+      ];
     }
 
     const config = {

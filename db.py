@@ -13,6 +13,7 @@ complete text export of it, which the website ships and from which the database 
 The connection comes from .surreal-credentials; --db NAME overrides the database.
 Standard library only.
 """
+
 import argparse
 import base64
 import datetime
@@ -30,7 +31,17 @@ OUT = os.path.join(HERE, "web", "crates", "rzapp", "public", "data")
 DB_OVERRIDE = None
 
 # Load order: records before the records and relations that link to them.
-TABLES = ["podcast", "person", "episode", "publication", "standing", "stance", "appeared_in", "hosts", "wrote"]
+TABLES = [
+    "podcast",
+    "person",
+    "episode",
+    "publication",
+    "standing",
+    "stance",
+    "appeared_in",
+    "hosts",
+    "wrote",
+]
 RELATIONS = {"appeared_in", "hosts", "wrote"}
 LINKS = {"person", "podcast", "standing", "mentioned_in", "in", "out"}
 DATETIMES = {("episode", "date"), ("standing", "assessed_at")}
@@ -40,13 +51,27 @@ CORE_AXES = ("lr", "ki", "la")  # status and confidence are about these
 AXES = (*CORE_AXES, "ip")
 CONFIDENCES = {"hoch", "mittel", "niedrig"}
 TOPICS = {
-    "ukraine_russland", "usa_trump", "nato_bundeswehr", "israel_nahost", "china", "eu_integration",
-    "migration", "innere_sicherheit", "buergerrechte", "sozialstaat", "steuern_finanzen",
-    "wirtschaft_markt", "klima_energie", "gesellschaft_identitaet", "afd_brandmauer", "sonstiges",
+    "ukraine_russland",
+    "usa_trump",
+    "nato_bundeswehr",
+    "israel_nahost",
+    "china",
+    "eu_integration",
+    "migration",
+    "innere_sicherheit",
+    "buergerrechte",
+    "sozialstaat",
+    "steuern_finanzen",
+    "wirtschaft_markt",
+    "klima_energie",
+    "gesellschaft_identitaet",
+    "afd_brandmauer",
+    "sonstiges",
 }
 
 
 # ------------------------------------------------------------------ connection
+
 
 def config():
     cfg = {}
@@ -61,8 +86,12 @@ def config():
 def query(sql, db=None):
     """Run statements; returns one result per statement, raises if any failed."""
     c = config()
-    req = urllib.request.Request(c["SURREAL_URL"] + "/sql", data=sql.encode(), method="POST")
-    auth = base64.b64encode(f"{c['SURREAL_USER']}:{c['SURREAL_PASS']}".encode()).decode()
+    req = urllib.request.Request(
+        c["SURREAL_URL"] + "/sql", data=sql.encode(), method="POST"
+    )
+    auth = base64.b64encode(
+        f"{c['SURREAL_USER']}:{c['SURREAL_PASS']}".encode()
+    ).decode()
     req.add_header("Authorization", "Basic " + auth)
     req.add_header("Accept", "application/json")
     req.add_header("Surreal-NS", c["SURREAL_NS"])
@@ -71,7 +100,9 @@ def query(sql, db=None):
         with urllib.request.urlopen(req, timeout=120) as r:
             res = json.loads(r.read())
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')}") from None
+        raise RuntimeError(
+            f"HTTP {e.code}: {e.read().decode(errors='replace')}"
+        ) from None
     errors = [x for x in res if x.get("status") != "OK"]
     if errors:
         raise RuntimeError(json.dumps(errors[:5], ensure_ascii=False, indent=1))
@@ -85,6 +116,7 @@ def transaction(stmts, db=None):
 
 
 # ------------------------------------------------------------------ records as SurrealQL
+
 
 def rid(value):
     table, key = value.split(":", 1)
@@ -124,19 +156,32 @@ def create(table, row):
 
 def relation(table, person, target, **extra):
     """An edge with a readable, stable ID."""
-    return create(table, {
-        "id": f"{table}:{person}__{key_of(target)}", "in": f"person:{person}", "out": target, **extra,
-    })
+    return create(
+        table,
+        {
+            "id": f"{table}:{person}__{key_of(target)}",
+            "in": f"person:{person}",
+            "out": target,
+            **extra,
+        },
+    )
 
 
 # ------------------------------------------------------------------ export and restore
+
 
 def export_files():
     with open(os.path.join(HERE, "schema.surql"), encoding="utf-8") as f:
         out = [("schema.surql", f.read(), 0)]
     for table in TABLES:
         rows = sorted(query(f"SELECT * FROM {table};")[0], key=lambda r: r["id"])
-        out.append((f"data/{table}.surql", "".join(create(table, r) + "\n" for r in rows), len(rows)))
+        out.append(
+            (
+                f"data/{table}.surql",
+                "".join(create(table, r) + "\n" for r in rows),
+                len(rows),
+            )
+        )
     return out
 
 
@@ -147,8 +192,12 @@ def manifest(entries):
         data = text.encode()
         h.update(path.encode() + b"\0" + data)
         files.append({"path": path, "bytes": len(data), "records": records})
-    podcasts = query("SELECT record::id(id) AS key, name, position FROM podcast ORDER BY position;")[0]
-    as_of = query("SELECT VALUE assessed_at FROM standing ORDER BY assessed_at DESC LIMIT 1;")[0]
+    podcasts = query(
+        "SELECT record::id(id) AS key, name, position FROM podcast ORDER BY position;"
+    )[0]
+    as_of = query(
+        "SELECT VALUE assessed_at FROM standing ORDER BY assessed_at DESC LIMIT 1;"
+    )[0]
     return {
         "format": 2,
         "version": h.hexdigest()[:16],
@@ -209,15 +258,24 @@ def cmd_restore(_args):
             continue
         lines = [line for line in text.split("\n") if line]
         for k in range(0, len(lines), 250):
-            transaction(lines[k:k + 250])
+            transaction(lines[k : k + 250])
         print(f"{entry['path']}: {len(lines)}")
 
 
 # ------------------------------------------------------------------ importing research
 
+
 def slug(name):
     s = re.sub(r"\s*\(.*\)", "", name)
-    for a, b in (("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("Ä", "Ae"), ("Ö", "Oe"), ("Ü", "Ue"), ("ß", "ss")):
+    for a, b in (
+        ("ä", "ae"),
+        ("ö", "oe"),
+        ("ü", "ue"),
+        ("Ä", "Ae"),
+        ("Ö", "Oe"),
+        ("Ü", "Ue"),
+        ("ß", "ss"),
+    ):
         s = s.replace(a, b)
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")
@@ -228,7 +286,9 @@ def without_title(name):
 
 
 def is_axis(v):
-    return v is None or (isinstance(v, (int, float)) and not isinstance(v, bool) and -2.0 <= v <= 2.0)
+    return v is None or (
+        isinstance(v, (int, float)) and not isinstance(v, bool) and -2.0 <= v <= 2.0
+    )
 
 
 def is_url(v):
@@ -241,11 +301,25 @@ def is_url(v):
 
 def validate_guest(r):
     """Problems with one research record, as strings (empty when it is fine)."""
-    if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not slug(r["name"]):
+    if (
+        not isinstance(r, dict)
+        or not isinstance(r.get("name"), str)
+        or not slug(r["name"])
+    ):
         return ["Eintrag ohne Namen"]
     errors = [
         f"Feld {k} fehlt"
-        for k in ("identity", "affiliation", "confidence", "evidence", "note", "verified", "sources", "stances", *CORE_AXES)
+        for k in (
+            "identity",
+            "affiliation",
+            "confidence",
+            "evidence",
+            "note",
+            "verified",
+            "sources",
+            "stances",
+            *CORE_AXES,
+        )
         if k not in r
     ]
     sources = r.get("sources") or []
@@ -256,14 +330,18 @@ def validate_guest(r):
         errors.append("doppelte URL in sources")
     if not isinstance(r.get("verified") or [], list):
         errors.append("verified ist keine Liste")
-    errors += [f"ungültiger Wert {a}={r.get(a)!r}" for a in AXES if not is_axis(r.get(a))]
+    errors += [
+        f"ungültiger Wert {a}={r.get(a)!r}" for a in AXES if not is_axis(r.get(a))
+    ]
     rated = [a for a in AXES if r.get(a) is not None]
     core_rated = any(r.get(a) is not None for a in CORE_AXES)
     confidence = r.get("confidence")
     if confidence is not None and confidence not in CONFIDENCES:
         errors.append(f"confidence={confidence!r}")
     if core_rated != (confidence is not None):
-        errors.append("confidence muss genau dann gesetzt sein, wenn eine Kernachse gesetzt ist")
+        errors.append(
+            "confidence muss genau dann gesetzt sein, wenn eine Kernachse gesetzt ist"
+        )
     if rated and not sources:
         errors.append("Achsenwerte ohne Quelle")
     if rated and not (r.get("evidence") or "").strip():
@@ -292,30 +370,55 @@ def validate_guest(r):
 def standing_rows(person, round_, assessed_at, r):
     """The standing of one research record and its stances, as (table, row)."""
     sid = f"standing:{person}__{round_}"
-    yield "standing", {
-        "id": sid, "person": f"person:{person}", "round": round_, "assessed_at": assessed_at,
-        **{a: None if r.get(a) is None else round(float(r[a]), 2) for a in AXES},
-        **{k: r.get(k) for k in ("confidence", "evidence", "note", "verified", "sources")},
-    }
+    yield (
+        "standing",
+        {
+            "id": sid,
+            "person": f"person:{person}",
+            "round": round_,
+            "assessed_at": assessed_at,
+            **{a: None if r.get(a) is None else round(float(r[a]), 2) for a in AXES},
+            **{
+                k: r.get(k)
+                for k in ("confidence", "evidence", "note", "verified", "sources")
+            },
+        },
+    )
     for i, s in enumerate(r.get("stances") or [], 1):
         value = s.get("value")
-        yield "stance", {
-            "id": f"stance:{person}__{round_}__{i:02d}", "person": f"person:{person}", "standing": sid,
-            **{k: s.get(k) for k in ("topic", "axis", "position", "quote", "source")},
-            "value": None if value is None else round(float(value), 2),
-            "date": str(s["date"]) if s.get("date") else None,
-        }
+        yield (
+            "stance",
+            {
+                "id": f"stance:{person}__{round_}__{i:02d}",
+                "person": f"person:{person}",
+                "standing": sid,
+                **{
+                    k: s.get(k)
+                    for k in ("topic", "axis", "position", "quote", "source")
+                },
+                "value": None if value is None else round(float(value), 2),
+                "date": str(s["date"]) if s.get("date") else None,
+            },
+        )
 
 
 def comparable(r):
     """What makes two judgements the same, for --changed-only."""
+
     def clean(v):
         return None if v in ("", []) else v
+
     return (
         [clean(r.get(k)) for k in (*AXES, "confidence", "evidence", "note", "sources")],
         sorted(
-            json.dumps([clean(s.get(k)) for k in ("topic", "axis", "value", "position", "quote", "source")]
-                       + [str(s.get("date") or "")], ensure_ascii=False)
+            json.dumps(
+                [
+                    clean(s.get(k))
+                    for k in ("topic", "axis", "value", "position", "quote", "source")
+                ]
+                + [str(s.get("date") or "")],
+                ensure_ascii=False,
+            )
             for s in r.get("stances") or []
         ),
     )
@@ -326,10 +429,13 @@ def keep_ip(r, previous):
     do the marks on unchanged positions. An explicit null removes it."""
     if "ip" in r or not previous:
         return r
-    marked = {s["position"]: s["value"] for s in previous["stances"] if s.get("axis") == "ip"}
+    marked = {
+        s["position"]: s["value"] for s in previous["stances"] if s.get("axis") == "ip"
+    }
     stances = [
         {**s, "axis": "ip", "value": marked[s["position"]]}
-        if s.get("axis") is None and s["position"] in marked else s
+        if s.get("axis") is None and s["position"] in marked
+        else s
         for s in r.get("stances") or []
     ]
     return {**r, "ip": previous.get("ip"), "stances": stances}
@@ -361,22 +467,40 @@ def cmd_import(args):
                 errors.append(f"Zeile {n}: ungültiges JSON ({e})")
                 continue
             found = validate_guest(r)
-            errors += [f"Zeile {n} ({r.get('name') if isinstance(r, dict) else '?'}): {e}" for e in found]
+            errors += [
+                f"Zeile {n} ({r.get('name') if isinstance(r, dict) else '?'}): {e}"
+                for e in found
+            ]
             if not found:
                 guests.append(r)
 
     known = people_by_slug()
     rows = query(
         "SELECT *, (SELECT * FROM stance WHERE standing = $parent.id) AS stances "
-        "FROM standing ORDER BY assessed_at;")[0]
+        "FROM standing ORDER BY assessed_at;"
+    )[0]
     current = {key_of(s["person"]): s for s in rows}
-    taken = set(query(f"SELECT VALUE person FROM standing WHERE round = {json.dumps(args.round)};")[0])
-    newest = {key_of(s["person"]): s["at"] for s in query(
-        "SELECT person, math::max(time::unix(assessed_at)) AS at FROM standing GROUP BY person;")[0]}
-    assessed = datetime.datetime.fromisoformat(args.date).replace(tzinfo=datetime.timezone.utc)
+    taken = set(
+        query(
+            f"SELECT VALUE person FROM standing WHERE round = {json.dumps(args.round)};"
+        )[0]
+    )
+    newest = {
+        key_of(s["person"]): s["at"]
+        for s in query(
+            "SELECT person, math::max(time::unix(assessed_at)) AS at FROM standing GROUP BY person;"
+        )[0]
+    }
+    assessed = datetime.datetime.fromisoformat(args.date).replace(
+        tzinfo=datetime.timezone.utc
+    )
     assessed_at = assessed.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    stmts, seen, counts = [], set(), {"neu": 0, "aktualisiert": 0, "unverändert": 0, "Folgen": 0, "Auftritte": 0}
+    stmts, seen, counts = (
+        [],
+        set(),
+        {"neu": 0, "aktualisiert": 0, "unverändert": 0, "Folgen": 0, "Auftritte": 0},
+    )
     for r in guests:
         key = known.get(slug(r["name"]), slug(r["name"]))
         if key in seen:
@@ -385,18 +509,29 @@ def cmd_import(args):
         seen.add(key)
         is_new = key not in known.values()
         r = keep_ip(r, current.get(key))
-        if args.changed_only and key in current and comparable(current[key]) == comparable(r):
+        if (
+            args.changed_only
+            and key in current
+            and comparable(current[key]) == comparable(r)
+        ):
             counts["unverändert"] += 1
             continue
         if f"person:{key}" in taken:
-            errors.append(f"{r['name']}: hat schon eine Einordnung in Runde {args.round}; neue Runde wählen")
+            errors.append(
+                f"{r['name']}: hat schon eine Einordnung in Runde {args.round}; neue Runde wählen"
+            )
             continue
         if newest.get(key, 0) >= assessed.timestamp():
-            errors.append(f"{r['name']}: --date {args.date} liegt nicht nach der bisherigen Einordnung")
+            errors.append(
+                f"{r['name']}: --date {args.date} liegt nicht nach der bisherigen Einordnung"
+            )
             continue
         person = {
-            "id": f"person:{key}", "name": r["name"], "identity": r.get("identity"),
-            "identity_uncertain": bool(r.get("identity_uncertain")), "affiliation": r.get("affiliation"),
+            "id": f"person:{key}",
+            "name": r["name"],
+            "identity": r.get("identity"),
+            "identity_uncertain": bool(r.get("identity_uncertain")),
+            "affiliation": r.get("affiliation"),
         }
         if is_new:
             counts["neu"] += 1
@@ -405,18 +540,25 @@ def cmd_import(args):
             counts["aktualisiert"] += 1
             fields = ", ".join(
                 f"{k} = {json.dumps(person[k], ensure_ascii=False) if person[k] not in (None, '') else 'NONE'}"
-                for k in ("identity", "identity_uncertain", "affiliation"))
+                for k in ("identity", "identity_uncertain", "affiliation")
+            )
             stmts.append(f"UPDATE {rid(person['id'])} SET {fields};")
         known[slug(r["name"])] = key
-        stmts += [create(t, row) for t, row in standing_rows(key, args.round, assessed_at, r)]
+        stmts += [
+            create(t, row) for t, row in standing_rows(key, args.round, assessed_at, r)
+        ]
 
     if args.podcast:
         podcast = f"podcast:{args.podcast}"
         if not query(f"SELECT VALUE id FROM {rid(podcast)};")[0]:
-            errors.append(f"Podcast {args.podcast} gibt es nicht (python3 db.py add-podcast …)")
+            errors.append(
+                f"Podcast {args.podcast} gibt es nicht (python3 db.py add-podcast …)"
+            )
         hosts = set(query(f"SELECT VALUE in FROM hosts WHERE out = {rid(podcast)};")[0])
         have = {e["guid"]: e["id"] for e in query("SELECT id, guid FROM episode;")[0]}
-        edges = {(e["in"], e["out"]) for e in query("SELECT in, out FROM appeared_in;")[0]}
+        edges = {
+            (e["in"], e["out"]) for e in query("SELECT in, out FROM appeared_in;")[0]
+        }
         with open(args.episodes, encoding="utf-8") as f:
             episodes = json.load(f)
         for e in episodes:
@@ -425,15 +567,29 @@ def cmd_import(args):
                 eid = f"episode:{args.podcast}_{hashlib.sha256(e['guid'].encode()).hexdigest()[:24]}"
                 have[e["guid"]] = eid
                 counts["Folgen"] += 1
-                stmts.append(create("episode", {
-                    "id": eid, "podcast": podcast, **{k: e.get(k) for k in ("guid", "date", "title", "url", "description")},
-                }))
+                stmts.append(
+                    create(
+                        "episode",
+                        {
+                            "id": eid,
+                            "podcast": podcast,
+                            **{
+                                k: e.get(k)
+                                for k in ("guid", "date", "title", "url", "description")
+                            },
+                        },
+                    )
+                )
             for g in e.get("guests") or []:
                 name = without_title(g["name"])
                 key = known.get(slug(name))
                 if key is None:
-                    errors.append(f"Folge „{e['title']}“: {name} ist weder bekannt noch im Import")
-                elif f"person:{key}" not in hosts and (f"person:{key}", eid) not in edges:
+                    errors.append(
+                        f"Folge „{e['title']}“: {name} ist weder bekannt noch im Import"
+                    )
+                elif (
+                    f"person:{key}" not in hosts and (f"person:{key}", eid) not in edges
+                ):
                     edges.add((f"person:{key}", eid))
                     counts["Auftritte"] += 1
                     stmts.append(relation("appeared_in", key, eid))
@@ -453,9 +609,18 @@ def cmd_add_podcast(args):
     known = people_by_slug()
     position = len(query("SELECT VALUE id FROM podcast;")[0]) + 1
     pod = f"podcast:{args.key}"
-    stmts = [create("podcast", {
-        "id": pod, "name": args.name, "position": position, "feed_url": args.feed, "description": args.description,
-    })]
+    stmts = [
+        create(
+            "podcast",
+            {
+                "id": pod,
+                "name": args.name,
+                "position": position,
+                "feed_url": args.feed,
+                "description": args.description,
+            },
+        )
+    ]
     for name in args.host:
         key = known.get(slug(name))
         if key is None:
@@ -470,7 +635,12 @@ def cmd_publications(args):
     with open(args.file, encoding="utf-8") as f:
         works = json.load(f)
     people = set(people_by_slug().values())
-    current = {key_of(s["person"]): s["id"] for s in query("SELECT id, person, assessed_at FROM standing ORDER BY assessed_at;")[0]}
+    current = {
+        key_of(s["person"]): s["id"]
+        for s in query(
+            "SELECT id, person, assessed_at FROM standing ORDER BY assessed_at;"
+        )[0]
+    }
     have = set(query("SELECT VALUE id FROM publication;")[0])
     stmts, errors, n = [], [], 0
     for w in works:
@@ -483,11 +653,22 @@ def cmd_publications(args):
             continue
         have.add(f"publication:{key}")
         n += 1
-        stmts.append(create("publication", {
-            "id": f"publication:{key}", **{k: w.get(k) for k in ("title", "kind", "year", "publisher", "url")},
-        }))
+        stmts.append(
+            create(
+                "publication",
+                {
+                    "id": f"publication:{key}",
+                    **{
+                        k: w.get(k)
+                        for k in ("title", "kind", "year", "publisher", "url")
+                    },
+                },
+            )
+        )
         for a in w["authors"]:
-            stmts.append(relation("wrote", a, f"publication:{key}", mentioned_in=current.get(a)))
+            stmts.append(
+                relation("wrote", a, f"publication:{key}", mentioned_in=current.get(a))
+            )
     if errors:
         sys.exit("\n".join(errors))
     transaction(stmts)
@@ -496,12 +677,16 @@ def cmd_publications(args):
 
 def main():
     global DB_OVERRIDE
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     ap.add_argument("--db", help="andere Datenbank als in .surreal-credentials")
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("query")
     p.add_argument("sql")
-    p.set_defaults(run=lambda a: print(json.dumps(query(a.sql), ensure_ascii=False, indent=1)))
+    p.set_defaults(
+        run=lambda a: print(json.dumps(query(a.sql), ensure_ascii=False, indent=1))
+    )
     p = sub.add_parser("export")
     p.add_argument("--check", action="store_true")
     p.set_defaults(run=cmd_export)
@@ -518,8 +703,17 @@ def main():
     p.add_argument("--guests", required=True)
     p.add_argument("--podcast")
     p.add_argument("--episodes")
-    p.add_argument("--date", default=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S"))
-    p.add_argument("--changed-only", action="store_true", help="nur Personen, deren Einordnung sich geändert hat")
+    p.add_argument(
+        "--date",
+        default=datetime.datetime.now(datetime.timezone.utc).strftime(
+            "%Y-%m-%dT%H:%M:%S"
+        ),
+    )
+    p.add_argument(
+        "--changed-only",
+        action="store_true",
+        help="nur Personen, deren Einordnung sich geändert hat",
+    )
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(run=cmd_import)
     p = sub.add_parser("publications")

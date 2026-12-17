@@ -1,6 +1,6 @@
 # Recherche-Anleitung: „Jung & Naiv“ (Tilo Jung, 2025/2026) — Kontinuierliche Float-Achsen (Runde-3-Standard)
 
-Du recherchierst und bewertest Gäste des deutschen Politik-Podcasts **„Jung & Naiv“** (Folgen aus 2025 und 2026) nach exakt demselben Maßstab wie den bestehenden Runde-3-Korpus von *RONZHEIMER.* und *{ungeskriptet}*. Heute ist der 14. Dezember 2026.
+Du recherchierst und bewertest Gäste des deutschen Politik-Podcasts **„Jung & Naiv“** (Folgen aus 2025 und 2026) nach exakt demselben Maßstab wie den bestehenden Runde-3-Korpus von _RONZHEIMER._ und _{ungeskriptet}_. Heute ist der 14. Dezember 2026.
 
 ## 1. Drei kontinuierliche Float-Achsen (`-2.0` bis `+2.0`, auf 1 Nachkommastelle bzw. `0.05` genau, oder `null`)
 
@@ -36,7 +36,7 @@ Du recherchierst und bewertest Gäste des deutschen Politik-Podcasts **„Jung &
    - **Bei `n.e.` MUSS `"confidence": null` sein!** Sobald mindestens eine Achse gesetzt ist, MUSS `"confidence"` `"hoch"`, `"mittel"` oder `"niedrig"` sein (`hoch` = Parteiamt/Mandat oder jahrzehntelang dokumentiertes programmatisches Werk; `mittel` = klares öffentliches Profil in Büchern/Kolumnen/Interviews; `niedrig` = einzelne Hinweise / Ein-Themen-Profil).
    - **Ergänzung (Dezember 2026), optionale Achse `ip` (Israel/Palästina):** `-2.0` klar palästinensisch-solidarisch bzw. scharf israel-kritisch, `0.0` belegt ausgewogen, `+2.0` klar pro-israelisch, sonst `null`. Der weitere Nahost-Konflikt (Iran, Syrien, Libanon) zählt mit, soweit die Aussage eine Richtung erkennen lässt. Nur bei eigener öffentlicher Positionierung setzen, nicht bei reinen Zeitzeugen. `ip` zählt nicht für `n.e.` und `confidence`. Das Feld weglassen, wenn die Achse nicht geprüft wurde.
 3. **Sonstige Außen- und Sicherheitspolitik ist keine eigene Achse:** Positionen zu Gaza/Israel, Ukraine/Russland, Iran, Jemen, NATO werden als `stances` erfasst (`axis: null, value: null`), fließen aber in `la` (oder `lr`) ein, wenn sie ein klares bürger-/menschenrechtliches, völkerrechtliches, antimilitaristisches oder umgekehrt ethnonationalistisch-autoritäres Grundverständnis belegen.
-4. **Keine Einordnung allein aus Arbeitgeber, Medium, Universität, NGO oder dem Auftritt bei *Jung & Naiv* ableiten!** Prüfe für jede Person unabhängige Quellen per `search_web` (Bücher, Interviews, Gastbeiträge, Parteimitgliedschaften, Mandate, Stellungnahmen).
+4. **Keine Einordnung allein aus Arbeitgeber, Medium, Universität, NGO oder dem Auftritt bei _Jung & Naiv_ ableiten!** Prüfe für jede Person unabhängige Quellen per `search_web` (Bücher, Interviews, Gastbeiträge, Parteimitgliedschaften, Mandate, Stellungnahmen).
 5. **Quellen-Regeln (KRITISCH):**
    - **Erfinde NIEMALS URLs oder Artikel-Slugs!**
    - Nutze `search_web` intensiv für jede Person. Wenn du exakte kanonische URLs sicher kennst bzw. im Suchergebnis siehst (z. B. `https://de.wikipedia.org/wiki/Vorname_Nachname`, `https://en.wikipedia.org/wiki/...`, offizielle Bundestags-/Institutsseiten), verwende diese. Wenn `search_web` für einen Zeitungsartikel nur eine `https://vertexaisearch.cloud.google.com/grounding-api-redirect/...`-URL liefert, übernimm exakt diese Redirect-URL (rate keinen Pfad!) — der Koordinator löst am Ende alle Redirect-URLs gesammelt per HTTP-Request in ihre kanonischen Ziel-URLs auf.
@@ -48,7 +48,31 @@ Du recherchierst und bewertest Gäste des deutschen Politik-Podcasts **„Jung &
 Schreibe genau eine Zeile pro Person in derselben Reihenfolge und mit exakt demselben `name` wie in deiner Batch-Eingabedatei:
 
 ```json
-{"name": "…", "identity": "…", "identity_uncertain": false, "affiliation": "Partei/Organisation/Amt mit Jahren oder null", "lr": -1.2, "ki": -1.4, "la": -1.1, "confidence": "hoch", "evidence": "Prägnante Belege für jede vergebene Zahl (1–4 Sätze), oder Begründung für n.e.", "note": "Kontext, Abgrenzung offener/unbelegter Achsen, Verwechslungshinweise", "verified": ["Fakt 1", "Fakt 2"], "sources": ["https://…"], "stances": [{"topic": "sozialstaat", "axis": "ki", "value": -1.4, "position": "Konkrete belegte Position in 1 Satz.", "quote": null, "date": "2025", "source": "https://…"}]}
+{
+  "name": "…",
+  "identity": "…",
+  "identity_uncertain": false,
+  "affiliation": "Partei/Organisation/Amt mit Jahren oder null",
+  "lr": -1.2,
+  "ki": -1.4,
+  "la": -1.1,
+  "confidence": "hoch",
+  "evidence": "Prägnante Belege für jede vergebene Zahl (1–4 Sätze), oder Begründung für n.e.",
+  "note": "Kontext, Abgrenzung offener/unbelegter Achsen, Verwechslungshinweise",
+  "verified": ["Fakt 1", "Fakt 2"],
+  "sources": ["https://…"],
+  "stances": [
+    {
+      "topic": "sozialstaat",
+      "axis": "ki",
+      "value": -1.4,
+      "position": "Konkrete belegte Position in 1 Satz.",
+      "quote": null,
+      "date": "2025",
+      "source": "https://…"
+    }
+  ]
+}
 ```
 
 Erlaubte `topic`-Werte (exakt):

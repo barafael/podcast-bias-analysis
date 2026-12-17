@@ -1,188 +1,188 @@
 [
- {
-  "name": "Dan Savage",
-  "slug": "dan_savage",
-  "snippet": "US-amerikanischer Journalist, Autor („Savage Love“) und LGBT-Bürgerrechtsaktivist.",
-  "episodes": [
-   {
-    "date": "2025-10-02",
-    "title": "#783 - Dan Savage on Epstein, Trump, queer rights, fascism & monogamy"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Dennis Radtke",
-  "slug": "dennis_radtke",
-  "snippet": "Europaabgeordneter (CDU) und Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA).",
-  "episodes": [
-   {
-    "date": "2025-06-23",
-    "title": "#767 - Dennis Radtke, Chef des CDU-Sozialflügels CDA"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Diba Mirzaei",
-  "slug": "diba_mirzaei",
-  "snippet": "Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut für Nahost-Studien in Hamburg.",
-  "episodes": [
-   {
-    "date": "2026-03-24",
-    "title": "#815 - Iran-Forscherin Diba Mirzaei zum Krieg & zur Geschichte"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Dror Etkes",
-  "slug": "dror_etkes",
-  "snippet": "Israelischer Menschenrechtsaktivist (Kerem Navot) und Experte für die israelische Siedlungspolitik im Westjordanland.",
-  "episodes": [
-   {
-    "date": "2026-08-04",
-    "title": "#843 - Siedlungsbau-Experte Dror Etkes über die israelische Gesellschaft"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Elif Eralp",
-  "slug": "elif_eralp",
-  "snippet": "Juristin, Mitglied des Berliner Abgeordnetenhauses und Spitzenkandidatin (Die Linke) zur Berlin-Wahl 2026.",
-  "episodes": [
-   {
-    "date": "2026-09-03",
-    "title": "#849 - Elif Eralp, Spitzenkandidatin der Linken | Berlin-Wahl 2026"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Eva von Redecker",
-  "slug": "eva_von_redecker",
-  "snippet": "Philosophin, Autorin und Kritische Theoretikerin; spricht über Autoritarismus, Eigentum und neuen Faschismus.",
-  "episodes": [
-   {
-    "date": "2026-03-03",
-    "title": "#811 - Philosophin Eva von Redecker über den neuen Faschismus"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Evan Osnos",
-  "slug": "evan_osnos",
-  "snippet": "US-amerikanischer Journalist (The New Yorker) und Sachbuchautor; spricht über Superreiche, Big Tech und US-Politik.",
-  "episodes": [
-   {
-    "date": "2026-04-20",
-    "title": "#821 - Journalist Evan Osnos on the ultra rich, Mark Zuckerberg & megayachts"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Gabriel Zucman",
-  "slug": "gabriel_zucman",
-  "snippet": "Französischer Ökonom (UC Berkeley / Paris School of Economics), Direktor des EU Tax Observatory; bekannt für Konzepte zur Milliardärssteuer.",
-  "episodes": [
-   {
-    "date": "2026-01-26",
-    "title": "#806 - Ökonom Gabriel Zucman über die Besteuerung von Milliardären"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Georg Diez",
-  "slug": "georg_diez",
-  "snippet": "Journalist, Kolumnist und Buchautor; spricht über Neoliberalismus der 1990er-Jahre, Klimakrise und Demokratie.",
-  "episodes": [
-   {
-    "date": "2025-06-10",
-    "title": "#766 - Autor Georg Diez über die Fehler in den 1990er & die Probleme der Gegenwart"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Geraldine Rauch",
-  "slug": "geraldine_rauch",
-  "snippet": "Mathematikerin und von 2022 bis März 2026 Präsidentin der Technischen Universität Berlin; spricht über Hochschulpolitik.",
-  "episodes": [
-   {
-    "date": "2026-03-05",
-    "title": "#812 - Geraldine Rauch über Hochschulpolitik & ihre Amtszeit als Präsidentin der TU Berlin"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Hans Jessen",
-  "slug": "hans_jessen",
-  "snippet": "Freier Journalist und langjähriger ARD-Hauptstadtstudio-Korrespondent; Co-Diskutant bei „Der Entscheidende Punkt“.",
-  "episodes": [
-   {
-    "date": "2026-12-08",
-    "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
-   },
-   {
-    "date": "2026-09-21",
-    "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
-   },
-   {
-    "date": "2026-05-06",
-    "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
-   },
-   {
-    "date": "2026-01-20",
-    "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
-   },
-   {
-    "date": "2025-12-11",
-    "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
-   },
-   {
-    "date": "2025-06-22",
-    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-   },
-   {
-    "date": "2025-05-07",
-    "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
-   },
-   {
-    "date": "2025-02-24",
-    "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
-   },
-   {
-    "date": "2025-01-21",
-    "title": "Analyse: Trumps Amtseinführung & neues Grusel-Kabinett (mit Hans & Tilo)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Dan Savage",
+    "slug": "dan_savage",
+    "snippet": "US-amerikanischer Journalist, Autor („Savage Love“) und LGBT-Bürgerrechtsaktivist.",
+    "episodes": [
+      {
+        "date": "2025-10-02",
+        "title": "#783 - Dan Savage on Epstein, Trump, queer rights, fascism & monogamy"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Dennis Radtke",
+    "slug": "dennis_radtke",
+    "snippet": "Europaabgeordneter (CDU) und Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA).",
+    "episodes": [
+      {
+        "date": "2025-06-23",
+        "title": "#767 - Dennis Radtke, Chef des CDU-Sozialflügels CDA"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Diba Mirzaei",
+    "slug": "diba_mirzaei",
+    "snippet": "Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut für Nahost-Studien in Hamburg.",
+    "episodes": [
+      {
+        "date": "2026-03-24",
+        "title": "#815 - Iran-Forscherin Diba Mirzaei zum Krieg & zur Geschichte"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Dror Etkes",
+    "slug": "dror_etkes",
+    "snippet": "Israelischer Menschenrechtsaktivist (Kerem Navot) und Experte für die israelische Siedlungspolitik im Westjordanland.",
+    "episodes": [
+      {
+        "date": "2026-08-04",
+        "title": "#843 - Siedlungsbau-Experte Dror Etkes über die israelische Gesellschaft"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Elif Eralp",
+    "slug": "elif_eralp",
+    "snippet": "Juristin, Mitglied des Berliner Abgeordnetenhauses und Spitzenkandidatin (Die Linke) zur Berlin-Wahl 2026.",
+    "episodes": [
+      {
+        "date": "2026-09-03",
+        "title": "#849 - Elif Eralp, Spitzenkandidatin der Linken | Berlin-Wahl 2026"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Eva von Redecker",
+    "slug": "eva_von_redecker",
+    "snippet": "Philosophin, Autorin und Kritische Theoretikerin; spricht über Autoritarismus, Eigentum und neuen Faschismus.",
+    "episodes": [
+      {
+        "date": "2026-03-03",
+        "title": "#811 - Philosophin Eva von Redecker über den neuen Faschismus"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Evan Osnos",
+    "slug": "evan_osnos",
+    "snippet": "US-amerikanischer Journalist (The New Yorker) und Sachbuchautor; spricht über Superreiche, Big Tech und US-Politik.",
+    "episodes": [
+      {
+        "date": "2026-04-20",
+        "title": "#821 - Journalist Evan Osnos on the ultra rich, Mark Zuckerberg & megayachts"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Gabriel Zucman",
+    "slug": "gabriel_zucman",
+    "snippet": "Französischer Ökonom (UC Berkeley / Paris School of Economics), Direktor des EU Tax Observatory; bekannt für Konzepte zur Milliardärssteuer.",
+    "episodes": [
+      {
+        "date": "2026-01-26",
+        "title": "#806 - Ökonom Gabriel Zucman über die Besteuerung von Milliardären"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Georg Diez",
+    "slug": "georg_diez",
+    "snippet": "Journalist, Kolumnist und Buchautor; spricht über Neoliberalismus der 1990er-Jahre, Klimakrise und Demokratie.",
+    "episodes": [
+      {
+        "date": "2025-06-10",
+        "title": "#766 - Autor Georg Diez über die Fehler in den 1990er & die Probleme der Gegenwart"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Geraldine Rauch",
+    "slug": "geraldine_rauch",
+    "snippet": "Mathematikerin und von 2022 bis März 2026 Präsidentin der Technischen Universität Berlin; spricht über Hochschulpolitik.",
+    "episodes": [
+      {
+        "date": "2026-03-05",
+        "title": "#812 - Geraldine Rauch über Hochschulpolitik & ihre Amtszeit als Präsidentin der TU Berlin"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Hans Jessen",
+    "slug": "hans_jessen",
+    "snippet": "Freier Journalist und langjähriger ARD-Hauptstadtstudio-Korrespondent; Co-Diskutant bei „Der Entscheidende Punkt“.",
+    "episodes": [
+      {
+        "date": "2026-12-08",
+        "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+      },
+      {
+        "date": "2026-09-21",
+        "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+      },
+      {
+        "date": "2026-05-06",
+        "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+      },
+      {
+        "date": "2026-01-20",
+        "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+      },
+      {
+        "date": "2025-12-11",
+        "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+      },
+      {
+        "date": "2025-06-22",
+        "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      },
+      {
+        "date": "2025-05-07",
+        "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+      },
+      {
+        "date": "2025-02-24",
+        "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+      },
+      {
+        "date": "2025-01-21",
+        "title": "Analyse: Trumps Amtseinführung & neues Grusel-Kabinett (mit Hans & Tilo)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

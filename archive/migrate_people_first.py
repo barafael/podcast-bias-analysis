@@ -6,6 +6,7 @@ the research files.
 
     python3 archive/migrate_people_first.py [--target personen]
 """
+
 import argparse
 import glob
 import json
@@ -17,10 +18,19 @@ sys.path.insert(0, os.path.dirname(HERE))
 import db  # noqa: E402
 
 PODCASTS = [
-    ("ronzheimer", "RONZHEIMER.", ["Paul Ronzheimer", "Filipp Piatov"],
-     "Der Politik-Podcast von Paul Ronzheimer und Filipp Piatov."),
+    (
+        "ronzheimer",
+        "RONZHEIMER.",
+        ["Paul Ronzheimer", "Filipp Piatov"],
+        "Der Politik-Podcast von Paul Ronzheimer und Filipp Piatov.",
+    ),
     ("ungeskriptet", "{ungeskriptet}", ["Ben Berndt"], "Gespräche von Ben Berndt."),
-    ("jungundnaiv", "Jung & Naiv", ["Tilo Jung"], "Politik für Desinteressierte, von Tilo Jung."),
+    (
+        "jungundnaiv",
+        "Jung & Naiv",
+        ["Tilo Jung"],
+        "Politik für Desinteressierte, von Tilo Jung.",
+    ),
 ]
 
 
@@ -28,7 +38,9 @@ def research():
     """Round-3 records by person; on overlap the first corpus won, as in the old importers."""
     out = {}
     for path in (
-        *sorted(glob.glob(os.path.join(HERE, "research", "ronzheimer", "r3", "*.jsonl"))),
+        *sorted(
+            glob.glob(os.path.join(HERE, "research", "ronzheimer", "r3", "*.jsonl"))
+        ),
         os.path.join(HERE, "research", "ungeskriptet", "guests_all.jsonl"),
         os.path.join(HERE, "research", "jungundnaiv", "guests_all.jsonl"),
     ):
@@ -45,8 +57,10 @@ def main():
     ap.add_argument("--target", default="personen")
     ap.add_argument("--source", default="gaeste")
     args = ap.parse_args()
-    old = {t: db.query(f"SELECT * FROM {t};", args.source)[0]
-           for t in ("person", "episode", "appeared_in", "assessment", "stance")}
+    old = {
+        t: db.query(f"SELECT * FROM {t};", args.source)[0]
+        for t in ("person", "episode", "appeared_in", "assessment", "stance")
+    }
     raw = research()
 
     db.query(f"DEFINE DATABASE IF NOT EXISTS `{args.target}`;", args.source)
@@ -58,11 +72,33 @@ def main():
     stmts = []
     people = {p["id"] for p in old["person"]}
     for p in old["person"]:
-        stmts.append(db.create("person", {
-            k: p.get(k) for k in ("id", "name", "identity", "identity_uncertain", "affiliation")}))
+        stmts.append(
+            db.create(
+                "person",
+                {
+                    k: p.get(k)
+                    for k in (
+                        "id",
+                        "name",
+                        "identity",
+                        "identity_uncertain",
+                        "affiliation",
+                    )
+                },
+            )
+        )
     for i, (key, name, hosts, description) in enumerate(PODCASTS, 1):
-        stmts.append(db.create("podcast", {
-            "id": f"podcast:{key}", "name": name, "position": i, "description": description}))
+        stmts.append(
+            db.create(
+                "podcast",
+                {
+                    "id": f"podcast:{key}",
+                    "name": name,
+                    "position": i,
+                    "description": description,
+                },
+            )
+        )
         for host in hosts:
             pid = db.slug(host)
             if f"person:{pid}" not in people:
@@ -82,21 +118,29 @@ def main():
             if (r.get("evidence") or "") != (a.get("evidence") or ""):
                 sys.exit(f"{key}: Recherche-Datei passt nicht zur Datenbank")
             verified = r["verified"]
-        rows = sorted(stances.pop((a["person"], a["round"]), []),
-                      key=lambda s: (s["topic"], s.get("date") or "", s["position"]))
+        rows = sorted(
+            stances.pop((a["person"], a["round"]), []),
+            key=lambda s: (s["topic"], s.get("date") or "", s["position"]),
+        )
         record = {**a, "verified": verified, "stances": rows}
         assessed_at = a["created_at"][:19] + "Z"
-        stmts += [db.create(t, row) for t, row in db.standing_rows(key, round_, assessed_at, record)]
+        stmts += [
+            db.create(t, row)
+            for t, row in db.standing_rows(key, round_, assessed_at, record)
+        ]
     if stances:
         sys.exit(f"Stances ohne Einordnung: {list(stances)[:5]}")
     for e in old["appeared_in"]:
         stmts.append(db.relation("appeared_in", db.key_of(e["in"]), e["out"]))
 
     for k in range(0, len(stmts), 250):
-        db.transaction(stmts[k:k + 250])
+        db.transaction(stmts[k : k + 250])
 
     # Every current standing must equal round 3 of the old database.
-    new = {p["id"]: p["s"] for p in db.query("SELECT id, fn::current_standing(id) AS s FROM person;")[0]}
+    new = {
+        p["id"]: p["s"]
+        for p in db.query("SELECT id, fn::current_standing(id) AS s FROM person;")[0]
+    }
     for a in old["assessment"]:
         if a["round"] == "web_r3":
             s = new[a["person"]]

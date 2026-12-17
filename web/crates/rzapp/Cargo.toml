@@ -16,7 +16,21 @@ js-sys.workspace = true
 console_error_panic_hook = "0.1"
 futures = "0.3"
 web-sys = { workspace = true, features = [
-  "Worker", "MessageEvent", "Window", "Location", "History", "Document", "Element",
-  "HtmlElement", "HtmlDivElement", "HtmlTextAreaElement", "HtmlInputElement",
-  "KeyboardEvent", "Storage", "Node", "Event", "CustomEvent", "Performance",
+  "Worker",
+  "MessageEvent",
+  "Window",
+  "Location",
+  "History",
+  "Document",
+  "Element",
+  "HtmlElement",
+  "HtmlDivElement",
+  "HtmlTextAreaElement",
+  "HtmlInputElement",
+  "KeyboardEvent",
+  "Storage",
+  "Node",
+  "Event",
+  "CustomEvent",
+  "Performance",
 ] }

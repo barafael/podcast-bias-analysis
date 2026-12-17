@@ -1,142 +1,142 @@
 [
- {
-  "name": "Mojib Latif",
-  "slug": "mojib_latif",
-  "snippet": "Meteorologe, Ozeanograph und Klimaforscher am GEOMAR Kiel sowie Präsident der Akademie der Wissenschaften in Hamburg.",
-  "episodes": [
-   {
-    "date": "2025-01-16",
-    "title": "#748 - Klimaforscher Mojib Latif über das Versagen der Menschheit"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Nadia Zaboura",
-  "slug": "nadia_zaboura",
-  "snippet": "Kommunikations- und Politikwissenschaftlerin sowie Medienkritikerin; diskutiert über Nahost-Berichterstattung.",
-  "episodes": [
-   {
-    "date": "2025-12-11",
-    "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Nick Maynard",
-  "slug": "nick_maynard",
-  "snippet": "Chirurg am Oxford University Hospital und Vorsitzender von Medical Aid for Palestinians (MAP), mehrfach in Gaza im Einsatz.",
-  "episodes": [
-   {
-    "date": "2026-12-01",
-    "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Nora Seitz",
-  "slug": "nora_seitz",
-  "snippet": "Fleischermeisterin und seit 2025 Bundestagsabgeordnete (CDU) aus Chemnitz.",
-  "episodes": [
-   {
-    "date": "2025-03-20",
-    "title": "#758 - Neu im Bundestag: Nora Seitz (CDU) über Fleisch & Unternehmertum"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Noy Katsman",
-  "slug": "noy_katsman",
-  "snippet": "Israelischer Friedensaktivist, dessen Bruder Hayim Katsman am 7. Oktober 2023 ermordet wurde; Gast der „Palastrevolution 2025“.",
-  "episodes": [
-   {
-    "date": "2025-06-22",
-    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Olaf Scholz",
-  "slug": "olaf_scholz",
-  "snippet": "Politiker (SPD) und neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025).",
-  "episodes": [
-   {
-    "date": "2025-02-14",
-    "title": "#754 - Bundeskanzler Olaf Scholz über die Zukunft der Menschheit"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Omer Bartov",
-  "slug": "omer_bartov",
-  "snippet": "Israelisch-US-amerikanischer Historiker und Professor für Holocaust- und Völkermordstudien an der Brown University.",
-  "episodes": [
-   {
-    "date": "2025-10-07",
-    "title": "#784 - Genozid-Forscher Omer Bartov über Gaza, Israel & den Westen"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Paula Piechotta",
-  "slug": "paula_piechotta",
-  "snippet": "Bundestagsabgeordnete (Bündnis 90/Die Grünen) und Fachärztin für Radiologie; spricht über Jens Spahns Maskenaffäre und Gesundheitspolitik.",
-  "episodes": [
-   {
-    "date": "2026-12-10",
-    "title": "#868 - Gesundheitspolitikerin Paula Piechotta über Spahns Maskenaffäre"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Peter Tschentscher",
-  "slug": "peter_tschentscher",
-  "snippet": "Politiker (SPD) und seit März 2018 Erster Bürgermeister der Freien und Hansestadt Hamburg.",
-  "episodes": [
-   {
-    "date": "2025-05-23",
-    "title": "#763 - Hamburgs Bürgermeister Peter Tschentscher (SPD)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Philip Manow",
-  "slug": "philip_manow",
-  "snippet": "Politikwissenschaftler (Universität Siegen, zuvor Bremen); forscht zu vergleichender politischer Ökonomie, Demokratie und Populismus.",
-  "episodes": [
-   {
-    "date": "2025-10-31",
-    "title": "#788 - Philip Manow über Populismus, Demokratie & Politische Theorie"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Mojib Latif",
+    "slug": "mojib_latif",
+    "snippet": "Meteorologe, Ozeanograph und Klimaforscher am GEOMAR Kiel sowie Präsident der Akademie der Wissenschaften in Hamburg.",
+    "episodes": [
+      {
+        "date": "2025-01-16",
+        "title": "#748 - Klimaforscher Mojib Latif über das Versagen der Menschheit"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Nadia Zaboura",
+    "slug": "nadia_zaboura",
+    "snippet": "Kommunikations- und Politikwissenschaftlerin sowie Medienkritikerin; diskutiert über Nahost-Berichterstattung.",
+    "episodes": [
+      {
+        "date": "2025-12-11",
+        "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Nick Maynard",
+    "slug": "nick_maynard",
+    "snippet": "Chirurg am Oxford University Hospital und Vorsitzender von Medical Aid for Palestinians (MAP), mehrfach in Gaza im Einsatz.",
+    "episodes": [
+      {
+        "date": "2026-12-01",
+        "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Nora Seitz",
+    "slug": "nora_seitz",
+    "snippet": "Fleischermeisterin und seit 2025 Bundestagsabgeordnete (CDU) aus Chemnitz.",
+    "episodes": [
+      {
+        "date": "2025-03-20",
+        "title": "#758 - Neu im Bundestag: Nora Seitz (CDU) über Fleisch & Unternehmertum"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Noy Katsman",
+    "slug": "noy_katsman",
+    "snippet": "Israelischer Friedensaktivist, dessen Bruder Hayim Katsman am 7. Oktober 2023 ermordet wurde; Gast der „Palastrevolution 2025“.",
+    "episodes": [
+      {
+        "date": "2025-06-22",
+        "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Olaf Scholz",
+    "slug": "olaf_scholz",
+    "snippet": "Politiker (SPD) und neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025).",
+    "episodes": [
+      {
+        "date": "2025-02-14",
+        "title": "#754 - Bundeskanzler Olaf Scholz über die Zukunft der Menschheit"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Omer Bartov",
+    "slug": "omer_bartov",
+    "snippet": "Israelisch-US-amerikanischer Historiker und Professor für Holocaust- und Völkermordstudien an der Brown University.",
+    "episodes": [
+      {
+        "date": "2025-10-07",
+        "title": "#784 - Genozid-Forscher Omer Bartov über Gaza, Israel & den Westen"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Paula Piechotta",
+    "slug": "paula_piechotta",
+    "snippet": "Bundestagsabgeordnete (Bündnis 90/Die Grünen) und Fachärztin für Radiologie; spricht über Jens Spahns Maskenaffäre und Gesundheitspolitik.",
+    "episodes": [
+      {
+        "date": "2026-12-10",
+        "title": "#868 - Gesundheitspolitikerin Paula Piechotta über Spahns Maskenaffäre"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Peter Tschentscher",
+    "slug": "peter_tschentscher",
+    "snippet": "Politiker (SPD) und seit März 2018 Erster Bürgermeister der Freien und Hansestadt Hamburg.",
+    "episodes": [
+      {
+        "date": "2025-05-23",
+        "title": "#763 - Hamburgs Bürgermeister Peter Tschentscher (SPD)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Philip Manow",
+    "slug": "philip_manow",
+    "snippet": "Politikwissenschaftler (Universität Siegen, zuvor Bremen); forscht zu vergleichender politischer Ökonomie, Demokratie und Populismus.",
+    "episodes": [
+      {
+        "date": "2025-10-31",
+        "title": "#788 - Philip Manow über Populismus, Demokratie & Politische Theorie"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

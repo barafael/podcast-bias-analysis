@@ -8,7 +8,9 @@ const VERSION = self.location.search;
 const CACHE = "gaestekarte-engine";
 
 function report(phase, done, total, cached) {
-  self.postMessage(JSON.stringify({ type: "progress", phase, done, total, cached: !!cached }));
+  self.postMessage(
+    JSON.stringify({ type: "progress", phase, done, total, cached: !!cached }),
+  );
 }
 
 async function openCache() {
@@ -36,10 +38,12 @@ async function engine() {
   report("engine", 0, ENGINE_BYTES, cached);
   if (!response) {
     response = await fetch(url);
-    if (!response.ok) throw new Error("rzworker_bg.wasm: HTTP " + response.status);
+    if (!response.ok)
+      throw new Error("rzworker_bg.wasm: HTTP " + response.status);
     if (cache) store(cache, url, response.clone());
   }
-  let done = 0, last = 0;
+  let done = 0,
+    last = 0;
   const counter = new TransformStream({
     transform(chunk, out) {
       done += chunk.byteLength;
@@ -65,6 +69,8 @@ async function engine() {
     importScripts("./rzworker.js" + VERSION);
     await wasm_bindgen({ module_or_path: engine() });
   } catch (e) {
-    self.postMessage(JSON.stringify({ type: "failed", error: String((e && e.message) || e) }));
+    self.postMessage(
+      JSON.stringify({ type: "failed", error: String((e && e.message) || e) }),
+    );
   }
 })();

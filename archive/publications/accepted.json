@@ -1,1975 +1,1473 @@
 [
- {
-  "authors": [
-   "ai_weiwei"
-  ],
-  "title": "Human Flow",
-  "kind": "film"
- },
- {
-  "authors": [
-   "aladin_el_mafaalani"
-  ],
-  "title": "Das Integrationsparadox",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "aladin_el_mafaalani"
-  ],
-  "title": "Mythos Bildung",
-  "kind": "buch",
-  "year": 2020
- },
- {
-  "authors": [
-   "aladin_el_mafaalani"
-  ],
-  "title": "Wozu Rassismus?",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "aladin_el_mafaalani"
-  ],
-  "title": "Kinder – Minderheit ohne Schutz",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "aladin_el_mafaalani"
-  ],
-  "title": "Misstrauensgemeinschaften",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "albrecht_von_lucke"
-  ],
-  "title": "Die schwarze Republik und das Versagen der deutschen Linken",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "alex_fischer"
-  ],
-  "title": "Reicher als die Geissens",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "alexander_teske"
-  ],
-  "title": "inside TAGESSCHAU",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "alina_schwermer"
-  ],
-  "title": "Futopia: Ideen für eine bessere Fußballwelt",
-  "kind": "buch",
-  "year": 2022,
-  "publisher": "Verlag Die Werkstatt"
- },
- {
-  "authors": [
-   "ami_ayalon"
-  ],
-  "title": "Friendly Fire",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "anat_saragusti"
-  ],
-  "title": "The Citizen Aloni",
-  "kind": "film"
- },
- {
-  "authors": [
-   "andrea_maurer"
-  ],
-  "title": "Inside Bündnis Wagenknecht",
-  "kind": "film"
- },
- {
-  "authors": [
-   "andrea_maurer"
-  ],
-  "title": "Wut und Widerspruch",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Droemer Knaur"
- },
- {
-  "authors": [
-   "andrey_gurkov"
-  ],
-  "title": "Für Russland ist Europa der Feind. Warum meine Heimat mit dem Westen gebrochen hat",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Kiepenheuer & Witsch"
- },
- {
-  "authors": [
-   "anita_engels"
-  ],
-  "title": "Die Klimawende JETZT organisieren",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "anna_clauss"
-  ],
-  "title": "Söder – Die andere Biographie",
-  "kind": "buch",
-  "year": 2020
- },
- {
-  "authors": [
-   "annett_meiritz",
-   "juliane_schaeuble"
-  ],
-  "title": "Guns n' Rosé",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "annett_meiritz",
-   "juliane_schaeuble"
-  ],
-  "title": "Die Allianz der Neuen Rechten – Wie die Trump-Bewegung Europa erobert",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "annette_dittert"
-  ],
-  "title": "Dear Britain – Auf der Suche nach der Seele Großbritanniens",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "DuMont"
- },
- {
-  "authors": [
-   "annika_joeres"
-  ],
-  "title": "Die Klimaschmutzlobby",
-  "kind": "buch",
-  "year": 2020,
-  "publisher": "Piper Verlag"
- },
- {
-  "authors": [
-   "armin_laschet"
-  ],
-  "title": "Die Aufsteigerrepublik",
-  "kind": "buch",
-  "year": 2009
- },
- {
-  "authors": [
-   "aya_jaff"
-  ],
-  "title": "Moneymakers",
-  "kind": "buch",
-  "year": 2020
- },
- {
-  "authors": [
-   "aya_jaff"
-  ],
-  "title": "Broligarchie. Die Machtspiele der Tech-Elite und wie sie Fortschritt verhindern",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Econ"
- },
- {
-  "authors": [
-   "barbara_stollberg_rilinger"
-  ],
-  "title": "Des Kaisers alte Kleider",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "behzad_karim_khani"
-  ],
-  "title": "Als wir Schwäne waren",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "behzad_karim_khani"
-  ],
-  "title": "Hund, Wolf, Schakal",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "birgit_mahnkopf"
-  ],
-  "title": "Grenzen der Globalisierung",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "bojan_pancevski"
-  ],
-  "title": "The Nord Stream Conspiracy",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "cathryn_cluever_ashbrook"
-  ],
-  "title": "Der amerikanische Weckruf",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Brandstätter Verlag"
- },
- {
-  "authors": [
-   "catrin_misselhorn"
-  ],
-  "title": "Grundfragen der Maschinenethik",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "catrin_misselhorn"
-  ],
-  "title": "Künstliche Intelligenz und Empathie",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "cetin_gueltekin"
-  ],
-  "title": "Geboren, aufgewachsen und ermordet in Deutschland",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "christian_neuhaeuser"
-  ],
-  "title": "Reichtum als moralisches Problem",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "christian_neuhaeuser"
-  ],
-  "title": "Wie reich darf man sein?",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "christian_odendahl"
-  ],
-  "title": "Learning to live with debt",
-  "kind": "sonstiges",
-  "year": 2021
- },
- {
-  "authors": [
-   "christina_morina"
-  ],
-  "title": "Tausend Aufbrüche. Die Deutschen und ihre Demokratie seit den 1980er Jahren",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "christina_morina"
-  ],
-  "title": "Das amerikanische Beben",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "christoph_heuermann"
-  ],
-  "title": "Die Ära Milei",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "christoph_heuermann"
-  ],
-  "title": "Staatenlos",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "christoph_safferling"
-  ],
-  "title": "Ohnmacht des Völkerrechts",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "clara_mattei"
-  ],
-  "title": "The Capital Order",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "clara_mattei"
-  ],
-  "title": "Escape from Capitalism",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "claudia_weber"
-  ],
-  "title": "Der Pakt",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "collien_fernandes"
-  ],
-  "title": "Lotti und Otto",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "constanze_kurz"
-  ],
-  "title": "Arbeitsfrei",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "constanze_kurz"
-  ],
-  "title": "Die Datenfresser",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "daniel_gerlach"
-  ],
-  "title": "Die Kunst des Friedens – Eine andere Geschichte des Nahen Ostens",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "daniel_stelter"
-  ],
-  "title": "Absturz: So retten wir Deutschland",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Langen Müller"
- },
- {
-  "authors": [
-   "david_matei"
-  ],
-  "title": "Deutschland ist es wert – Warum ich geschworen habe, für mein Land zu kämpfen",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Herder"
- },
- {
-  "authors": [
-   "diba_mirzaei"
-  ],
-  "title": "Iran's Uprisings: A Feminist Foreign Policy Approach",
-  "kind": "artikel",
-  "year": 2022,
-  "publisher": "GIGA Focus Nahost"
- },
- {
-  "authors": [
-   "eckart_lohse"
-  ],
-  "title": "Die Täuschung. Angela Merkel und ihre Deutschen",
-  "kind": "buch",
-  "year": 2024,
-  "publisher": "dtv"
- },
- {
-  "authors": [
-   "elias_gudwis"
-  ],
-  "title": "Eleuthokratie",
-  "kind": "buch",
-  "publisher": "Idea-Verlag"
- },
- {
-  "authors": [
-   "elias_gudwis"
-  ],
-  "title": "Ungleich geboren",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "erich_vad"
-  ],
-  "title": "Vergeltungsschlag",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "eva_von_redecker"
-  ],
-  "title": "Revolution für das Leben",
-  "kind": "buch",
-  "year": 2020
- },
- {
-  "authors": [
-   "eva_von_redecker"
-  ],
-  "title": "Bleibefreiheit",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "eva_von_redecker"
-  ],
-  "title": "Dieser Drang nach Härte. Über den neuen Faschismus",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "evan_gershkovich"
-  ],
-  "title": "This Cursed Beautiful Land",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "evan_osnos"
-  ],
-  "title": "Age of Ambition: Chasing Fortune, Truth, and Faith in the New China",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "evan_osnos"
-  ],
-  "title": "The Haves and Have-Yachts: Dispatches on the Ultrarich",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "evan_osnos"
-  ],
-  "title": "Wildland",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "ferdinand_gehringer"
-  ],
-  "title": "Deutschland im Ernstfall",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "fernando_schiffer"
-  ],
-  "title": "Vom Höllenengel zum Banditen und wieder zurück",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "florence_gaub"
-  ],
-  "title": "Szenario: Die Zukunft steht auf dem Spiel",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "frank_urbaniok"
-  ],
-  "title": "Schattenseiten der Migration",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Voima Verlag"
- },
- {
-  "authors": [
-   "franz_stefan_gady"
-  ],
-  "title": "Die Rückkehr des Krieges",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "franz_stefan_gady"
-  ],
-  "title": "Überfall. Wenn der Krieg zu uns kommt",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "frederik_schindler"
-  ],
-  "title": "Höcke – Ein Rechtsextremist auf dem Weg zur Macht",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Herder"
- },
- {
-  "authors": [
-   "fritz_espenlaub"
-  ],
-  "title": "Die Peter Thiel Story",
-  "kind": "sonstiges",
-  "year": 2025,
-  "publisher": "Deutschlandfunk"
- },
- {
-  "authors": [
-   "gabor_steingart"
-  ],
-  "title": "Ansichten eines Nichtwählers",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "gabor_steingart"
-  ],
-  "title": "Systemversagen",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "georg_diez"
-  ],
-  "title": "Power to the People",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "georg_diez"
-  ],
-  "title": "Kipppunkte: Die Neunziger als Schlüsseljahrzehnt unserer Gegenwart und Zukunft",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "georg_mascolo",
-   "katja_gloger"
-  ],
-  "title": "Das Versagen",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Ullstein"
- },
- {
-  "authors": [
-   "geraldine_rauch"
-  ],
-  "title": "Die Demokratie muss auch in der Wissenschaft verteidigt werden",
-  "kind": "artikel"
- },
- {
-  "authors": [
-   "gerd_kommer"
-  ],
-  "title": "Souverän investieren mit Indexfonds und ETFs",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "gerhard_conrad"
-  ],
-  "title": "Keine Lizenz zum Töten",
-  "kind": "buch",
-  "year": 2022,
-  "publisher": "Ullstein"
- },
- {
-  "authors": [
-   "gesine_dornblueth"
-  ],
-  "title": "Jenseits von Putin",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "gilda_sahebi"
-  ],
-  "title": "Wie wir uns Rassismus beibringen",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "gilda_sahebi"
-  ],
-  "title": "Verbinden statt spalten",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "giuseppe_fusaro"
-  ],
-  "title": "Pellegrino – Vom Playboy zum Pilger",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "goetz_aly"
-  ],
-  "title": "Wie konnte das geschehen? Deutschland 1933 bis 1945",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "golineh_atai"
-  ],
-  "title": "Die Wahrheit ist der Feind",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "golineh_atai"
-  ],
-  "title": "Iran – Die Freiheit ist weiblich",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "gopal_norbert_klein"
-  ],
-  "title": "Der Vagusschlüssel zur Traumaheilung",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "gregor_gysi"
-  ],
-  "title": "Marx & wir",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "gregor_peter_schmitz"
-  ],
-  "title": "Wetten auf Europa: Warum Deutschland den Euro retten muss, um sich selbst zu retten",
-  "kind": "buch",
-  "year": 2013
- },
- {
-  "authors": [
-   "hamed_abdel_samad"
-  ],
-  "title": "With God on their Side",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "hanna_notte"
-  ],
-  "title": "Death Dust",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "hanna_notte"
-  ],
-  "title": "We Shall Outlast Them",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "harald_martenstein"
-  ],
-  "title": "Gelenkte Demokratie. Ein Plädoyer für die Freiheit",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "hasnain_kazim"
-  ],
-  "title": "Grünkohl und Curry",
-  "kind": "buch",
-  "year": 2009
- },
- {
-  "authors": [
-   "hasnain_kazim"
-  ],
-  "title": "Auf sie mit Gebrüll!",
-  "kind": "buch",
-  "year": 2020
- },
- {
-  "authors": [
-   "hasnain_kazim"
-  ],
-  "title": "Deutschlandtour",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "helene_bubrowski"
-  ],
-  "title": "Die Fehlbaren",
-  "kind": "buch",
-  "year": 2023,
-  "publisher": "dtv"
- },
- {
-  "authors": [
-   "holger_stark"
-  ],
-  "title": "Das erwachsene Land. Deutschland ohne Amerika – eine historische Chance",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Propyläen"
- },
- {
-  "authors": [
-   "ibrahim_naber"
-  ],
-  "title": "Der Krieg ist näher, als Du denkst",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "ilan_stephani"
-  ],
-  "title": "Lieb und Teuer",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "irene_khan"
-  ],
-  "title": "The Unheard Truth: Poverty and Human Rights",
-  "kind": "buch",
-  "year": 2009
- },
- {
-  "authors": [
-   "isabella_weber"
-  ],
-  "title": "Antifaschistische Wirtschaftspolitik",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Suhrkamp"
- },
- {
-  "authors": [
-   "jakob_augstein"
-  ],
-  "title": "Sabotage",
-  "kind": "buch",
-  "year": 2013
- },
- {
-  "authors": [
-   "jan_fleischhauer"
-  ],
-  "title": "Unter Linken",
-  "kind": "buch",
-  "year": 2009
- },
- {
-  "authors": [
-   "jan_monchi_gorkow"
-  ],
-  "title": "Jenseits der Brandmauer",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "jan_solwyn"
-  ],
-  "title": "An der Grenze",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Heyne"
- },
- {
-  "authors": [
-   "jan_solwyn"
-  ],
-  "title": "Europa zerbricht an seinen Grenzen",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Heyne"
- },
- {
-  "authors": [
-   "jana_hensel"
-  ],
-  "title": "Zonenkinder",
-  "kind": "buch",
-  "year": 2002
- },
- {
-  "authors": [
-   "jana_hensel"
-  ],
-  "title": "Es war einmal ein Land. Warum sich der Osten von der Demokratie verabschiedet",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Aufbau Verlag"
- },
- {
-  "authors": [
-   "jana_puglierin"
-  ],
-  "title": "Wer verteidigt Europa?",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Rowohlt"
- },
- {
-  "authors": [
-   "janka_oertel"
-  ],
-  "title": "Ende der China-Illusion",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "jason_stanley"
-  ],
-  "title": "How Propaganda Works",
-  "kind": "buch",
-  "year": 2015
- },
- {
-  "authors": [
-   "jason_stanley"
-  ],
-  "title": "How Fascism Works",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "jason_stanley"
-  ],
-  "title": "Erasing History",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "jens_van_scherpenberg"
-  ],
-  "title": "Großmachtsucht. Deutschland rüstet für die Führung Europas",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Westend Verlag"
- },
- {
-  "authors": [
-   "joachim_steinhoefel"
-  ],
-  "title": "Der Staat gegen Steinhöfel",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "joana_cotar"
-  ],
-  "title": "Inside Bundestag",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "joerg_baberowski"
-  ],
-  "title": "Verbrannte Erde",
-  "kind": "buch",
-  "year": 2012
- },
- {
-  "authors": [
-   "joerg_baberowski"
-  ],
-  "title": "Am Volk vorbei. Zur Krise der liberalen Demokratie",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "joerg_sartor"
-  ],
-  "title": "Schicht im Schacht",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "johannes_hano"
-  ],
-  "title": "Putins Helfer – Trump, Musk und der Kreml",
-  "kind": "film",
-  "year": 2025,
-  "publisher": "ZDF"
- },
- {
-  "authors": [
-   "johannes_hillje"
-  ],
-  "title": "Das ‚Wir‘ der AfD",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "johannes_hillje"
-  ],
-  "title": "Propaganda 4.0",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "johannes_hillje"
-  ],
-  "title": "Mehr Emotionen wagen",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "john_leake"
-  ],
-  "title": "Vaccines: Mythology, Ideology, and Reality",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "juergen_kaube"
-  ],
-  "title": "Prinzipienreiterei der AfD-Gegner ruiniert die Republik",
-  "kind": "artikel",
-  "year": 2025,
-  "publisher": "FAZ"
- },
- {
-  "authors": [
-   "julia_friedrichs"
-  ],
-  "title": "Wir Erben",
-  "kind": "buch",
-  "year": 2015
- },
- {
-  "authors": [
-   "julia_friedrichs"
-  ],
-  "title": "Working Class",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "julia_friedrichs"
-  ],
-  "title": "Crazy Rich",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "julia_friedrichs"
-  ],
-  "title": "Weil du mir gehörst! – Wenn Männer ihre Frauen töten",
-  "kind": "film",
-  "year": 2025,
-  "publisher": "ZDF"
- },
- {
-  "authors": [
-   "julia_ruhs"
-  ],
-  "title": "Links-grüne Meinungsmacht – Die Spaltung unseres Landes",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "justus_bender"
-  ],
-  "title": "Was will die AfD?",
-  "kind": "buch",
-  "year": 2017
- },
- {
-  "authors": [
-   "justus_bender"
-  ],
-  "title": "Der Plan",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "justus_bender"
-  ],
-  "title": "Deutschland 2033. Ein Szenario",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "C.H. Beck"
- },
- {
-  "authors": [
-   "kai_ambos"
-  ],
-  "title": "Staatsräson nach Gaza: Das deutsch-israelische Verhältnis und das Völkerrecht",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "karim_el_gawhary"
-  ],
-  "title": "Repression und Rebellion. Arabische Revolution – was nun?",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "katja_hoyer"
-  ],
-  "title": "Diesseits der Mauer",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "katja_hoyer"
-  ],
-  "title": "Weimar – Glanz und Grauen der deutschen Geschichte",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "katrin_eigendorf"
-  ],
-  "title": "Erzählen, was ist",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "klaus_brinkbaeumer"
-  ],
-  "title": "Zeit der Abschiede",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "klaus_brinkbaeumer"
-  ],
-  "title": "Der amerikanische Albtraum – Faschismus made in USA",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "S. Fischer"
- },
- {
-  "authors": [
-   "korbinian_frenzel"
-  ],
-  "title": "Defekte Debatten",
-  "kind": "buch",
-  "year": 2024,
-  "publisher": "Suhrkamp"
- },
- {
-  "authors": [
-   "lea_ypi"
-  ],
-  "title": "Free: Coming of Age at the End of History",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "lea_ypi"
-  ],
-  "title": "Indignity: A Life Reimagined",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "leonhard_horowski"
-  ],
-  "title": "Das Europa der Könige: Macht und Spiel an den Höfen des 17. und 18. Jahrhunderts",
-  "kind": "buch",
-  "publisher": "Rowohlt"
- },
- {
-  "authors": [
-   "liana_fix"
-  ],
-  "title": "Germany Rearmed: The Return of War and the End of Illusions",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "linda_von_keyserlingk"
-  ],
-  "title": "Nur eine „ganz kleine Clique“? Die NS-Ermittlungen über das Netzwerk vom 20. Juli 1944",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "manfred_luetz"
-  ],
-  "title": "Churchills Augen",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "manon_garcia"
-  ],
-  "title": "On ne naît pas soumise, on le devient",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "manon_garcia"
-  ],
-  "title": "La Conversation des sexes",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "manon_garcia"
-  ],
-  "title": "Living with Men",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "manuel_ostermann"
-  ],
-  "title": "Deutschland ist nicht mehr sicher",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "mariam_lau"
-  ],
-  "title": "Merz. Auf der Suche nach der verlorenen Mitte",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "marie_astrid_langer"
-  ],
-  "title": "Kamala Harris – Ein Porträt",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "marie_christine_heinze"
-  ],
-  "title": "Yemen and the Search for Stability",
-  "kind": "buch",
-  "year": 2018
- },
- {
-  "authors": [
-   "marina_rudyak"
-  ],
-  "title": "Dialog mit dem Drachen",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "martin_debes"
-  ],
-  "title": "Demokratie unter Schock",
-  "kind": "buch",
-  "year": 2021
- },
- {
-  "authors": [
-   "martin_debes"
-  ],
-  "title": "Deutschland der Extreme",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "martyna_linartas"
-  ],
-  "title": "Unverdiente Ungleichheit: Wie der Weg aus der Erbengesellschaft gelingen kann",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Rowohlt"
- },
- {
-  "authors": [
-   "mathias_doepfner"
-  ],
-  "title": "Der Freiheitshandel",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "matthias_a_narr"
-  ],
-  "title": "Dialog statt Dogma",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "maurice_hoefgen"
-  ],
-  "title": "Der neue Wirtschaftskrieg",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "maxim_biller"
-  ],
-  "title": "Morbus Israel",
-  "kind": "artikel",
-  "year": 2025,
-  "publisher": "Die Zeit"
- },
- {
-  "authors": [
-   "maxim_biller"
-  ],
-  "title": "Schwarze Samstage",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "maximilian_krah"
-  ],
-  "title": "Politik von rechts: Ein Manifest",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "michael_hampe"
-  ],
-  "title": "Die Dritte Aufklärung",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "michael_hampe"
-  ],
-  "title": "Wozu? Eine Philosophie der Zwecklosigkeit",
-  "kind": "buch",
-  "year": 2024,
-  "publisher": "Hanser"
- },
- {
-  "authors": [
-   "michael_hampe"
-  ],
-  "title": "Krise der Aufklärung",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "michael_nehls"
-  ],
-  "title": "Das Corona-Syndrom",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "michael_nehls"
-  ],
-  "title": "Das indoktrinierte Gehirn",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "michael_thumann"
-  ],
-  "title": "Revanche",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "michael_thumann"
-  ],
-  "title": "Eisiges Schweigen flussabwärts",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "C.H. Beck"
- },
- {
-  "authors": [
-   "michael_wolffsohn"
-  ],
-  "title": "Genie und Gewissen",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "michal_halev"
-  ],
-  "title": "My son was murdered in Israel. I finally found a reason to live",
-  "kind": "artikel",
-  "year": 2024,
-  "publisher": "The Washington Post"
- },
- {
-  "authors": [
-   "michel_abdollahi"
-  ],
-  "title": "Im Nazidorf",
-  "kind": "film",
-  "year": 2015,
-  "publisher": "NDR"
- },
- {
-  "authors": [
-   "michel_abdollahi"
-  ],
-  "title": "Es ist unser Land. Wir dürfen Deutschland nicht den Rechten überlassen",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "nadia_zaboura"
-  ],
-  "title": "Medien zwischen Macht und Ohnmacht. Wie Journalismus Vertrauen zurückgewinnen kann",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "natalie_amiri"
-  ],
-  "title": "Der Nahost-Komplex",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "nicholas_potter"
-  ],
-  "title": "Die neue autoritäre Linke",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "dtv"
- },
- {
-  "authors": [
-   "niko_rittenau"
-  ],
-  "title": "Vegan-Klischee ade!",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "nikolaus_blome"
-  ],
-  "title": "Falsche Wahrheiten. 12 linke Glaubenssätze, die unser Land in die Irre führen",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "DVA"
- },
- {
-  "authors": [
-   "noam_petri"
-  ],
-  "title": "Die intellektuelle Selbstzerstörung",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "ibidem"
- },
- {
-  "authors": [
-   "norbert_frei"
-  ],
-  "title": "Zur rechten Zeit",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "ole_nymoen"
-  ],
-  "title": "Warum ich niemals für mein Land kämpfen würde",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Rowohlt"
- },
- {
-  "authors": [
-   "oliver_schroem"
-  ],
-  "title": "Cum-Ex-Files",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "oliver_schroem"
-  ],
-  "title": "Die Akte Scholz",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "oliver_schroem"
-  ],
-  "title": "Die Sprengung",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "peter_hahne"
-  ],
-  "title": "Warum macht ihr uns kaputt?",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "peter_neumann"
-  ],
-  "title": "Die Rückkehr des Terrors",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "peter_neumann"
-  ],
-  "title": "Das Sterben der Demokratie",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "philip_manow"
-  ],
-  "title": "Die Politische Ökonomie des Populismus",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "philip_manow"
-  ],
-  "title": "Unter Beobachtung",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "philipp_burger"
-  ],
-  "title": "Freiheit mit Narben",
-  "kind": "buch",
-  "year": 2023
- },
- {
-  "authors": [
-   "philipp_peyman_engel"
-  ],
-  "title": "Deutsche Lebenslügen",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "philipp_peyman_engel",
-   "hamed_abdel_samad"
-  ],
-  "title": "Was darf Israel?",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "philipp_ruch"
-  ],
-  "title": "Es ist 5 vor 1933",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "philippa_sigl_gloeckner"
-  ],
-  "title": "Gutes Geld",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "rainer_muehlhoff"
-  ],
-  "title": "Künstliche Intelligenz und der neue Faschismus",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "rainer_schanz"
-  ],
-  "title": "Der verlorene Staat: Deutschlands Kontrollverlust seit 2015",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "rainer_schanz"
-  ],
-  "title": "Werte – Das Fundament des Miteinanders",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "rainer_zitelmann"
-  ],
-  "title": "Kapitalismus ist nicht das Problem, sondern die Lösung",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "rainer_zitelmann"
-  ],
-  "title": "ZERO SUM MINDSET",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "ralf_stegner"
-  ],
-  "title": "Gemeinsame Sicherheit heute! Manifest für den Frieden",
-  "kind": "buch",
-  "year": 2026,
-  "publisher": "Westend Verlag"
- },
- {
-  "authors": [
-   "rene_pfister"
-  ],
-  "title": "Ein falsches Wort",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "richard_david_precht"
-  ],
-  "title": "Angststillstand",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "richard_david_precht"
-  ],
-  "title": "Auserzählt?",
-  "kind": "buch",
-  "year": 2026
- },
- {
-  "authors": [
-   "robin_alexander"
-  ],
-  "title": "Die Getriebenen",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "robin_alexander"
-  ],
-  "title": "Machtverfall",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "robin_alexander"
-  ],
-  "title": "Letzte Chance. Der neue Kanzler und der Kampf um die Demokratie",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "ronen_steinke"
-  ],
-  "title": "Meinungsfreiheit",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "ronen_steinke"
-  ],
-  "title": "Terror gegen Juden",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "ronen_steinke"
-  ],
-  "title": "Vor dem Gesetz sind nicht alle gleich",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "sabine_adler"
-  ],
-  "title": "Die Ukraine und wir",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "sabine_adler"
-  ],
-  "title": "Was wird aus Russland?",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "sander_tordoir"
-  ],
-  "title": "China shock 2.0: The Cost of Germany's Complacency",
-  "kind": "sonstiges",
-  "year": 2026
- },
- {
-  "authors": [
-   "sandra_maischberger"
-  ],
-  "title": "Riefenstahl",
-  "kind": "film",
-  "year": 2024,
-  "publisher": "Vincent Productions"
- },
- {
-  "authors": [
-   "sandra_navidi"
-  ],
-  "title": "$uper-hubs",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "sandra_navidi"
-  ],
-  "title": "Die DNA der USA",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "sarah_cohen_fantl"
-  ],
-  "title": "Wie alles begann und sich jetzt wiederholt. Meine jüdische Familiengeschichte",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Bonifatius Verlag"
- },
- {
-  "authors": [
-   "sascha_chaimowicz"
-  ],
-  "title": "Liebe Nachbarn, was habt ihr da bitte gewählt?",
-  "kind": "artikel",
-  "year": 2026,
-  "publisher": "ZEITmagazin"
- },
- {
-  "authors": [
-   "shi_heng_yi"
-  ],
-  "title": "Shaolin Spirit",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "soenke_iwersen"
-  ],
-  "title": "Die Tesla-Files",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "stephan_detjen"
-  ],
-  "title": "Die Zauberlehrlinge. Der Streit um die Flüchtlingspolitik und der Mythos vom Rechtsbruch",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "stephan_gruenewald"
-  ],
-  "title": "Deutschland auf der Couch",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "stephan_gruenewald"
-  ],
-  "title": "Wir Krisenakrobaten – Psychogramm einer verunsicherten Gesellschaft",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "stephan_lessenich"
-  ],
-  "title": "Grenzen der Demokratie",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "stephan_lessenich"
-  ],
-  "title": "Neben uns die Sintflut",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "sven_beckert"
-  ],
-  "title": "Capitalism: A Global History",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "sven_beckert"
-  ],
-  "title": "Empire of Cotton",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "tahir_chaudhry"
-  ],
-  "title": "Wem diente Jeffrey Epstein?",
-  "kind": "buch",
-  "year": 2024
- },
- {
-  "authors": [
-   "thilo_mischke"
-  ],
-  "title": "German Guilt",
-  "kind": "film",
-  "publisher": "ZDF"
- },
- {
-  "authors": [
-   "thilo_mischke"
-  ],
-  "title": "In 80 Frauen um die Welt",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "thilo_mischke"
-  ],
-  "title": "Rechts. Deutsch. Radikal.",
-  "kind": "film"
- },
- {
-  "authors": [
-   "thilo_mischke"
-  ],
-  "title": "Spurlos verschwunden – Der Deutsche aus dem Folterknast",
-  "kind": "film",
-  "year": 2025
- },
- {
-  "authors": [
-   "thomas_biebricher"
-  ],
-  "title": "Die politische Theorie des Neoliberalismus",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "thomas_biebricher"
-  ],
-  "title": "Mitte/Rechts",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "tilo_wesche"
-  ],
-  "title": "Die Rechte der Natur. Vom nachhaltigen Eigentum",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "tugay_sarac"
-  ],
-  "title": "Liebe ist halal",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "ulf_poschardt"
-  ],
-  "title": "Shitbürgertum",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "ulrike_doepfner"
-  ],
-  "title": "Suche nach Licht",
-  "kind": "buch",
-  "year": 2025,
-  "publisher": "Kösel"
- },
- {
-  "authors": [
-   "ulrike_guerot"
-  ],
-  "title": "Warum Europa eine Republik werden soll",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "ulrike_herrmann"
-  ],
-  "title": "Der Sieg des Kapitals",
-  "kind": "buch",
-  "year": 2013
- },
- {
-  "authors": [
-   "ulrike_herrmann"
-  ],
-  "title": "Das Ende des Kapitalismus",
-  "kind": "buch",
-  "year": 2022
- },
- {
-  "authors": [
-   "ussama_makdisi"
-  ],
-  "title": "Age of Coexistence",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "uwe_boll"
-  ],
-  "title": "Citizen Vigilante",
-  "kind": "film",
-  "year": 2026
- },
- {
-  "authors": [
-   "viktor_krieger"
-  ],
-  "title": "Kolonisten, Sowjetdeutsche, Aussiedler",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "vince_ebert"
-  ],
-  "title": "Lichtblick statt Blackout",
-  "kind": "buch"
- },
- {
-  "authors": [
-   "vince_ebert"
-  ],
-  "title": "Wot Se Fack, Deutschland?",
-  "kind": "buch",
-  "year": 2025
- },
- {
-  "authors": [
-   "werner_plumpe"
-  ],
-  "title": "Das kalte Herz",
-  "kind": "buch",
-  "year": 2019
- },
- {
-  "authors": [
-   "wolfram_weimer"
-  ],
-  "title": "Das konservative Manifest",
-  "kind": "buch",
-  "year": 2018
- }
+  {
+    "authors": ["ai_weiwei"],
+    "title": "Human Flow",
+    "kind": "film"
+  },
+  {
+    "authors": ["aladin_el_mafaalani"],
+    "title": "Das Integrationsparadox",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["aladin_el_mafaalani"],
+    "title": "Mythos Bildung",
+    "kind": "buch",
+    "year": 2020
+  },
+  {
+    "authors": ["aladin_el_mafaalani"],
+    "title": "Wozu Rassismus?",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["aladin_el_mafaalani"],
+    "title": "Kinder – Minderheit ohne Schutz",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["aladin_el_mafaalani"],
+    "title": "Misstrauensgemeinschaften",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["albrecht_von_lucke"],
+    "title": "Die schwarze Republik und das Versagen der deutschen Linken",
+    "kind": "buch"
+  },
+  {
+    "authors": ["alex_fischer"],
+    "title": "Reicher als die Geissens",
+    "kind": "buch"
+  },
+  {
+    "authors": ["alexander_teske"],
+    "title": "inside TAGESSCHAU",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["alina_schwermer"],
+    "title": "Futopia: Ideen für eine bessere Fußballwelt",
+    "kind": "buch",
+    "year": 2022,
+    "publisher": "Verlag Die Werkstatt"
+  },
+  {
+    "authors": ["ami_ayalon"],
+    "title": "Friendly Fire",
+    "kind": "buch"
+  },
+  {
+    "authors": ["anat_saragusti"],
+    "title": "The Citizen Aloni",
+    "kind": "film"
+  },
+  {
+    "authors": ["andrea_maurer"],
+    "title": "Inside Bündnis Wagenknecht",
+    "kind": "film"
+  },
+  {
+    "authors": ["andrea_maurer"],
+    "title": "Wut und Widerspruch",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Droemer Knaur"
+  },
+  {
+    "authors": ["andrey_gurkov"],
+    "title": "Für Russland ist Europa der Feind. Warum meine Heimat mit dem Westen gebrochen hat",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Kiepenheuer & Witsch"
+  },
+  {
+    "authors": ["anita_engels"],
+    "title": "Die Klimawende JETZT organisieren",
+    "kind": "buch"
+  },
+  {
+    "authors": ["anna_clauss"],
+    "title": "Söder – Die andere Biographie",
+    "kind": "buch",
+    "year": 2020
+  },
+  {
+    "authors": ["annett_meiritz", "juliane_schaeuble"],
+    "title": "Guns n' Rosé",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["annett_meiritz", "juliane_schaeuble"],
+    "title": "Die Allianz der Neuen Rechten – Wie die Trump-Bewegung Europa erobert",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["annette_dittert"],
+    "title": "Dear Britain – Auf der Suche nach der Seele Großbritanniens",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "DuMont"
+  },
+  {
+    "authors": ["annika_joeres"],
+    "title": "Die Klimaschmutzlobby",
+    "kind": "buch",
+    "year": 2020,
+    "publisher": "Piper Verlag"
+  },
+  {
+    "authors": ["armin_laschet"],
+    "title": "Die Aufsteigerrepublik",
+    "kind": "buch",
+    "year": 2009
+  },
+  {
+    "authors": ["aya_jaff"],
+    "title": "Moneymakers",
+    "kind": "buch",
+    "year": 2020
+  },
+  {
+    "authors": ["aya_jaff"],
+    "title": "Broligarchie. Die Machtspiele der Tech-Elite und wie sie Fortschritt verhindern",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Econ"
+  },
+  {
+    "authors": ["barbara_stollberg_rilinger"],
+    "title": "Des Kaisers alte Kleider",
+    "kind": "buch"
+  },
+  {
+    "authors": ["behzad_karim_khani"],
+    "title": "Als wir Schwäne waren",
+    "kind": "buch"
+  },
+  {
+    "authors": ["behzad_karim_khani"],
+    "title": "Hund, Wolf, Schakal",
+    "kind": "buch"
+  },
+  {
+    "authors": ["birgit_mahnkopf"],
+    "title": "Grenzen der Globalisierung",
+    "kind": "buch"
+  },
+  {
+    "authors": ["bojan_pancevski"],
+    "title": "The Nord Stream Conspiracy",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["cathryn_cluever_ashbrook"],
+    "title": "Der amerikanische Weckruf",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Brandstätter Verlag"
+  },
+  {
+    "authors": ["catrin_misselhorn"],
+    "title": "Grundfragen der Maschinenethik",
+    "kind": "buch"
+  },
+  {
+    "authors": ["catrin_misselhorn"],
+    "title": "Künstliche Intelligenz und Empathie",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["cetin_gueltekin"],
+    "title": "Geboren, aufgewachsen und ermordet in Deutschland",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["christian_neuhaeuser"],
+    "title": "Reichtum als moralisches Problem",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["christian_neuhaeuser"],
+    "title": "Wie reich darf man sein?",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["christian_odendahl"],
+    "title": "Learning to live with debt",
+    "kind": "sonstiges",
+    "year": 2021
+  },
+  {
+    "authors": ["christina_morina"],
+    "title": "Tausend Aufbrüche. Die Deutschen und ihre Demokratie seit den 1980er Jahren",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["christina_morina"],
+    "title": "Das amerikanische Beben",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["christoph_heuermann"],
+    "title": "Die Ära Milei",
+    "kind": "buch"
+  },
+  {
+    "authors": ["christoph_heuermann"],
+    "title": "Staatenlos",
+    "kind": "buch"
+  },
+  {
+    "authors": ["christoph_safferling"],
+    "title": "Ohnmacht des Völkerrechts",
+    "kind": "buch"
+  },
+  {
+    "authors": ["clara_mattei"],
+    "title": "The Capital Order",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["clara_mattei"],
+    "title": "Escape from Capitalism",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["claudia_weber"],
+    "title": "Der Pakt",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["collien_fernandes"],
+    "title": "Lotti und Otto",
+    "kind": "buch"
+  },
+  {
+    "authors": ["constanze_kurz"],
+    "title": "Arbeitsfrei",
+    "kind": "buch"
+  },
+  {
+    "authors": ["constanze_kurz"],
+    "title": "Die Datenfresser",
+    "kind": "buch"
+  },
+  {
+    "authors": ["daniel_gerlach"],
+    "title": "Die Kunst des Friedens – Eine andere Geschichte des Nahen Ostens",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["daniel_stelter"],
+    "title": "Absturz: So retten wir Deutschland",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Langen Müller"
+  },
+  {
+    "authors": ["david_matei"],
+    "title": "Deutschland ist es wert – Warum ich geschworen habe, für mein Land zu kämpfen",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Herder"
+  },
+  {
+    "authors": ["diba_mirzaei"],
+    "title": "Iran's Uprisings: A Feminist Foreign Policy Approach",
+    "kind": "artikel",
+    "year": 2022,
+    "publisher": "GIGA Focus Nahost"
+  },
+  {
+    "authors": ["eckart_lohse"],
+    "title": "Die Täuschung. Angela Merkel und ihre Deutschen",
+    "kind": "buch",
+    "year": 2024,
+    "publisher": "dtv"
+  },
+  {
+    "authors": ["elias_gudwis"],
+    "title": "Eleuthokratie",
+    "kind": "buch",
+    "publisher": "Idea-Verlag"
+  },
+  {
+    "authors": ["elias_gudwis"],
+    "title": "Ungleich geboren",
+    "kind": "buch"
+  },
+  {
+    "authors": ["erich_vad"],
+    "title": "Vergeltungsschlag",
+    "kind": "buch"
+  },
+  {
+    "authors": ["eva_von_redecker"],
+    "title": "Revolution für das Leben",
+    "kind": "buch",
+    "year": 2020
+  },
+  {
+    "authors": ["eva_von_redecker"],
+    "title": "Bleibefreiheit",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["eva_von_redecker"],
+    "title": "Dieser Drang nach Härte. Über den neuen Faschismus",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["evan_gershkovich"],
+    "title": "This Cursed Beautiful Land",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["evan_osnos"],
+    "title": "Age of Ambition: Chasing Fortune, Truth, and Faith in the New China",
+    "kind": "buch"
+  },
+  {
+    "authors": ["evan_osnos"],
+    "title": "The Haves and Have-Yachts: Dispatches on the Ultrarich",
+    "kind": "buch"
+  },
+  {
+    "authors": ["evan_osnos"],
+    "title": "Wildland",
+    "kind": "buch"
+  },
+  {
+    "authors": ["ferdinand_gehringer"],
+    "title": "Deutschland im Ernstfall",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["fernando_schiffer"],
+    "title": "Vom Höllenengel zum Banditen und wieder zurück",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["florence_gaub"],
+    "title": "Szenario: Die Zukunft steht auf dem Spiel",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["frank_urbaniok"],
+    "title": "Schattenseiten der Migration",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Voima Verlag"
+  },
+  {
+    "authors": ["franz_stefan_gady"],
+    "title": "Die Rückkehr des Krieges",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["franz_stefan_gady"],
+    "title": "Überfall. Wenn der Krieg zu uns kommt",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["frederik_schindler"],
+    "title": "Höcke – Ein Rechtsextremist auf dem Weg zur Macht",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Herder"
+  },
+  {
+    "authors": ["fritz_espenlaub"],
+    "title": "Die Peter Thiel Story",
+    "kind": "sonstiges",
+    "year": 2025,
+    "publisher": "Deutschlandfunk"
+  },
+  {
+    "authors": ["gabor_steingart"],
+    "title": "Ansichten eines Nichtwählers",
+    "kind": "buch"
+  },
+  {
+    "authors": ["gabor_steingart"],
+    "title": "Systemversagen",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["georg_diez"],
+    "title": "Power to the People",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["georg_diez"],
+    "title": "Kipppunkte: Die Neunziger als Schlüsseljahrzehnt unserer Gegenwart und Zukunft",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["georg_mascolo", "katja_gloger"],
+    "title": "Das Versagen",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Ullstein"
+  },
+  {
+    "authors": ["geraldine_rauch"],
+    "title": "Die Demokratie muss auch in der Wissenschaft verteidigt werden",
+    "kind": "artikel"
+  },
+  {
+    "authors": ["gerd_kommer"],
+    "title": "Souverän investieren mit Indexfonds und ETFs",
+    "kind": "buch"
+  },
+  {
+    "authors": ["gerhard_conrad"],
+    "title": "Keine Lizenz zum Töten",
+    "kind": "buch",
+    "year": 2022,
+    "publisher": "Ullstein"
+  },
+  {
+    "authors": ["gesine_dornblueth"],
+    "title": "Jenseits von Putin",
+    "kind": "buch"
+  },
+  {
+    "authors": ["gilda_sahebi"],
+    "title": "Wie wir uns Rassismus beibringen",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["gilda_sahebi"],
+    "title": "Verbinden statt spalten",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["giuseppe_fusaro"],
+    "title": "Pellegrino – Vom Playboy zum Pilger",
+    "kind": "buch"
+  },
+  {
+    "authors": ["goetz_aly"],
+    "title": "Wie konnte das geschehen? Deutschland 1933 bis 1945",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["golineh_atai"],
+    "title": "Die Wahrheit ist der Feind",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["golineh_atai"],
+    "title": "Iran – Die Freiheit ist weiblich",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["gopal_norbert_klein"],
+    "title": "Der Vagusschlüssel zur Traumaheilung",
+    "kind": "buch"
+  },
+  {
+    "authors": ["gregor_gysi"],
+    "title": "Marx & wir",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["gregor_peter_schmitz"],
+    "title": "Wetten auf Europa: Warum Deutschland den Euro retten muss, um sich selbst zu retten",
+    "kind": "buch",
+    "year": 2013
+  },
+  {
+    "authors": ["hamed_abdel_samad"],
+    "title": "With God on their Side",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["hanna_notte"],
+    "title": "Death Dust",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["hanna_notte"],
+    "title": "We Shall Outlast Them",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["harald_martenstein"],
+    "title": "Gelenkte Demokratie. Ein Plädoyer für die Freiheit",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["hasnain_kazim"],
+    "title": "Grünkohl und Curry",
+    "kind": "buch",
+    "year": 2009
+  },
+  {
+    "authors": ["hasnain_kazim"],
+    "title": "Auf sie mit Gebrüll!",
+    "kind": "buch",
+    "year": 2020
+  },
+  {
+    "authors": ["hasnain_kazim"],
+    "title": "Deutschlandtour",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["helene_bubrowski"],
+    "title": "Die Fehlbaren",
+    "kind": "buch",
+    "year": 2023,
+    "publisher": "dtv"
+  },
+  {
+    "authors": ["holger_stark"],
+    "title": "Das erwachsene Land. Deutschland ohne Amerika – eine historische Chance",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Propyläen"
+  },
+  {
+    "authors": ["ibrahim_naber"],
+    "title": "Der Krieg ist näher, als Du denkst",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["ilan_stephani"],
+    "title": "Lieb und Teuer",
+    "kind": "buch"
+  },
+  {
+    "authors": ["irene_khan"],
+    "title": "The Unheard Truth: Poverty and Human Rights",
+    "kind": "buch",
+    "year": 2009
+  },
+  {
+    "authors": ["isabella_weber"],
+    "title": "Antifaschistische Wirtschaftspolitik",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Suhrkamp"
+  },
+  {
+    "authors": ["jakob_augstein"],
+    "title": "Sabotage",
+    "kind": "buch",
+    "year": 2013
+  },
+  {
+    "authors": ["jan_fleischhauer"],
+    "title": "Unter Linken",
+    "kind": "buch",
+    "year": 2009
+  },
+  {
+    "authors": ["jan_monchi_gorkow"],
+    "title": "Jenseits der Brandmauer",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["jan_solwyn"],
+    "title": "An der Grenze",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Heyne"
+  },
+  {
+    "authors": ["jan_solwyn"],
+    "title": "Europa zerbricht an seinen Grenzen",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Heyne"
+  },
+  {
+    "authors": ["jana_hensel"],
+    "title": "Zonenkinder",
+    "kind": "buch",
+    "year": 2002
+  },
+  {
+    "authors": ["jana_hensel"],
+    "title": "Es war einmal ein Land. Warum sich der Osten von der Demokratie verabschiedet",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Aufbau Verlag"
+  },
+  {
+    "authors": ["jana_puglierin"],
+    "title": "Wer verteidigt Europa?",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Rowohlt"
+  },
+  {
+    "authors": ["janka_oertel"],
+    "title": "Ende der China-Illusion",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["jason_stanley"],
+    "title": "How Propaganda Works",
+    "kind": "buch",
+    "year": 2015
+  },
+  {
+    "authors": ["jason_stanley"],
+    "title": "How Fascism Works",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["jason_stanley"],
+    "title": "Erasing History",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["jens_van_scherpenberg"],
+    "title": "Großmachtsucht. Deutschland rüstet für die Führung Europas",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Westend Verlag"
+  },
+  {
+    "authors": ["joachim_steinhoefel"],
+    "title": "Der Staat gegen Steinhöfel",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["joana_cotar"],
+    "title": "Inside Bundestag",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["joerg_baberowski"],
+    "title": "Verbrannte Erde",
+    "kind": "buch",
+    "year": 2012
+  },
+  {
+    "authors": ["joerg_baberowski"],
+    "title": "Am Volk vorbei. Zur Krise der liberalen Demokratie",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["joerg_sartor"],
+    "title": "Schicht im Schacht",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["johannes_hano"],
+    "title": "Putins Helfer – Trump, Musk und der Kreml",
+    "kind": "film",
+    "year": 2025,
+    "publisher": "ZDF"
+  },
+  {
+    "authors": ["johannes_hillje"],
+    "title": "Das ‚Wir‘ der AfD",
+    "kind": "buch"
+  },
+  {
+    "authors": ["johannes_hillje"],
+    "title": "Propaganda 4.0",
+    "kind": "buch"
+  },
+  {
+    "authors": ["johannes_hillje"],
+    "title": "Mehr Emotionen wagen",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["john_leake"],
+    "title": "Vaccines: Mythology, Ideology, and Reality",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["juergen_kaube"],
+    "title": "Prinzipienreiterei der AfD-Gegner ruiniert die Republik",
+    "kind": "artikel",
+    "year": 2025,
+    "publisher": "FAZ"
+  },
+  {
+    "authors": ["julia_friedrichs"],
+    "title": "Wir Erben",
+    "kind": "buch",
+    "year": 2015
+  },
+  {
+    "authors": ["julia_friedrichs"],
+    "title": "Working Class",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["julia_friedrichs"],
+    "title": "Crazy Rich",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["julia_friedrichs"],
+    "title": "Weil du mir gehörst! – Wenn Männer ihre Frauen töten",
+    "kind": "film",
+    "year": 2025,
+    "publisher": "ZDF"
+  },
+  {
+    "authors": ["julia_ruhs"],
+    "title": "Links-grüne Meinungsmacht – Die Spaltung unseres Landes",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["justus_bender"],
+    "title": "Was will die AfD?",
+    "kind": "buch",
+    "year": 2017
+  },
+  {
+    "authors": ["justus_bender"],
+    "title": "Der Plan",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["justus_bender"],
+    "title": "Deutschland 2033. Ein Szenario",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "C.H. Beck"
+  },
+  {
+    "authors": ["kai_ambos"],
+    "title": "Staatsräson nach Gaza: Das deutsch-israelische Verhältnis und das Völkerrecht",
+    "kind": "buch"
+  },
+  {
+    "authors": ["karim_el_gawhary"],
+    "title": "Repression und Rebellion. Arabische Revolution – was nun?",
+    "kind": "buch"
+  },
+  {
+    "authors": ["katja_hoyer"],
+    "title": "Diesseits der Mauer",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["katja_hoyer"],
+    "title": "Weimar – Glanz und Grauen der deutschen Geschichte",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["katrin_eigendorf"],
+    "title": "Erzählen, was ist",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["klaus_brinkbaeumer"],
+    "title": "Zeit der Abschiede",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["klaus_brinkbaeumer"],
+    "title": "Der amerikanische Albtraum – Faschismus made in USA",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "S. Fischer"
+  },
+  {
+    "authors": ["korbinian_frenzel"],
+    "title": "Defekte Debatten",
+    "kind": "buch",
+    "year": 2024,
+    "publisher": "Suhrkamp"
+  },
+  {
+    "authors": ["lea_ypi"],
+    "title": "Free: Coming of Age at the End of History",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["lea_ypi"],
+    "title": "Indignity: A Life Reimagined",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["leonhard_horowski"],
+    "title": "Das Europa der Könige: Macht und Spiel an den Höfen des 17. und 18. Jahrhunderts",
+    "kind": "buch",
+    "publisher": "Rowohlt"
+  },
+  {
+    "authors": ["liana_fix"],
+    "title": "Germany Rearmed: The Return of War and the End of Illusions",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["linda_von_keyserlingk"],
+    "title": "Nur eine „ganz kleine Clique“? Die NS-Ermittlungen über das Netzwerk vom 20. Juli 1944",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["manfred_luetz"],
+    "title": "Churchills Augen",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["manon_garcia"],
+    "title": "On ne naît pas soumise, on le devient",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["manon_garcia"],
+    "title": "La Conversation des sexes",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["manon_garcia"],
+    "title": "Living with Men",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["manuel_ostermann"],
+    "title": "Deutschland ist nicht mehr sicher",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["mariam_lau"],
+    "title": "Merz. Auf der Suche nach der verlorenen Mitte",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["marie_astrid_langer"],
+    "title": "Kamala Harris – Ein Porträt",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["marie_christine_heinze"],
+    "title": "Yemen and the Search for Stability",
+    "kind": "buch",
+    "year": 2018
+  },
+  {
+    "authors": ["marina_rudyak"],
+    "title": "Dialog mit dem Drachen",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["martin_debes"],
+    "title": "Demokratie unter Schock",
+    "kind": "buch",
+    "year": 2021
+  },
+  {
+    "authors": ["martin_debes"],
+    "title": "Deutschland der Extreme",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["martyna_linartas"],
+    "title": "Unverdiente Ungleichheit: Wie der Weg aus der Erbengesellschaft gelingen kann",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Rowohlt"
+  },
+  {
+    "authors": ["mathias_doepfner"],
+    "title": "Der Freiheitshandel",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["matthias_a_narr"],
+    "title": "Dialog statt Dogma",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["maurice_hoefgen"],
+    "title": "Der neue Wirtschaftskrieg",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["maxim_biller"],
+    "title": "Morbus Israel",
+    "kind": "artikel",
+    "year": 2025,
+    "publisher": "Die Zeit"
+  },
+  {
+    "authors": ["maxim_biller"],
+    "title": "Schwarze Samstage",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["maximilian_krah"],
+    "title": "Politik von rechts: Ein Manifest",
+    "kind": "buch"
+  },
+  {
+    "authors": ["michael_hampe"],
+    "title": "Die Dritte Aufklärung",
+    "kind": "buch"
+  },
+  {
+    "authors": ["michael_hampe"],
+    "title": "Wozu? Eine Philosophie der Zwecklosigkeit",
+    "kind": "buch",
+    "year": 2024,
+    "publisher": "Hanser"
+  },
+  {
+    "authors": ["michael_hampe"],
+    "title": "Krise der Aufklärung",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["michael_nehls"],
+    "title": "Das Corona-Syndrom",
+    "kind": "buch"
+  },
+  {
+    "authors": ["michael_nehls"],
+    "title": "Das indoktrinierte Gehirn",
+    "kind": "buch"
+  },
+  {
+    "authors": ["michael_thumann"],
+    "title": "Revanche",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["michael_thumann"],
+    "title": "Eisiges Schweigen flussabwärts",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "C.H. Beck"
+  },
+  {
+    "authors": ["michael_wolffsohn"],
+    "title": "Genie und Gewissen",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["michal_halev"],
+    "title": "My son was murdered in Israel. I finally found a reason to live",
+    "kind": "artikel",
+    "year": 2024,
+    "publisher": "The Washington Post"
+  },
+  {
+    "authors": ["michel_abdollahi"],
+    "title": "Im Nazidorf",
+    "kind": "film",
+    "year": 2015,
+    "publisher": "NDR"
+  },
+  {
+    "authors": ["michel_abdollahi"],
+    "title": "Es ist unser Land. Wir dürfen Deutschland nicht den Rechten überlassen",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["nadia_zaboura"],
+    "title": "Medien zwischen Macht und Ohnmacht. Wie Journalismus Vertrauen zurückgewinnen kann",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["natalie_amiri"],
+    "title": "Der Nahost-Komplex",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["nicholas_potter"],
+    "title": "Die neue autoritäre Linke",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "dtv"
+  },
+  {
+    "authors": ["niko_rittenau"],
+    "title": "Vegan-Klischee ade!",
+    "kind": "buch"
+  },
+  {
+    "authors": ["nikolaus_blome"],
+    "title": "Falsche Wahrheiten. 12 linke Glaubenssätze, die unser Land in die Irre führen",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "DVA"
+  },
+  {
+    "authors": ["noam_petri"],
+    "title": "Die intellektuelle Selbstzerstörung",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "ibidem"
+  },
+  {
+    "authors": ["norbert_frei"],
+    "title": "Zur rechten Zeit",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["ole_nymoen"],
+    "title": "Warum ich niemals für mein Land kämpfen würde",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Rowohlt"
+  },
+  {
+    "authors": ["oliver_schroem"],
+    "title": "Cum-Ex-Files",
+    "kind": "buch"
+  },
+  {
+    "authors": ["oliver_schroem"],
+    "title": "Die Akte Scholz",
+    "kind": "buch"
+  },
+  {
+    "authors": ["oliver_schroem"],
+    "title": "Die Sprengung",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["peter_hahne"],
+    "title": "Warum macht ihr uns kaputt?",
+    "kind": "buch"
+  },
+  {
+    "authors": ["peter_neumann"],
+    "title": "Die Rückkehr des Terrors",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["peter_neumann"],
+    "title": "Das Sterben der Demokratie",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["philip_manow"],
+    "title": "Die Politische Ökonomie des Populismus",
+    "kind": "buch"
+  },
+  {
+    "authors": ["philip_manow"],
+    "title": "Unter Beobachtung",
+    "kind": "buch"
+  },
+  {
+    "authors": ["philipp_burger"],
+    "title": "Freiheit mit Narben",
+    "kind": "buch",
+    "year": 2023
+  },
+  {
+    "authors": ["philipp_peyman_engel"],
+    "title": "Deutsche Lebenslügen",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["philipp_peyman_engel", "hamed_abdel_samad"],
+    "title": "Was darf Israel?",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["philipp_ruch"],
+    "title": "Es ist 5 vor 1933",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["philippa_sigl_gloeckner"],
+    "title": "Gutes Geld",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["rainer_muehlhoff"],
+    "title": "Künstliche Intelligenz und der neue Faschismus",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["rainer_schanz"],
+    "title": "Der verlorene Staat: Deutschlands Kontrollverlust seit 2015",
+    "kind": "buch"
+  },
+  {
+    "authors": ["rainer_schanz"],
+    "title": "Werte – Das Fundament des Miteinanders",
+    "kind": "buch"
+  },
+  {
+    "authors": ["rainer_zitelmann"],
+    "title": "Kapitalismus ist nicht das Problem, sondern die Lösung",
+    "kind": "buch"
+  },
+  {
+    "authors": ["rainer_zitelmann"],
+    "title": "ZERO SUM MINDSET",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["ralf_stegner"],
+    "title": "Gemeinsame Sicherheit heute! Manifest für den Frieden",
+    "kind": "buch",
+    "year": 2026,
+    "publisher": "Westend Verlag"
+  },
+  {
+    "authors": ["rene_pfister"],
+    "title": "Ein falsches Wort",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["richard_david_precht"],
+    "title": "Angststillstand",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["richard_david_precht"],
+    "title": "Auserzählt?",
+    "kind": "buch",
+    "year": 2026
+  },
+  {
+    "authors": ["robin_alexander"],
+    "title": "Die Getriebenen",
+    "kind": "buch"
+  },
+  {
+    "authors": ["robin_alexander"],
+    "title": "Machtverfall",
+    "kind": "buch"
+  },
+  {
+    "authors": ["robin_alexander"],
+    "title": "Letzte Chance. Der neue Kanzler und der Kampf um die Demokratie",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["ronen_steinke"],
+    "title": "Meinungsfreiheit",
+    "kind": "buch"
+  },
+  {
+    "authors": ["ronen_steinke"],
+    "title": "Terror gegen Juden",
+    "kind": "buch"
+  },
+  {
+    "authors": ["ronen_steinke"],
+    "title": "Vor dem Gesetz sind nicht alle gleich",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["sabine_adler"],
+    "title": "Die Ukraine und wir",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["sabine_adler"],
+    "title": "Was wird aus Russland?",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["sander_tordoir"],
+    "title": "China shock 2.0: The Cost of Germany's Complacency",
+    "kind": "sonstiges",
+    "year": 2026
+  },
+  {
+    "authors": ["sandra_maischberger"],
+    "title": "Riefenstahl",
+    "kind": "film",
+    "year": 2024,
+    "publisher": "Vincent Productions"
+  },
+  {
+    "authors": ["sandra_navidi"],
+    "title": "$uper-hubs",
+    "kind": "buch"
+  },
+  {
+    "authors": ["sandra_navidi"],
+    "title": "Die DNA der USA",
+    "kind": "buch"
+  },
+  {
+    "authors": ["sarah_cohen_fantl"],
+    "title": "Wie alles begann und sich jetzt wiederholt. Meine jüdische Familiengeschichte",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Bonifatius Verlag"
+  },
+  {
+    "authors": ["sascha_chaimowicz"],
+    "title": "Liebe Nachbarn, was habt ihr da bitte gewählt?",
+    "kind": "artikel",
+    "year": 2026,
+    "publisher": "ZEITmagazin"
+  },
+  {
+    "authors": ["shi_heng_yi"],
+    "title": "Shaolin Spirit",
+    "kind": "buch"
+  },
+  {
+    "authors": ["soenke_iwersen"],
+    "title": "Die Tesla-Files",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["stephan_detjen"],
+    "title": "Die Zauberlehrlinge. Der Streit um die Flüchtlingspolitik und der Mythos vom Rechtsbruch",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["stephan_gruenewald"],
+    "title": "Deutschland auf der Couch",
+    "kind": "buch"
+  },
+  {
+    "authors": ["stephan_gruenewald"],
+    "title": "Wir Krisenakrobaten – Psychogramm einer verunsicherten Gesellschaft",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["stephan_lessenich"],
+    "title": "Grenzen der Demokratie",
+    "kind": "buch"
+  },
+  {
+    "authors": ["stephan_lessenich"],
+    "title": "Neben uns die Sintflut",
+    "kind": "buch"
+  },
+  {
+    "authors": ["sven_beckert"],
+    "title": "Capitalism: A Global History",
+    "kind": "buch"
+  },
+  {
+    "authors": ["sven_beckert"],
+    "title": "Empire of Cotton",
+    "kind": "buch"
+  },
+  {
+    "authors": ["tahir_chaudhry"],
+    "title": "Wem diente Jeffrey Epstein?",
+    "kind": "buch",
+    "year": 2024
+  },
+  {
+    "authors": ["thilo_mischke"],
+    "title": "German Guilt",
+    "kind": "film",
+    "publisher": "ZDF"
+  },
+  {
+    "authors": ["thilo_mischke"],
+    "title": "In 80 Frauen um die Welt",
+    "kind": "buch"
+  },
+  {
+    "authors": ["thilo_mischke"],
+    "title": "Rechts. Deutsch. Radikal.",
+    "kind": "film"
+  },
+  {
+    "authors": ["thilo_mischke"],
+    "title": "Spurlos verschwunden – Der Deutsche aus dem Folterknast",
+    "kind": "film",
+    "year": 2025
+  },
+  {
+    "authors": ["thomas_biebricher"],
+    "title": "Die politische Theorie des Neoliberalismus",
+    "kind": "buch"
+  },
+  {
+    "authors": ["thomas_biebricher"],
+    "title": "Mitte/Rechts",
+    "kind": "buch"
+  },
+  {
+    "authors": ["tilo_wesche"],
+    "title": "Die Rechte der Natur. Vom nachhaltigen Eigentum",
+    "kind": "buch"
+  },
+  {
+    "authors": ["tugay_sarac"],
+    "title": "Liebe ist halal",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["ulf_poschardt"],
+    "title": "Shitbürgertum",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["ulrike_doepfner"],
+    "title": "Suche nach Licht",
+    "kind": "buch",
+    "year": 2025,
+    "publisher": "Kösel"
+  },
+  {
+    "authors": ["ulrike_guerot"],
+    "title": "Warum Europa eine Republik werden soll",
+    "kind": "buch"
+  },
+  {
+    "authors": ["ulrike_herrmann"],
+    "title": "Der Sieg des Kapitals",
+    "kind": "buch",
+    "year": 2013
+  },
+  {
+    "authors": ["ulrike_herrmann"],
+    "title": "Das Ende des Kapitalismus",
+    "kind": "buch",
+    "year": 2022
+  },
+  {
+    "authors": ["ussama_makdisi"],
+    "title": "Age of Coexistence",
+    "kind": "buch"
+  },
+  {
+    "authors": ["uwe_boll"],
+    "title": "Citizen Vigilante",
+    "kind": "film",
+    "year": 2026
+  },
+  {
+    "authors": ["viktor_krieger"],
+    "title": "Kolonisten, Sowjetdeutsche, Aussiedler",
+    "kind": "buch"
+  },
+  {
+    "authors": ["vince_ebert"],
+    "title": "Lichtblick statt Blackout",
+    "kind": "buch"
+  },
+  {
+    "authors": ["vince_ebert"],
+    "title": "Wot Se Fack, Deutschland?",
+    "kind": "buch",
+    "year": 2025
+  },
+  {
+    "authors": ["werner_plumpe"],
+    "title": "Das kalte Herz",
+    "kind": "buch",
+    "year": 2019
+  },
+  {
+    "authors": ["wolfram_weimer"],
+    "title": "Das konservative Manifest",
+    "kind": "buch",
+    "year": 2018
+  }
 ]

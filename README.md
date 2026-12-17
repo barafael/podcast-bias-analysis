@@ -94,7 +94,31 @@ Weitere Beispiele stehen in `web/crates/rzcore/src/gallery.rs`, die Abfragen der
 Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip` und `identity_uncertain` sind Pflicht:
 
 ```json
-{"name": "…", "identity": "…", "affiliation": null, "lr": -1.2, "ki": null, "la": -0.8, "ip": null, "confidence": "mittel", "evidence": "Begründung der Werte", "note": "", "verified": ["geprüfter Fakt"], "sources": ["https://…"], "stances": [{"topic": "migration", "axis": "la", "value": -0.8, "position": "Ein Satz.", "quote": null, "date": "2026-03", "source": "https://…"}]}
+{
+  "name": "…",
+  "identity": "…",
+  "affiliation": null,
+  "lr": -1.2,
+  "ki": null,
+  "la": -0.8,
+  "ip": null,
+  "confidence": "mittel",
+  "evidence": "Begründung der Werte",
+  "note": "",
+  "verified": ["geprüfter Fakt"],
+  "sources": ["https://…"],
+  "stances": [
+    {
+      "topic": "migration",
+      "axis": "la",
+      "value": -0.8,
+      "position": "Ein Satz.",
+      "quote": null,
+      "date": "2026-03",
+      "source": "https://…"
+    }
+  ]
+}
 ```
 
 ```bash

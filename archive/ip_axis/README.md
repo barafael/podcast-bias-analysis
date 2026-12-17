@@ -16,18 +16,18 @@ bisherigen Werte kannten. Der weitere Nahost-Konflikt (Iran, Syrien) gehört zur
 `audit_blind.jsonl`. Übernommen als Runde `r4` (`build_r4.py` -> `r4.jsonl`), außer bei Ken Weinstein: Dort bleibt der
 bisherige Wert, weil die gefundenen Belege von 2014 bis 2016 stammen. Die übrigen 62 Werte sind nicht auditiert.
 
-| Person | bisher | Audit | Konfidenz |
-|---|---|---|---|
-| Ahmad Mansour | +0,8 | +1,2 | hoch |
-| Catherine Royle | −0,8 | offen | — |
-| Danial Ilkhanipour | +0,8 | +1,0 | mittel |
-| Düzen Tekkal | +0,3 | +0,8 | mittel |
-| Gerhard Conrad | +0,2 | +0,7 | mittel |
-| Hazim Lulu | −0,8 | offen | — |
-| Kenneth Weinstein | +0,2 | +1,2 | niedrig |
-| Mazen El-Danaf | −0,8 | offen | — |
-| Michel Abdollahi | −0,6 | −0,8 | mittel |
-| Nico Lange | +0,2 | +0,7 | mittel |
-| Norbert Röttgen | +0,5 | +0,4 | hoch |
+| Person             | bisher | Audit | Konfidenz |
+| ------------------ | ------ | ----- | --------- |
+| Ahmad Mansour      | +0,8   | +1,2  | hoch      |
+| Catherine Royle    | −0,8   | offen | —         |
+| Danial Ilkhanipour | +0,8   | +1,0  | mittel    |
+| Düzen Tekkal       | +0,3   | +0,8  | mittel    |
+| Gerhard Conrad     | +0,2   | +0,7  | mittel    |
+| Hazim Lulu         | −0,8   | offen | —         |
+| Kenneth Weinstein  | +0,2   | +1,2  | niedrig   |
+| Mazen El-Danaf     | −0,8   | offen | —         |
+| Michel Abdollahi   | −0,6   | −0,8  | mittel    |
+| Nico Lange         | +0,2   | +0,7  | mittel    |
+| Norbert Röttgen    | +0,5   | +0,4  | hoch      |
 
 Offen: Die Auftritte von Hazim Lulu und Mazen El-Danaf bei Jung & Naiv wurden nicht angehört.

@@ -21,6 +21,7 @@ Also writes the three eagerly loaded bundles for map and dossiers (one per podca
     python3 web/export.py            # write dataset
     python3 web/export.py --check    # exit 1 if dataset is stale
 """
+
 import hashlib
 import json
 import os
@@ -34,7 +35,11 @@ sys.path.insert(0, CORPUS)
 
 import sdb  # noqa: E402
 
-DATETIME_FIELDS = {("episode", "date"), ("person", "updated_at"), ("assessment", "created_at")}
+DATETIME_FIELDS = {
+    ("episode", "date"),
+    ("person", "updated_at"),
+    ("assessment", "created_at"),
+}
 LINK_FIELDS = {"person", "in", "out"}
 
 TABLES = [
@@ -73,7 +78,9 @@ def rows_to_surql(table):
         for key in sorted(row):
             if key == "id" or row[key] is None:
                 continue
-            parts.append(f"{json.dumps(key, ensure_ascii=False)}: {value_literal(table, key, row[key])}")
+            parts.append(
+                f"{json.dumps(key, ensure_ascii=False)}: {value_literal(table, key, row[key])}"
+            )
         if "in" in row and "out" in row:
             # Relations must be created with RELATE; CREATE ... CONTENT rejects in/out.
             extra = [p for p in parts if not p.startswith(('"in":', '"out":'))]
@@ -126,7 +133,9 @@ def build_podcast_bundle(podcast):
             person_ids.add(in_id)
             app_count += 1
 
-    people = [p for p in query("SELECT * FROM person ORDER BY name;") if p["id"] in person_ids]
+    people = [
+        p for p in query("SELECT * FROM person ORDER BY name;") if p["id"] in person_ids
+    ]
     assessments = query("SELECT * FROM assessment WHERE round = 'web_r3';")
     stances = query("SELECT * FROM stance WHERE round = 'web_r3';")
 
@@ -148,15 +157,17 @@ def build_podcast_bundle(podcast):
         if pid not in person_ids or not pos:
             continue
         stance_count += 1
-        stances_by_person.setdefault(pid, []).append({
-            "topic": st.get("topic") or "sonstiges",
-            "axis": st.get("axis"),
-            "value": st.get("value"),
-            "position": pos,
-            "quote": (st.get("quote") or "").strip() or None,
-            "date": (st.get("date") or "").strip() or None,
-            "source": (st.get("source") or "").strip() or None,
-        })
+        stances_by_person.setdefault(pid, []).append(
+            {
+                "topic": st.get("topic") or "sonstiges",
+                "axis": st.get("axis"),
+                "value": st.get("value"),
+                "position": pos,
+                "quote": (st.get("quote") or "").strip() or None,
+                "date": (st.get("date") or "").strip() or None,
+                "source": (st.get("source") or "").strip() or None,
+            }
+        )
 
     out_people = []
     for p in people:
@@ -165,24 +176,30 @@ def build_podcast_bundle(podcast):
         key = pid.split(":", 1)[1] if ":" in pid else pid
         key = key.strip("`")
         st_list = stances_by_person.get(pid, [])
-        st_list.sort(key=lambda s: (s.get("date") or "", s.get("topic") or ""), reverse=True)
-        out_people.append({
-            "id": pid,
-            "key": key,
-            "name": a.get("name") or p.get("name") or "",
-            "identity": a.get("identity") or p.get("identity") or "",
-            "affiliation": a.get("affiliation") or p.get("affiliation") or "",
-            "status": a.get("status") or p.get("status") or "n.e.",
-            "confidence": a.get("confidence") or p.get("confidence") or "",
-            "identity_uncertain": bool(a.get("identity_uncertain", p.get("identity_uncertain", False))),
-            "lr": a.get("lr") if a.get("lr") is not None else p.get("lr"),
-            "ki": a.get("ki") if a.get("ki") is not None else p.get("ki"),
-            "la": a.get("la") if a.get("la") is not None else p.get("la"),
-            "evidence": a.get("evidence") or "",
-            "note": a.get("note") or "",
-            "sources": [s for s in (a.get("sources") or []) if isinstance(s, str)],
-            "stances": st_list,
-        })
+        st_list.sort(
+            key=lambda s: (s.get("date") or "", s.get("topic") or ""), reverse=True
+        )
+        out_people.append(
+            {
+                "id": pid,
+                "key": key,
+                "name": a.get("name") or p.get("name") or "",
+                "identity": a.get("identity") or p.get("identity") or "",
+                "affiliation": a.get("affiliation") or p.get("affiliation") or "",
+                "status": a.get("status") or p.get("status") or "n.e.",
+                "confidence": a.get("confidence") or p.get("confidence") or "",
+                "identity_uncertain": bool(
+                    a.get("identity_uncertain", p.get("identity_uncertain", False))
+                ),
+                "lr": a.get("lr") if a.get("lr") is not None else p.get("lr"),
+                "ki": a.get("ki") if a.get("ki") is not None else p.get("ki"),
+                "la": a.get("la") if a.get("la") is not None else p.get("la"),
+                "evidence": a.get("evidence") or "",
+                "note": a.get("note") or "",
+                "sources": [s for s in (a.get("sources") or []) if isinstance(s, str)],
+                "stances": st_list,
+            }
+        )
     counts = {
         "person": len(out_people),
         "episode": len(ep_ids),
@@ -200,9 +217,21 @@ def main():
             table: query(f"SELECT count() FROM {table} GROUP ALL;")[0]["count"]
             for table, _ in TABLES
         }
-        viewer_json = json.dumps(build_podcast_bundle("ronzheimer"), ensure_ascii=False, separators=(",", ":"))
-        ug_json = json.dumps(build_podcast_bundle("ungeskriptet"), ensure_ascii=False, separators=(",", ":"))
-        jn_json = json.dumps(build_podcast_bundle("jungundnaiv"), ensure_ascii=False, separators=(",", ":"))
+        viewer_json = json.dumps(
+            build_podcast_bundle("ronzheimer"),
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
+        ug_json = json.dumps(
+            build_podcast_bundle("ungeskriptet"),
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
+        jn_json = json.dumps(
+            build_podcast_bundle("jungundnaiv"),
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
     except Exception as e:  # noqa: BLE001
         sys.exit(
             f"SurrealDB not reachable ({e}).\n"

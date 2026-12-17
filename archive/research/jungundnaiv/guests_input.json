@@ -1,2180 +1,2180 @@
 {
- "episode_count": 157,
- "appearance_count": 185,
- "guest_count": 143,
- "overlap_ronzheimer_count": 14,
- "overlap_ungeskriptet_count": 5,
- "overlap_any_count": 19,
- "guests": [
-  {
-   "name": "Ai Weiwei",
-   "slug": "ai_weiwei",
-   "snippet": "Chinesischer Konzeptkünstler, Dissident und Menschenrechtsaktivist.",
-   "episodes": [
+  "episode_count": 157,
+  "appearance_count": 185,
+  "guest_count": 143,
+  "overlap_ronzheimer_count": 14,
+  "overlap_ungeskriptet_count": 5,
+  "overlap_any_count": 19,
+  "guests": [
     {
-     "date": "2026-08-12",
-     "title": "#844 - Ai Weiwei"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Aladin El-Mafaalani",
-   "slug": "aladin_el_mafaalani",
-   "snippet": "Soziologe und Professor für Migrations- und Bildungssoziologie an der TU Dortmund.",
-   "episodes": [
-    {
-     "date": "2025-12-05",
-     "title": "#797 - Soziologe Aladin El-Mafaalani über Rente, Migration & das System"
+      "name": "Ai Weiwei",
+      "slug": "ai_weiwei",
+      "snippet": "Chinesischer Konzeptkünstler, Dissident und Menschenrechtsaktivist.",
+      "episodes": [
+        {
+          "date": "2026-08-12",
+          "title": "#844 - Ai Weiwei"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      "name": "Aladin El-Mafaalani",
+      "slug": "aladin_el_mafaalani",
+      "snippet": "Soziologe und Professor für Migrations- und Bildungssoziologie an der TU Dortmund.",
+      "episodes": [
+        {
+          "date": "2025-12-05",
+          "title": "#797 - Soziologe Aladin El-Mafaalani über Rente, Migration & das System"
+        },
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        },
+        {
+          "date": "2025-02-05",
+          "title": "#751 - Soziologe Aladin El-Mafaalani über Kinder & den Rechtsruck"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
     },
     {
-     "date": "2025-02-05",
-     "title": "#751 - Soziologe Aladin El-Mafaalani über Kinder & den Rechtsruck"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Albrecht von Lucke",
-   "slug": "albrecht_von_lucke",
-   "snippet": "Politikwissenschaftler, Jurist und Redakteur der „Blätter für deutsche und internationale Politik“; Stammgast bei „Der Entscheidende Punkt“.",
-   "episodes": [
-    {
-     "date": "2026-12-08",
-     "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+      "name": "Albrecht von Lucke",
+      "slug": "albrecht_von_lucke",
+      "snippet": "Politikwissenschaftler, Jurist und Redakteur der „Blätter für deutsche und internationale Politik“; Stammgast bei „Der Entscheidende Punkt“.",
+      "episodes": [
+        {
+          "date": "2026-12-08",
+          "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+        },
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        },
+        {
+          "date": "2025-05-07",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+        },
+        {
+          "date": "2025-02-24",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-05-06",
-     "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+      "name": "Alena Buyx",
+      "slug": "alena_buyx",
+      "snippet": "Medizinethikerin (TU München) und ehemalige Vorsitzende des Deutschen Ethikrats (2020–2024).",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-01-20",
-     "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+      "name": "Alexander Schweitzer",
+      "slug": "alexander_schweitzer",
+      "snippet": "Politiker (SPD) und seit Juli 2024 Ministerpräsident von Rheinland-Pfalz.",
+      "episodes": [
+        {
+          "date": "2025-07-24",
+          "title": "#774 - Ministerpräsident Alexander Schweitzer (SPD) | Rheinland-Pfalz"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      "name": "Alina Schwermer",
+      "slug": "alina_schwermer",
+      "snippet": "Freie Sport- und Gesellschaftsjournalistin (u. a. taz) sowie Autorin über Kommerzialisierung und Alternativen im Profifußball.",
+      "episodes": [
+        {
+          "date": "2025-04-10",
+          "title": "#760 - Alina Schwermer über den Fußball-Kapitalismus & ein anderes System"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-07",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+      "name": "Ami Ayalon",
+      "slug": "ami_ayalon",
+      "snippet": "Ehemaliger Chef des israelischen Inlandsgeheimdienstes Shin Bet, Ex-Marinekommandeur und früherer Knesset-Abgeordneter (Awoda).",
+      "episodes": [
+        {
+          "date": "2026-07-21",
+          "title": "#839 - Ami Ayalon (Ex-Chef des israelischen Inlandsgeheimdienstes Shin Bet)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-24",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Alena Buyx",
-   "slug": "alena_buyx",
-   "snippet": "Medizinethikerin (TU München) und ehemalige Vorsitzende des Deutschen Ethikrats (2020–2024).",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Alexander Schweitzer",
-   "slug": "alexander_schweitzer",
-   "snippet": "Politiker (SPD) und seit Juli 2024 Ministerpräsident von Rheinland-Pfalz.",
-   "episodes": [
-    {
-     "date": "2025-07-24",
-     "title": "#774 - Ministerpräsident Alexander Schweitzer (SPD) | Rheinland-Pfalz"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Alina Schwermer",
-   "slug": "alina_schwermer",
-   "snippet": "Freie Sport- und Gesellschaftsjournalistin (u. a. taz) sowie Autorin über Kommerzialisierung und Alternativen im Profifußball.",
-   "episodes": [
-    {
-     "date": "2025-04-10",
-     "title": "#760 - Alina Schwermer über den Fußball-Kapitalismus & ein anderes System"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ami Ayalon",
-   "slug": "ami_ayalon",
-   "snippet": "Ehemaliger Chef des israelischen Inlandsgeheimdienstes Shin Bet, Ex-Marinekommandeur und früherer Knesset-Abgeordneter (Awoda).",
-   "episodes": [
-    {
-     "date": "2026-07-21",
-     "title": "#839 - Ami Ayalon (Ex-Chef des israelischen Inlandsgeheimdienstes Shin Bet)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Anat Saragusti",
-   "slug": "anat_saragusti",
-   "snippet": "Israelische Journalistin, Publizistin und Juristin; Verantwortliche für Pressefreiheit bei der israelischen Journalistengewerkschaft.",
-   "episodes": [
-    {
-     "date": "2026-07-07",
-     "title": "#836 - Anat Saragusti über Zensur & Pressefreiheit in Israel"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Anita Engels",
-   "slug": "anita_engels",
-   "snippet": "Soziologin und Klimaforscherin an der Universität Hamburg; spricht über Klimawende, Kapitalismus und kollektives Handeln.",
-   "episodes": [
-    {
-     "date": "2026-10-27",
-     "title": "#860 - Soziologin Anita Engels über die Klimawende, Kapitalismus & kollektives Handeln"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Anna Aeikens",
-   "slug": "anna_aeikens",
-   "snippet": "Agrarwissenschaftlerin und seit 2025 Bundestagsabgeordnete (CDU) aus Sachsen-Anhalt.",
-   "episodes": [
-    {
-     "date": "2025-11-11",
-     "title": "#790 - Anna Aeikens, jüngste Bundestagsabgeordnete von CDU/CSU"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Anna Lehmann",
-   "slug": "anna_lehmann",
-   "snippet": "Parlamentskorrespondentin und Ressortleiterin Innenpolitik der taz; diskutiert bei „Der Entscheidende Punkt“.",
-   "episodes": [
-    {
-     "date": "2026-12-08",
-     "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Anne Brorhilker",
-   "slug": "anne_brorhilker",
-   "snippet": "Frühere Kölner Oberstaatsanwältin (Cum-Ex-Chefermittlerin) und Geschäftsführerin der Bürgerbewegung Finanzwende.",
-   "episodes": [
-    {
-     "date": "2025-12-09",
-     "title": "#798 - Anne Brorhilker über Cum-Ex, deutsche Verwaltung & die Macht der Reichen"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Annika Joeres",
-   "slug": "annika_joeres",
-   "snippet": "Investigativjournalistin (u. a. Correctiv, DIE ZEIT) und Buchautorin zu Klimapolitik, Energie- und Agrarlobbyismus.",
-   "episodes": [
-    {
-     "date": "2025-05-27",
-     "title": "#764 - Journalistin Annika Joeres über die Macht der Öl- & Gaslobby"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ardalan Ibrahim",
-   "slug": "ardalan_ibrahim",
-   "snippet": "Philosoph, Coach sowie Gründer und Bundesvorsitzender der „Partei für Losdemokratie“.",
-   "episodes": [
-    {
-     "date": "2026-09-08",
-     "title": "#850 - Partei für Losdemokratie | Gründer Ardalan Ibrahim"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Aya Jaff",
-   "slug": "aya_jaff",
-   "snippet": "Sachbuchautorin, Unternehmerin und Kolumnistin zu Techbranche, Börse, KI-Entwicklung und digitaler Nachhaltigkeit.",
-   "episodes": [
-    {
-     "date": "2026-02-24",
-     "title": "#810 - Aya Jaff über die Techbranche & KI-Entwicklung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Azadeh Zamirirad",
-   "slug": "azadeh_zamirirad",
-   "snippet": "Politikwissenschaftlerin und Iran-Expertin der Stiftung Wissenschaft und Politik (SWP) in Berlin.",
-   "episodes": [
-    {
-     "date": "2025-07-03",
-     "title": "#769 - Iran-Expertin Azadeh Zamirirad über das Atomprogramm & Krieg mit Israel/USA"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Barbara Stollberg-Rilinger",
-   "slug": "barbara_stollberg_rilinger",
-   "snippet": "Historikerin der Frühen Neuzeit und Rektorin des Wissenschaftskollegs zu Berlin.",
-   "episodes": [
-    {
-     "date": "2025-07-22",
-     "title": "#773 - Historikerin Barbara Stollberg-Rilinger über die Frühe Neuzeit und Rituale"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Benjamin Düsberg",
-   "slug": "benjamin_duesberg",
-   "snippet": "Rechtsanwalt und Strafverteidiger in Berlin; spricht über den „Ulm 5“-Prozess und politisches Strafrecht.",
-   "episodes": [
-    {
-     "date": "2026-09-15",
-     "title": "#851 - Strafverteidiger Benjamin Düsberg über den \"Ulm 5\"- Prozess"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Bert Hoffmann",
-   "slug": "bert_hoffmann",
-   "snippet": "Politikwissenschaftler und Lateinamerika-/Kuba-Experte am GIGA-Institut sowie Honorarprofessor an der FU Berlin.",
-   "episodes": [
-    {
-     "date": "2026-09-01",
-     "title": "#848 - Kuba-Experte Bert Hoffmann über die Geschichte & die aktuelle Lage"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Birgit Mahnkopf",
-   "slug": "birgit_mahnkopf",
-   "snippet": "Politikwissenschaftlerin und emeritierte Professorin für Europäische Gesellschaftspolitik an der HWR Berlin.",
-   "episodes": [
-    {
-     "date": "2025-01-14",
-     "title": "#747 - Birgit Mahnkopf über \"grünen Kapitalismus\", Globalisierung & die Europäische Union"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Britta Renner",
-   "slug": "britta_renner",
-   "snippet": "Professorin für Psychologische Diagnostik und Gesundheitspsychologie an der Universität Konstanz; forscht zu Ernährungsverhalten.",
-   "episodes": [
-    {
-     "date": "2025-04-08",
-     "title": "#759 - Ernährungspsychologin Britta Renner über Konsumverantwortung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Caroline Lodemann",
-   "slug": "caroline_lodemann",
-   "snippet": "Politische Bundesgeschäftsführerin des Allgemeinen Deutschen Fahrrad-Clubs (ADFC); spricht über Verkehrspolitik und Radfahr-Lobbyismus.",
-   "episodes": [
-    {
-     "date": "2026-11-10",
-     "title": "#863 - Caroline Lodemann (ADFC) über Radfahr-Lobbyismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Catherine Royle",
-   "slug": "catherine_royle",
-   "snippet": "Britische Diplomatin (ehem. Botschafterin in Venezuela) und Principal des Somerville College, University of Oxford.",
-   "episodes": [
-    {
-     "date": "2026-12-01",
-     "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Catrin Misselhorn",
-   "slug": "catrin_misselhorn",
-   "snippet": "Professorin für Philosophie an der Universität Göttingen mit Schwerpunkt KI- und Roboter-Ethik.",
-   "episodes": [
-    {
-     "date": "2026-06-25",
-     "title": "#835 - Philosophin Catrin Misselhorn über KI- & Roboter-Ethik"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Charlotte Becker",
-   "slug": "charlotte_becker",
-   "snippet": "Vorständin der Entwicklungs- und Nothilfeorganisation Oxfam Deutschland; spricht über globale Ungleichheit.",
-   "episodes": [
-    {
-     "date": "2026-01-22",
-     "title": "#805 - Oxfam-Chefin Charlotte Becker über Ungleichheitsbekämpfung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Christian Drosten",
-   "slug": "christian_drosten",
-   "snippet": "Virologe sowie Direktor des Instituts für Virologie an der Charité Berlin.",
-   "episodes": [
-    {
-     "date": "2025-01-03",
-     "title": "#744 - Virologe Christian Drosten"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Christian Huberts",
-   "slug": "christian_huberts",
-   "snippet": "Kultur- und Medienwissenschaftler sowie Publizist zu digitalen Spielen; spricht über GTA 6 und Ideologie in Computerspielen.",
-   "episodes": [
-    {
-     "date": "2026-11-24",
-     "title": "#866 - Christian Huberts über GTA 6 & Ideologie in Computerspielen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Christian Neuhäuser",
-   "slug": "christian_neuhaeuser",
-   "snippet": "Professor für Praktische Philosophie an der TU Dortmund; forscht zu Wirtschaftsethik, Reichtumskritik und Kapitalismus.",
-   "episodes": [
-    {
-     "date": "2025-08-05",
-     "title": "#776 - Philosoph Christian Neuhäuser über Reichtum, Herrschaft & Kapitalismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Christina Morina",
-   "slug": "christina_morina",
-   "snippet": "Zeithistorikerin und Professorin für Allgemeine Geschichte an der Universität Bielefeld; spricht über liberale Demokratie in BRD und USA.",
-   "episodes": [
-    {
-     "date": "2026-05-27",
-     "title": "#828 - Historikerin Christina Morina über liberale Demokratie, BRD & USA"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Christoph Safferling",
-   "slug": "christoph_safferling",
-   "snippet": "Professor für Straf- und Völkerrecht (FAU Erlangen-Nürnberg) und Direktor der Internationalen Akademie Nürnberger Prinzipien.",
-   "episodes": [
-    {
-     "date": "2026-05-13",
-     "title": "#826 - Christoph Safferling über die Nürnberger Prozesse, Völkerrecht & Altnazis"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Clara Mattei",
-   "slug": "clara_mattei",
-   "snippet": "Italienische Ökonomin und Hochschullehrerin in den USA; forscht zur politischen Ökonomie und Geschichte der Austeritätspolitik.",
-   "episodes": [
-    {
-     "date": "2026-04-21",
-     "title": "#822 - Economist Clara Mattei on the history of austerity politics"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Claudia Roth",
-   "slug": "claudia_roth",
-   "snippet": "Bundestagsabgeordnete und frühere Kulturstaatsministerin sowie Parteivorsitzende (Bündnis 90/Die Grünen); spricht über Rechtsruck, Kulturpolitik und Nahost.",
-   "episodes": [
-    {
-     "date": "2026-11-04",
-     "title": "#862 - Claudia Roth (Grüne) über Rechtsruck, Weimer, Berlinale & Kritik an Israel"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Collien Fernandes",
-   "slug": "collien_fernandes",
-   "snippet": "Fernsehmoderatorin, Schauspielerin und Autorin; engagiert sich gegen sexualisierte digitale Gewalt.",
-   "episodes": [
-    {
-     "date": "2026-06-18",
-     "title": "#833 - Collien Fernandes über digitale Gewalt, Männerherrschaft & Feminismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Constanze Janda",
-   "slug": "constanze_janda",
-   "snippet": "Rechtswissenschaftlerin an der Universität Speyer und Mitglied der Rentenkommission; spricht über die Zukunft der Rente.",
-   "episodes": [
-    {
-     "date": "2026-11-17",
-     "title": "#865 - Constanze Janda über die Zukunft der Rente & die Rentenkommission"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Constanze Kurz",
-   "slug": "constanze_kurz",
-   "snippet": "Informatikerin, Sachbuchautorin (netzpolitik.org) und langjährige Sprecherin des Chaos Computer Clubs (CCC).",
-   "episodes": [
-    {
-     "date": "2026-05-21",
-     "title": "#827 - Constanze Kurz (Chaos Computer Club) über Palantir & KI-Modelle"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Dan Savage",
-   "slug": "dan_savage",
-   "snippet": "US-amerikanischer Journalist, Autor („Savage Love“) und LGBT-Bürgerrechtsaktivist.",
-   "episodes": [
-    {
-     "date": "2025-10-02",
-     "title": "#783 - Dan Savage on Epstein, Trump, queer rights, fascism & monogamy"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Daniel Gerlach",
-   "slug": "daniel_gerlach",
-   "snippet": "Orientalist, Publizist und Chefredakteur des Nahost-Magazins zenith; spricht über Iran, Israel, Gaza und US-Nahostpolitik.",
-   "episodes": [
-    {
-     "date": "2026-03-17",
-     "title": "#814 - Nahost-Experte Daniel Gerlach über USA & Israel vs. Iran"
+      "name": "Anat Saragusti",
+      "slug": "anat_saragusti",
+      "snippet": "Israelische Journalistin, Publizistin und Juristin; Verantwortliche für Pressefreiheit bei der israelischen Journalistengewerkschaft.",
+      "episodes": [
+        {
+          "date": "2026-07-07",
+          "title": "#836 - Anat Saragusti über Zensur & Pressefreiheit in Israel"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-07-31",
-     "title": "#775 - Nahost-Experte Daniel Gerlach zu Gaza, Israel & die Palästinafrage"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Dennis Radtke",
-   "slug": "dennis_radtke",
-   "snippet": "Europaabgeordneter (CDU) und Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA).",
-   "episodes": [
-    {
-     "date": "2025-06-23",
-     "title": "#767 - Dennis Radtke, Chef des CDU-Sozialflügels CDA"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Diba Mirzaei",
-   "slug": "diba_mirzaei",
-   "snippet": "Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut für Nahost-Studien in Hamburg.",
-   "episodes": [
-    {
-     "date": "2026-03-24",
-     "title": "#815 - Iran-Forscherin Diba Mirzaei zum Krieg & zur Geschichte"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Dror Etkes",
-   "slug": "dror_etkes",
-   "snippet": "Israelischer Menschenrechtsaktivist (Kerem Navot) und Experte für die israelische Siedlungspolitik im Westjordanland.",
-   "episodes": [
-    {
-     "date": "2026-08-04",
-     "title": "#843 - Siedlungsbau-Experte Dror Etkes über die israelische Gesellschaft"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Elif Eralp",
-   "slug": "elif_eralp",
-   "snippet": "Juristin, Mitglied des Berliner Abgeordnetenhauses und Spitzenkandidatin (Die Linke) zur Berlin-Wahl 2026.",
-   "episodes": [
-    {
-     "date": "2026-09-03",
-     "title": "#849 - Elif Eralp, Spitzenkandidatin der Linken | Berlin-Wahl 2026"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Eva von Redecker",
-   "slug": "eva_von_redecker",
-   "snippet": "Philosophin, Autorin und Kritische Theoretikerin; spricht über Autoritarismus, Eigentum und neuen Faschismus.",
-   "episodes": [
-    {
-     "date": "2026-03-03",
-     "title": "#811 - Philosophin Eva von Redecker über den neuen Faschismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Evan Osnos",
-   "slug": "evan_osnos",
-   "snippet": "US-amerikanischer Journalist (The New Yorker) und Sachbuchautor; spricht über Superreiche, Big Tech und US-Politik.",
-   "episodes": [
-    {
-     "date": "2026-04-20",
-     "title": "#821 - Journalist Evan Osnos on the ultra rich, Mark Zuckerberg & megayachts"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Felix Banaszak",
-   "slug": "felix_banaszak",
-   "snippet": "Bundestagsabgeordneter und seit November 2024 Bundesvorsitzender von Bündnis 90/Die Grünen.",
-   "episodes": [
-    {
-     "date": "2026-05-12",
-     "title": "#825 - Grünen-Parteivorsitzender Felix Banaszak"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Franz-Stefan Gady",
-   "slug": "franz_stefan_gady",
-   "snippet": "Österreichischer Militäranalyst und Sicherheitsberater (IISS/CNAS); spricht über Kriegführung, Ukraine und Verteidigungspolitik.",
-   "episodes": [
-    {
-     "date": "2026-01-15",
-     "title": "#804 - Militäranalyst Franz-Stefan Gady über die Zukunft von Krieg"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Gabriel Zucman",
-   "slug": "gabriel_zucman",
-   "snippet": "Französischer Ökonom (UC Berkeley / Paris School of Economics), Direktor des EU Tax Observatory; bekannt für Konzepte zur Milliardärssteuer.",
-   "episodes": [
-    {
-     "date": "2026-01-26",
-     "title": "#806 - Ökonom Gabriel Zucman über die Besteuerung von Milliardären"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Georg Diez",
-   "slug": "georg_diez",
-   "snippet": "Journalist, Kolumnist und Buchautor; spricht über Neoliberalismus der 1990er-Jahre, Klimakrise und Demokratie.",
-   "episodes": [
-    {
-     "date": "2025-06-10",
-     "title": "#766 - Autor Georg Diez über die Fehler in den 1990er & die Probleme der Gegenwart"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Georg Restle",
-   "slug": "georg_restle",
-   "snippet": "Journalist und Redaktionsleiter sowie Moderator des ARD-Politikmagazins Monitor (WDR).",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Geraldine Rauch",
-   "slug": "geraldine_rauch",
-   "snippet": "Mathematikerin und von 2022 bis März 2026 Präsidentin der Technischen Universität Berlin; spricht über Hochschulpolitik.",
-   "episodes": [
-    {
-     "date": "2026-03-05",
-     "title": "#812 - Geraldine Rauch über Hochschulpolitik & ihre Amtszeit als Präsidentin der TU Berlin"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Gilda Sahebi",
-   "slug": "gilda_sahebi",
-   "snippet": "Deutsch-iranische Journalistin, Autorin und Politikwissenschaftlerin mit Schwerpunkten Rassismus, Iran, Nahost und Demokratie.",
-   "episodes": [
-    {
-     "date": "2025-09-11",
-     "title": "#778 - Gilda Sahebi über Polarisierung, Herrschaft & Spaltung der Gesellschaft"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Götz Aly",
-   "slug": "goetz_aly",
-   "snippet": "Historiker, Politikwissenschaftler und Publizist zur NS-Geschichte, Rassenhygiene und zum Holocaust.",
-   "episodes": [
-    {
-     "date": "2025-09-25",
-     "title": "#781 - Historiker Götz Aly über die Nazis & Deutschland 1933 bis 1945"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Hans Jessen",
-   "slug": "hans_jessen",
-   "snippet": "Freier Journalist und langjähriger ARD-Hauptstadtstudio-Korrespondent; Co-Diskutant bei „Der Entscheidende Punkt“.",
-   "episodes": [
-    {
-     "date": "2026-12-08",
-     "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+      "name": "Anita Engels",
+      "slug": "anita_engels",
+      "snippet": "Soziologin und Klimaforscherin an der Universität Hamburg; spricht über Klimawende, Kapitalismus und kollektives Handeln.",
+      "episodes": [
+        {
+          "date": "2026-10-27",
+          "title": "#860 - Soziologin Anita Engels über die Klimawende, Kapitalismus & kollektives Handeln"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-09-21",
-     "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+      "name": "Anna Aeikens",
+      "slug": "anna_aeikens",
+      "snippet": "Agrarwissenschaftlerin und seit 2025 Bundestagsabgeordnete (CDU) aus Sachsen-Anhalt.",
+      "episodes": [
+        {
+          "date": "2025-11-11",
+          "title": "#790 - Anna Aeikens, jüngste Bundestagsabgeordnete von CDU/CSU"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-05-06",
-     "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+      "name": "Anna Lehmann",
+      "slug": "anna_lehmann",
+      "snippet": "Parlamentskorrespondentin und Ressortleiterin Innenpolitik der taz; diskutiert bei „Der Entscheidende Punkt“.",
+      "episodes": [
+        {
+          "date": "2026-12-08",
+          "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-01-20",
-     "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+      "name": "Anne Brorhilker",
+      "slug": "anne_brorhilker",
+      "snippet": "Frühere Kölner Oberstaatsanwältin (Cum-Ex-Chefermittlerin) und Geschäftsführerin der Bürgerbewegung Finanzwende.",
+      "episodes": [
+        {
+          "date": "2025-12-09",
+          "title": "#798 - Anne Brorhilker über Cum-Ex, deutsche Verwaltung & die Macht der Reichen"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
     },
     {
-     "date": "2025-12-11",
-     "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+      "name": "Annika Joeres",
+      "slug": "annika_joeres",
+      "snippet": "Investigativjournalistin (u. a. Correctiv, DIE ZEIT) und Buchautorin zu Klimapolitik, Energie- und Agrarlobbyismus.",
+      "episodes": [
+        {
+          "date": "2025-05-27",
+          "title": "#764 - Journalistin Annika Joeres über die Macht der Öl- & Gaslobby"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      "name": "Ardalan Ibrahim",
+      "slug": "ardalan_ibrahim",
+      "snippet": "Philosoph, Coach sowie Gründer und Bundesvorsitzender der „Partei für Losdemokratie“.",
+      "episodes": [
+        {
+          "date": "2026-09-08",
+          "title": "#850 - Partei für Losdemokratie | Gründer Ardalan Ibrahim"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-07",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+      "name": "Aya Jaff",
+      "slug": "aya_jaff",
+      "snippet": "Sachbuchautorin, Unternehmerin und Kolumnistin zu Techbranche, Börse, KI-Entwicklung und digitaler Nachhaltigkeit.",
+      "episodes": [
+        {
+          "date": "2026-02-24",
+          "title": "#810 - Aya Jaff über die Techbranche & KI-Entwicklung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-24",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+      "name": "Azadeh Zamirirad",
+      "slug": "azadeh_zamirirad",
+      "snippet": "Politikwissenschaftlerin und Iran-Expertin der Stiftung Wissenschaft und Politik (SWP) in Berlin.",
+      "episodes": [
+        {
+          "date": "2025-07-03",
+          "title": "#769 - Iran-Expertin Azadeh Zamirirad über das Atomprogramm & Krieg mit Israel/USA"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-01-21",
-     "title": "Analyse: Trumps Amtseinführung & neues Grusel-Kabinett (mit Hans & Tilo)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Hazim Lulu",
-   "slug": "hazim_lulu",
-   "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Hüseyin Doğru",
-   "slug": "hueseyin_dogru",
-   "snippet": "Journalist und Gründer der Plattform Red Media, der im Mai 2025 von der EU sanktioniert wurde.",
-   "episodes": [
-    {
-     "date": "2026-06-04",
-     "title": "#831 - Von der EU sanktioniert: Journalist Hüseyin Doğru"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ines Schwerdtner",
-   "slug": "ines_schwerdtner",
-   "snippet": "Publizistin, Bundestagsabgeordnete und seit Oktober 2024 Bundesvorsitzende der Partei Die Linke.",
-   "episodes": [
-    {
-     "date": "2025-07-15",
-     "title": "#772 - Ines Schwerdtner, Parteivorsitzende von Die Linke"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Irene Khan",
-   "slug": "irene_khan",
-   "snippet": "Juristin aus Bangladesch, UN-Sonderberichterstatterin für Meinungsfreiheit und frühere Generalsekretärin von Amnesty International.",
-   "episodes": [
-    {
-     "date": "2026-02-06",
-     "title": "#808 - UN-Sonderberichterstatterin für Meinungsfreiheit, Irene Khan"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Isabel Cademartori",
-   "slug": "isabel_cademartori",
-   "snippet": "Bundestagsabgeordnete (SPD) aus Mannheim und verkehrspolitische Sprecherin der SPD-Bundestagsfraktion.",
-   "episodes": [
-    {
-     "date": "2026-01-13",
-     "title": "#803 - Isabel Cademartori (SPD) über Verkehrs- & Außenpolitik"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Isabella Weber",
-   "slug": "isabella_weber",
-   "snippet": "Ökonomin und Professorin für Volkswirtschaftslehre an der University of Massachusetts Amherst; spricht über antifaschistische Wirtschaftspolitik und Energiekrise.",
-   "episodes": [
-    {
-     "date": "2026-10-13",
-     "title": "#856 - Isabella Weber über antifaschistische Wirtschaftspolitik"
+      "name": "Barbara Stollberg-Rilinger",
+      "slug": "barbara_stollberg_rilinger",
+      "snippet": "Historikerin der Frühen Neuzeit und Rektorin des Wissenschaftskollegs zu Berlin.",
+      "episodes": [
+        {
+          "date": "2025-07-22",
+          "title": "#773 - Historikerin Barbara Stollberg-Rilinger über die Frühe Neuzeit und Rituale"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-03-27",
-     "title": "#816 - Ökonomin Isabella Weber zur Energiekrise & Auswirkung des Irankriegs"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jan van Aken",
-   "slug": "jan_van_aken",
-   "snippet": "Politiker (Die Linke), Konfliktforscher und seit Oktober 2024 Co-Parteivorsitzender sowie Spitzenkandidat zur Bundestagswahl 2025.",
-   "episodes": [
-    {
-     "date": "2025-01-07",
-     "title": "#745 - Jan van Aken, Parteivorsitzender der Linken, zur Bundestagswahl 2025"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": true,
-   "in_existing_db": true
-  },
-  {
-   "name": "Jana Hensel",
-   "slug": "jana_hensel",
-   "snippet": "Autorin und Redakteurin der ZEIT mit Schwerpunkt Ostdeutschland und Gesellschaft; diskutiert bei „Der Entscheidende Punkt“.",
-   "episodes": [
-    {
-     "date": "2026-09-21",
-     "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Jason Stanley",
-   "slug": "jason_stanley",
-   "snippet": "US-amerikanischer Philosoph (University of Toronto, zuvor Yale) und Faschismusforscher.",
-   "episodes": [
-    {
-     "date": "2025-11-27",
-     "title": "#795 - Philosoph Jason Stanley über Faschismus in den USA"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jean Asselborn",
-   "slug": "jean_asselborn",
-   "snippet": "Luxemburgischer Politiker (LSAP) und langjähriger Außen- sowie Migrationsminister Luxemburgs (2004–2023).",
-   "episodes": [
-    {
-     "date": "2025-07-01",
-     "title": "#768 - Jean Asselborn, Ex-Außenminister Luxemburgs über Europa, USA & Israel"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jekaterina Schulmann",
-   "slug": "jekaterina_schulmann",
-   "snippet": "Russische Politikwissenschaftlerin im Berliner Exil; analysiert das politische System Russlands und den Ukrainekrieg.",
-   "episodes": [
-    {
-     "date": "2025-12-04",
-     "title": "#796 - Russische Politologin Jekaterina Schulmann über Putin & den Ukrainekrieg"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jens Brodersen",
-   "slug": "jens_brodersen",
-   "snippet": "Nachhaltigkeitsexperte und Podcaster („2045 – Design or Disaster“); regelmäßiger Gast im Wirtschaftsbriefing.",
-   "episodes": [
-    {
-     "date": "2025-06-30",
-     "title": "WIRTSCHAFTSBRIEFING | 30. Juni 2025 | Mindestlohn, Haushalt, Nato-Ziel"
+      "name": "Benjamin Düsberg",
+      "slug": "benjamin_duesberg",
+      "snippet": "Rechtsanwalt und Strafverteidiger in Berlin; spricht über den „Ulm 5“-Prozess und politisches Strafrecht.",
+      "episodes": [
+        {
+          "date": "2026-09-15",
+          "title": "#851 - Strafverteidiger Benjamin Düsberg über den \"Ulm 5\"- Prozess"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-26",
-     "title": "WIRTSCHAFTSBRIEFING | 26. Mai 2025 | Gaskraftwerke, Zolldrohung, Asylstopp"
+      "name": "Bert Hoffmann",
+      "slug": "bert_hoffmann",
+      "snippet": "Politikwissenschaftler und Lateinamerika-/Kuba-Experte am GIGA-Institut sowie Honorarprofessor an der FU Berlin.",
+      "episodes": [
+        {
+          "date": "2026-09-01",
+          "title": "#848 - Kuba-Experte Bert Hoffmann über die Geschichte & die aktuelle Lage"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-04-28",
-     "title": "WIRTSCHAFTSBRIEFING | 28. April 2025 | Ministerposten, Handelskrieg, Stagnation"
+      "name": "Birgit Mahnkopf",
+      "slug": "birgit_mahnkopf",
+      "snippet": "Politikwissenschaftlerin und emeritierte Professorin für Europäische Gesellschaftspolitik an der HWR Berlin.",
+      "episodes": [
+        {
+          "date": "2025-01-14",
+          "title": "#747 - Birgit Mahnkopf über \"grünen Kapitalismus\", Globalisierung & die Europäische Union"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-03-25",
-     "title": "WIRTSCHAFTSBRIEFING | 24. März 2025 | Klimabericht, Finanzpaket, Elterngeld"
+      "name": "Britta Renner",
+      "slug": "britta_renner",
+      "snippet": "Professorin für Psychologische Diagnostik und Gesundheitspsychologie an der Universität Konstanz; forscht zu Ernährungsverhalten.",
+      "episodes": [
+        {
+          "date": "2025-04-08",
+          "title": "#759 - Ernährungspsychologin Britta Renner über Konsumverantwortung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-17",
-     "title": "WIRTSCHAFTSBRIEFING | 17. Februar 2025 | Subventionen, Wahlkampf, Sicherheitskonferenz"
+      "name": "Caroline Lodemann",
+      "slug": "caroline_lodemann",
+      "snippet": "Politische Bundesgeschäftsführerin des Allgemeinen Deutschen Fahrrad-Clubs (ADFC); spricht über Verkehrspolitik und Radfahr-Lobbyismus.",
+      "episodes": [
+        {
+          "date": "2026-11-10",
+          "title": "#863 - Caroline Lodemann (ADFC) über Radfahr-Lobbyismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-01-26",
-     "title": "WIRTSCHAFTSBRIEFING | 26. Januar 2025 | Milliardäre, Strommix, Klimaabkommen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jens van Scherpenberg",
-   "slug": "jens_van_scherpenberg",
-   "snippet": "Historiker und Volkswirt (ehem. SWP); spricht über transatlantische Wirtschaftsbeziehungen und deutsche Außenpolitik.",
-   "episodes": [
-    {
-     "date": "2026-02-05",
-     "title": "#807 - Historiker Jens van Scherpenberg über deutsche \"Großmachtsucht\""
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jens-Christian Wagner",
-   "slug": "jens_christian_wagner",
-   "snippet": "Historiker und Leiter der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; engagiert gegen Geschichtsrevisionismus und Rechtsextremismus.",
-   "episodes": [
-    {
-     "date": "2025-04-22",
-     "title": "#761 - Historiker Jens-Christian Wagner (Leiter der Gedenkstätte KZ Buchenwald)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jette Nietzard",
-   "slug": "jette_nietzard",
-   "snippet": "Politikerin (Bündnis 90/Die Grünen) und Bundessprecherin der Grünen Jugend (2024–2025).",
-   "episodes": [
-    {
-     "date": "2025-09-23",
-     "title": "#780 - Jette Nietzard, Bundessprecherin der Grünen Jugend"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jimmy Wales",
-   "slug": "jimmy_wales",
-   "snippet": "US-amerikanischer Internetunternehmer und Mitgründer der Online-Enzyklopädie Wikipedia.",
-   "episodes": [
-    {
-     "date": "2025-11-14",
-     "title": "#792 - Jimmy Wales, Wikipedia's founder/co-founder"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Johanna Baehr",
-   "slug": "johanna_baehr",
-   "snippet": "Ozeanografin und Professorin für Klimamodellierung an der Universität Hamburg.",
-   "episodes": [
-    {
-     "date": "2025-11-13",
-     "title": "#791 - Ozean- & Klimaforscherin Johanna Baehr"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Judith Beyer",
-   "slug": "judith_beyer",
-   "snippet": "Professorin für Ethnologie mit Schwerpunkt politische Anthropologie (Universität Konstanz); spricht über Kirgistan und Myanmar.",
-   "episodes": [
-    {
-     "date": "2026-09-17",
-     "title": "#852 - Ethnologin Judith Beyer über Feldforschung in Kirgistan & Myanmar"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Judith Scheytt",
-   "slug": "judith_scheytt",
-   "snippet": "Klima- und Menschenrechtsaktivistin; spricht über Palästina-Aktivismus, Gaza-Flotilla und Medienkritik.",
-   "episodes": [
-    {
-     "date": "2025-12-22",
-     "title": "#800 - Aktivistin Judith Scheytt über die Gaza-Flotilla & ihre Preisaberkennung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jörg Baberowski",
-   "slug": "joerg_baberowski",
-   "snippet": "Osteuropahistoriker an der Humboldt-Universität zu Berlin; spricht über Putin, Herrschaft, Gewalt und liberale Demokratie.",
-   "episodes": [
-    {
-     "date": "2026-06-11",
-     "title": "#832 - Historiker Jörg Baberowski über Putin, Herrschaft & liberale Demokratie"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jörg Wagner",
-   "slug": "joerg_wagner",
-   "snippet": "Medienjournalist und langjähriger Moderator sowie Redakteur des radioeins-Medienmagazins (rbb).",
-   "episodes": [
-    {
-     "date": "2026-01-06",
-     "title": "#801 - Jörg Wagner über Medienjournalismus, Medienpolitik & seine Karriere"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jürgen Angelow",
-   "slug": "juergen_angelow",
-   "snippet": "Historiker und Militärhistoriker (Universität Potsdam); spricht über den Ukrainekrieg, den Ersten Weltkrieg und Bündnissysteme.",
-   "episodes": [
-    {
-     "date": "2026-12-03",
-     "title": "#867 - Historiker Jürgen Angelow über Ukrainekrieg, Erster Weltkrieg & Bündnisse"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Jürgen Kornmeier",
-   "slug": "juergen_kornmeier",
-   "snippet": "Mathematiker, Neurobiologe und Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) in Freiburg.",
-   "episodes": [
-    {
-     "date": "2026-07-16",
-     "title": "#838 - Neurobiologe Jürgen Kornmeier über \"Grenzgebiete der Psychologie\""
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Kai Ambos",
-   "slug": "kai_ambos",
-   "snippet": "Straf- und Völkerrechtler an der Universität Göttingen; spricht über Gaza, Sudan, Myanmar, Völkermordrecht und Staatsräson.",
-   "episodes": [
-    {
-     "date": "2026-12-11",
-     "title": "#869 - Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Karim El-Gawhary",
-   "slug": "karim_el_gawhary",
-   "snippet": "Deutsch-ägyptischer Journalist und langjähriger Nahost-Korrespondent (ORF/ARD) in Kairo.",
-   "episodes": [
-    {
-     "date": "2026-10-15",
-     "title": "#857 - Journalist & Nahost-Korrespondent Karim El-Gawhary"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Kimberlé Crenshaw",
-   "slug": "kimberle_crenshaw",
-   "snippet": "US-amerikanische Juristin, Bürgerrechtlerin (UCLA/Columbia) und Mitbegründerin der Critical Race Theory.",
-   "episodes": [
-    {
-     "date": "2026-06-03",
-     "title": "#830 - Kimberlé Crenshaw (Critical Race Theory)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Klaus Dörre",
-   "slug": "klaus_doerre",
-   "snippet": "Arbeits-, Industrie- und Wirtschaftssoziologe (emeritierter Professor der Universität Jena); forscht zu Kapitalismus, Klassen und Demokratie.",
-   "episodes": [
-    {
-     "date": "2025-11-20",
-     "title": "#793 - Soziologe Klaus Dörre über Klassen, Kapitalismus & Demokratie"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Lea Ypi",
-   "slug": "lea_ypi",
-   "snippet": "Albanisch-britische Politikwissenschaftlerin und Professorin für Politische Theorie an der London School of Economics (LSE).",
-   "episodes": [
-    {
-     "date": "2025-11-25",
-     "title": "#794 - Philosophin Lea Ypi"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Leonhard Horowski",
-   "slug": "leonhard_horowski",
-   "snippet": "Historiker und Sachbuchautor zur europäischen Adels- und Hofgeschichte der Frühen Neuzeit.",
-   "episodes": [
-    {
-     "date": "2025-11-04",
-     "title": "#789 - Historiker Leonhard Horowski über Königshäuser & den Adel"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Linda Breitlauch",
-   "slug": "linda_breitlauch",
-   "snippet": "Medienwissenschaftlerin und Professorin für Game Design an der Hochschule Trier.",
-   "episodes": [
-    {
-     "date": "2025-08-07",
-     "title": "#777 - Linda Breitlauch über Game Design & Design von politischen Systemen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Manon Garcia",
-   "slug": "manon_garcia",
-   "snippet": "Französische Philosophin und Professorin für Praktische Philosophie (FU Berlin) mit Schwerpunkt feministische und politische Philosophie.",
-   "episodes": [
-    {
-     "date": "2026-04-16",
-     "title": "#820 - Philosopher Manon Garcia on male violence & patriarchy"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Maral Koohestanian",
-   "slug": "maral_koohestanian",
-   "snippet": "Politikerin (Volt), Wiesbadener Stadträtin und Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025.",
-   "episodes": [
-    {
-     "date": "2025-02-07",
-     "title": "#752 - VOLT-Spitzenkandidatin Maral Koohestanian | Bundestagswahl 2025"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Marie-Christine Heinze",
-   "slug": "marie_christine_heinze",
-   "snippet": "Sozialanthropologin und Präsidentin des Bonner Nahost-Thinktanks CARPO mit Schwerpunkt Jemen.",
-   "episodes": [
-    {
-     "date": "2025-03-06",
-     "title": "#757 - Jemen-Expertin Marie-Christine Heinze über den Krieg & die Huthis"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Marina Kormbaki",
-   "slug": "marina_kormbaki",
-   "snippet": "Politikjournalistin im Hauptstadtbüro des SPIEGEL; diskutiert bei „Der Entscheidende Punkt“ über die Landtagswahlen 2026.",
-   "episodes": [
-    {
-     "date": "2026-09-21",
-     "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Martyna Linartas",
-   "slug": "martyna_linartas",
-   "snippet": "Politikwissenschaftlerin, Ungleichheitsforscherin (ungleichheit.info) und Autorin zur Besteuerung und Umverteilung von Vermögen.",
-   "episodes": [
-    {
-     "date": "2025-06-05",
-     "title": "#765 - Ungleichheitsforscherin Martyna Linartas über Umverteilung von Reichtum"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Maurice Höfgen",
-   "slug": "maurice_hoefgen",
-   "snippet": "Ökonom, Publizist („Geld für die Welt“, MMT) und Co-Host des Jung-&-Naiv-Wirtschaftsbriefings.",
-   "episodes": [
-    {
-     "date": "2025-07-14",
-     "title": "WIRTSCHAFTSBRIEFING | 14. Juli 2025 | Steuersenkung, Bitcoin-Hype, Zollstreit"
+      "name": "Catherine Royle",
+      "slug": "catherine_royle",
+      "snippet": "Britische Diplomatin (ehem. Botschafterin in Venezuela) und Principal des Somerville College, University of Oxford.",
+      "episodes": [
+        {
+          "date": "2026-12-01",
+          "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-30",
-     "title": "WIRTSCHAFTSBRIEFING | 30. Juni 2025 | Mindestlohn, Haushalt, Nato-Ziel"
+      "name": "Catrin Misselhorn",
+      "slug": "catrin_misselhorn",
+      "snippet": "Professorin für Philosophie an der Universität Göttingen mit Schwerpunkt KI- und Roboter-Ethik.",
+      "episodes": [
+        {
+          "date": "2026-06-25",
+          "title": "#835 - Philosophin Catrin Misselhorn über KI- & Roboter-Ethik"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-16",
-     "title": "WIRTSCHAFTSBRIEFING | 16. Juni 2025 | Maskenskandal, Investitionsbooster, Erben"
+      "name": "Charlotte Becker",
+      "slug": "charlotte_becker",
+      "snippet": "Vorständin der Entwicklungs- und Nothilfeorganisation Oxfam Deutschland; spricht über globale Ungleichheit.",
+      "episodes": [
+        {
+          "date": "2026-01-22",
+          "title": "#805 - Oxfam-Chefin Charlotte Becker über Ungleichheitsbekämpfung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-26",
-     "title": "WIRTSCHAFTSBRIEFING | 26. Mai 2025 | Gaskraftwerke, Zolldrohung, Asylstopp"
+      "name": "Christian Drosten",
+      "slug": "christian_drosten",
+      "snippet": "Virologe sowie Direktor des Instituts für Virologie an der Charité Berlin.",
+      "episodes": [
+        {
+          "date": "2025-01-03",
+          "title": "#744 - Virologe Christian Drosten"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-12",
-     "title": "WIRTSCHAFTSBRIEFING | 12. Mai 2025 | SPD-Spitze, Asylstopp, Zollkrieg"
+      "name": "Christian Huberts",
+      "slug": "christian_huberts",
+      "snippet": "Kultur- und Medienwissenschaftler sowie Publizist zu digitalen Spielen; spricht über GTA 6 und Ideologie in Computerspielen.",
+      "episodes": [
+        {
+          "date": "2026-11-24",
+          "title": "#866 - Christian Huberts über GTA 6 & Ideologie in Computerspielen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-04-28",
-     "title": "WIRTSCHAFTSBRIEFING | 28. April 2025 | Ministerposten, Handelskrieg, Stagnation"
+      "name": "Christian Neuhäuser",
+      "slug": "christian_neuhaeuser",
+      "snippet": "Professor für Praktische Philosophie an der TU Dortmund; forscht zu Wirtschaftsethik, Reichtumskritik und Kapitalismus.",
+      "episodes": [
+        {
+          "date": "2025-08-05",
+          "title": "#776 - Philosoph Christian Neuhäuser über Reichtum, Herrschaft & Kapitalismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-04-07",
-     "title": "WIRTSCHAFTSBRIEFING | 7. April 2025 | Börsencrash, Zölle, Koalitions-Leaks"
+      "name": "Christina Morina",
+      "slug": "christina_morina",
+      "snippet": "Zeithistorikerin und Professorin für Allgemeine Geschichte an der Universität Bielefeld; spricht über liberale Demokratie in BRD und USA.",
+      "episodes": [
+        {
+          "date": "2026-05-27",
+          "title": "#828 - Historikerin Christina Morina über liberale Demokratie, BRD & USA"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-03-25",
-     "title": "WIRTSCHAFTSBRIEFING | 24. März 2025 | Klimabericht, Finanzpaket, Elterngeld"
+      "name": "Christoph Safferling",
+      "slug": "christoph_safferling",
+      "snippet": "Professor für Straf- und Völkerrecht (FAU Erlangen-Nürnberg) und Direktor der Internationalen Akademie Nürnberger Prinzipien.",
+      "episodes": [
+        {
+          "date": "2026-05-13",
+          "title": "#826 - Christoph Safferling über die Nürnberger Prozesse, Völkerrecht & Altnazis"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-03-10",
-     "title": "WIRTSCHAFTSBRIEFING | 10. März 2025 | Schuldenpaket, Sondierung, Anleihebeben"
+      "name": "Clara Mattei",
+      "slug": "clara_mattei",
+      "snippet": "Italienische Ökonomin und Hochschullehrerin in den USA; forscht zur politischen Ökonomie und Geschichte der Austeritätspolitik.",
+      "episodes": [
+        {
+          "date": "2026-04-21",
+          "title": "#822 - Economist Clara Mattei on the history of austerity politics"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-26",
-     "title": "WIRTSCHAFTSBRIEFING | 26. Februar 2025 | Wahl, Sondervermögen, Kauflaune"
+      "name": "Claudia Roth",
+      "slug": "claudia_roth",
+      "snippet": "Bundestagsabgeordnete und frühere Kulturstaatsministerin sowie Parteivorsitzende (Bündnis 90/Die Grünen); spricht über Rechtsruck, Kulturpolitik und Nahost.",
+      "episodes": [
+        {
+          "date": "2026-11-04",
+          "title": "#862 - Claudia Roth (Grüne) über Rechtsruck, Weimer, Berlinale & Kritik an Israel"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-17",
-     "title": "WIRTSCHAFTSBRIEFING | 17. Februar 2025 | Subventionen, Wahlkampf, Sicherheitskonferenz"
+      "name": "Collien Fernandes",
+      "slug": "collien_fernandes",
+      "snippet": "Fernsehmoderatorin, Schauspielerin und Autorin; engagiert sich gegen sexualisierte digitale Gewalt.",
+      "episodes": [
+        {
+          "date": "2026-06-18",
+          "title": "#833 - Collien Fernandes über digitale Gewalt, Männerherrschaft & Feminismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-10",
-     "title": "WIRTSCHAFTSBRIEFING | 10. Februar 2025 | TV-Duell, Asyl, VOLT"
+      "name": "Constanze Janda",
+      "slug": "constanze_janda",
+      "snippet": "Rechtswissenschaftlerin an der Universität Speyer und Mitglied der Rentenkommission; spricht über die Zukunft der Rente.",
+      "episodes": [
+        {
+          "date": "2026-11-17",
+          "title": "#865 - Constanze Janda über die Zukunft der Rente & die Rentenkommission"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-03",
-     "title": "WIRTSCHAFTSBRIEFING | 3. Februar 2025 | Handelskrieg, AfD-Abstimmung, Sofortprogramm"
+      "name": "Constanze Kurz",
+      "slug": "constanze_kurz",
+      "snippet": "Informatikerin, Sachbuchautorin (netzpolitik.org) und langjährige Sprecherin des Chaos Computer Clubs (CCC).",
+      "episodes": [
+        {
+          "date": "2026-05-21",
+          "title": "#827 - Constanze Kurz (Chaos Computer Club) über Palantir & KI-Modelle"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-01-26",
-     "title": "WIRTSCHAFTSBRIEFING | 26. Januar 2025 | Milliardäre, Strommix, Klimaabkommen"
+      "name": "Dan Savage",
+      "slug": "dan_savage",
+      "snippet": "US-amerikanischer Journalist, Autor („Savage Love“) und LGBT-Bürgerrechtsaktivist.",
+      "episodes": [
+        {
+          "date": "2025-10-02",
+          "title": "#783 - Dan Savage on Epstein, Trump, queer rights, fascism & monogamy"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-01-20",
-     "title": "WIRTSCHAFTSBRIEFING | 20. Januar 2025 | Trump, Kapitalerträge, \"Grünes Wachstum\""
+      "name": "Daniel Gerlach",
+      "slug": "daniel_gerlach",
+      "snippet": "Orientalist, Publizist und Chefredakteur des Nahost-Magazins zenith; spricht über Iran, Israel, Gaza und US-Nahostpolitik.",
+      "episodes": [
+        {
+          "date": "2026-03-17",
+          "title": "#814 - Nahost-Experte Daniel Gerlach über USA & Israel vs. Iran"
+        },
+        {
+          "date": "2025-07-31",
+          "title": "#775 - Nahost-Experte Daniel Gerlach zu Gaza, Israel & die Palästinafrage"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
     },
     {
-     "date": "2025-01-13",
-     "title": "WIRTSCHAFTSBRIEFING | 13. Januar 2025 | Wahlprogramme, Krankentage, Arbeitspflicht"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Mazen El-Danaf",
-   "slug": "mazen_el_danaf",
-   "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Metin Tolan",
-   "slug": "metin_tolan",
-   "snippet": "Experimenteller Physiker (TU Dortmund), früherer Präsident der Universität Göttingen; spricht über Hochschulpolitik und Kernfusion.",
-   "episodes": [
-    {
-     "date": "2026-09-29",
-     "title": "#854 - Physiker Metin Tolan über Hochschulpolitik, Exzellenzunis, Kernfusion & Star Trek"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Michael Hampe",
-   "slug": "michael_hampe",
-   "snippet": "Philosoph und emeritierter Lehrstuhlinhaber der ETH Zürich; spricht über Big Tech, Sozialdarwinismus, Faschismus und Aufklärung.",
-   "episodes": [
-    {
-     "date": "2026-10-20",
-     "title": "#858 - Philosoph Michael Hampe über Big Tech, Sozialdarwinismus, Faschismus & die Krise der Aufklärung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Michael Kretschmer",
-   "slug": "michael_kretschmer",
-   "snippet": "Politiker (CDU) und seit Dezember 2017 Ministerpräsident des Freistaates Sachsen.",
-   "episodes": [
-    {
-     "date": "2025-07-07",
-     "title": "#770 - Sachsens Ministerpräsident Michael Kretschmer (CDU)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Michael Lüders",
-   "slug": "michael_lueders",
-   "snippet": "Nahost-Publizist, früherer Präsident der Deutsch-Arabischen Gesellschaft und BSW-Spitzenkandidat zur Berlin-Wahl 2026.",
-   "episodes": [
-    {
-     "date": "2026-08-26",
-     "title": "#847 - Michael Lüders, Spitzenkandidat des BSW | Berlin-Wahl 2026"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": true,
-   "in_existing_db": true
-  },
-  {
-   "name": "Michal Halev",
-   "slug": "michal_halev",
-   "snippet": "Israelische Mutter, die ihren Sohn am 7. Oktober 2023 verlor; Gast im ersten Teil der „Palastrevolution 2025“.",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Miriam Rehm",
-   "slug": "miriam_rehm",
-   "snippet": "Ökonomin und Professorin für Sozioökonomie (Empirische Ungleichheitsforschung) an der Universität Duisburg-Essen.",
-   "episodes": [
-    {
-     "date": "2026-10-23",
-     "title": "#859 - Ungleichheitsforscherin Miriam Rehm (Professorin für Sozioökonomie, Uni Duisburg-Essen)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Mohammad Abuajwa",
-   "slug": "mohammad_abuajwa",
-   "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Mojib Latif",
-   "slug": "mojib_latif",
-   "snippet": "Meteorologe, Ozeanograph und Klimaforscher am GEOMAR Kiel sowie Präsident der Akademie der Wissenschaften in Hamburg.",
-   "episodes": [
-    {
-     "date": "2025-01-16",
-     "title": "#748 - Klimaforscher Mojib Latif über das Versagen der Menschheit"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Moritz Schularick",
-   "slug": "moritz_schularick",
-   "snippet": "Ökonom und seit 2023 Präsident des Kiel Instituts für Weltwirtschaft (IfW).",
-   "episodes": [
-    {
-     "date": "2025-09-09",
-     "title": "Tilo im Gespräch mit Ökonom Moritz Schularick (Präsident des Kiel Instituts für Weltwirtschaft)"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Nadia Zaboura",
-   "slug": "nadia_zaboura",
-   "snippet": "Kommunikations- und Politikwissenschaftlerin sowie Medienkritikerin; diskutiert über Nahost-Berichterstattung.",
-   "episodes": [
-    {
-     "date": "2025-12-11",
-     "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Nick Maynard",
-   "slug": "nick_maynard",
-   "snippet": "Chirurg am Oxford University Hospital und Vorsitzender von Medical Aid for Palestinians (MAP), mehrfach in Gaza im Einsatz.",
-   "episodes": [
-    {
-     "date": "2026-12-01",
-     "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Nora Seitz",
-   "slug": "nora_seitz",
-   "snippet": "Fleischermeisterin und seit 2025 Bundestagsabgeordnete (CDU) aus Chemnitz.",
-   "episodes": [
-    {
-     "date": "2025-03-20",
-     "title": "#758 - Neu im Bundestag: Nora Seitz (CDU) über Fleisch & Unternehmertum"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Noy Katsman",
-   "slug": "noy_katsman",
-   "snippet": "Israelischer Friedensaktivist, dessen Bruder Hayim Katsman am 7. Oktober 2023 ermordet wurde; Gast der „Palastrevolution 2025“.",
-   "episodes": [
-    {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Olaf Scholz",
-   "slug": "olaf_scholz",
-   "snippet": "Politiker (SPD) und neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025).",
-   "episodes": [
-    {
-     "date": "2025-02-14",
-     "title": "#754 - Bundeskanzler Olaf Scholz über die Zukunft der Menschheit"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Oliver Schröm",
-   "slug": "oliver_schroem",
-   "snippet": "Investigativjournalist und Buchautor; spricht über die Ermittlungen zur Nord-Stream-Sabotage.",
-   "episodes": [
-    {
-     "date": "2026-05-05",
-     "title": "#824 - Investigativjournalist Oliver Schröm über die Nord-Stream-Sabotage"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": true,
-   "in_existing_db": true
-  },
-  {
-   "name": "Omer Bartov",
-   "slug": "omer_bartov",
-   "snippet": "Israelisch-US-amerikanischer Historiker und Professor für Holocaust- und Völkermordstudien an der Brown University.",
-   "episodes": [
-    {
-     "date": "2025-10-07",
-     "title": "#784 - Genozid-Forscher Omer Bartov über Gaza, Israel & den Westen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Paula Piechotta",
-   "slug": "paula_piechotta",
-   "snippet": "Bundestagsabgeordnete (Bündnis 90/Die Grünen) und Fachärztin für Radiologie; spricht über Jens Spahns Maskenaffäre und Gesundheitspolitik.",
-   "episodes": [
-    {
-     "date": "2026-12-10",
-     "title": "#868 - Gesundheitspolitikerin Paula Piechotta über Spahns Maskenaffäre"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Peter Tschentscher",
-   "slug": "peter_tschentscher",
-   "snippet": "Politiker (SPD) und seit März 2018 Erster Bürgermeister der Freien und Hansestadt Hamburg.",
-   "episodes": [
-    {
-     "date": "2025-05-23",
-     "title": "#763 - Hamburgs Bürgermeister Peter Tschentscher (SPD)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Philip Manow",
-   "slug": "philip_manow",
-   "snippet": "Politikwissenschaftler (Universität Siegen, zuvor Bremen); forscht zu vergleichender politischer Ökonomie, Demokratie und Populismus.",
-   "episodes": [
-    {
-     "date": "2025-10-31",
-     "title": "#788 - Philip Manow über Populismus, Demokratie & Politische Theorie"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Philipp Ruch",
-   "slug": "philipp_ruch",
-   "snippet": "Philosoph, Aktionskünstler und Gründer sowie künstlerischer Leiter des Zentrums für Politische Schönheit (ZPS).",
-   "episodes": [
-    {
-     "date": "2025-09-18",
-     "title": "#779 - Philipp Ruch, Gründer des Zentrums für Politische Schönheit"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Quinn Slobodian",
-   "slug": "quinn_slobodian",
-   "snippet": "Kanadischer Zeithistoriker und Professor an der Boston University; forscht zur Geschichte des Neoliberalismus und Rechtslibertarismus.",
-   "episodes": [
-    {
-     "date": "2026-03-09",
-     "title": "#813 - Historian Quinn Slobodian on Elon Musk & techno kings"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Rainer Mühlhoff",
-   "slug": "rainer_muehlhoff",
-   "snippet": "Philosoph und Mathematiker, Professor für Ethik der Künstlichen Intelligenz an der Universität Osnabrück.",
-   "episodes": [
-    {
-     "date": "2026-04-02",
-     "title": "#818 - Philosoph Rainer Mühlhoff über Künstliche Intelligenz & Faschismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Richard David Precht",
-   "slug": "richard_david_precht",
-   "snippet": "Philosoph, Publizist und Bestsellerautor; spricht über Gaza, Meinungsfreiheit, Medien und Ukraine.",
-   "episodes": [
-    {
-     "date": "2025-10-14",
-     "title": "#786 - Richard David Precht über Gaza, Meinungsfreiheit & Pressefreiheit"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Robin Celikates",
-   "slug": "robin_celikates",
-   "snippet": "Professor für Praktische Philosophie und Sozialphilosophie (FU Berlin); spricht über AfD, Faschismus und Demokratiekrisen.",
-   "episodes": [
-    {
-     "date": "2026-10-06",
-     "title": "#855 - Philosoph Robin Celikates über AfD, Faschismus, Kampf gegen Links & die Krise des Systems"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ronen Steinke",
-   "slug": "ronen_steinke",
-   "snippet": "Jurist, Buchautor und rechtspolitischer Redakteur der Süddeutschen Zeitung; spricht über Meinungsfreiheit, Verfassungsschutz und Völkerrecht.",
-   "episodes": [
-    {
-     "date": "2026-04-30",
-     "title": "#823 - Jurist & Autor Ronen Steinke über Meinungsfreiheit, Verfassungsschutz & Völkermord"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": true,
-   "in_existing_db": true
-  },
-  {
-   "name": "Rosa Burç",
-   "slug": "rosa_burc",
-   "snippet": "Soziologin und Politikwissenschaftlerin am Deutschen Zentrum für Integrations- und Migrationsforschung (DeZIM); forscht zu Kurdistan und Rojava.",
-   "episodes": [
-    {
-     "date": "2026-03-31",
-     "title": "#817 - Soziologin Rosa Burç über Kurden, Kurdistan & Rojava"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Sabine Nuss",
-   "slug": "sabine_nuss",
-   "snippet": "Politikwissenschaftlerin, Publizistin und frühere Geschäftsführerin des Karl Dietz Verlags Berlin; forscht zu Privateigentum und Gemeingütern.",
-   "episodes": [
-    {
-     "date": "2025-10-01",
-     "title": "#782 - Sabine Nuss über Privateigentum und Vergesellschaftung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Sahra Wagenknecht",
-   "slug": "sahra_wagenknecht",
-   "snippet": "Bundestagsabgeordnete, Publizistin sowie Gründerin und Vorsitzende des Bündnisses Sahra Wagenknecht (BSW).",
-   "episodes": [
-    {
-     "date": "2025-02-10",
-     "title": "#753 - Sahra Wagenknecht (BSW-Vorsitzende) | Bundestagswahl 2025"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": true,
-   "in_existing_db": true
-  },
-  {
-   "name": "Sari Nusseibeh",
-   "slug": "sari_nusseibeh",
-   "snippet": "Palästinensischer Philosoph, früherer Präsident der Al-Quds-Universität und ehemaliger PLO-Vertreter in Jerusalem.",
-   "episodes": [
-    {
-     "date": "2026-07-30",
-     "title": "#842 - Philosoph Sari Nusseibeh über Frieden zwischen Israelis & Palästinensern"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Sebastian Huhnholz",
-   "slug": "sebastian_huhnholz",
-   "snippet": "Politikwissenschaftler (LMU München / Hamburger Institut für Sozialforschung); forscht zu Fiskal- und Ideengeschichte.",
-   "episodes": [
-    {
-     "date": "2025-12-16",
-     "title": "#799 - Politologe Sebastian Huhnholz über Herrschaft, Steuern, Schulden & den Fiskus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Stefan Kühl",
-   "slug": "stefan_kuehl",
-   "snippet": "Professor für Organisationssoziologie an der Universität Bielefeld und Organisationsberater.",
-   "episodes": [
-    {
-     "date": "2026-06-23",
-     "title": "#834 - Soziologe Stefan Kühl über Management, Organisation & Herrschaft"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Steffen Krach",
-   "slug": "steffen_krach",
-   "snippet": "Regionspräsident von Hannover und SPD-Spitzenkandidat für Berlin; früherer Berliner Staatssekretär für Wissenschaft.",
-   "episodes": [
-    {
-     "date": "2026-08-13",
-     "title": "#845 - Steffen Krach, Spitzenkandidat der SPD | Berlin"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Steffi Lemke",
-   "slug": "steffi_lemke",
-   "snippet": "Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und Bundesumweltministerin (2021–2025).",
-   "episodes": [
-    {
-     "date": "2025-01-28",
-     "title": "#750 - Bundesumweltministerin Steffi Lemke (Die Grünen)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Stephan Detjen",
-   "slug": "stephan_detjen",
-   "snippet": "Chefkorrespondent und Leiter des Hauptstadtstudios des Deutschlandradios.",
-   "episodes": [
-    {
-     "date": "2025-12-11",
-     "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Stephan Lessenich",
-   "slug": "stephan_lessenich",
-   "snippet": "Soziologe und Direktor des Instituts für Sozialforschung (IfS) in Frankfurt am Main.",
-   "episodes": [
-    {
-     "date": "2025-01-23",
-     "title": "#749 - Soziologe Stephan Lessenich über die großen Illusionen der Deutschen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Sven Beckert",
-   "slug": "sven_beckert",
-   "snippet": "Historiker und Professor für amerikanische Geschichte an der Harvard University; erforscht die globale Geschichte des Kapitalismus.",
-   "episodes": [
-    {
-     "date": "2026-01-08",
-     "title": "#802 - Historiker Sven Beckert über die Geschichte des Kapitalismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Tankred Stöbe",
-   "slug": "tankred_stoebe",
-   "snippet": "Internist, Notfallmediziner und ehemaliger Präsident der deutschen Sektion von Ärzte ohne Grenzen.",
-   "episodes": [
-    {
-     "date": "2026-12-01",
-     "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Thomas Biebricher",
-   "slug": "thomas_biebricher",
-   "snippet": "Politikwissenschaftler (Goethe-Universität Frankfurt) mit Schwerpunkt Politische Theorie, Konservatismus und Neoliberalismus.",
-   "episodes": [
-    {
-     "date": "2026-11-03",
-     "title": "#861 - Thomas Biebricher über die Krise der Konservativen & Neoliberalismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Thomas Schüller",
-   "slug": "thomas_schueller",
-   "snippet": "Römisch-katholischer Theologe und Direktor des Instituts für Kanonisches Recht an der Universität Münster.",
-   "episodes": [
-    {
-     "date": "2025-10-16",
-     "title": "#787 - Theologe Thomas Schüller über die Trennung von Staat & Kirche"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Thomas Wiegold",
-   "slug": "thomas_wiegold",
-   "snippet": "Fachjournalist für Sicherheits- und Verteidigungspolitik sowie Militär und Bundeswehr (Augen geradeaus!).",
-   "episodes": [
-    {
-     "date": "2026-04-13",
-     "title": "#819 - Militärexperte Thomas Wiegold über Bundeswehr, NATO, Iran & Ukraine"
+      "name": "Dennis Radtke",
+      "slug": "dennis_radtke",
+      "snippet": "Europaabgeordneter (CDU) und Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA).",
+      "episodes": [
+        {
+          "date": "2025-06-23",
+          "title": "#767 - Dennis Radtke, Chef des CDU-Sozialflügels CDA"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-03-04",
-     "title": "#756 - Militärexperte Thomas Wiegold über das Ende der NATO & die neue Weltordnung"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Tilman Reitz",
-   "slug": "tilman_reitz",
-   "snippet": "Professor für Wissenssoziologie und Gesellschaftstheorie an der Universität Jena; spricht über Eigentums- und Herrschaftsverhältnisse.",
-   "episodes": [
-    {
-     "date": "2026-11-12",
-     "title": "#864 - Soziologe Tilman Reitz über die Eigentums- & Herrschaftsverhältnisse"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Tilo Wesche",
-   "slug": "tilo_wesche",
-   "snippet": "Professor für Praktische Philosophie an der Universität Oldenburg; forscht zu Rechten der Natur und Eigentumstheorie.",
-   "episodes": [
-    {
-     "date": "2026-05-28",
-     "title": "#829 - Philosoph Tilo Wesche über die Rechte der Natur, Eigentum & Kolonialismus"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Tom Høyem",
-   "slug": "tom_hyem",
-   "snippet": "Dänisch-deutscher Politiker (Centrum-Demokraterne / FDP), früherer dänischer Grönlandminister (1982–1987).",
-   "episodes": [
-    {
-     "date": "2026-02-19",
-     "title": "#809 - Ex-Grönlandminister Dänemarks, Tom Høyem"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Tom Krebs",
-   "slug": "tom_krebs",
-   "snippet": "Professor für Makroökonomik an der Universität Mannheim und Mitglied der Mindestlohnkommission; spricht über Wirtschaftspolitik.",
-   "episodes": [
-    {
-     "date": "2026-09-24",
-     "title": "#853 - Ökonom Tom Krebs über Wege aus der Krise & neoliberale Märchen"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ulrike Herrmann",
-   "slug": "ulrike_herrmann",
-   "snippet": "Wirtschaftskorrespondentin der taz und Sachbuchautorin; Stammgast bei „Der Entscheidende Punkt“.",
-   "episodes": [
-    {
-     "date": "2026-05-06",
-     "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+      "name": "Diba Mirzaei",
+      "slug": "diba_mirzaei",
+      "snippet": "Politikwissenschaftlerin und Iran-Forscherin am GIGA-Institut für Nahost-Studien in Hamburg.",
+      "episodes": [
+        {
+          "date": "2026-03-24",
+          "title": "#815 - Iran-Forscherin Diba Mirzaei zum Krieg & zur Geschichte"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2026-01-20",
-     "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+      "name": "Dror Etkes",
+      "slug": "dror_etkes",
+      "snippet": "Israelischer Menschenrechtsaktivist (Kerem Navot) und Experte für die israelische Siedlungspolitik im Westjordanland.",
+      "episodes": [
+        {
+          "date": "2026-08-04",
+          "title": "#843 - Siedlungsbau-Experte Dror Etkes über die israelische Gesellschaft"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-06-22",
-     "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      "name": "Elif Eralp",
+      "slug": "elif_eralp",
+      "snippet": "Juristin, Mitglied des Berliner Abgeordnetenhauses und Spitzenkandidatin (Die Linke) zur Berlin-Wahl 2026.",
+      "episodes": [
+        {
+          "date": "2026-09-03",
+          "title": "#849 - Elif Eralp, Spitzenkandidatin der Linken | Berlin-Wahl 2026"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-05-07",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+      "name": "Eva von Redecker",
+      "slug": "eva_von_redecker",
+      "snippet": "Philosophin, Autorin und Kritische Theoretikerin; spricht über Autoritarismus, Eigentum und neuen Faschismus.",
+      "episodes": [
+        {
+          "date": "2026-03-03",
+          "title": "#811 - Philosophin Eva von Redecker über den neuen Faschismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     },
     {
-     "date": "2025-02-24",
-     "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Ussama Makdisi",
-   "slug": "ussama_makdisi",
-   "snippet": "Palästinensisch-US-amerikanischer Historiker und Professor für Geschichte des modernen Nahen Ostens an der UC Berkeley.",
-   "episodes": [
+      "name": "Evan Osnos",
+      "slug": "evan_osnos",
+      "snippet": "US-amerikanischer Journalist (The New Yorker) und Sachbuchautor; spricht über Superreiche, Big Tech und US-Politik.",
+      "episodes": [
+        {
+          "date": "2026-04-20",
+          "title": "#821 - Journalist Evan Osnos on the ultra rich, Mark Zuckerberg & megayachts"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
     {
-     "date": "2025-05-13",
-     "title": "#762 - Palestinian American historian Ussama Makdisi on Gaza, Palestine & Israel"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Werner Graf",
-   "slug": "werner_graf",
-   "snippet": "Co-Vorsitzender und Fraktionschef der Berliner Grünen sowie Spitzenkandidat (Bündnis 90/Die Grünen) zur Berlin-Wahl 2026.",
-   "episodes": [
+      "name": "Felix Banaszak",
+      "slug": "felix_banaszak",
+      "snippet": "Bundestagsabgeordneter und seit November 2024 Bundesvorsitzender von Bündnis 90/Die Grünen.",
+      "episodes": [
+        {
+          "date": "2026-05-12",
+          "title": "#825 - Grünen-Parteivorsitzender Felix Banaszak"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
     {
-     "date": "2026-08-17",
-     "title": "#846 - Werner Graf, Spitzenkandidat der Grünen | Berlin-Wahl 2026"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Wolfgang Benz",
-   "slug": "wolfgang_benz",
-   "snippet": "Zeithistoriker und emeritierter Leiter des Zentrums für Antisemitismusforschung der TU Berlin.",
-   "episodes": [
+      "name": "Franz-Stefan Gady",
+      "slug": "franz_stefan_gady",
+      "snippet": "Österreichischer Militäranalyst und Sicherheitsberater (IISS/CNAS); spricht über Kriegführung, Ukraine und Verteidigungspolitik.",
+      "episodes": [
+        {
+          "date": "2026-01-15",
+          "title": "#804 - Militäranalyst Franz-Stefan Gady über die Zukunft von Krieg"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
     {
-     "date": "2025-07-10",
-     "title": "#771 - Historiker Wolfgang Benz über Faschismus, Demokratie & Parallelen zu früher"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Wolfgang Kaleck",
-   "slug": "wolfgang_kaleck",
-   "snippet": "Straf- und Menschenrechtsanwalt sowie Gründer und Generalsekretär des European Center for Constitutional and Human Rights (ECCHR).",
-   "episodes": [
+      "name": "Gabriel Zucman",
+      "slug": "gabriel_zucman",
+      "snippet": "Französischer Ökonom (UC Berkeley / Paris School of Economics), Direktor des EU Tax Observatory; bekannt für Konzepte zur Milliardärssteuer.",
+      "episodes": [
+        {
+          "date": "2026-01-26",
+          "title": "#806 - Ökonom Gabriel Zucman über die Besteuerung von Milliardären"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
     {
-     "date": "2025-02-20",
-     "title": "#755 - Menschenrechtsanwalt Wolfgang Kaleck (ECCHR)"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Xavier Abu Eid",
-   "slug": "xavier_abu_eid",
-   "snippet": "Palästinensischer Politikwissenschaftler und früherer Berater der PLO-Verhandlungsabteilung aus Beit Jala.",
-   "episodes": [
+      "name": "Georg Diez",
+      "slug": "georg_diez",
+      "snippet": "Journalist, Kolumnist und Buchautor; spricht über Neoliberalismus der 1990er-Jahre, Klimakrise und Demokratie.",
+      "episodes": [
+        {
+          "date": "2025-06-10",
+          "title": "#766 - Autor Georg Diez über die Fehler in den 1990er & die Probleme der Gegenwart"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
     {
-     "date": "2026-07-28",
-     "title": "#841 - Xavier Abu Eid, palästinensischer Politikwissenschaftler"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Yasmin Fahimi",
-   "slug": "yasmin_fahimi",
-   "snippet": "Politikerin (SPD), frühere SPD-Generalsekretärin und seit Mai 2022 Vorsitzende des Deutschen Gewerkschaftsbundes (DGB).",
-   "episodes": [
+      "name": "Georg Restle",
+      "slug": "georg_restle",
+      "snippet": "Journalist und Redaktionsleiter sowie Moderator des ARD-Politikmagazins Monitor (WDR).",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
     {
-     "date": "2025-01-09",
-     "title": "#746 - DGB-Vorsitzende Yasmin Fahimi (Deutscher Gewerkschaftsbund)"
-    }
-   ],
-   "in_ronzheimer_r3": true,
-   "in_ungeskriptet": false,
-   "in_existing_db": true
-  },
-  {
-   "name": "Yisrael Medad",
-   "slug": "yisrael_medad",
-   "snippet": "In den USA geborener israelischer Publizist, Aktivist und langjähriger Siedler in Shiloh (Westjordanland).",
-   "episodes": [
+      "name": "Geraldine Rauch",
+      "slug": "geraldine_rauch",
+      "snippet": "Mathematikerin und von 2022 bis März 2026 Präsidentin der Technischen Universität Berlin; spricht über Hochschulpolitik.",
+      "episodes": [
+        {
+          "date": "2026-03-05",
+          "title": "#812 - Geraldine Rauch über Hochschulpolitik & ihre Amtszeit als Präsidentin der TU Berlin"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
     {
-     "date": "2026-07-24",
-     "title": "#840 - Yisrael Medad, jüdischer Siedler in der illegal besetzten Westbank"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Yonatan Zeigen",
-   "slug": "yonatan_zeigen",
-   "snippet": "Israelischer Friedensaktivist, Sozialarbeiter und Mediator (Sohn der am 7. Oktober ermordeten Friedensaktivistin Vivian Silver).",
-   "episodes": [
+      "name": "Gilda Sahebi",
+      "slug": "gilda_sahebi",
+      "snippet": "Deutsch-iranische Journalistin, Autorin und Politikwissenschaftlerin mit Schwerpunkten Rassismus, Iran, Nahost und Demokratie.",
+      "episodes": [
+        {
+          "date": "2025-09-11",
+          "title": "#778 - Gilda Sahebi über Polarisierung, Herrschaft & Spaltung der Gesellschaft"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
     {
-     "date": "2026-07-09",
-     "title": "#837 - Yonatan Zeigen über Israels neue Partei (\"A Place For Us All\")"
-    }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  },
-  {
-   "name": "Yuli Novak",
-   "slug": "yuli_novak",
-   "snippet": "Israelische Menschenrechtsaktivistin, Geschäftsführerin von B'Tselem und frühere Leiterin von Breaking the Silence.",
-   "episodes": [
+      "name": "Götz Aly",
+      "slug": "goetz_aly",
+      "snippet": "Historiker, Politikwissenschaftler und Publizist zur NS-Geschichte, Rassenhygiene und zum Holocaust.",
+      "episodes": [
+        {
+          "date": "2025-09-25",
+          "title": "#781 - Historiker Götz Aly über die Nazis & Deutschland 1933 bis 1945"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
     {
-     "date": "2025-10-09",
-     "title": "#785 - Yuli Novak, Leiterin von B'Tselem (Israelische Menschenrechtsorganisation)"
+      "name": "Hans Jessen",
+      "slug": "hans_jessen",
+      "snippet": "Freier Journalist und langjähriger ARD-Hauptstadtstudio-Korrespondent; Co-Diskutant bei „Der Entscheidende Punkt“.",
+      "episodes": [
+        {
+          "date": "2026-12-08",
+          "title": "Erster AfD-Ministerpräsident: DER ENTSCHEIDENDE PUNKT | Talk 8. Dezember 2026"
+        },
+        {
+          "date": "2026-09-21",
+          "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+        },
+        {
+          "date": "2026-05-06",
+          "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+        },
+        {
+          "date": "2025-12-11",
+          "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+        },
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        },
+        {
+          "date": "2025-05-07",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+        },
+        {
+          "date": "2025-02-24",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+        },
+        {
+          "date": "2025-01-21",
+          "title": "Analyse: Trumps Amtseinführung & neues Grusel-Kabinett (mit Hans & Tilo)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Hazim Lulu",
+      "slug": "hazim_lulu",
+      "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Hüseyin Doğru",
+      "slug": "hueseyin_dogru",
+      "snippet": "Journalist und Gründer der Plattform Red Media, der im Mai 2025 von der EU sanktioniert wurde.",
+      "episodes": [
+        {
+          "date": "2026-06-04",
+          "title": "#831 - Von der EU sanktioniert: Journalist Hüseyin Doğru"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Ines Schwerdtner",
+      "slug": "ines_schwerdtner",
+      "snippet": "Publizistin, Bundestagsabgeordnete und seit Oktober 2024 Bundesvorsitzende der Partei Die Linke.",
+      "episodes": [
+        {
+          "date": "2025-07-15",
+          "title": "#772 - Ines Schwerdtner, Parteivorsitzende von Die Linke"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Irene Khan",
+      "slug": "irene_khan",
+      "snippet": "Juristin aus Bangladesch, UN-Sonderberichterstatterin für Meinungsfreiheit und frühere Generalsekretärin von Amnesty International.",
+      "episodes": [
+        {
+          "date": "2026-02-06",
+          "title": "#808 - UN-Sonderberichterstatterin für Meinungsfreiheit, Irene Khan"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Isabel Cademartori",
+      "slug": "isabel_cademartori",
+      "snippet": "Bundestagsabgeordnete (SPD) aus Mannheim und verkehrspolitische Sprecherin der SPD-Bundestagsfraktion.",
+      "episodes": [
+        {
+          "date": "2026-01-13",
+          "title": "#803 - Isabel Cademartori (SPD) über Verkehrs- & Außenpolitik"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Isabella Weber",
+      "slug": "isabella_weber",
+      "snippet": "Ökonomin und Professorin für Volkswirtschaftslehre an der University of Massachusetts Amherst; spricht über antifaschistische Wirtschaftspolitik und Energiekrise.",
+      "episodes": [
+        {
+          "date": "2026-10-13",
+          "title": "#856 - Isabella Weber über antifaschistische Wirtschaftspolitik"
+        },
+        {
+          "date": "2026-03-27",
+          "title": "#816 - Ökonomin Isabella Weber zur Energiekrise & Auswirkung des Irankriegs"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jan van Aken",
+      "slug": "jan_van_aken",
+      "snippet": "Politiker (Die Linke), Konfliktforscher und seit Oktober 2024 Co-Parteivorsitzender sowie Spitzenkandidat zur Bundestagswahl 2025.",
+      "episodes": [
+        {
+          "date": "2025-01-07",
+          "title": "#745 - Jan van Aken, Parteivorsitzender der Linken, zur Bundestagswahl 2025"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": true,
+      "in_existing_db": true
+    },
+    {
+      "name": "Jana Hensel",
+      "slug": "jana_hensel",
+      "snippet": "Autorin und Redakteurin der ZEIT mit Schwerpunkt Ostdeutschland und Gesellschaft; diskutiert bei „Der Entscheidende Punkt“.",
+      "episodes": [
+        {
+          "date": "2026-09-21",
+          "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Jason Stanley",
+      "slug": "jason_stanley",
+      "snippet": "US-amerikanischer Philosoph (University of Toronto, zuvor Yale) und Faschismusforscher.",
+      "episodes": [
+        {
+          "date": "2025-11-27",
+          "title": "#795 - Philosoph Jason Stanley über Faschismus in den USA"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jean Asselborn",
+      "slug": "jean_asselborn",
+      "snippet": "Luxemburgischer Politiker (LSAP) und langjähriger Außen- sowie Migrationsminister Luxemburgs (2004–2023).",
+      "episodes": [
+        {
+          "date": "2025-07-01",
+          "title": "#768 - Jean Asselborn, Ex-Außenminister Luxemburgs über Europa, USA & Israel"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jekaterina Schulmann",
+      "slug": "jekaterina_schulmann",
+      "snippet": "Russische Politikwissenschaftlerin im Berliner Exil; analysiert das politische System Russlands und den Ukrainekrieg.",
+      "episodes": [
+        {
+          "date": "2025-12-04",
+          "title": "#796 - Russische Politologin Jekaterina Schulmann über Putin & den Ukrainekrieg"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jens Brodersen",
+      "slug": "jens_brodersen",
+      "snippet": "Nachhaltigkeitsexperte und Podcaster („2045 – Design or Disaster“); regelmäßiger Gast im Wirtschaftsbriefing.",
+      "episodes": [
+        {
+          "date": "2025-06-30",
+          "title": "WIRTSCHAFTSBRIEFING | 30. Juni 2025 | Mindestlohn, Haushalt, Nato-Ziel"
+        },
+        {
+          "date": "2025-05-26",
+          "title": "WIRTSCHAFTSBRIEFING | 26. Mai 2025 | Gaskraftwerke, Zolldrohung, Asylstopp"
+        },
+        {
+          "date": "2025-04-28",
+          "title": "WIRTSCHAFTSBRIEFING | 28. April 2025 | Ministerposten, Handelskrieg, Stagnation"
+        },
+        {
+          "date": "2025-03-25",
+          "title": "WIRTSCHAFTSBRIEFING | 24. März 2025 | Klimabericht, Finanzpaket, Elterngeld"
+        },
+        {
+          "date": "2025-02-17",
+          "title": "WIRTSCHAFTSBRIEFING | 17. Februar 2025 | Subventionen, Wahlkampf, Sicherheitskonferenz"
+        },
+        {
+          "date": "2025-01-26",
+          "title": "WIRTSCHAFTSBRIEFING | 26. Januar 2025 | Milliardäre, Strommix, Klimaabkommen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jens van Scherpenberg",
+      "slug": "jens_van_scherpenberg",
+      "snippet": "Historiker und Volkswirt (ehem. SWP); spricht über transatlantische Wirtschaftsbeziehungen und deutsche Außenpolitik.",
+      "episodes": [
+        {
+          "date": "2026-02-05",
+          "title": "#807 - Historiker Jens van Scherpenberg über deutsche \"Großmachtsucht\""
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jens-Christian Wagner",
+      "slug": "jens_christian_wagner",
+      "snippet": "Historiker und Leiter der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; engagiert gegen Geschichtsrevisionismus und Rechtsextremismus.",
+      "episodes": [
+        {
+          "date": "2025-04-22",
+          "title": "#761 - Historiker Jens-Christian Wagner (Leiter der Gedenkstätte KZ Buchenwald)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jette Nietzard",
+      "slug": "jette_nietzard",
+      "snippet": "Politikerin (Bündnis 90/Die Grünen) und Bundessprecherin der Grünen Jugend (2024–2025).",
+      "episodes": [
+        {
+          "date": "2025-09-23",
+          "title": "#780 - Jette Nietzard, Bundessprecherin der Grünen Jugend"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jimmy Wales",
+      "slug": "jimmy_wales",
+      "snippet": "US-amerikanischer Internetunternehmer und Mitgründer der Online-Enzyklopädie Wikipedia.",
+      "episodes": [
+        {
+          "date": "2025-11-14",
+          "title": "#792 - Jimmy Wales, Wikipedia's founder/co-founder"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Johanna Baehr",
+      "slug": "johanna_baehr",
+      "snippet": "Ozeanografin und Professorin für Klimamodellierung an der Universität Hamburg.",
+      "episodes": [
+        {
+          "date": "2025-11-13",
+          "title": "#791 - Ozean- & Klimaforscherin Johanna Baehr"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Judith Beyer",
+      "slug": "judith_beyer",
+      "snippet": "Professorin für Ethnologie mit Schwerpunkt politische Anthropologie (Universität Konstanz); spricht über Kirgistan und Myanmar.",
+      "episodes": [
+        {
+          "date": "2026-09-17",
+          "title": "#852 - Ethnologin Judith Beyer über Feldforschung in Kirgistan & Myanmar"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Judith Scheytt",
+      "slug": "judith_scheytt",
+      "snippet": "Klima- und Menschenrechtsaktivistin; spricht über Palästina-Aktivismus, Gaza-Flotilla und Medienkritik.",
+      "episodes": [
+        {
+          "date": "2025-12-22",
+          "title": "#800 - Aktivistin Judith Scheytt über die Gaza-Flotilla & ihre Preisaberkennung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jörg Baberowski",
+      "slug": "joerg_baberowski",
+      "snippet": "Osteuropahistoriker an der Humboldt-Universität zu Berlin; spricht über Putin, Herrschaft, Gewalt und liberale Demokratie.",
+      "episodes": [
+        {
+          "date": "2026-06-11",
+          "title": "#832 - Historiker Jörg Baberowski über Putin, Herrschaft & liberale Demokratie"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jörg Wagner",
+      "slug": "joerg_wagner",
+      "snippet": "Medienjournalist und langjähriger Moderator sowie Redakteur des radioeins-Medienmagazins (rbb).",
+      "episodes": [
+        {
+          "date": "2026-01-06",
+          "title": "#801 - Jörg Wagner über Medienjournalismus, Medienpolitik & seine Karriere"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jürgen Angelow",
+      "slug": "juergen_angelow",
+      "snippet": "Historiker und Militärhistoriker (Universität Potsdam); spricht über den Ukrainekrieg, den Ersten Weltkrieg und Bündnissysteme.",
+      "episodes": [
+        {
+          "date": "2026-12-03",
+          "title": "#867 - Historiker Jürgen Angelow über Ukrainekrieg, Erster Weltkrieg & Bündnisse"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Jürgen Kornmeier",
+      "slug": "juergen_kornmeier",
+      "snippet": "Mathematiker, Neurobiologe und Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) in Freiburg.",
+      "episodes": [
+        {
+          "date": "2026-07-16",
+          "title": "#838 - Neurobiologe Jürgen Kornmeier über \"Grenzgebiete der Psychologie\""
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Kai Ambos",
+      "slug": "kai_ambos",
+      "snippet": "Straf- und Völkerrechtler an der Universität Göttingen; spricht über Gaza, Sudan, Myanmar, Völkermordrecht und Staatsräson.",
+      "episodes": [
+        {
+          "date": "2026-12-11",
+          "title": "#869 - Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Karim El-Gawhary",
+      "slug": "karim_el_gawhary",
+      "snippet": "Deutsch-ägyptischer Journalist und langjähriger Nahost-Korrespondent (ORF/ARD) in Kairo.",
+      "episodes": [
+        {
+          "date": "2026-10-15",
+          "title": "#857 - Journalist & Nahost-Korrespondent Karim El-Gawhary"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Kimberlé Crenshaw",
+      "slug": "kimberle_crenshaw",
+      "snippet": "US-amerikanische Juristin, Bürgerrechtlerin (UCLA/Columbia) und Mitbegründerin der Critical Race Theory.",
+      "episodes": [
+        {
+          "date": "2026-06-03",
+          "title": "#830 - Kimberlé Crenshaw (Critical Race Theory)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Klaus Dörre",
+      "slug": "klaus_doerre",
+      "snippet": "Arbeits-, Industrie- und Wirtschaftssoziologe (emeritierter Professor der Universität Jena); forscht zu Kapitalismus, Klassen und Demokratie.",
+      "episodes": [
+        {
+          "date": "2025-11-20",
+          "title": "#793 - Soziologe Klaus Dörre über Klassen, Kapitalismus & Demokratie"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Lea Ypi",
+      "slug": "lea_ypi",
+      "snippet": "Albanisch-britische Politikwissenschaftlerin und Professorin für Politische Theorie an der London School of Economics (LSE).",
+      "episodes": [
+        {
+          "date": "2025-11-25",
+          "title": "#794 - Philosophin Lea Ypi"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Leonhard Horowski",
+      "slug": "leonhard_horowski",
+      "snippet": "Historiker und Sachbuchautor zur europäischen Adels- und Hofgeschichte der Frühen Neuzeit.",
+      "episodes": [
+        {
+          "date": "2025-11-04",
+          "title": "#789 - Historiker Leonhard Horowski über Königshäuser & den Adel"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Linda Breitlauch",
+      "slug": "linda_breitlauch",
+      "snippet": "Medienwissenschaftlerin und Professorin für Game Design an der Hochschule Trier.",
+      "episodes": [
+        {
+          "date": "2025-08-07",
+          "title": "#777 - Linda Breitlauch über Game Design & Design von politischen Systemen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Manon Garcia",
+      "slug": "manon_garcia",
+      "snippet": "Französische Philosophin und Professorin für Praktische Philosophie (FU Berlin) mit Schwerpunkt feministische und politische Philosophie.",
+      "episodes": [
+        {
+          "date": "2026-04-16",
+          "title": "#820 - Philosopher Manon Garcia on male violence & patriarchy"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Maral Koohestanian",
+      "slug": "maral_koohestanian",
+      "snippet": "Politikerin (Volt), Wiesbadener Stadträtin und Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025.",
+      "episodes": [
+        {
+          "date": "2025-02-07",
+          "title": "#752 - VOLT-Spitzenkandidatin Maral Koohestanian | Bundestagswahl 2025"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Marie-Christine Heinze",
+      "slug": "marie_christine_heinze",
+      "snippet": "Sozialanthropologin und Präsidentin des Bonner Nahost-Thinktanks CARPO mit Schwerpunkt Jemen.",
+      "episodes": [
+        {
+          "date": "2025-03-06",
+          "title": "#757 - Jemen-Expertin Marie-Christine Heinze über den Krieg & die Huthis"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Marina Kormbaki",
+      "slug": "marina_kormbaki",
+      "snippet": "Politikjournalistin im Hauptstadtbüro des SPIEGEL; diskutiert bei „Der Entscheidende Punkt“ über die Landtagswahlen 2026.",
+      "episodes": [
+        {
+          "date": "2026-09-21",
+          "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Martyna Linartas",
+      "slug": "martyna_linartas",
+      "snippet": "Politikwissenschaftlerin, Ungleichheitsforscherin (ungleichheit.info) und Autorin zur Besteuerung und Umverteilung von Vermögen.",
+      "episodes": [
+        {
+          "date": "2025-06-05",
+          "title": "#765 - Ungleichheitsforscherin Martyna Linartas über Umverteilung von Reichtum"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Maurice Höfgen",
+      "slug": "maurice_hoefgen",
+      "snippet": "Ökonom, Publizist („Geld für die Welt“, MMT) und Co-Host des Jung-&-Naiv-Wirtschaftsbriefings.",
+      "episodes": [
+        {
+          "date": "2025-07-14",
+          "title": "WIRTSCHAFTSBRIEFING | 14. Juli 2025 | Steuersenkung, Bitcoin-Hype, Zollstreit"
+        },
+        {
+          "date": "2025-06-30",
+          "title": "WIRTSCHAFTSBRIEFING | 30. Juni 2025 | Mindestlohn, Haushalt, Nato-Ziel"
+        },
+        {
+          "date": "2025-06-16",
+          "title": "WIRTSCHAFTSBRIEFING | 16. Juni 2025 | Maskenskandal, Investitionsbooster, Erben"
+        },
+        {
+          "date": "2025-05-26",
+          "title": "WIRTSCHAFTSBRIEFING | 26. Mai 2025 | Gaskraftwerke, Zolldrohung, Asylstopp"
+        },
+        {
+          "date": "2025-05-12",
+          "title": "WIRTSCHAFTSBRIEFING | 12. Mai 2025 | SPD-Spitze, Asylstopp, Zollkrieg"
+        },
+        {
+          "date": "2025-04-28",
+          "title": "WIRTSCHAFTSBRIEFING | 28. April 2025 | Ministerposten, Handelskrieg, Stagnation"
+        },
+        {
+          "date": "2025-04-07",
+          "title": "WIRTSCHAFTSBRIEFING | 7. April 2025 | Börsencrash, Zölle, Koalitions-Leaks"
+        },
+        {
+          "date": "2025-03-25",
+          "title": "WIRTSCHAFTSBRIEFING | 24. März 2025 | Klimabericht, Finanzpaket, Elterngeld"
+        },
+        {
+          "date": "2025-03-10",
+          "title": "WIRTSCHAFTSBRIEFING | 10. März 2025 | Schuldenpaket, Sondierung, Anleihebeben"
+        },
+        {
+          "date": "2025-02-26",
+          "title": "WIRTSCHAFTSBRIEFING | 26. Februar 2025 | Wahl, Sondervermögen, Kauflaune"
+        },
+        {
+          "date": "2025-02-17",
+          "title": "WIRTSCHAFTSBRIEFING | 17. Februar 2025 | Subventionen, Wahlkampf, Sicherheitskonferenz"
+        },
+        {
+          "date": "2025-02-10",
+          "title": "WIRTSCHAFTSBRIEFING | 10. Februar 2025 | TV-Duell, Asyl, VOLT"
+        },
+        {
+          "date": "2025-02-03",
+          "title": "WIRTSCHAFTSBRIEFING | 3. Februar 2025 | Handelskrieg, AfD-Abstimmung, Sofortprogramm"
+        },
+        {
+          "date": "2025-01-26",
+          "title": "WIRTSCHAFTSBRIEFING | 26. Januar 2025 | Milliardäre, Strommix, Klimaabkommen"
+        },
+        {
+          "date": "2025-01-20",
+          "title": "WIRTSCHAFTSBRIEFING | 20. Januar 2025 | Trump, Kapitalerträge, \"Grünes Wachstum\""
+        },
+        {
+          "date": "2025-01-13",
+          "title": "WIRTSCHAFTSBRIEFING | 13. Januar 2025 | Wahlprogramme, Krankentage, Arbeitspflicht"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Mazen El-Danaf",
+      "slug": "mazen_el_danaf",
+      "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Metin Tolan",
+      "slug": "metin_tolan",
+      "snippet": "Experimenteller Physiker (TU Dortmund), früherer Präsident der Universität Göttingen; spricht über Hochschulpolitik und Kernfusion.",
+      "episodes": [
+        {
+          "date": "2026-09-29",
+          "title": "#854 - Physiker Metin Tolan über Hochschulpolitik, Exzellenzunis, Kernfusion & Star Trek"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Michael Hampe",
+      "slug": "michael_hampe",
+      "snippet": "Philosoph und emeritierter Lehrstuhlinhaber der ETH Zürich; spricht über Big Tech, Sozialdarwinismus, Faschismus und Aufklärung.",
+      "episodes": [
+        {
+          "date": "2026-10-20",
+          "title": "#858 - Philosoph Michael Hampe über Big Tech, Sozialdarwinismus, Faschismus & die Krise der Aufklärung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Michael Kretschmer",
+      "slug": "michael_kretschmer",
+      "snippet": "Politiker (CDU) und seit Dezember 2017 Ministerpräsident des Freistaates Sachsen.",
+      "episodes": [
+        {
+          "date": "2025-07-07",
+          "title": "#770 - Sachsens Ministerpräsident Michael Kretschmer (CDU)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Michael Lüders",
+      "slug": "michael_lueders",
+      "snippet": "Nahost-Publizist, früherer Präsident der Deutsch-Arabischen Gesellschaft und BSW-Spitzenkandidat zur Berlin-Wahl 2026.",
+      "episodes": [
+        {
+          "date": "2026-08-26",
+          "title": "#847 - Michael Lüders, Spitzenkandidat des BSW | Berlin-Wahl 2026"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": true,
+      "in_existing_db": true
+    },
+    {
+      "name": "Michal Halev",
+      "slug": "michal_halev",
+      "snippet": "Israelische Mutter, die ihren Sohn am 7. Oktober 2023 verlor; Gast im ersten Teil der „Palastrevolution 2025“.",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Miriam Rehm",
+      "slug": "miriam_rehm",
+      "snippet": "Ökonomin und Professorin für Sozioökonomie (Empirische Ungleichheitsforschung) an der Universität Duisburg-Essen.",
+      "episodes": [
+        {
+          "date": "2026-10-23",
+          "title": "#859 - Ungleichheitsforscherin Miriam Rehm (Professorin für Sozioökonomie, Uni Duisburg-Essen)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Mohammad Abuajwa",
+      "slug": "mohammad_abuajwa",
+      "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Mojib Latif",
+      "slug": "mojib_latif",
+      "snippet": "Meteorologe, Ozeanograph und Klimaforscher am GEOMAR Kiel sowie Präsident der Akademie der Wissenschaften in Hamburg.",
+      "episodes": [
+        {
+          "date": "2025-01-16",
+          "title": "#748 - Klimaforscher Mojib Latif über das Versagen der Menschheit"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Moritz Schularick",
+      "slug": "moritz_schularick",
+      "snippet": "Ökonom und seit 2023 Präsident des Kiel Instituts für Weltwirtschaft (IfW).",
+      "episodes": [
+        {
+          "date": "2025-09-09",
+          "title": "Tilo im Gespräch mit Ökonom Moritz Schularick (Präsident des Kiel Instituts für Weltwirtschaft)"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Nadia Zaboura",
+      "slug": "nadia_zaboura",
+      "snippet": "Kommunikations- und Politikwissenschaftlerin sowie Medienkritikerin; diskutiert über Nahost-Berichterstattung.",
+      "episodes": [
+        {
+          "date": "2025-12-11",
+          "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Nick Maynard",
+      "slug": "nick_maynard",
+      "snippet": "Chirurg am Oxford University Hospital und Vorsitzender von Medical Aid for Palestinians (MAP), mehrfach in Gaza im Einsatz.",
+      "episodes": [
+        {
+          "date": "2026-12-01",
+          "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Nora Seitz",
+      "slug": "nora_seitz",
+      "snippet": "Fleischermeisterin und seit 2025 Bundestagsabgeordnete (CDU) aus Chemnitz.",
+      "episodes": [
+        {
+          "date": "2025-03-20",
+          "title": "#758 - Neu im Bundestag: Nora Seitz (CDU) über Fleisch & Unternehmertum"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Noy Katsman",
+      "slug": "noy_katsman",
+      "snippet": "Israelischer Friedensaktivist, dessen Bruder Hayim Katsman am 7. Oktober 2023 ermordet wurde; Gast der „Palastrevolution 2025“.",
+      "episodes": [
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Olaf Scholz",
+      "slug": "olaf_scholz",
+      "snippet": "Politiker (SPD) und neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025).",
+      "episodes": [
+        {
+          "date": "2025-02-14",
+          "title": "#754 - Bundeskanzler Olaf Scholz über die Zukunft der Menschheit"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Oliver Schröm",
+      "slug": "oliver_schroem",
+      "snippet": "Investigativjournalist und Buchautor; spricht über die Ermittlungen zur Nord-Stream-Sabotage.",
+      "episodes": [
+        {
+          "date": "2026-05-05",
+          "title": "#824 - Investigativjournalist Oliver Schröm über die Nord-Stream-Sabotage"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": true,
+      "in_existing_db": true
+    },
+    {
+      "name": "Omer Bartov",
+      "slug": "omer_bartov",
+      "snippet": "Israelisch-US-amerikanischer Historiker und Professor für Holocaust- und Völkermordstudien an der Brown University.",
+      "episodes": [
+        {
+          "date": "2025-10-07",
+          "title": "#784 - Genozid-Forscher Omer Bartov über Gaza, Israel & den Westen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Paula Piechotta",
+      "slug": "paula_piechotta",
+      "snippet": "Bundestagsabgeordnete (Bündnis 90/Die Grünen) und Fachärztin für Radiologie; spricht über Jens Spahns Maskenaffäre und Gesundheitspolitik.",
+      "episodes": [
+        {
+          "date": "2026-12-10",
+          "title": "#868 - Gesundheitspolitikerin Paula Piechotta über Spahns Maskenaffäre"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Peter Tschentscher",
+      "slug": "peter_tschentscher",
+      "snippet": "Politiker (SPD) und seit März 2018 Erster Bürgermeister der Freien und Hansestadt Hamburg.",
+      "episodes": [
+        {
+          "date": "2025-05-23",
+          "title": "#763 - Hamburgs Bürgermeister Peter Tschentscher (SPD)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Philip Manow",
+      "slug": "philip_manow",
+      "snippet": "Politikwissenschaftler (Universität Siegen, zuvor Bremen); forscht zu vergleichender politischer Ökonomie, Demokratie und Populismus.",
+      "episodes": [
+        {
+          "date": "2025-10-31",
+          "title": "#788 - Philip Manow über Populismus, Demokratie & Politische Theorie"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Philipp Ruch",
+      "slug": "philipp_ruch",
+      "snippet": "Philosoph, Aktionskünstler und Gründer sowie künstlerischer Leiter des Zentrums für Politische Schönheit (ZPS).",
+      "episodes": [
+        {
+          "date": "2025-09-18",
+          "title": "#779 - Philipp Ruch, Gründer des Zentrums für Politische Schönheit"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Quinn Slobodian",
+      "slug": "quinn_slobodian",
+      "snippet": "Kanadischer Zeithistoriker und Professor an der Boston University; forscht zur Geschichte des Neoliberalismus und Rechtslibertarismus.",
+      "episodes": [
+        {
+          "date": "2026-03-09",
+          "title": "#813 - Historian Quinn Slobodian on Elon Musk & techno kings"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Rainer Mühlhoff",
+      "slug": "rainer_muehlhoff",
+      "snippet": "Philosoph und Mathematiker, Professor für Ethik der Künstlichen Intelligenz an der Universität Osnabrück.",
+      "episodes": [
+        {
+          "date": "2026-04-02",
+          "title": "#818 - Philosoph Rainer Mühlhoff über Künstliche Intelligenz & Faschismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Richard David Precht",
+      "slug": "richard_david_precht",
+      "snippet": "Philosoph, Publizist und Bestsellerautor; spricht über Gaza, Meinungsfreiheit, Medien und Ukraine.",
+      "episodes": [
+        {
+          "date": "2025-10-14",
+          "title": "#786 - Richard David Precht über Gaza, Meinungsfreiheit & Pressefreiheit"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Robin Celikates",
+      "slug": "robin_celikates",
+      "snippet": "Professor für Praktische Philosophie und Sozialphilosophie (FU Berlin); spricht über AfD, Faschismus und Demokratiekrisen.",
+      "episodes": [
+        {
+          "date": "2026-10-06",
+          "title": "#855 - Philosoph Robin Celikates über AfD, Faschismus, Kampf gegen Links & die Krise des Systems"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Ronen Steinke",
+      "slug": "ronen_steinke",
+      "snippet": "Jurist, Buchautor und rechtspolitischer Redakteur der Süddeutschen Zeitung; spricht über Meinungsfreiheit, Verfassungsschutz und Völkerrecht.",
+      "episodes": [
+        {
+          "date": "2026-04-30",
+          "title": "#823 - Jurist & Autor Ronen Steinke über Meinungsfreiheit, Verfassungsschutz & Völkermord"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": true,
+      "in_existing_db": true
+    },
+    {
+      "name": "Rosa Burç",
+      "slug": "rosa_burc",
+      "snippet": "Soziologin und Politikwissenschaftlerin am Deutschen Zentrum für Integrations- und Migrationsforschung (DeZIM); forscht zu Kurdistan und Rojava.",
+      "episodes": [
+        {
+          "date": "2026-03-31",
+          "title": "#817 - Soziologin Rosa Burç über Kurden, Kurdistan & Rojava"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Sabine Nuss",
+      "slug": "sabine_nuss",
+      "snippet": "Politikwissenschaftlerin, Publizistin und frühere Geschäftsführerin des Karl Dietz Verlags Berlin; forscht zu Privateigentum und Gemeingütern.",
+      "episodes": [
+        {
+          "date": "2025-10-01",
+          "title": "#782 - Sabine Nuss über Privateigentum und Vergesellschaftung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Sahra Wagenknecht",
+      "slug": "sahra_wagenknecht",
+      "snippet": "Bundestagsabgeordnete, Publizistin sowie Gründerin und Vorsitzende des Bündnisses Sahra Wagenknecht (BSW).",
+      "episodes": [
+        {
+          "date": "2025-02-10",
+          "title": "#753 - Sahra Wagenknecht (BSW-Vorsitzende) | Bundestagswahl 2025"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": true,
+      "in_existing_db": true
+    },
+    {
+      "name": "Sari Nusseibeh",
+      "slug": "sari_nusseibeh",
+      "snippet": "Palästinensischer Philosoph, früherer Präsident der Al-Quds-Universität und ehemaliger PLO-Vertreter in Jerusalem.",
+      "episodes": [
+        {
+          "date": "2026-07-30",
+          "title": "#842 - Philosoph Sari Nusseibeh über Frieden zwischen Israelis & Palästinensern"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Sebastian Huhnholz",
+      "slug": "sebastian_huhnholz",
+      "snippet": "Politikwissenschaftler (LMU München / Hamburger Institut für Sozialforschung); forscht zu Fiskal- und Ideengeschichte.",
+      "episodes": [
+        {
+          "date": "2025-12-16",
+          "title": "#799 - Politologe Sebastian Huhnholz über Herrschaft, Steuern, Schulden & den Fiskus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Stefan Kühl",
+      "slug": "stefan_kuehl",
+      "snippet": "Professor für Organisationssoziologie an der Universität Bielefeld und Organisationsberater.",
+      "episodes": [
+        {
+          "date": "2026-06-23",
+          "title": "#834 - Soziologe Stefan Kühl über Management, Organisation & Herrschaft"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Steffen Krach",
+      "slug": "steffen_krach",
+      "snippet": "Regionspräsident von Hannover und SPD-Spitzenkandidat für Berlin; früherer Berliner Staatssekretär für Wissenschaft.",
+      "episodes": [
+        {
+          "date": "2026-08-13",
+          "title": "#845 - Steffen Krach, Spitzenkandidat der SPD | Berlin"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Steffi Lemke",
+      "slug": "steffi_lemke",
+      "snippet": "Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und Bundesumweltministerin (2021–2025).",
+      "episodes": [
+        {
+          "date": "2025-01-28",
+          "title": "#750 - Bundesumweltministerin Steffi Lemke (Die Grünen)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Stephan Detjen",
+      "slug": "stephan_detjen",
+      "snippet": "Chefkorrespondent und Leiter des Hauptstadtstudios des Deutschlandradios.",
+      "episodes": [
+        {
+          "date": "2025-12-11",
+          "title": "Talk: Israel, Palästina & deutsche Medien (mit Stephan Detjen, Nadia Zaboura, Hans Jessen & Tilo Jung)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Stephan Lessenich",
+      "slug": "stephan_lessenich",
+      "snippet": "Soziologe und Direktor des Instituts für Sozialforschung (IfS) in Frankfurt am Main.",
+      "episodes": [
+        {
+          "date": "2025-01-23",
+          "title": "#749 - Soziologe Stephan Lessenich über die großen Illusionen der Deutschen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Sven Beckert",
+      "slug": "sven_beckert",
+      "snippet": "Historiker und Professor für amerikanische Geschichte an der Harvard University; erforscht die globale Geschichte des Kapitalismus.",
+      "episodes": [
+        {
+          "date": "2026-01-08",
+          "title": "#802 - Historiker Sven Beckert über die Geschichte des Kapitalismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Tankred Stöbe",
+      "slug": "tankred_stoebe",
+      "snippet": "Internist, Notfallmediziner und ehemaliger Präsident der deutschen Sektion von Ärzte ohne Grenzen.",
+      "episodes": [
+        {
+          "date": "2026-12-01",
+          "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Thomas Biebricher",
+      "slug": "thomas_biebricher",
+      "snippet": "Politikwissenschaftler (Goethe-Universität Frankfurt) mit Schwerpunkt Politische Theorie, Konservatismus und Neoliberalismus.",
+      "episodes": [
+        {
+          "date": "2026-11-03",
+          "title": "#861 - Thomas Biebricher über die Krise der Konservativen & Neoliberalismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Thomas Schüller",
+      "slug": "thomas_schueller",
+      "snippet": "Römisch-katholischer Theologe und Direktor des Instituts für Kanonisches Recht an der Universität Münster.",
+      "episodes": [
+        {
+          "date": "2025-10-16",
+          "title": "#787 - Theologe Thomas Schüller über die Trennung von Staat & Kirche"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Thomas Wiegold",
+      "slug": "thomas_wiegold",
+      "snippet": "Fachjournalist für Sicherheits- und Verteidigungspolitik sowie Militär und Bundeswehr (Augen geradeaus!).",
+      "episodes": [
+        {
+          "date": "2026-04-13",
+          "title": "#819 - Militärexperte Thomas Wiegold über Bundeswehr, NATO, Iran & Ukraine"
+        },
+        {
+          "date": "2025-03-04",
+          "title": "#756 - Militärexperte Thomas Wiegold über das Ende der NATO & die neue Weltordnung"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Tilman Reitz",
+      "slug": "tilman_reitz",
+      "snippet": "Professor für Wissenssoziologie und Gesellschaftstheorie an der Universität Jena; spricht über Eigentums- und Herrschaftsverhältnisse.",
+      "episodes": [
+        {
+          "date": "2026-11-12",
+          "title": "#864 - Soziologe Tilman Reitz über die Eigentums- & Herrschaftsverhältnisse"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Tilo Wesche",
+      "slug": "tilo_wesche",
+      "snippet": "Professor für Praktische Philosophie an der Universität Oldenburg; forscht zu Rechten der Natur und Eigentumstheorie.",
+      "episodes": [
+        {
+          "date": "2026-05-28",
+          "title": "#829 - Philosoph Tilo Wesche über die Rechte der Natur, Eigentum & Kolonialismus"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Tom Høyem",
+      "slug": "tom_hyem",
+      "snippet": "Dänisch-deutscher Politiker (Centrum-Demokraterne / FDP), früherer dänischer Grönlandminister (1982–1987).",
+      "episodes": [
+        {
+          "date": "2026-02-19",
+          "title": "#809 - Ex-Grönlandminister Dänemarks, Tom Høyem"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Tom Krebs",
+      "slug": "tom_krebs",
+      "snippet": "Professor für Makroökonomik an der Universität Mannheim und Mitglied der Mindestlohnkommission; spricht über Wirtschaftspolitik.",
+      "episodes": [
+        {
+          "date": "2026-09-24",
+          "title": "#853 - Ökonom Tom Krebs über Wege aus der Krise & neoliberale Märchen"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Ulrike Herrmann",
+      "slug": "ulrike_herrmann",
+      "snippet": "Wirtschaftskorrespondentin der taz und Sachbuchautorin; Stammgast bei „Der Entscheidende Punkt“.",
+      "episodes": [
+        {
+          "date": "2026-05-06",
+          "title": "1 Jahr Merz-Regierung | DER ENTSCHEIDENDE PUNKT | mit Albrecht von Lucke, Ulrike Herrman, Hans Jessen & Tilo Jung"
+        },
+        {
+          "date": "2026-01-20",
+          "title": "DER ENTSCHEIDENDE PUNKT zu Trumps Imperialismus & Europas Verzweiflung | 20. Januar 2026"
+        },
+        {
+          "date": "2025-06-22",
+          "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+        },
+        {
+          "date": "2025-05-07",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Kanzlerwahl von Merz | mit Albrecht von Lucke & Ulrike Herrmann"
+        },
+        {
+          "date": "2025-02-24",
+          "title": "DER ENTSCHEIDENDE PUNKT zur Bundestagswahl 2025 mit Albrecht von Lucke & Ulrike Herrmann"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Ussama Makdisi",
+      "slug": "ussama_makdisi",
+      "snippet": "Palästinensisch-US-amerikanischer Historiker und Professor für Geschichte des modernen Nahen Ostens an der UC Berkeley.",
+      "episodes": [
+        {
+          "date": "2025-05-13",
+          "title": "#762 - Palestinian American historian Ussama Makdisi on Gaza, Palestine & Israel"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Werner Graf",
+      "slug": "werner_graf",
+      "snippet": "Co-Vorsitzender und Fraktionschef der Berliner Grünen sowie Spitzenkandidat (Bündnis 90/Die Grünen) zur Berlin-Wahl 2026.",
+      "episodes": [
+        {
+          "date": "2026-08-17",
+          "title": "#846 - Werner Graf, Spitzenkandidat der Grünen | Berlin-Wahl 2026"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Wolfgang Benz",
+      "slug": "wolfgang_benz",
+      "snippet": "Zeithistoriker und emeritierter Leiter des Zentrums für Antisemitismusforschung der TU Berlin.",
+      "episodes": [
+        {
+          "date": "2025-07-10",
+          "title": "#771 - Historiker Wolfgang Benz über Faschismus, Demokratie & Parallelen zu früher"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Wolfgang Kaleck",
+      "slug": "wolfgang_kaleck",
+      "snippet": "Straf- und Menschenrechtsanwalt sowie Gründer und Generalsekretär des European Center for Constitutional and Human Rights (ECCHR).",
+      "episodes": [
+        {
+          "date": "2025-02-20",
+          "title": "#755 - Menschenrechtsanwalt Wolfgang Kaleck (ECCHR)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Xavier Abu Eid",
+      "slug": "xavier_abu_eid",
+      "snippet": "Palästinensischer Politikwissenschaftler und früherer Berater der PLO-Verhandlungsabteilung aus Beit Jala.",
+      "episodes": [
+        {
+          "date": "2026-07-28",
+          "title": "#841 - Xavier Abu Eid, palästinensischer Politikwissenschaftler"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Yasmin Fahimi",
+      "slug": "yasmin_fahimi",
+      "snippet": "Politikerin (SPD), frühere SPD-Generalsekretärin und seit Mai 2022 Vorsitzende des Deutschen Gewerkschaftsbundes (DGB).",
+      "episodes": [
+        {
+          "date": "2025-01-09",
+          "title": "#746 - DGB-Vorsitzende Yasmin Fahimi (Deutscher Gewerkschaftsbund)"
+        }
+      ],
+      "in_ronzheimer_r3": true,
+      "in_ungeskriptet": false,
+      "in_existing_db": true
+    },
+    {
+      "name": "Yisrael Medad",
+      "slug": "yisrael_medad",
+      "snippet": "In den USA geborener israelischer Publizist, Aktivist und langjähriger Siedler in Shiloh (Westjordanland).",
+      "episodes": [
+        {
+          "date": "2026-07-24",
+          "title": "#840 - Yisrael Medad, jüdischer Siedler in der illegal besetzten Westbank"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Yonatan Zeigen",
+      "slug": "yonatan_zeigen",
+      "snippet": "Israelischer Friedensaktivist, Sozialarbeiter und Mediator (Sohn der am 7. Oktober ermordeten Friedensaktivistin Vivian Silver).",
+      "episodes": [
+        {
+          "date": "2026-07-09",
+          "title": "#837 - Yonatan Zeigen über Israels neue Partei (\"A Place For Us All\")"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
+    },
+    {
+      "name": "Yuli Novak",
+      "slug": "yuli_novak",
+      "snippet": "Israelische Menschenrechtsaktivistin, Geschäftsführerin von B'Tselem und frühere Leiterin von Breaking the Silence.",
+      "episodes": [
+        {
+          "date": "2025-10-09",
+          "title": "#785 - Yuli Novak, Leiterin von B'Tselem (Israelische Menschenrechtsorganisation)"
+        }
+      ],
+      "in_ronzheimer_r3": false,
+      "in_ungeskriptet": false,
+      "in_existing_db": false
     }
-   ],
-   "in_ronzheimer_r3": false,
-   "in_ungeskriptet": false,
-   "in_existing_db": false
-  }
- ]
+  ]
 }

@@ -1,156 +1,156 @@
 [
- {
-  "name": "Ardalan Ibrahim",
-  "slug": "ardalan_ibrahim",
-  "snippet": "Philosoph, Coach sowie Gründer und Bundesvorsitzender der „Partei für Losdemokratie“.",
-  "episodes": [
-   {
-    "date": "2026-09-08",
-    "title": "#850 - Partei für Losdemokratie | Gründer Ardalan Ibrahim"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Aya Jaff",
-  "slug": "aya_jaff",
-  "snippet": "Sachbuchautorin, Unternehmerin und Kolumnistin zu Techbranche, Börse, KI-Entwicklung und digitaler Nachhaltigkeit.",
-  "episodes": [
-   {
-    "date": "2026-02-24",
-    "title": "#810 - Aya Jaff über die Techbranche & KI-Entwicklung"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Azadeh Zamirirad",
-  "slug": "azadeh_zamirirad",
-  "snippet": "Politikwissenschaftlerin und Iran-Expertin der Stiftung Wissenschaft und Politik (SWP) in Berlin.",
-  "episodes": [
-   {
-    "date": "2025-07-03",
-    "title": "#769 - Iran-Expertin Azadeh Zamirirad über das Atomprogramm & Krieg mit Israel/USA"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Barbara Stollberg-Rilinger",
-  "slug": "barbara_stollberg_rilinger",
-  "snippet": "Historikerin der Frühen Neuzeit und Rektorin des Wissenschaftskollegs zu Berlin.",
-  "episodes": [
-   {
-    "date": "2025-07-22",
-    "title": "#773 - Historikerin Barbara Stollberg-Rilinger über die Frühe Neuzeit und Rituale"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Benjamin Düsberg",
-  "slug": "benjamin_duesberg",
-  "snippet": "Rechtsanwalt und Strafverteidiger in Berlin; spricht über den „Ulm 5“-Prozess und politisches Strafrecht.",
-  "episodes": [
-   {
-    "date": "2026-09-15",
-    "title": "#851 - Strafverteidiger Benjamin Düsberg über den \"Ulm 5\"- Prozess"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Bert Hoffmann",
-  "slug": "bert_hoffmann",
-  "snippet": "Politikwissenschaftler und Lateinamerika-/Kuba-Experte am GIGA-Institut sowie Honorarprofessor an der FU Berlin.",
-  "episodes": [
-   {
-    "date": "2026-09-01",
-    "title": "#848 - Kuba-Experte Bert Hoffmann über die Geschichte & die aktuelle Lage"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Birgit Mahnkopf",
-  "slug": "birgit_mahnkopf",
-  "snippet": "Politikwissenschaftlerin und emeritierte Professorin für Europäische Gesellschaftspolitik an der HWR Berlin.",
-  "episodes": [
-   {
-    "date": "2025-01-14",
-    "title": "#747 - Birgit Mahnkopf über \"grünen Kapitalismus\", Globalisierung & die Europäische Union"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Britta Renner",
-  "slug": "britta_renner",
-  "snippet": "Professorin für Psychologische Diagnostik und Gesundheitspsychologie an der Universität Konstanz; forscht zu Ernährungsverhalten.",
-  "episodes": [
-   {
-    "date": "2025-04-08",
-    "title": "#759 - Ernährungspsychologin Britta Renner über Konsumverantwortung"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Caroline Lodemann",
-  "slug": "caroline_lodemann",
-  "snippet": "Politische Bundesgeschäftsführerin des Allgemeinen Deutschen Fahrrad-Clubs (ADFC); spricht über Verkehrspolitik und Radfahr-Lobbyismus.",
-  "episodes": [
-   {
-    "date": "2026-11-10",
-    "title": "#863 - Caroline Lodemann (ADFC) über Radfahr-Lobbyismus"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Catherine Royle",
-  "slug": "catherine_royle",
-  "snippet": "Britische Diplomatin (ehem. Botschafterin in Venezuela) und Principal des Somerville College, University of Oxford.",
-  "episodes": [
-   {
-    "date": "2026-12-01",
-    "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Catrin Misselhorn",
-  "slug": "catrin_misselhorn",
-  "snippet": "Professorin für Philosophie an der Universität Göttingen mit Schwerpunkt KI- und Roboter-Ethik.",
-  "episodes": [
-   {
-    "date": "2026-06-25",
-    "title": "#835 - Philosophin Catrin Misselhorn über KI- & Roboter-Ethik"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Ardalan Ibrahim",
+    "slug": "ardalan_ibrahim",
+    "snippet": "Philosoph, Coach sowie Gründer und Bundesvorsitzender der „Partei für Losdemokratie“.",
+    "episodes": [
+      {
+        "date": "2026-09-08",
+        "title": "#850 - Partei für Losdemokratie | Gründer Ardalan Ibrahim"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Aya Jaff",
+    "slug": "aya_jaff",
+    "snippet": "Sachbuchautorin, Unternehmerin und Kolumnistin zu Techbranche, Börse, KI-Entwicklung und digitaler Nachhaltigkeit.",
+    "episodes": [
+      {
+        "date": "2026-02-24",
+        "title": "#810 - Aya Jaff über die Techbranche & KI-Entwicklung"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Azadeh Zamirirad",
+    "slug": "azadeh_zamirirad",
+    "snippet": "Politikwissenschaftlerin und Iran-Expertin der Stiftung Wissenschaft und Politik (SWP) in Berlin.",
+    "episodes": [
+      {
+        "date": "2025-07-03",
+        "title": "#769 - Iran-Expertin Azadeh Zamirirad über das Atomprogramm & Krieg mit Israel/USA"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Barbara Stollberg-Rilinger",
+    "slug": "barbara_stollberg_rilinger",
+    "snippet": "Historikerin der Frühen Neuzeit und Rektorin des Wissenschaftskollegs zu Berlin.",
+    "episodes": [
+      {
+        "date": "2025-07-22",
+        "title": "#773 - Historikerin Barbara Stollberg-Rilinger über die Frühe Neuzeit und Rituale"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Benjamin Düsberg",
+    "slug": "benjamin_duesberg",
+    "snippet": "Rechtsanwalt und Strafverteidiger in Berlin; spricht über den „Ulm 5“-Prozess und politisches Strafrecht.",
+    "episodes": [
+      {
+        "date": "2026-09-15",
+        "title": "#851 - Strafverteidiger Benjamin Düsberg über den \"Ulm 5\"- Prozess"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Bert Hoffmann",
+    "slug": "bert_hoffmann",
+    "snippet": "Politikwissenschaftler und Lateinamerika-/Kuba-Experte am GIGA-Institut sowie Honorarprofessor an der FU Berlin.",
+    "episodes": [
+      {
+        "date": "2026-09-01",
+        "title": "#848 - Kuba-Experte Bert Hoffmann über die Geschichte & die aktuelle Lage"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Birgit Mahnkopf",
+    "slug": "birgit_mahnkopf",
+    "snippet": "Politikwissenschaftlerin und emeritierte Professorin für Europäische Gesellschaftspolitik an der HWR Berlin.",
+    "episodes": [
+      {
+        "date": "2025-01-14",
+        "title": "#747 - Birgit Mahnkopf über \"grünen Kapitalismus\", Globalisierung & die Europäische Union"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Britta Renner",
+    "slug": "britta_renner",
+    "snippet": "Professorin für Psychologische Diagnostik und Gesundheitspsychologie an der Universität Konstanz; forscht zu Ernährungsverhalten.",
+    "episodes": [
+      {
+        "date": "2025-04-08",
+        "title": "#759 - Ernährungspsychologin Britta Renner über Konsumverantwortung"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Caroline Lodemann",
+    "slug": "caroline_lodemann",
+    "snippet": "Politische Bundesgeschäftsführerin des Allgemeinen Deutschen Fahrrad-Clubs (ADFC); spricht über Verkehrspolitik und Radfahr-Lobbyismus.",
+    "episodes": [
+      {
+        "date": "2026-11-10",
+        "title": "#863 - Caroline Lodemann (ADFC) über Radfahr-Lobbyismus"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Catherine Royle",
+    "slug": "catherine_royle",
+    "snippet": "Britische Diplomatin (ehem. Botschafterin in Venezuela) und Principal des Somerville College, University of Oxford.",
+    "episodes": [
+      {
+        "date": "2026-12-01",
+        "title": "Panel Talk: Gaza & die deutsch-britische Komplizenschaft | German British Conference in Oxford"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Catrin Misselhorn",
+    "slug": "catrin_misselhorn",
+    "snippet": "Professorin für Philosophie an der Universität Göttingen mit Schwerpunkt KI- und Roboter-Ethik.",
+    "episodes": [
+      {
+        "date": "2026-06-25",
+        "title": "#835 - Philosophin Catrin Misselhorn über KI- & Roboter-Ethik"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

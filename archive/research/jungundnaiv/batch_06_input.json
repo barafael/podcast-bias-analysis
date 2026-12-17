@@ -1,142 +1,142 @@
 [
- {
-  "name": "Jens van Scherpenberg",
-  "slug": "jens_van_scherpenberg",
-  "snippet": "Historiker und Volkswirt (ehem. SWP); spricht über transatlantische Wirtschaftsbeziehungen und deutsche Außenpolitik.",
-  "episodes": [
-   {
-    "date": "2026-02-05",
-    "title": "#807 - Historiker Jens van Scherpenberg über deutsche \"Großmachtsucht\""
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jens-Christian Wagner",
-  "slug": "jens_christian_wagner",
-  "snippet": "Historiker und Leiter der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; engagiert gegen Geschichtsrevisionismus und Rechtsextremismus.",
-  "episodes": [
-   {
-    "date": "2025-04-22",
-    "title": "#761 - Historiker Jens-Christian Wagner (Leiter der Gedenkstätte KZ Buchenwald)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jette Nietzard",
-  "slug": "jette_nietzard",
-  "snippet": "Politikerin (Bündnis 90/Die Grünen) und Bundessprecherin der Grünen Jugend (2024–2025).",
-  "episodes": [
-   {
-    "date": "2025-09-23",
-    "title": "#780 - Jette Nietzard, Bundessprecherin der Grünen Jugend"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jimmy Wales",
-  "slug": "jimmy_wales",
-  "snippet": "US-amerikanischer Internetunternehmer und Mitgründer der Online-Enzyklopädie Wikipedia.",
-  "episodes": [
-   {
-    "date": "2025-11-14",
-    "title": "#792 - Jimmy Wales, Wikipedia's founder/co-founder"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Johanna Baehr",
-  "slug": "johanna_baehr",
-  "snippet": "Ozeanografin und Professorin für Klimamodellierung an der Universität Hamburg.",
-  "episodes": [
-   {
-    "date": "2025-11-13",
-    "title": "#791 - Ozean- & Klimaforscherin Johanna Baehr"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Judith Beyer",
-  "slug": "judith_beyer",
-  "snippet": "Professorin für Ethnologie mit Schwerpunkt politische Anthropologie (Universität Konstanz); spricht über Kirgistan und Myanmar.",
-  "episodes": [
-   {
-    "date": "2026-09-17",
-    "title": "#852 - Ethnologin Judith Beyer über Feldforschung in Kirgistan & Myanmar"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Judith Scheytt",
-  "slug": "judith_scheytt",
-  "snippet": "Klima- und Menschenrechtsaktivistin; spricht über Palästina-Aktivismus, Gaza-Flotilla und Medienkritik.",
-  "episodes": [
-   {
-    "date": "2025-12-22",
-    "title": "#800 - Aktivistin Judith Scheytt über die Gaza-Flotilla & ihre Preisaberkennung"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jörg Baberowski",
-  "slug": "joerg_baberowski",
-  "snippet": "Osteuropahistoriker an der Humboldt-Universität zu Berlin; spricht über Putin, Herrschaft, Gewalt und liberale Demokratie.",
-  "episodes": [
-   {
-    "date": "2026-06-11",
-    "title": "#832 - Historiker Jörg Baberowski über Putin, Herrschaft & liberale Demokratie"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jörg Wagner",
-  "slug": "joerg_wagner",
-  "snippet": "Medienjournalist und langjähriger Moderator sowie Redakteur des radioeins-Medienmagazins (rbb).",
-  "episodes": [
-   {
-    "date": "2026-01-06",
-    "title": "#801 - Jörg Wagner über Medienjournalismus, Medienpolitik & seine Karriere"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Jürgen Angelow",
-  "slug": "juergen_angelow",
-  "snippet": "Historiker und Militärhistoriker (Universität Potsdam); spricht über den Ukrainekrieg, den Ersten Weltkrieg und Bündnissysteme.",
-  "episodes": [
-   {
-    "date": "2026-12-03",
-    "title": "#867 - Historiker Jürgen Angelow über Ukrainekrieg, Erster Weltkrieg & Bündnisse"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Jens van Scherpenberg",
+    "slug": "jens_van_scherpenberg",
+    "snippet": "Historiker und Volkswirt (ehem. SWP); spricht über transatlantische Wirtschaftsbeziehungen und deutsche Außenpolitik.",
+    "episodes": [
+      {
+        "date": "2026-02-05",
+        "title": "#807 - Historiker Jens van Scherpenberg über deutsche \"Großmachtsucht\""
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jens-Christian Wagner",
+    "slug": "jens_christian_wagner",
+    "snippet": "Historiker und Leiter der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora; engagiert gegen Geschichtsrevisionismus und Rechtsextremismus.",
+    "episodes": [
+      {
+        "date": "2025-04-22",
+        "title": "#761 - Historiker Jens-Christian Wagner (Leiter der Gedenkstätte KZ Buchenwald)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jette Nietzard",
+    "slug": "jette_nietzard",
+    "snippet": "Politikerin (Bündnis 90/Die Grünen) und Bundessprecherin der Grünen Jugend (2024–2025).",
+    "episodes": [
+      {
+        "date": "2025-09-23",
+        "title": "#780 - Jette Nietzard, Bundessprecherin der Grünen Jugend"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jimmy Wales",
+    "slug": "jimmy_wales",
+    "snippet": "US-amerikanischer Internetunternehmer und Mitgründer der Online-Enzyklopädie Wikipedia.",
+    "episodes": [
+      {
+        "date": "2025-11-14",
+        "title": "#792 - Jimmy Wales, Wikipedia's founder/co-founder"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Johanna Baehr",
+    "slug": "johanna_baehr",
+    "snippet": "Ozeanografin und Professorin für Klimamodellierung an der Universität Hamburg.",
+    "episodes": [
+      {
+        "date": "2025-11-13",
+        "title": "#791 - Ozean- & Klimaforscherin Johanna Baehr"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Judith Beyer",
+    "slug": "judith_beyer",
+    "snippet": "Professorin für Ethnologie mit Schwerpunkt politische Anthropologie (Universität Konstanz); spricht über Kirgistan und Myanmar.",
+    "episodes": [
+      {
+        "date": "2026-09-17",
+        "title": "#852 - Ethnologin Judith Beyer über Feldforschung in Kirgistan & Myanmar"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Judith Scheytt",
+    "slug": "judith_scheytt",
+    "snippet": "Klima- und Menschenrechtsaktivistin; spricht über Palästina-Aktivismus, Gaza-Flotilla und Medienkritik.",
+    "episodes": [
+      {
+        "date": "2025-12-22",
+        "title": "#800 - Aktivistin Judith Scheytt über die Gaza-Flotilla & ihre Preisaberkennung"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jörg Baberowski",
+    "slug": "joerg_baberowski",
+    "snippet": "Osteuropahistoriker an der Humboldt-Universität zu Berlin; spricht über Putin, Herrschaft, Gewalt und liberale Demokratie.",
+    "episodes": [
+      {
+        "date": "2026-06-11",
+        "title": "#832 - Historiker Jörg Baberowski über Putin, Herrschaft & liberale Demokratie"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jörg Wagner",
+    "slug": "joerg_wagner",
+    "snippet": "Medienjournalist und langjähriger Moderator sowie Redakteur des radioeins-Medienmagazins (rbb).",
+    "episodes": [
+      {
+        "date": "2026-01-06",
+        "title": "#801 - Jörg Wagner über Medienjournalismus, Medienpolitik & seine Karriere"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Jürgen Angelow",
+    "slug": "juergen_angelow",
+    "snippet": "Historiker und Militärhistoriker (Universität Potsdam); spricht über den Ukrainekrieg, den Ersten Weltkrieg und Bündnissysteme.",
+    "episodes": [
+      {
+        "date": "2026-12-03",
+        "title": "#867 - Historiker Jürgen Angelow über Ukrainekrieg, Erster Weltkrieg & Bündnisse"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

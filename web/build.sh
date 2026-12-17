@@ -5,21 +5,21 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 if ! command -v trunk >/dev/null; then
-  echo "trunk fehlt: cargo install trunk --locked" >&2
-  exit 1
+	echo "trunk fehlt: cargo install trunk --locked" >&2
+	exit 1
 fi
 
 # Cache buster for worker, engine and dataset: a hash of everything that goes into them.
 VERSION=$(cat crates/rzapp/public/data/manifest.json Cargo.toml Cargo.lock rust-toolchain.toml \
-  crates/rzapp/rzworker_loader.js crates/rz{core,worker}/Cargo.toml crates/rz{core,worker}/src/*.rs \
-  | sha256sum | cut -c1-16)
+	crates/rzapp/rzworker_loader.js crates/rz{core,worker}/Cargo.toml crates/rz{core,worker}/src/*.rs |
+	sha256sum | cut -c1-16)
 export RZ_BUILD="$VERSION"
 
 # GitHub Pages serves under /<repo>/; "/" is correct locally. Caller can override
 # Set path via PUBLIC_URL (see .github/workflows/pages.yml).
 ARGS=(build --release)
 if [[ -n "${PUBLIC_URL:-}" ]]; then
-  ARGS+=(--public-url "$PUBLIC_URL")
+	ARGS+=(--public-url "$PUBLIC_URL")
 fi
 
 echo "Baue Gästekarte $VERSION …"
@@ -32,7 +32,7 @@ echo "Baue Gästekarte $VERSION …"
 python3 -I strip_wasm.py crates/rzapp/dist/rzworker_bg.wasm
 
 # The loader shows download progress in uncompressed bytes; servers only announce the compressed size.
-BYTES=$(wc -c < crates/rzapp/dist/rzworker_bg.wasm)
+BYTES=$(wc -c <crates/rzapp/dist/rzworker_bg.wasm)
 sed -i "s/^const ENGINE_BYTES = 0;/const ENGINE_BYTES = $BYTES;/" crates/rzapp/dist/rzworker_loader.js
 grep -q "^const ENGINE_BYTES = $BYTES;" crates/rzapp/dist/rzworker_loader.js
 

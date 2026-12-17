@@ -1,142 +1,142 @@
 [
- {
-  "name": "Marie-Christine Heinze",
-  "slug": "marie_christine_heinze",
-  "snippet": "Sozialanthropologin und Präsidentin des Bonner Nahost-Thinktanks CARPO mit Schwerpunkt Jemen.",
-  "episodes": [
-   {
-    "date": "2025-03-06",
-    "title": "#757 - Jemen-Expertin Marie-Christine Heinze über den Krieg & die Huthis"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Marina Kormbaki",
-  "slug": "marina_kormbaki",
-  "snippet": "Politikjournalistin im Hauptstadtbüro des SPIEGEL; diskutiert bei „Der Entscheidende Punkt“ über die Landtagswahlen 2026.",
-  "episodes": [
-   {
-    "date": "2026-09-21",
-    "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Martyna Linartas",
-  "slug": "martyna_linartas",
-  "snippet": "Politikwissenschaftlerin, Ungleichheitsforscherin (ungleichheit.info) und Autorin zur Besteuerung und Umverteilung von Vermögen.",
-  "episodes": [
-   {
-    "date": "2025-06-05",
-    "title": "#765 - Ungleichheitsforscherin Martyna Linartas über Umverteilung von Reichtum"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Mazen El-Danaf",
-  "slug": "mazen_el_danaf",
-  "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
-  "episodes": [
-   {
-    "date": "2025-06-22",
-    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Metin Tolan",
-  "slug": "metin_tolan",
-  "snippet": "Experimenteller Physiker (TU Dortmund), früherer Präsident der Universität Göttingen; spricht über Hochschulpolitik und Kernfusion.",
-  "episodes": [
-   {
-    "date": "2026-09-29",
-    "title": "#854 - Physiker Metin Tolan über Hochschulpolitik, Exzellenzunis, Kernfusion & Star Trek"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Michael Hampe",
-  "slug": "michael_hampe",
-  "snippet": "Philosoph und emeritierter Lehrstuhlinhaber der ETH Zürich; spricht über Big Tech, Sozialdarwinismus, Faschismus und Aufklärung.",
-  "episodes": [
-   {
-    "date": "2026-10-20",
-    "title": "#858 - Philosoph Michael Hampe über Big Tech, Sozialdarwinismus, Faschismus & die Krise der Aufklärung"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Michael Kretschmer",
-  "slug": "michael_kretschmer",
-  "snippet": "Politiker (CDU) und seit Dezember 2017 Ministerpräsident des Freistaates Sachsen.",
-  "episodes": [
-   {
-    "date": "2025-07-07",
-    "title": "#770 - Sachsens Ministerpräsident Michael Kretschmer (CDU)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Michal Halev",
-  "slug": "michal_halev",
-  "snippet": "Israelische Mutter, die ihren Sohn am 7. Oktober 2023 verlor; Gast im ersten Teil der „Palastrevolution 2025“.",
-  "episodes": [
-   {
-    "date": "2025-06-22",
-    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Miriam Rehm",
-  "slug": "miriam_rehm",
-  "snippet": "Ökonomin und Professorin für Sozioökonomie (Empirische Ungleichheitsforschung) an der Universität Duisburg-Essen.",
-  "episodes": [
-   {
-    "date": "2026-10-23",
-    "title": "#859 - Ungleichheitsforscherin Miriam Rehm (Professorin für Sozioökonomie, Uni Duisburg-Essen)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Mohammad Abuajwa",
-  "slug": "mohammad_abuajwa",
-  "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
-  "episodes": [
-   {
-    "date": "2025-06-22",
-    "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Marie-Christine Heinze",
+    "slug": "marie_christine_heinze",
+    "snippet": "Sozialanthropologin und Präsidentin des Bonner Nahost-Thinktanks CARPO mit Schwerpunkt Jemen.",
+    "episodes": [
+      {
+        "date": "2025-03-06",
+        "title": "#757 - Jemen-Expertin Marie-Christine Heinze über den Krieg & die Huthis"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Marina Kormbaki",
+    "slug": "marina_kormbaki",
+    "snippet": "Politikjournalistin im Hauptstadtbüro des SPIEGEL; diskutiert bei „Der Entscheidende Punkt“ über die Landtagswahlen 2026.",
+    "episodes": [
+      {
+        "date": "2026-09-21",
+        "title": "Talk: DER ENTSCHEIDENDE PUNKT nach den Landtagswahlen (MV, Berlin, Sachsen-Anhalt)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Martyna Linartas",
+    "slug": "martyna_linartas",
+    "snippet": "Politikwissenschaftlerin, Ungleichheitsforscherin (ungleichheit.info) und Autorin zur Besteuerung und Umverteilung von Vermögen.",
+    "episodes": [
+      {
+        "date": "2025-06-05",
+        "title": "#765 - Ungleichheitsforscherin Martyna Linartas über Umverteilung von Reichtum"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Mazen El-Danaf",
+    "slug": "mazen_el_danaf",
+    "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+    "episodes": [
+      {
+        "date": "2025-06-22",
+        "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Metin Tolan",
+    "slug": "metin_tolan",
+    "snippet": "Experimenteller Physiker (TU Dortmund), früherer Präsident der Universität Göttingen; spricht über Hochschulpolitik und Kernfusion.",
+    "episodes": [
+      {
+        "date": "2026-09-29",
+        "title": "#854 - Physiker Metin Tolan über Hochschulpolitik, Exzellenzunis, Kernfusion & Star Trek"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Michael Hampe",
+    "slug": "michael_hampe",
+    "snippet": "Philosoph und emeritierter Lehrstuhlinhaber der ETH Zürich; spricht über Big Tech, Sozialdarwinismus, Faschismus und Aufklärung.",
+    "episodes": [
+      {
+        "date": "2026-10-20",
+        "title": "#858 - Philosoph Michael Hampe über Big Tech, Sozialdarwinismus, Faschismus & die Krise der Aufklärung"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Michael Kretschmer",
+    "slug": "michael_kretschmer",
+    "snippet": "Politiker (CDU) und seit Dezember 2017 Ministerpräsident des Freistaates Sachsen.",
+    "episodes": [
+      {
+        "date": "2025-07-07",
+        "title": "#770 - Sachsens Ministerpräsident Michael Kretschmer (CDU)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Michal Halev",
+    "slug": "michal_halev",
+    "snippet": "Israelische Mutter, die ihren Sohn am 7. Oktober 2023 verlor; Gast im ersten Teil der „Palastrevolution 2025“.",
+    "episodes": [
+      {
+        "date": "2025-06-22",
+        "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Miriam Rehm",
+    "slug": "miriam_rehm",
+    "snippet": "Ökonomin und Professorin für Sozioökonomie (Empirische Ungleichheitsforschung) an der Universität Duisburg-Essen.",
+    "episodes": [
+      {
+        "date": "2026-10-23",
+        "title": "#859 - Ungleichheitsforscherin Miriam Rehm (Professorin für Sozioökonomie, Uni Duisburg-Essen)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Mohammad Abuajwa",
+    "slug": "mohammad_abuajwa",
+    "snippet": "Gesprächsgast aus Gaza im ersten Teil der Live-Veranstaltung „Palastrevolution 2025“ über Erfahrungen im Gazakrieg.",
+    "episodes": [
+      {
+        "date": "2025-06-22",
+        "title": "PALASTREVOLUTION 2025: Menschen aus Gaza & Israel + Der Entscheidende Punkt (Deluxe)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

@@ -1,142 +1,142 @@
 [
- {
-  "name": "Jürgen Kornmeier",
-  "slug": "juergen_kornmeier",
-  "snippet": "Mathematiker, Neurobiologe und Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) in Freiburg.",
-  "episodes": [
-   {
-    "date": "2026-07-16",
-    "title": "#838 - Neurobiologe Jürgen Kornmeier über \"Grenzgebiete der Psychologie\""
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Kai Ambos",
-  "slug": "kai_ambos",
-  "snippet": "Straf- und Völkerrechtler an der Universität Göttingen; spricht über Gaza, Sudan, Myanmar, Völkermordrecht und Staatsräson.",
-  "episodes": [
-   {
-    "date": "2026-12-11",
-    "title": "#869 - Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Karim El-Gawhary",
-  "slug": "karim_el_gawhary",
-  "snippet": "Deutsch-ägyptischer Journalist und langjähriger Nahost-Korrespondent (ORF/ARD) in Kairo.",
-  "episodes": [
-   {
-    "date": "2026-10-15",
-    "title": "#857 - Journalist & Nahost-Korrespondent Karim El-Gawhary"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Kimberlé Crenshaw",
-  "slug": "kimberle_crenshaw",
-  "snippet": "US-amerikanische Juristin, Bürgerrechtlerin (UCLA/Columbia) und Mitbegründerin der Critical Race Theory.",
-  "episodes": [
-   {
-    "date": "2026-06-03",
-    "title": "#830 - Kimberlé Crenshaw (Critical Race Theory)"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Klaus Dörre",
-  "slug": "klaus_doerre",
-  "snippet": "Arbeits-, Industrie- und Wirtschaftssoziologe (emeritierter Professor der Universität Jena); forscht zu Kapitalismus, Klassen und Demokratie.",
-  "episodes": [
-   {
-    "date": "2025-11-20",
-    "title": "#793 - Soziologe Klaus Dörre über Klassen, Kapitalismus & Demokratie"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Lea Ypi",
-  "slug": "lea_ypi",
-  "snippet": "Albanisch-britische Politikwissenschaftlerin und Professorin für Politische Theorie an der London School of Economics (LSE).",
-  "episodes": [
-   {
-    "date": "2025-11-25",
-    "title": "#794 - Philosophin Lea Ypi"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Leonhard Horowski",
-  "slug": "leonhard_horowski",
-  "snippet": "Historiker und Sachbuchautor zur europäischen Adels- und Hofgeschichte der Frühen Neuzeit.",
-  "episodes": [
-   {
-    "date": "2025-11-04",
-    "title": "#789 - Historiker Leonhard Horowski über Königshäuser & den Adel"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Linda Breitlauch",
-  "slug": "linda_breitlauch",
-  "snippet": "Medienwissenschaftlerin und Professorin für Game Design an der Hochschule Trier.",
-  "episodes": [
-   {
-    "date": "2025-08-07",
-    "title": "#777 - Linda Breitlauch über Game Design & Design von politischen Systemen"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Manon Garcia",
-  "slug": "manon_garcia",
-  "snippet": "Französische Philosophin und Professorin für Praktische Philosophie (FU Berlin) mit Schwerpunkt feministische und politische Philosophie.",
-  "episodes": [
-   {
-    "date": "2026-04-16",
-    "title": "#820 - Philosopher Manon Garcia on male violence & patriarchy"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- },
- {
-  "name": "Maral Koohestanian",
-  "slug": "maral_koohestanian",
-  "snippet": "Politikerin (Volt), Wiesbadener Stadträtin und Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025.",
-  "episodes": [
-   {
-    "date": "2025-02-07",
-    "title": "#752 - VOLT-Spitzenkandidatin Maral Koohestanian | Bundestagswahl 2025"
-   }
-  ],
-  "in_ronzheimer_r3": false,
-  "in_ungeskriptet": false,
-  "in_existing_db": false
- }
+  {
+    "name": "Jürgen Kornmeier",
+    "slug": "juergen_kornmeier",
+    "snippet": "Mathematiker, Neurobiologe und Direktor des Instituts für Grenzgebiete der Psychologie und Psychohygiene (IGPP) in Freiburg.",
+    "episodes": [
+      {
+        "date": "2026-07-16",
+        "title": "#838 - Neurobiologe Jürgen Kornmeier über \"Grenzgebiete der Psychologie\""
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Kai Ambos",
+    "slug": "kai_ambos",
+    "snippet": "Straf- und Völkerrechtler an der Universität Göttingen; spricht über Gaza, Sudan, Myanmar, Völkermordrecht und Staatsräson.",
+    "episodes": [
+      {
+        "date": "2026-12-11",
+        "title": "#869 - Völkerrechtler Kai Ambos über Gaza, Sudan, Myanmar, Genozid & Staatsräson"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Karim El-Gawhary",
+    "slug": "karim_el_gawhary",
+    "snippet": "Deutsch-ägyptischer Journalist und langjähriger Nahost-Korrespondent (ORF/ARD) in Kairo.",
+    "episodes": [
+      {
+        "date": "2026-10-15",
+        "title": "#857 - Journalist & Nahost-Korrespondent Karim El-Gawhary"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Kimberlé Crenshaw",
+    "slug": "kimberle_crenshaw",
+    "snippet": "US-amerikanische Juristin, Bürgerrechtlerin (UCLA/Columbia) und Mitbegründerin der Critical Race Theory.",
+    "episodes": [
+      {
+        "date": "2026-06-03",
+        "title": "#830 - Kimberlé Crenshaw (Critical Race Theory)"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Klaus Dörre",
+    "slug": "klaus_doerre",
+    "snippet": "Arbeits-, Industrie- und Wirtschaftssoziologe (emeritierter Professor der Universität Jena); forscht zu Kapitalismus, Klassen und Demokratie.",
+    "episodes": [
+      {
+        "date": "2025-11-20",
+        "title": "#793 - Soziologe Klaus Dörre über Klassen, Kapitalismus & Demokratie"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Lea Ypi",
+    "slug": "lea_ypi",
+    "snippet": "Albanisch-britische Politikwissenschaftlerin und Professorin für Politische Theorie an der London School of Economics (LSE).",
+    "episodes": [
+      {
+        "date": "2025-11-25",
+        "title": "#794 - Philosophin Lea Ypi"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Leonhard Horowski",
+    "slug": "leonhard_horowski",
+    "snippet": "Historiker und Sachbuchautor zur europäischen Adels- und Hofgeschichte der Frühen Neuzeit.",
+    "episodes": [
+      {
+        "date": "2025-11-04",
+        "title": "#789 - Historiker Leonhard Horowski über Königshäuser & den Adel"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Linda Breitlauch",
+    "slug": "linda_breitlauch",
+    "snippet": "Medienwissenschaftlerin und Professorin für Game Design an der Hochschule Trier.",
+    "episodes": [
+      {
+        "date": "2025-08-07",
+        "title": "#777 - Linda Breitlauch über Game Design & Design von politischen Systemen"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Manon Garcia",
+    "slug": "manon_garcia",
+    "snippet": "Französische Philosophin und Professorin für Praktische Philosophie (FU Berlin) mit Schwerpunkt feministische und politische Philosophie.",
+    "episodes": [
+      {
+        "date": "2026-04-16",
+        "title": "#820 - Philosopher Manon Garcia on male violence & patriarchy"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  },
+  {
+    "name": "Maral Koohestanian",
+    "slug": "maral_koohestanian",
+    "snippet": "Politikerin (Volt), Wiesbadener Stadträtin und Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025.",
+    "episodes": [
+      {
+        "date": "2025-02-07",
+        "title": "#752 - VOLT-Spitzenkandidatin Maral Koohestanian | Bundestagswahl 2025"
+      }
+    ],
+    "in_ronzheimer_r3": false,
+    "in_ungeskriptet": false,
+    "in_existing_db": false
+  }
 ]

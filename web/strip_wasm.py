@@ -6,6 +6,7 @@
 Alle anderen Sektionen bleiben unverändert (kein Neu-Kodieren wie bei wasm-opt, das mit
 --all-features Importe in Formaten neuerer Proposals schreibt, die Browser ablehnen).
 """
+
 import sys
 
 DROP = {b"name", b"producers"}
@@ -34,7 +35,7 @@ def strip(data):
         end = body + size
         if sid == 0:
             nlen, n = uleb(data, body)
-            if data[n:n + nlen] in DROP:
+            if data[n : n + nlen] in DROP:
                 i = end
                 continue
         out += data[start:end]

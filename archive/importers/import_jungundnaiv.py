@@ -3,6 +3,7 @@ into the same SurrealDB as RONZHEIMER. and {ungeskriptet}, so the notebook can q
 
 Idempotent: safe to run multiple times.
 """
+
 import hashlib
 import json
 import os
@@ -19,9 +20,22 @@ JN = os.path.join(HERE, "jungundnaiv")
 ALIASES = {}
 HOST_LOWER = {"tilo jung", "tilo", "kira müller", "kira", "moritz klein"}
 TOPICS = {
-    "ukraine_russland", "usa_trump", "nato_bundeswehr", "israel_nahost", "china", "eu_integration",
-    "migration", "innere_sicherheit", "buergerrechte", "sozialstaat", "steuern_finanzen",
-    "wirtschaft_markt", "klima_energie", "gesellschaft_identitaet", "afd_brandmauer", "sonstiges",
+    "ukraine_russland",
+    "usa_trump",
+    "nato_bundeswehr",
+    "israel_nahost",
+    "china",
+    "eu_integration",
+    "migration",
+    "innere_sicherheit",
+    "buergerrechte",
+    "sozialstaat",
+    "steuern_finanzen",
+    "wirtschaft_markt",
+    "klima_energie",
+    "gesellschaft_identitaet",
+    "afd_brandmauer",
+    "sonstiges",
 }
 AXES = ("lr", "ki", "la")
 CONF = {"hoch", "mittel", "niedrig"}
@@ -32,7 +46,11 @@ def nn(d):
 
 
 def axis_ok(v):
-    return v is None or (isinstance(v, (int, float)) and not isinstance(v, bool) and -2.0 <= float(v) <= 2.0)
+    return v is None or (
+        isinstance(v, (int, float))
+        and not isinstance(v, bool)
+        and -2.0 <= float(v) <= 2.0
+    )
 
 
 def norm_axis(v):
@@ -60,18 +78,27 @@ stmts = []
 for ep in eps:
     eid = ep_id(ep["guid"])
     erec = f"type::record('episode', {json.dumps(eid)})"
-    data = nn({
-        "guid": ep["guid"],
-        "podcast": "jungundnaiv",
-        "title": ep["title"],
-        "url": ep.get("url"),
-        "description": ep.get("description"),
-    })
-    body = json.dumps(data, ensure_ascii=False)[:-1] + f', "date": d{json.dumps(ep["date"])}}}'
+    data = nn(
+        {
+            "guid": ep["guid"],
+            "podcast": "jungundnaiv",
+            "title": ep["title"],
+            "url": ep.get("url"),
+            "description": ep.get("description"),
+        }
+    )
+    body = (
+        json.dumps(data, ensure_ascii=False)[:-1]
+        + f', "date": d{json.dumps(ep["date"])}}}'
+    )
     stmts.append(f"UPSERT {erec} CONTENT {body};")
 
 # 3. Import the 124 new Jung & Naiv guests (19 overlap guests already exist from Ronzheimer / {ungeskriptet})
-rows = [json.loads(l) for l in open(os.path.join(JN, "research", "guests_all.jsonl"), encoding="utf-8") if l.strip()]
+rows = [
+    json.loads(l)
+    for l in open(os.path.join(JN, "research", "guests_all.jsonl"), encoding="utf-8")
+    if l.strip()
+]
 n_new, n_stances = 0, 0
 for r in rows:
     pid = slug(r["name"])
@@ -82,27 +109,48 @@ for r in rows:
     for a in AXES:
         r[a] = norm_axis(r.get(a)) if axis_ok(r.get(a)) else None
     conf = r.get("confidence") if r.get("confidence") in CONF else None
-    sources = [s for s in (r.get("sources") or []) if isinstance(s, str) and s.startswith("http")]
+    sources = [
+        s
+        for s in (r.get("sources") or [])
+        if isinstance(s, str) and s.startswith("http")
+    ]
     nvals = sum(r.get(a) is not None for a in AXES)
     status = "eingeordnet" if nvals == 3 else ("teilweise" if nvals else "n.e.")
-    person = nn({
-        "name": r["name"], "identity": r.get("identity"), "identity_uncertain": bool(r.get("identity_uncertain")),
-        "affiliation": r.get("affiliation"), "status": status, "confidence": conf,
-        "current_round": "web_r3", "researched": bool(sources),
-        **{a: r.get(a) for a in AXES},
-    })
-    assess = nn({
-        "round": "web_r3", "status": status, "confidence": conf, "identity": r.get("identity"),
-        "identity_uncertain": bool(r.get("identity_uncertain")), "affiliation": r.get("affiliation"),
-        "evidence": r.get("evidence"), "note": r.get("note") or "", "sources": sources,
-        **{a: r.get(a) for a in AXES},
-    })
+    person = nn(
+        {
+            "name": r["name"],
+            "identity": r.get("identity"),
+            "identity_uncertain": bool(r.get("identity_uncertain")),
+            "affiliation": r.get("affiliation"),
+            "status": status,
+            "confidence": conf,
+            "current_round": "web_r3",
+            "researched": bool(sources),
+            **{a: r.get(a) for a in AXES},
+        }
+    )
+    assess = nn(
+        {
+            "round": "web_r3",
+            "status": status,
+            "confidence": conf,
+            "identity": r.get("identity"),
+            "identity_uncertain": bool(r.get("identity_uncertain")),
+            "affiliation": r.get("affiliation"),
+            "evidence": r.get("evidence"),
+            "note": r.get("note") or "",
+            "sources": sources,
+            **{a: r.get(a) for a in AXES},
+        }
+    )
     unset = ", ".join(f"{a} = NONE" for a in AXES if r.get(a) is None)
     stmts.append(f"UPSERT {rec} MERGE {json.dumps(person, ensure_ascii=False)};")
     if unset:
         stmts.append(f"UPDATE {rec} SET {unset};")
     stmts.append(f"DELETE assessment WHERE person = {rec} AND round = 'web_r3';")
-    stmts.append(f"CREATE assessment CONTENT {json.dumps(assess, ensure_ascii=False)[:-1]}, person: {rec}}};")
+    stmts.append(
+        f"CREATE assessment CONTENT {json.dumps(assess, ensure_ascii=False)[:-1]}, person: {rec}}};"
+    )
     stmts.append(f"DELETE stance WHERE person = {rec} AND round = 'web_r3';")
     for s in r.get("stances") or []:
         if not isinstance(s, dict) or not s.get("position"):
@@ -110,13 +158,21 @@ for r in rows:
         topic = s.get("topic") if s.get("topic") in TOPICS else "sonstiges"
         axis = s.get("axis") if s.get("axis") in AXES else None
         val = norm_axis(s.get("value")) if axis and axis_ok(s.get("value")) else None
-        st = nn({
-            "round": "web_r3", "topic": topic, "axis": axis, "value": val,
-            "position": s.get("position"), "quote": s.get("quote"),
-            "date": str(s["date"]) if s.get("date") else None,
-            "source": s.get("source") if isinstance(s.get("source"), str) else None,
-        })
-        stmts.append(f"CREATE stance CONTENT {json.dumps(st, ensure_ascii=False)[:-1]}, person: {rec}}};")
+        st = nn(
+            {
+                "round": "web_r3",
+                "topic": topic,
+                "axis": axis,
+                "value": val,
+                "position": s.get("position"),
+                "quote": s.get("quote"),
+                "date": str(s["date"]) if s.get("date") else None,
+                "source": s.get("source") if isinstance(s.get("source"), str) else None,
+            }
+        )
+        stmts.append(
+            f"CREATE stance CONTENT {json.dumps(st, ensure_ascii=False)[:-1]}, person: {rec}}};"
+        )
         n_stances += 1
 
 # 4. Import appeared_in edges for all 157 Jung & Naiv episodes
@@ -126,7 +182,9 @@ for ep in eps:
     erec = f"episode:`{eid}`"
     seen = set()
     for g in ep["guests"]:
-        nm = re.sub(r"^(Prof\.\s*Dr\.\s*|Dr\.\s*|Prof\.\s*)", "", g["name"].strip()).strip()
+        nm = re.sub(
+            r"^(Prof\.\s*Dr\.\s*|Dr\.\s*|Prof\.\s*)", "", g["name"].strip()
+        ).strip()
         nm = ALIASES.get(nm, nm)
         if not nm or nm.lower() in HOST_LOWER:
             continue
@@ -142,11 +200,15 @@ for ep in eps:
 for k in range(0, len(stmts), 150):
     query("\n".join(stmts[k : k + 150]))
 
-print(f"Importiert: {len(eps)} Folgen, {n_new} neue Gäste, {n_stances} Stances, {n_edges} Auftritte.")
-print(query("""RETURN {
+print(
+    f"Importiert: {len(eps)} Folgen, {n_new} neue Gäste, {n_stances} Stances, {n_edges} Auftritte."
+)
+print(
+    query("""RETURN {
   personen: count(SELECT id FROM person),
   folgen: (SELECT podcast, count() AS n FROM episode GROUP BY podcast),
   auftritte: count(SELECT id FROM appeared_in),
   assessments: count(SELECT id FROM assessment),
   stances: count(SELECT id FROM stance)
-};"""))
+};""")
+)
