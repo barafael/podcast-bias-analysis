@@ -1,6 +1,6 @@
 # Podcast-Gästekarte — Web-App (`web/`)
 
-Statische, clientseitige Leptos-App: Karten je Podcast (2D-Projektionen, 3D-Punktwolke und Israel/Palästina-Achse mit Plotly `gl3d`), eine Seite
+Statische, clientseitige Leptos-App: Karten je Podcast (2D-Projektionen, 3D-Punktwolke und einzelne Achsen, darunter Israel/Palästina und Ukraine/Russland, mit Plotly `gl3d`), eine Seite
 je Person und ein SurrealQL-Notizbuch, alles auf Basis von [SurrealDB 3.3](https://surrealdb.com) (WASM) im Browser.
 
 ## Aufbau

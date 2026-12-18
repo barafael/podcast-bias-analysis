@@ -23,6 +23,8 @@ pub struct Standing {
     pub la: Option<f64>,
     /// Israel/Palestine; optional and not part of `status` or `confidence`.
     pub ip: Option<f64>,
+    /// Ukraine/Russia; optional like `ip`.
+    pub ur: Option<f64>,
     pub status: String,
     pub confidence: Option<String>,
     pub evidence: Option<String>,
@@ -84,6 +86,7 @@ pub struct MapPoint {
     pub la: Option<f64>,
     pub ki: Option<f64>,
     pub ip: Option<f64>,
+    pub ur: Option<f64>,
     pub confidence: Option<String>,
 }
 
@@ -97,6 +100,7 @@ pub struct Guest {
     pub la: Option<f64>,
     pub ki: Option<f64>,
     pub ip: Option<f64>,
+    pub ur: Option<f64>,
     pub confidence: Option<String>,
     pub on_map: bool,
 }
@@ -212,14 +216,69 @@ pub fn topic_label(topic: &str) -> &'static str {
     }
 }
 
-pub fn axis_short(axis: &str) -> &'static str {
-    match axis {
-        "lr" => "L–R",
-        "la" => "L–A",
-        "ki" => "K–I",
-        "ip" => "I–P",
-        _ => "",
-    }
+/// One axis: key, name, and the words for its two ends.
+pub struct Axis {
+    pub key: &'static str,
+    pub name: &'static str,
+    pub low: &'static str,
+    pub high: &'static str,
+    /// Not part of `status` or `confidence`; most people have no value.
+    pub optional: bool,
+}
+
+pub const AXES: [Axis; 5] = [
+    Axis {
+        key: "lr",
+        name: "Links ↔ Rechts",
+        low: "links",
+        high: "rechts",
+        optional: false,
+    },
+    Axis {
+        key: "la",
+        name: "Liberal ↔ Autoritär",
+        low: "liberal",
+        high: "autoritär",
+        optional: false,
+    },
+    Axis {
+        key: "ki",
+        name: "Kollektiv ↔ Individualistisch",
+        low: "kollektiv",
+        high: "individualistisch",
+        optional: false,
+    },
+    Axis {
+        key: "ip",
+        name: "Israel / Palästina",
+        low: "pro-palästinensisch",
+        high: "pro-israelisch",
+        optional: true,
+    },
+    Axis {
+        key: "ur",
+        name: "Ukraine / Russland",
+        low: "russlandnah",
+        high: "pro-ukrainisch",
+        optional: true,
+    },
+];
+
+pub fn axis(key: &str) -> &'static Axis {
+    AXES.iter().find(|a| a.key == key).unwrap_or(&AXES[0])
+}
+
+/// A value with the end it leans to, e.g. `rechts +0.9`, for pills.
+pub fn axis_pill(key: &str, v: f64) -> String {
+    let a = axis(key);
+    let end = if v.abs() < 0.05 {
+        if a.optional { "ausgewogen" } else { "Mitte" }
+    } else if v < 0.0 {
+        a.low
+    } else {
+        a.high
+    };
+    format!("{end} {}", signed(v))
 }
 
 pub fn axis_word(axis: &str, v: f64) -> &'static str {
@@ -255,6 +314,11 @@ pub fn axis_word(axis: &str, v: f64) -> &'static str {
         ("ip", 0) => "ausgewogen",
         ("ip", 1) => "eher pro-israelisch",
         ("ip", _) => "pro-israelisch",
+        ("ur", -2) => "russlandnah",
+        ("ur", -1) => "eher russlandnah",
+        ("ur", 0) => "ausgewogen",
+        ("ur", 1) => "eher pro-ukrainisch",
+        ("ur", _) => "pro-ukrainisch",
         _ => "",
     }
 }

@@ -23,6 +23,10 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT name, s.ip AS ip, s.lr AS lr, s.la AS la,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"israel_nahost\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ip != NONE\nORDER BY ip DESC, name;",
     ),
     (
+        "Ukraine/Russland gegen Links–Rechts",
+        "SELECT name, s.ur AS ur, s.lr AS lr, s.ip AS ip,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"ukraine_russland\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ur != NONE\nORDER BY ur, name;",
+    ),
+    (
         "Alles zu einer Person",
         "SELECT name, identity, affiliation,\n  fn::current_standing(id) AS einordnung,\n  ->wrote->publication.title AS werke,\n  ->hosts->podcast.name AS eigene_podcasts,\n  ->appeared_in->episode.title AS folgen\nFROM person:jana_hensel;",
     ),

@@ -158,7 +158,7 @@ fn About() -> impl IntoView {
             <div class="page-head">
                 <h1>"Über diese Karte"</h1>
                 <p class="lede">
-                    "Menschen in deutschen Politik- und Gesellschaftspodcasts, eingeordnet auf drei Kernachsen und, wo belegbar, zu Israel/Palästina — "
+                    "Menschen in deutschen Politik- und Gesellschaftspodcasts, eingeordnet auf drei Kernachsen und, wo belegbar, zu Israel/Palästina und Ukraine/Russland — "
                     "als Datenbank, die man selbst im Browser befragen kann."
                 </p>
             </div>
@@ -202,11 +202,14 @@ fn About() -> impl IntoView {
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
                 <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2,0 kollektivistisch, +2,0 individualistisch, vor allem Wirtschaft und Soziales."</li>
-                <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen. Die Ansichten mit „I–P“ zeigen diese Achse."</li>
+                <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen."</li>
+                <li><b>"Ukraine / Russland (optional)"</b>" — Haltung zu Russlands Krieg gegen die Ukraine: −2,0 klar russlandnah (Kreml-Narrative, gegen Sanktionen und Hilfe), −1,0 gegen Waffenlieferungen und für sofortige Verhandlungen, 0,0 ausgewogen, +1,0 für Unterstützung der Ukraine, +2,0 klar pro-ukrainisch. Ebenfalls nur gesetzt, wo eine Position erfasst ist."</li>
             </ul>
             <p class="small muted">
                 "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
-                "eigenen, späteren Durchsicht der erfassten Positionen und wurden blind gegengeprüft, teils nur mit begrenzter Suche; einige sind vorläufig. Sonstige Außen- und "
+                "eigenen, späteren Durchsicht der erfassten Positionen und wurden blind gegengeprüft, teils nur mit begrenzter Suche; einige sind vorläufig. "
+                "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen, sind aber noch nicht gegengeprüft. "
+                "Auf der Karte lassen sich unter „Fläche“ zwei beliebige Achsen gegeneinander stellen, unter „Eine Achse“ jede allein. Sonstige Außen- und "
                 "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
                 "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>

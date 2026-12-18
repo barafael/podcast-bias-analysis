@@ -11,7 +11,8 @@ use wasm_bindgen::prelude::*;
 
 use crate::Selection;
 use crate::data::{
-    FilterCount, Guest, MapPoint, Podcast, axis_word, conf_label, signed, topics_matching,
+    AXES, FilterCount, Guest, MapPoint, Podcast, axis, axis_pill, axis_word, conf_label, signed,
+    topics_matching,
 };
 use crate::dossier::PersonDossier;
 use crate::kb::{Kb, Live};
@@ -21,29 +22,14 @@ use crate::router::{Route, href};
 const CONF_NAMES: [&str; 4] = ["hoch", "mittel", "niedrig", "ohne Beleg"];
 const STATUSES: [&str; 2] = ["eingeordnet", "teilweise"];
 
-const MODES: [(&str, &str, &str); 7] = [
-    ("lr_la", "L–R × L–A", "Links–Rechts gegen Liberal–Autoritär"),
+/// How a map is drawn: two axes on a plane, the three core axes in space, or one axis alone.
+const KINDS: [(&str, &str, &str); 3] = [
+    ("2d", "Fläche", "Zwei Achsen gegeneinander"),
+    ("3d", "Raum", "Die drei Kernachsen im drehbaren Raum"),
     (
-        "lr_ki",
-        "L–R × K–I",
-        "Links–Rechts gegen Kollektiv–Individualistisch",
-    ),
-    (
-        "la_ki",
-        "L–A × K–I",
-        "Liberal–Autoritär gegen Kollektiv–Individualistisch",
-    ),
-    ("3d", "3D-Raum", "Die drei Kernachsen im drehbaren Raum"),
-    (
-        "ip",
-        "I–P",
-        "Israel/Palästina allein: alle, zu denen eine Position erfasst ist",
-    ),
-    ("lr_ip", "L–R × I–P", "Links–Rechts gegen Israel/Palästina"),
-    (
-        "la_ip",
-        "L–A × I–P",
-        "Liberal–Autoritär gegen Israel/Palästina",
+        "1d",
+        "Eine Achse",
+        "Eine Achse allein: alle, zu denen ein Wert erfasst ist",
     ),
 ];
 
@@ -54,15 +40,16 @@ struct PlotPoint {
     x: f64,
     y: f64,
     z: f64,
-    /// Israel/Palestine
-    w: f64,
+    /// Every axis by key, `null` where there is no value.
+    v: std::collections::BTreeMap<&'static str, Option<f64>>,
     conf: &'static str,
     hover: String,
 }
 
 #[derive(Serialize)]
 struct Opts {
-    mode: &'static str,
+    /// `3d`, an axis key (`ip`), or two (`lr_la`).
+    mode: String,
     jitter: bool,
     labels: bool,
     selected: Option<String>,
@@ -70,32 +57,41 @@ struct Opts {
     loading: bool,
 }
 
-/// The axes a guest must have a value on to appear in a projection.
-fn axes_of(mode: &str) -> &'static [&'static str] {
-    match mode {
-        "lr_la" => &["lr", "la"],
-        "lr_ki" => &["lr", "ki"],
-        "la_ki" => &["la", "ki"],
-        "ip" => &["ip"],
-        "lr_ip" => &["lr", "ip"],
-        "la_ip" => &["la", "ip"],
-        _ => &["lr", "la", "ki"],
+/// The axes a guest must have a value on to appear in a view.
+fn axes_of(mode: &str) -> Vec<&'static str> {
+    if mode == "3d" {
+        return vec!["lr", "la", "ki"];
     }
+    mode.split('_').map(|k| axis(k).key).collect()
+}
+
+fn values(p: &MapPoint) -> [(&'static str, Option<f64>); 5] {
+    [
+        ("lr", p.lr),
+        ("la", p.la),
+        ("ki", p.ki),
+        ("ip", p.ip),
+        ("ur", p.ur),
+    ]
 }
 
 fn hover_for(p: &MapPoint) -> String {
-    let val = |axis: &str, v: Option<f64>| match v {
-        Some(v) => format!("{} ({})", signed(v), axis_word(axis, v)),
-        None => "—".to_string(),
-    };
-    format!(
-        "Links–Rechts: {}<br>Liberal–Autoritär: {}<br>Kollektiv–Individualistisch: {}<br>Israel/Palästina: {}<br>Konfidenz: {}",
-        val("lr", p.lr),
-        val("la", p.la),
-        val("ki", p.ki),
-        val("ip", p.ip),
-        conf_label(p.confidence.as_deref()),
-    )
+    let mut lines: Vec<String> = values(p)
+        .into_iter()
+        .filter(|(k, v)| v.is_some() || !axis(k).optional)
+        .map(|(k, v)| {
+            let value = match v {
+                Some(v) => format!("{} ({})", signed(v), axis_word(k, v)),
+                None => "—".to_string(),
+            };
+            format!("{}: {value}", axis(k).name)
+        })
+        .collect();
+    lines.push(format!(
+        "Konfidenz: {}",
+        conf_label(p.confidence.as_deref())
+    ));
+    lines.join("<br>")
 }
 
 fn plot_point(p: &MapPoint) -> PlotPoint {
@@ -105,7 +101,7 @@ fn plot_point(p: &MapPoint) -> PlotPoint {
         x: p.lr.unwrap_or(0.0),
         y: p.la.unwrap_or(0.0),
         z: p.ki.unwrap_or(0.0),
-        w: p.ip.unwrap_or(0.0),
+        v: values(p).into_iter().collect(),
         conf: conf_label(p.confidence.as_deref()),
         hover: hover_for(p),
     }
@@ -149,14 +145,28 @@ fn truncate(s: &str, max: usize) -> String {
     }
 }
 
-fn guest_row(
-    g: Guest,
-    selection: RwSignal<Option<String>>,
-    mode: RwSignal<&'static str>,
+/// A labelled choice of one of the five axes.
+fn axis_select(
+    label: &'static str,
+    value: RwSignal<&'static str>,
+    set: impl Fn(&'static str) + 'static,
 ) -> impl IntoView {
+    view! {
+        <label class="axis-select">
+            <span>{label}</span>
+            <select on:change=move |ev| set(axis(&event_target_value(&ev)).key)>
+                {AXES.iter().map(|a| view! {
+                    <option value=a.key selected=move || value.get() == a.key>{a.name}</option>
+                }).collect_view()}
+            </select>
+        </label>
+    }
+}
+
+fn guest_row(g: Guest, selection: RwSignal<Option<String>>, mode: Memo<String>) -> impl IntoView {
     let role = truncate(g.identity.as_deref().unwrap_or(""), 68);
-    let pill = move |label: &'static str, v: Option<f64>| {
-        v.map(|v| view! { <span class="ax-pill">{format!("{label} {}", signed(v))}</span> })
+    let pill = move |key: &'static str, v: Option<f64>| {
+        v.map(|v| view! { <span class="ax-pill" title=axis(key).name>{axis_pill(key, v)}</span> })
     };
     let rated = g.lr.or(g.la).or(g.ki).is_some();
     let key = g.key;
@@ -166,10 +176,11 @@ fn guest_row(
                 <span class=format!("dot dot-{}", conf_label(g.confidence.as_deref()))></span>
                 <span class="guest-name">{g.name}</span>
                 <span class="guest-axes">
-                    {pill("LR", g.lr)}
-                    {pill("LA", g.la)}
-                    {pill("KI", g.ki)}
-                    {move || axes_of(mode.get()).contains(&"ip").then(|| pill("IP", g.ip))}
+                    {pill("lr", g.lr)}
+                    {pill("la", g.la)}
+                    {pill("ki", g.ki)}
+                    {move || mode.with(|m| axes_of(m).contains(&"ip")).then(|| pill("ip", g.ip))}
+                    {move || mode.with(|m| axes_of(m).contains(&"ur")).then(|| pill("ur", g.ur))}
                     {(!rated).then(|| view! { <span class="ax-pill muted-pill">"n. e."</span> })}
                 </span>
             </div>
@@ -194,7 +205,28 @@ pub fn Viewer(
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
     let status = RwSignal::new([true; 2]);
-    let mode = RwSignal::new("lr_la");
+    let kind = RwSignal::new("2d");
+    let x_axis = RwSignal::new("lr");
+    let y_axis = RwSignal::new("la");
+    let one_axis = RwSignal::new("ip");
+    let mode = Memo::new(move |_| match kind.get() {
+        "3d" => "3d".to_string(),
+        "1d" => one_axis.get().to_string(),
+        _ => format!("{}_{}", x_axis.get(), y_axis.get()),
+    });
+    // Choosing the axis the other select shows swaps the two.
+    let set_x = move |k: &'static str| {
+        if k == y_axis.get_untracked() {
+            y_axis.set(x_axis.get_untracked());
+        }
+        x_axis.set(k);
+    };
+    let set_y = move |k: &'static str| {
+        if k == x_axis.get_untracked() {
+            x_axis.set(y_axis.get_untracked());
+        }
+        y_axis.set(k);
+    };
     let jitter = RwSignal::new(true);
     let labels = RwSignal::new(true);
 
@@ -217,7 +249,7 @@ pub fn Viewer(
         };
         Filter {
             podcast: key.clone(),
-            axes: axes_of(mode.get()),
+            axes: mode.with(|m| axes_of(m)),
             topics: topics_matching(&search),
             search,
             confidences: chosen(&CONFIDENCES, &conf.get()),
@@ -295,7 +327,7 @@ pub fn Viewer(
                         let period = p.period();
                         let n = p.hosts.len();
                         view! {
-                            {format!("{} Gäste in {} Folgen ({period}), eingeordnet auf drei Kernachsen, wo belegbar auch zu Israel/Palästina. ", p.guests, p.episodes)}
+                            {format!("{} Gäste in {} Folgen ({period}), eingeordnet auf drei Kernachsen, wo belegbar auch zu Israel/Palästina und Ukraine/Russland. ", p.guests, p.episodes)}
                             {if n == 1 { "Host: " } else { "Hosts: " }}
                             {p.hosts.into_iter().enumerate().map(|(i, h)| view! {
                                 {(i > 0).then_some(", ")}
@@ -353,17 +385,27 @@ pub fn Viewer(
             <div class="workspace-grid">
                 <div class="panel chart-panel">
                     <div class="chart-bar">
-                        <div class="mode-tabs" role="tablist" aria-label="Ansicht wählen">
-                            {MODES.into_iter().map(|(id, short, title)| view! {
-                                <button
-                                    class="mode-tab"
-                                    class:active=move || mode.get() == id
-                                    title=title
-                                    on:click=move |_| mode.set(id)
-                                >
-                                    {short}
-                                </button>
-                            }).collect_view()}
+                        <div class="view-pick">
+                            <div class="mode-tabs" role="tablist" aria-label="Darstellung wählen">
+                                {KINDS.into_iter().map(|(id, label, title)| view! {
+                                    <button
+                                        class="mode-tab"
+                                        class:active=move || kind.get() == id
+                                        title=title
+                                        on:click=move |_| kind.set(id)
+                                    >
+                                        {label}
+                                    </button>
+                                }).collect_view()}
+                            </div>
+                            {move || match kind.get() {
+                                "2d" => view! {
+                                    {axis_select("waagerecht", x_axis, set_x)}
+                                    {axis_select("senkrecht", y_axis, set_y)}
+                                }.into_any(),
+                                "1d" => axis_select("Achse", one_axis, move |k| one_axis.set(k)).into_any(),
+                                _ => view! { <span class="small muted">"Links–Rechts · Liberal–Autoritär · Kollektiv–Individualistisch"</span> }.into_any(),
+                            }}
                         </div>
                         <div class="chart-controls">
                             <button
@@ -377,7 +419,7 @@ pub fn Viewer(
                             <button
                                 class="mini-toggle"
                                 class:on=move || jitter.get()
-                                disabled=move || mode.get() == "ip"
+                                disabled=move || kind.get() == "1d"
                                 title="Punkte auf derselben Koordinate ringförmig entzerren"
                                 on:click=move |_| jitter.update(|b| *b = !*b)
                             >
@@ -399,11 +441,16 @@ pub fn Viewer(
 
                     <div class="chart-foot small muted">
                         <span>
-                            {move || match mode.get() {
-                                "3d" => "Ziehen = drehen · Mausrad = zoomen · Punkt anklicken = Dossier.",
-                                "ip" => "Nur wo eine Position erfasst ist, einige Werte sind vorläufig · Die Höhe hat keine Bedeutung · Konfidenz gilt nur für die Kernachsen.",
-                                "lr_ip" | "la_ip" => "Nur wo beide Werte erfasst sind, einige I–P-Werte sind vorläufig · Konfidenz gilt nur für die Kernachsen.",
-                                _ => "Punkt anklicken = Dossier · 0 = Mitte · fehlende Werte erscheinen nicht auf der Karte.",
+                            {move || {
+                                let m = mode.get();
+                                let optional = axes_of(&m).iter().any(|k| axis(k).optional);
+                                match (kind.get(), optional) {
+                                    ("3d", _) => "Ziehen = drehen · Mausrad = zoomen · Punkt anklicken = Dossier.",
+                                    ("1d", true) => "Nur wo eine Position erfasst ist, einige Werte sind vorläufig · Die Höhe hat keine Bedeutung · Konfidenz gilt nur für die Kernachsen.",
+                                    ("1d", false) => "Die Höhe hat keine Bedeutung, sie hält nur die Namen auseinander · Punkt anklicken = Dossier.",
+                                    (_, true) => "Nur wo beide Werte erfasst sind, einige Werte sind vorläufig · Konfidenz gilt nur für die Kernachsen.",
+                                    _ => "Punkt anklicken = Dossier · 0 = Mitte · fehlende Werte erscheinen nicht auf der Karte.",
+                                }
                             }}
                         </span>
                         <span class="foot-note">

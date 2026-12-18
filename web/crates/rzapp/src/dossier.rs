@@ -7,7 +7,7 @@ use rzcore::Manifest;
 use rzcore::queries;
 
 use crate::data::{
-    Appearance, Person, Publication, Stance, Standing, axis_short, axis_word, conf_label,
+    Appearance, Person, Publication, Stance, Standing, axis_pill, axis_word, conf_label,
     german_date, signed, topic_label,
 };
 use crate::kb::{Kb, Live};
@@ -56,7 +56,7 @@ fn axis_row(
                     <span class="axis-value">
                         <b>"—"</b>
                         // Most people were never assessed on this axis.
-                        <span>{if axis == "ip" { "nicht erfasst" } else { "nicht belegbar" }}</span>
+                        <span>{if crate::data::axis(axis).optional { "nicht erfasst" } else { "nicht belegbar" }}</span>
                     </span>
                 </div>
                 <div class="axis-track empty"></div>
@@ -113,6 +113,7 @@ fn standing_view(s: &Standing) -> impl IntoView + use<> {
             {axis_row("Liberal ↔ Autoritär", "liberal (−2)", "autoritär (+2)", "la", s.la)}
             {axis_row("Kollektiv ↔ Individualistisch", "kollektiv (−2)", "individualistisch (+2)", "ki", s.ki)}
             {axis_row("Israel / Palästina", "pro-palästinensisch (−2)", "pro-israelisch (+2)", "ip", s.ip)}
+            {axis_row("Ukraine / Russland", "russlandnah (−2)", "pro-ukrainisch (+2)", "ur", s.ur)}
         </div>
     }
 }
@@ -122,7 +123,7 @@ fn stance_item(st: Stance) -> impl IntoView {
         .axis
         .as_deref()
         .zip(st.value)
-        .map(|(a, v)| format!("{} {}", axis_short(a), signed(v)));
+        .map(|(a, v)| axis_pill(a, v));
     view! {
         <li class="stance-item">
             <div class="stance-meta">
@@ -203,7 +204,7 @@ fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
     let cell = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "—".into());
     view! {
         <table class="result history">
-            <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"L–R"</th><th>"L–A"</th><th>"K–I"</th><th>"I–P"</th><th>"Konfidenz"</th></tr></thead>
+            <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"links/rechts"</th><th>"liberal/autoritär"</th><th>"kollektiv/individ."</th><th>"Israel/Palästina"</th><th>"Ukraine/Russland"</th><th>"Konfidenz"</th></tr></thead>
             <tbody>
                 {standings.iter().map(|s| view! {
                     <tr>
@@ -213,6 +214,7 @@ fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
                         <td class="num">{cell(s.la)}</td>
                         <td class="num">{cell(s.ki)}</td>
                         <td class="num">{cell(s.ip)}</td>
+                        <td class="num">{cell(s.ur)}</td>
                         <td>{s.confidence.clone().unwrap_or_else(|| "—".into())}</td>
                     </tr>
                 }).collect_view()}

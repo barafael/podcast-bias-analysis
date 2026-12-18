@@ -48,7 +48,8 @@ DATETIMES = {("episode", "date"), ("standing", "assessed_at")}
 COMPUTED = {("standing", "status")}
 
 CORE_AXES = ("lr", "ki", "la")  # status and confidence are about these
-AXES = (*CORE_AXES, "ip")
+OPTIONAL_AXES = ("ip", "ur")  # mostly NONE
+AXES = (*CORE_AXES, *OPTIONAL_AXES)
 CONFIDENCES = {"hoch", "mittel", "niedrig"}
 TOPICS = {
     "ukraine_russland",
@@ -424,21 +425,27 @@ def comparable(r):
     )
 
 
-def keep_ip(r, previous):
-    """A record without the field `ip` did not assess that axis, so the previous value stands, and so
-    do the marks on unchanged positions. An explicit null removes it."""
-    if "ip" in r or not previous:
+def keep_optional(r, previous):
+    """A record without the field `ip` or `ur` did not assess that axis, so the previous value stands,
+    and so do the marks on unchanged positions. An explicit null removes it."""
+    if not previous:
         return r
-    marked = {
-        s["position"]: s["value"] for s in previous["stances"] if s.get("axis") == "ip"
-    }
-    stances = [
-        {**s, "axis": "ip", "value": marked[s["position"]]}
-        if s.get("axis") is None and s["position"] in marked
-        else s
-        for s in r.get("stances") or []
-    ]
-    return {**r, "ip": previous.get("ip"), "stances": stances}
+    for axis in OPTIONAL_AXES:
+        if axis in r:
+            continue
+        marked = {
+            s["position"]: s["value"]
+            for s in previous["stances"]
+            if s.get("axis") == axis
+        }
+        stances = [
+            {**s, "axis": axis, "value": marked[s["position"]]}
+            if s.get("axis") is None and s["position"] in marked
+            else s
+            for s in r.get("stances") or []
+        ]
+        r = {**r, axis: previous.get(axis), "stances": stances}
+    return r
 
 
 def people_by_slug():
@@ -508,7 +515,7 @@ def cmd_import(args):
             continue
         seen.add(key)
         is_new = key not in known.values()
-        r = keep_ip(r, current.get(key))
+        r = keep_optional(r, current.get(key))
         if (
             args.changed_only
             and key in current

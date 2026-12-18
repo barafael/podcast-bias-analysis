@@ -5,8 +5,8 @@ politischen Einordnungen mit Begründung und Quellen, belegte Einzelpositionen, 
 in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}** und **Jung & Naiv** im Zeitraum 2025/2026.
 
 Eingeordnet wird auf drei kontinuierlichen Kernachsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und
-**kollektivistisch–individualistisch**. Dazu kommt, wo eine Position erfasst ist, eine optionale vierte Achse
-**Israel/Palästina** (`ip`).
+**kollektivistisch–individualistisch**. Dazu kommen, wo eine Position erfasst ist, zwei optionale Achsen:
+**Israel/Palästina** (`ip`) und **Ukraine/Russland** (`ur`).
 
 **Website:** <https://barafael.github.io/podcast-bias-analysis/>
 
@@ -91,7 +91,7 @@ Weitere Beispiele stehen in `web/crates/rzcore/src/gallery.rs`, die Abfragen der
 
 ### Einordnungen ergänzen oder ändern
 
-Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip` und `identity_uncertain` sind Pflicht:
+Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip`, `ur` und `identity_uncertain` sind Pflicht:
 
 ```json
 {
@@ -130,7 +130,7 @@ python3 db.py export
 - Immer den vollständigen Datensatz angeben; die neue Runde ersetzt die bisherige als aktuelle Einordnung.
 - `null` heißt „nicht belegbar“, `0.0` heißt „belegt in der Mitte“. `confidence` ist genau dann gesetzt, wenn `lr`, `ki` oder
   `la` gesetzt ist. Jede `source` einer Position muss auch in `sources` stehen.
-- Fehlt `ip`, bleibt der bisherige Wert stehen; `null` entfernt ihn.
+- Fehlt `ip` oder `ur`, bleibt der bisherige Wert stehen; `null` entfernt ihn.
 - Der Import prüft alles und lädt entweder die ganze Datei oder nichts. Eine Person kann je Runde nur einmal vorkommen.
 
 ### Podcasts, Folgen, Werke, Wiederherstellung
@@ -161,6 +161,9 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
 - `ip` (−2 palästinensisch-solidarisch bzw. scharf israel-kritisch … +2 pro-israelisch) ist meist `NONE`, zählt nicht für
   Status und Konfidenz und wurde blind gegengeprüft, bei 62 von 73 Personen aber nur mit begrenzter Suche; einige Werte sind vorläufig. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
   stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
+- `ur` (−2 klar russlandnah … −1 gegen Waffenlieferungen, für sofortige Verhandlungen … +1 für Unterstützung der Ukraine
+  … +2 klar pro-ukrainisch) ist ebenso optional und gilt nur für 90 Personen. Die Werte stammen allein aus den erfassten
+  Positionen zum Ukraine-Krieg und sind noch nicht gegengeprüft. Herkunft: [`archive/ur_axis/`](archive/ur_axis/README.md).
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.
 - Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.

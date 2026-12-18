@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "f0d4c026ce32f394",
+ "version": "d5f54d65b7322adc",
  "as_of": "2026-12-17",
  "podcasts": [
   {
@@ -19,7 +19,7 @@
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 7706,
+   "bytes": 8085,
    "records": 0
   },
   {
@@ -44,12 +44,12 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 1901347,
+   "bytes": 1902182,
    "records": 1256
   },
   {
    "path": "data/stance.surql",
-   "bytes": 1087786,
+   "bytes": 1090139,
    "records": 2145
   },
   {

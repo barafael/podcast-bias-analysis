@@ -16,128 +16,47 @@
       low: "kollektiv",
       high: "individualistisch",
     },
+    // Confidence, which colours the core maps, is about the three core axes only, so the optional
+    // axes have a colour of their own.
     ip: {
       title: "Israel / Palästina",
       low: "pro-palästinensisch",
       high: "pro-israelisch",
+      color: "#c4b5fd",
+    },
+    ur: {
+      title: "Ukraine / Russland",
+      low: "russlandnah",
+      high: "pro-ukrainisch",
+      color: "#f9a8d4",
     },
   };
 
-  // Confidence, which colours the other maps, is about the three core axes only.
-  const IP_COLOR = "#c4b5fd";
-
-  const MODE_2D = {
-    lr_ip: {
-      xKey: "x",
-      yKey: "w",
-      xAxis: AXIS_META.lr,
-      yAxis: AXIS_META.ip,
-      color: IP_COLOR,
-      quadrants: [
-        {
-          x: -2.52,
-          y: -2.48,
-          text: "links · pro-palästinensisch",
-          align: "left",
-        },
-        {
-          x: 2.52,
-          y: -2.48,
-          text: "rechts · pro-palästinensisch",
-          align: "right",
-        },
-        { x: -2.52, y: 2.48, text: "links · pro-israelisch", align: "left" },
-        { x: 2.52, y: 2.48, text: "rechts · pro-israelisch", align: "right" },
-      ],
-    },
-    la_ip: {
-      xKey: "y",
-      yKey: "w",
-      xAxis: AXIS_META.la,
-      yAxis: AXIS_META.ip,
-      color: IP_COLOR,
-      quadrants: [
-        {
-          x: -2.52,
-          y: -2.48,
-          text: "liberal · pro-palästinensisch",
-          align: "left",
-        },
-        {
-          x: 2.52,
-          y: -2.48,
-          text: "autoritär · pro-palästinensisch",
-          align: "right",
-        },
-        { x: -2.52, y: 2.48, text: "liberal · pro-israelisch", align: "left" },
-        {
-          x: 2.52,
-          y: 2.48,
-          text: "autoritär · pro-israelisch",
-          align: "right",
-        },
-      ],
-    },
-    // One axis: the height has no meaning, it only keeps the names apart.
-    ip: {
-      xKey: "w",
-      xAxis: AXIS_META.ip,
-      color: IP_COLOR,
-      strip: true,
-      quadrants: [],
-    },
-    lr_la: {
-      xKey: "x",
-      yKey: "y",
-      xAxis: AXIS_META.lr,
-      yAxis: AXIS_META.la,
-      quadrants: [
-        { x: -2.52, y: -2.48, text: "links · liberal", align: "left" },
-        { x: 2.52, y: -2.48, text: "rechts · liberal", align: "right" },
-        { x: -2.52, y: 2.48, text: "links · autoritär", align: "left" },
-        { x: 2.52, y: 2.48, text: "rechts · autoritär", align: "right" },
-      ],
-    },
-    lr_ki: {
-      xKey: "x",
-      yKey: "z",
-      xAxis: AXIS_META.lr,
-      yAxis: AXIS_META.ki,
-      quadrants: [
-        { x: -2.52, y: -2.48, text: "links · kollektiv", align: "left" },
-        { x: 2.52, y: -2.48, text: "rechts · kollektiv", align: "right" },
-        { x: -2.52, y: 2.48, text: "links · individualistisch", align: "left" },
-        {
-          x: 2.52,
-          y: 2.48,
-          text: "rechts · individualistisch",
-          align: "right",
-        },
-      ],
-    },
-    la_ki: {
-      xKey: "y",
-      yKey: "z",
-      xAxis: AXIS_META.la,
-      yAxis: AXIS_META.ki,
-      quadrants: [
-        { x: -2.52, y: -2.48, text: "liberal · kollektiv", align: "left" },
-        { x: 2.52, y: -2.48, text: "autoritär · kollektiv", align: "right" },
-        {
-          x: -2.52,
-          y: 2.48,
-          text: "liberal · individualistisch",
-          align: "left",
-        },
-        {
-          x: 2.52,
-          y: 2.48,
-          text: "autoritär · individualistisch",
-          align: "right",
-        },
-      ],
-    },
-  };
+  // `lr_la`: two axes on a plane; `ip`: one axis alone, where the height only keeps the names apart.
+  function modeConfig(mode) {
+    const [a, b] = String(mode).split("_");
+    const xKey = AXIS_META[a] ? a : "lr";
+    const xAxis = AXIS_META[xKey];
+    if (!b) {
+      return { xKey, xAxis, color: xAxis.color, strip: true, quadrants: [] };
+    }
+    const yKey = AXIS_META[b] && b !== xKey ? b : xKey === "la" ? "lr" : "la";
+    const yAxis = AXIS_META[yKey];
+    const corner = (x, y) => ({
+      x: x < 0 ? -2.52 : 2.52,
+      y: y < 0 ? -2.48 : 2.48,
+      text: `${x < 0 ? xAxis.low : xAxis.high} · ${y < 0 ? yAxis.low : yAxis.high}`,
+      align: x < 0 ? "left" : "right",
+    });
+    return {
+      xKey,
+      yKey,
+      xAxis,
+      yAxis,
+      color: xAxis.color || yAxis.color,
+      quadrants: [corner(-1, -1), corner(1, -1), corner(-1, 1), corner(1, 1)],
+    };
+  }
 
   const STRIP_RANGE = [-2.2, 2.75]; // room for the names at the right end
   const STRIP_SPAN = STRIP_RANGE[1] - STRIP_RANGE[0];
@@ -171,8 +90,8 @@
     const arr = points.map((p) => ({
       id: p.id,
       name: p.name,
-      x: p[xKey],
-      y: p[yKey],
+      x: p.v[xKey],
+      y: p.v[yKey],
     }));
     if (spread && arr.length > 1) {
       const minDist = 0.14;
@@ -244,14 +163,14 @@
     const row = (i) => (i % 2 ? (i + 1) / 2 : -i / 2); // 0, 1, -1, 2, -2, …
     const pos = new Map();
     const sorted = [...points].sort(
-      (a, b) => a[key] - b[key] || a.name.localeCompare(b.name, "de"),
+      (a, b) => a.v[key] - b.v[key] || a.name.localeCompare(b.name, "de"),
     );
     for (const p of sorted) {
       const name = labels ? shortName(p.name).length * 6.2 + 8 : 0;
       let i = 0;
-      while (rows[i] !== undefined && rows[i] > p[key] - 9 / perUnit) i++;
-      rows[i] = p[key] + (9 + name) / perUnit;
-      pos.set(p.id, { x: p[key], y: row(i), textpos: "middle right" });
+      while (rows[i] !== undefined && rows[i] > p.v[key] - 9 / perUnit) i++;
+      rows[i] = p.v[key] + (9 + name) / perUnit;
+      pos.set(p.id, { x: p.v[key], y: row(i), textpos: "middle right" });
     }
     return { pos, reach: Math.max(4, Math.ceil(rows.length / 2)) + 0.8 };
   }
@@ -714,7 +633,7 @@
     if (mode === "3d") {
       render3D(el, points, opts);
     } else {
-      render2D(el, points, opts, MODE_2D[mode] || MODE_2D.lr_la);
+      render2D(el, points, opts, modeConfig(mode));
     }
   };
 })();

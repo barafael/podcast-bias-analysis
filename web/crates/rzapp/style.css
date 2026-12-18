@@ -412,6 +412,28 @@ main {
   font-weight: 600;
 }
 
+.view-pick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.7rem;
+}
+.axis-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+.axis-select select {
+  background: var(--bg-2);
+  color: var(--ink);
+  border: 1px solid var(--line-2);
+  border-radius: 7px;
+  padding: 0.22rem 0.4rem;
+  font-size: 0.8rem;
+  max-width: 15rem;
+}
 .chart-controls {
   display: flex;
   align-items: center;
@@ -625,19 +647,22 @@ main {
 }
 .guest-row-top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.2rem 0.45rem;
 }
 .guest-name {
   font-weight: 500;
   font-size: 0.89rem;
   color: var(--ink);
 }
+/* The values move below the name when both do not fit on one line. */
 .guest-axes {
   margin-left: auto;
   display: inline-flex;
+  justify-content: flex-end;
   gap: 0.22rem;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
 }
 .ax-pill {
   font-family: var(--mono);

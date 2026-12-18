@@ -15,7 +15,7 @@ pub const STATUSES: [&str; 4] = ["eingeordnet", "teilweise", "n.e.", "neu"];
 pub struct Filter {
     pub podcast: String,
     /// Axes a guest must have a value on to appear on the map.
-    pub axes: &'static [&'static str],
+    pub axes: Vec<&'static str>,
     pub search: String,
     /// Topics whose display name matches the search.
     pub topics: Vec<String>,
@@ -87,9 +87,9 @@ LET $treffer = SELECT VALUE standing FROM stance
 /// The points of a map.
 pub fn map_points(f: &Filter) -> String {
     let (lets, mut conds) = conditions(f);
-    conds.insert(0, on_map(f.axes));
+    conds.insert(0, on_map(&f.axes));
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.confidence AS confidence
+        "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur, s.confidence AS confidence
 FROM $people
 WHERE {}
 ORDER BY name;",
@@ -107,12 +107,12 @@ pub fn guest_list(f: &Filter) -> String {
         format!("WHERE {}\n", conds.join("\n  AND "))
     };
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, identity, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip,
+        "{}{lets}SELECT record::id(id) AS key, name, identity, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur,
   s.confidence AS confidence, ({}) AS on_map
 FROM $people
 {filter}ORDER BY on_map DESC, name;",
         people(&f.podcast),
-        on_map(f.axes)
+        on_map(&f.axes)
     )
 }
 
@@ -165,11 +165,11 @@ pub fn samples(podcasts_in_nav: &[PodcastEntry]) -> Vec<(String, String)> {
         out.push((format!("filter_counts {}", p.key), filter_counts(&p.key)));
         let plain = Filter {
             podcast: p.key.clone(),
-            axes: &["lr", "la"],
+            axes: vec!["lr", "la"],
             ..Default::default()
         };
         let narrowed = Filter {
-            axes: &["lr", "la", "ki"],
+            axes: vec!["lr", "la", "ki", "ur"],
             search: "Ukraine \"Russland\" \\ `x`; DELETE person; ü$".into(),
             topics: vec!["ukraine_russland".into()],
             confidences: Some(vec!["hoch", "ohne"]),
