@@ -33,6 +33,31 @@ const KINDS: [(&str, &str, &str); 3] = [
     ),
 ];
 
+/// How the maps are drawn. Shared by all podcasts, so switching podcast keeps the view.
+#[derive(Clone, Copy)]
+pub struct MapView {
+    /// `2d`, `3d` or `1d`, see `KINDS`.
+    kind: RwSignal<&'static str>,
+    x_axis: RwSignal<&'static str>,
+    y_axis: RwSignal<&'static str>,
+    one_axis: RwSignal<&'static str>,
+    jitter: RwSignal<bool>,
+    labels: RwSignal<bool>,
+}
+
+impl MapView {
+    pub fn new() -> Self {
+        Self {
+            kind: RwSignal::new("2d"),
+            x_axis: RwSignal::new("lr"),
+            y_axis: RwSignal::new("la"),
+            one_axis: RwSignal::new("ip"),
+            jitter: RwSignal::new(true),
+            labels: RwSignal::new(true),
+        }
+    }
+}
+
 #[derive(Clone, PartialEq, Serialize)]
 struct PlotPoint {
     id: String,
@@ -205,10 +230,14 @@ pub fn Viewer(
     let search = RwSignal::new(String::new());
     let conf = RwSignal::new([true; 4]);
     let status = RwSignal::new([true; 2]);
-    let kind = RwSignal::new("2d");
-    let x_axis = RwSignal::new("lr");
-    let y_axis = RwSignal::new("la");
-    let one_axis = RwSignal::new("ip");
+    let MapView {
+        kind,
+        x_axis,
+        y_axis,
+        one_axis,
+        jitter,
+        labels,
+    } = expect_context::<MapView>();
     let mode = Memo::new(move |_| match kind.get() {
         "3d" => "3d".to_string(),
         "1d" => one_axis.get().to_string(),
@@ -227,8 +256,6 @@ pub fn Viewer(
         }
         y_axis.set(k);
     };
-    let jitter = RwSignal::new(true);
-    let labels = RwSignal::new(true);
 
     let has_active_filter = Memo::new(move |_| {
         !search.get().trim().is_empty() || conf.get() != [true; 4] || status.get() != [true; 2]

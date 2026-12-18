@@ -71,6 +71,7 @@ fn App() -> impl IntoView {
 
     let selected = RwSignal::new(None::<String>);
     provide_context(Selection(selected));
+    provide_context(viewer::MapView::new());
     install_select_callback(selected);
     Effect::new(move |_| {
         let _ = route.get();
