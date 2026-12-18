@@ -21,7 +21,7 @@ Optionale Achse zur Haltung gegenüber Russlands Krieg gegen die Ukraine, eingef
   Tobias Huch `ur` +1.0 (Medikamentenlieferungen in die Ukraine 2022, merkurist.de; eine Meinung zum Krieg ist dort
   nicht zitiert, daher nicht höher) und Torsten Heinrich `ip` +1.0 (eigener Beitrag auf X, März 2024, gegen den
   Genozid-Vorwurf an Israel). Beide beruhen auf je einer Quelle.
-- Die Werte sind **noch nicht gegengeprüft**. Ein Blind-Audit wie für `ip` (`archive/ip_axis/`) steht aus.
+- Blind gegengeprüft am 18.12.2026 (r = 0,96), 13 Werte übernommen: [`archive/topic_audit_2026-12-18/`](../topic_audit_2026-12-18/README.md).
 - Status und Konfidenz einer Person beziehen sich weiter nur auf die drei Kernachsen.
 
 ## Dateien

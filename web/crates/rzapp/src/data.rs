@@ -75,6 +75,35 @@ pub struct Person {
     pub publications: Vec<Publication>,
     pub hosts: Vec<Named>,
     pub appearances: Vec<Appearance>,
+    /// Blind checks of the axis values, by axis, newest first.
+    #[serde(default)]
+    pub audits: Vec<Audit>,
+}
+
+/// One blind check of an axis value by independent web research.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Audit {
+    pub axis: String,
+    pub round: u32,
+    pub audited_at: String,
+    /// The value in the database at the time; the auditors did not know it.
+    pub previous: Option<f64>,
+    pub value: Option<f64>,
+    pub confidence: Option<String>,
+    pub reasoning: String,
+    pub counter_evidence: Option<String>,
+    pub outcome: String,
+    #[serde(default)]
+    pub evidence: Vec<AuditEvidence>,
+}
+
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct AuditEvidence {
+    pub position: String,
+    pub date: Option<String>,
+    pub source: String,
+    pub page_opened: bool,
+    pub direction: Option<String>,
 }
 
 /// `queries::map_points`.

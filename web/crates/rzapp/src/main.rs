@@ -209,7 +209,8 @@ fn About() -> impl IntoView {
             <p class="small muted">
                 "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
                 "eigenen, späteren Durchsicht der erfassten Positionen und wurden blind gegengeprüft, teils nur mit begrenzter Suche; einige sind vorläufig. "
-                "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen, sind aber noch nicht gegengeprüft. "
+                "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen. Beide Achsen wurden im Dezember 2026 vollständig blind gegengeprüft (je r = 0,96); "
+                "jede Prüfung steht mit ihren Quellen auf der Personenseite unter „Gegenprüfungen“. "
                 "Auf der Karte lassen sich unter „Fläche“ zwei beliebige Achsen gegeneinander stellen, unter „Eine Achse“ jede allein. Sonstige Außen- und "
                 "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
                 "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."

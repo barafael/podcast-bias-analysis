@@ -1,0 +1,66 @@
+{
+ "ur": {
+  "adopted": [
+   "carlo_masala",
+   "franz_stefan_gady",
+   "gustav_gressel",
+   "holger_friedrich",
+   "jakob_augstein",
+   "jan_van_aken",
+   "johannes_varwick",
+   "julian_roepcke",
+   "lars_klingbeil",
+   "nico_lange",
+   "peter_neumann",
+   "sigmar_gabriel",
+   "tucker_carlson"
+  ],
+  "rejected": [
+   "bela_anda",
+   "florian_schroeder",
+   "gerhard_conrad",
+   "golineh_atai",
+   "jan_fleischhauer",
+   "jekaterina_schulmann",
+   "joerg_baberowski",
+   "juergen_angelow",
+   "kai_ambos",
+   "marina_kormbaki",
+   "martin_wehrle",
+   "maxim_biller",
+   "michael_schoellhorn",
+   "philip_hopf",
+   "serdar_somuncu",
+   "stefan_thumann"
+  ]
+ },
+ "ip": {
+  "adopted": [
+   "behzad_karim_khani",
+   "benjamin_duesberg",
+   "daniel_gerlach",
+   "jakob_augstein",
+   "kai_ambos",
+   "kaya_yanar",
+   "michael_lueders",
+   "michel_abdollahi",
+   "natalie_amiri",
+   "norbert_roettgen",
+   "philipp_peyman_engel",
+   "stephan_detjen",
+   "ulf_poschardt",
+   "xavier_abu_eid"
+  ],
+  "rejected": [
+   "annalena_baerbock",
+   "duezen_tekkal",
+   "isabel_cademartori",
+   "nina_maleika",
+   "noam_petri",
+   "ronen_steinke",
+   "torsten_heinrich",
+   "ussama_makdisi",
+   "yuli_novak"
+  ]
+ }
+}

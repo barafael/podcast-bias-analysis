@@ -169,7 +169,9 @@ SELECT record::id(id) AS key, name, aliases, identity, identity_uncertain, affil
   (SELECT * FROM stance WHERE standing = $current ORDER BY date DESC, topic) AS stances,
   (SELECT title, kind, year, publisher, url FROM $person->wrote->publication ORDER BY year DESC, title) AS publications,
   (SELECT record::id(id) AS key, name, position FROM $person->hosts->podcast ORDER BY position) AS hosts,
-  (SELECT title, date, url, record::id(podcast) AS podcast FROM $person->appeared_in->episode ORDER BY date DESC) AS appearances
+  (SELECT title, date, url, record::id(podcast) AS podcast FROM $person->appeared_in->episode ORDER BY date DESC) AS appearances,
+  (SELECT axis, round, audited_at, previous, value, confidence, reasoning, counter_evidence, outcome, evidence
+    FROM audit WHERE person = $person ORDER BY axis, round DESC) AS audits
 FROM ONLY $person;",
         record("person", key)
     )

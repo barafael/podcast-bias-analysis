@@ -38,13 +38,14 @@ TABLES = [
     "publication",
     "standing",
     "stance",
+    "audit",
     "appeared_in",
     "hosts",
     "wrote",
 ]
 RELATIONS = {"appeared_in", "hosts", "wrote"}
 LINKS = {"person", "podcast", "standing", "mentioned_in", "in", "out"}
-DATETIMES = {("episode", "date"), ("standing", "assessed_at")}
+DATETIMES = {("episode", "date"), ("standing", "assessed_at"), ("audit", "audited_at")}
 COMPUTED = {("standing", "status")}
 
 CORE_AXES = ("lr", "ki", "la")  # status and confidence are about these
@@ -682,6 +683,100 @@ def cmd_publications(args):
     print(f"{n} Publikationen hinzugefügt. Danach: python3 db.py export")
 
 
+# ------------------------------------------------------------------ audits
+
+OUTCOMES = ("übernommen", "bestätigt", "nicht übernommen", "offen")
+
+
+def audit_rows(axis, records, round_, audited_at, adopted, rejected):
+    """`audit` rows for one blind check of `axis`, from the auditors' JSONL records."""
+    for r in records:
+        key = r["person"]
+        previous = r.get("bisher")
+        if "bisher" not in r:
+            s = query(f"RETURN fn::current_standing(person:{key});")[0]
+            if s is None:
+                raise ValueError(f"{key}: keine Einordnung")
+            previous = s.get(axis)
+        value = r.get(axis)
+        if key in adopted:
+            outcome = "übernommen"
+        elif (
+            value is not None and previous is not None and abs(value - previous) <= 0.4
+        ):
+            outcome = "bestätigt"
+        elif key in rejected:
+            outcome = "nicht übernommen"
+        else:
+            outcome = "offen"
+        evidence = [
+            {
+                k: v
+                for k, v in (
+                    ("position", p["position"]),
+                    ("date", p.get("date") or None),
+                    ("source", p["source"]),
+                    ("page_opened", bool(p.get("page_opened"))),
+                    ("direction", p.get("direction")),
+                )
+                if v is not None
+            }
+            for p in r.get("positions") or []
+            if p.get("source") and is_url(p["source"])
+        ]
+        yield {
+            "id": f"audit:{key}__{axis}_{round_}",
+            "person": f"person:{key}",
+            "axis": axis,
+            "round": round_,
+            "audited_at": audited_at,
+            "previous": None if previous is None else round(float(previous), 2),
+            "value": None if value is None else round(float(value), 2),
+            "confidence": r.get("confidence") if value is not None else None,
+            "reasoning": r["reasoning"],
+            "counter_evidence": r.get("counter_evidence"),
+            "outcome": outcome,
+            "evidence": evidence,
+        }
+
+
+def cmd_audit(args):
+    records = [
+        json.loads(line)
+        for path in args.files
+        for line in open(path, encoding="utf-8")
+        if line.strip()
+    ]
+    keys = [r["person"] for r in records]
+    if len(keys) != len(set(keys)):
+        sys.exit("Person mehrfach in den Auditdateien")
+    round_ = (
+        args.round
+        or 1
+        + (
+            query(
+                f"SELECT VALUE round FROM audit WHERE axis = {json.dumps(args.axis)} ORDER BY round DESC LIMIT 1;"
+            )[0]
+            or [0]
+        )[0]
+    )
+    split = lambda v: set(filter(None, (v or "").split(",")))  # noqa: E731
+    rows = list(
+        audit_rows(
+            args.axis,
+            records,
+            round_,
+            args.date,
+            split(args.adopted),
+            split(args.rejected),
+        )
+    )
+    counts = {o: sum(r["outcome"] == o for r in rows) for o in OUTCOMES}
+    print(f"Audit {args.axis} Nr. {round_}: {len(rows)} Personen, {counts}")
+    if not args.dry_run:
+        transaction([create("audit", r) for r in rows])
+
+
 def main():
     global DB_OVERRIDE
     ap = argparse.ArgumentParser(
@@ -723,6 +818,19 @@ def main():
     )
     p.add_argument("--dry-run", action="store_true")
     p.set_defaults(run=cmd_import)
+    p = sub.add_parser("audit", help="Ergebnisse einer Blind-Prüfung speichern")
+    p.add_argument("axis", choices=AXES)
+    p.add_argument("files", nargs="+")
+    p.add_argument(
+        "--round", type=int, help="Nummer der Prüfung; Standard: die nächste"
+    )
+    p.add_argument("--date", required=True)
+    p.add_argument(
+        "--adopted", help="Personen, deren Wert übernommen wurde, kommagetrennt"
+    )
+    p.add_argument("--rejected", help="Personen, deren Wert nicht übernommen wurde")
+    p.add_argument("--dry-run", action="store_true")
+    p.set_defaults(run=cmd_audit)
     p = sub.add_parser("publications")
     p.add_argument("file")
     p.set_defaults(run=cmd_publications)

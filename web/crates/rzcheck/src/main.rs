@@ -139,6 +139,7 @@ async fn main() {
         "UPDATE standing SET lr = 0;",
         "DELETE standing;",
         "DELETE publication;",
+        "DELETE audit;",
         "DELETE person;",
         "RELATE person:ahmad_mansour->hosts->podcast:ronzheimer;",
         "DEFINE TABLE probe SCHEMAFULL;",

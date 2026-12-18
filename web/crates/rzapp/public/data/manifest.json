@@ -1,7 +1,7 @@
 {
  "format": 2,
- "version": "527ee313c044cf37",
- "as_of": "2026-12-17",
+ "version": "6bff9f08c141ec7d",
+ "as_of": "2026-12-18",
  "podcasts": [
   {
    "key": "ronzheimer",
@@ -19,7 +19,7 @@
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 8085,
+   "bytes": 10268,
    "records": 0
   },
   {
@@ -44,13 +44,18 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 1902389,
-   "records": 1256
+   "bytes": 1984752,
+   "records": 1282
   },
   {
    "path": "data/stance.surql",
-   "bytes": 1091124,
-   "records": 2147
+   "bytes": 1169885,
+   "records": 2304
+  },
+  {
+   "path": "data/audit.surql",
+   "bytes": 453636,
+   "records": 235
   },
   {
    "path": "data/appeared_in.surql",

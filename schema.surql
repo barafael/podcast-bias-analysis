@@ -121,6 +121,32 @@ DEFINE FIELD IF NOT EXISTS source   ON stance TYPE option<string>;
 DEFINE INDEX IF NOT EXISTS stance_person ON stance FIELDS person;
 DEFINE INDEX IF NOT EXISTS stance_standing ON stance FIELDS standing;
 
+DEFINE TABLE IF NOT EXISTS audit SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'Blinde Gegenprüfung eines Achsenwerts durch eigene Webrecherche, mit allen Belegen';
+DEFINE FIELD IF NOT EXISTS person     ON audit TYPE record<person>;
+DEFINE FIELD IF NOT EXISTS axis       ON audit TYPE string ASSERT $value IN ['lr', 'ki', 'la', 'ip', 'ur'];
+DEFINE FIELD IF NOT EXISTS round      ON audit TYPE int COMMENT 'Laufende Nummer der Prüfung dieser Achse (1, 2, …)';
+DEFINE FIELD IF NOT EXISTS audited_at ON audit TYPE datetime;
+DEFINE FIELD IF NOT EXISTS previous   ON audit TYPE option<float>
+  COMMENT 'Wert in der Datenbank zur Zeit der Prüfung; den Prüfenden nicht bekannt';
+DEFINE FIELD IF NOT EXISTS value      ON audit TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0)
+  COMMENT 'Wert der Prüfung; NONE = keine ausreichende eigene Positionierung gefunden';
+DEFINE FIELD IF NOT EXISTS confidence ON audit TYPE option<string> ASSERT $value = NONE OR $value IN ['hoch', 'mittel', 'niedrig'];
+DEFINE FIELD IF NOT EXISTS reasoning  ON audit TYPE string;
+DEFINE FIELD IF NOT EXISTS counter_evidence ON audit TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS outcome    ON audit TYPE string
+  ASSERT $value IN ['übernommen', 'bestätigt', 'nicht übernommen', 'offen']
+  COMMENT 'übernommen: als neue Runde eingetragen; bestätigt: höchstens 0,4 Abweichung; offen: noch nicht entschieden';
+DEFINE FIELD IF NOT EXISTS evidence   ON audit TYPE array<object> DEFAULT [] COMMENT 'Die gefundenen Positionen mit Quelle';
+DEFINE FIELD IF NOT EXISTS evidence[*].position    ON audit TYPE string;
+DEFINE FIELD IF NOT EXISTS evidence[*].date        ON audit TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS evidence[*].source      ON audit TYPE string;
+DEFINE FIELD IF NOT EXISTS evidence[*].page_opened ON audit TYPE bool COMMENT 'Seite selbst geöffnet, nicht nur Suchtreffer';
+DEFINE FIELD IF NOT EXISTS evidence[*].direction   ON audit TYPE option<string> ASSERT $value = NONE OR $value IN ['+', '-', '0'];
+DEFINE INDEX IF NOT EXISTS audit_person ON audit FIELDS person;
+DEFINE INDEX IF NOT EXISTS audit_unique ON audit FIELDS person, axis, round UNIQUE;
+
 DEFINE FUNCTION IF NOT EXISTS fn::current_standing($person: record<person>) {
   RETURN (SELECT * FROM standing WHERE person = $person ORDER BY assessed_at DESC LIMIT 1)[0];
 } COMMENT 'Die jüngste Einordnung einer Person, oder NONE (noch nicht recherchiert)' PERMISSIONS FULL;

@@ -20,10 +20,11 @@ const NS: &str = "gaestekarte";
 const DB: &str = "personen";
 
 /// The tables the corpus defines; counted once after loading.
-pub const TABLES: [&str; 9] = [
+pub const TABLES: [&str; 10] = [
     "person",
     "standing",
     "stance",
+    "audit",
     "publication",
     "wrote",
     "podcast",
@@ -33,7 +34,7 @@ pub const TABLES: [&str; 9] = [
 ];
 
 /// Loaded after everything else, because the maps do not need them.
-const DETAILS: [&str; 3] = ["publication", "stance", "wrote"];
+const DETAILS: [&str; 4] = ["publication", "stance", "audit", "wrote"];
 
 /// Records per request while loading the data files (one `CREATE` or `RELATE` per line).
 const LINES_PER_BATCH: usize = 50;

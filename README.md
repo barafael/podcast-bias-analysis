@@ -163,7 +163,10 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
   stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
 - `ur` (−2 klar russlandnah … −1 gegen Waffenlieferungen, für sofortige Verhandlungen … +1 für Unterstützung der Ukraine
   … +2 klar pro-ukrainisch) ist ebenso optional und gilt nur für 91 Personen. Die Werte stammen allein aus den erfassten
-  Positionen zum Ukraine-Krieg und sind noch nicht gegengeprüft. Herkunft: [`archive/ur_axis/`](archive/ur_axis/README.md).
+  Positionen zum Ukraine-Krieg. Herkunft: [`archive/ur_axis/`](archive/ur_axis/README.md).
+- Beide optionalen Achsen wurden am 18.12.2026 vollständig blind gegengeprüft (je r = 0,96); 27 Werte wurden als Runde `r7`
+  übernommen: [`archive/topic_audit_2026-12-18/`](archive/topic_audit_2026-12-18/README.md). Jede Prüfung steht mit allen
+  Belegen in der Tabelle `audit` und auf der Personenseite unter „Gegenprüfungen“.
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.
 - Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.

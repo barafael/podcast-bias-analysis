@@ -7,8 +7,8 @@ use rzcore::Manifest;
 use rzcore::queries;
 
 use crate::data::{
-    Appearance, Person, Publication, Stance, Standing, axis_pill, axis_word, conf_label,
-    german_date, signed, topic_label,
+    Appearance, Audit, Person, Publication, Stance, Standing, axis, axis_pill, axis_word,
+    conf_label, german_date, signed, topic_label,
 };
 use crate::kb::{Kb, Live};
 use crate::loading::LoadSteps;
@@ -199,6 +199,64 @@ fn appearances_view(all: Vec<Appearance>, manifest: &Manifest) -> impl IntoView 
         .collect_view()
 }
 
+/// The blind checks of the axis values, each with the auditors' sources, folded.
+fn audits_view(audits: Vec<Audit>) -> impl IntoView {
+    let value = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "kein Wert".into());
+    view! {
+        <p class="small muted">
+            "Unabhängige Webrecherche, ohne Kenntnis des Werts in der Datenbank. „bisher“ ist der Wert zur Zeit der Prüfung."
+        </p>
+        <ul class="audit-list">
+            {audits.into_iter().map(|a| {
+                let head = format!(
+                    "{} · Prüfung {} vom {}: {} (bisher {}){} · {}",
+                    axis(&a.axis).name,
+                    a.round,
+                    german_date(&a.audited_at),
+                    value(a.value),
+                    value(a.previous),
+                    a.confidence.as_deref().map(|c| format!(", Konfidenz {c}")).unwrap_or_default(),
+                    a.outcome,
+                );
+                view! {
+                    <li>
+                        <details>
+                            <summary>{head}</summary>
+                            <p>{a.reasoning}</p>
+                            {a.counter_evidence.map(|t| view! { <p class="small"><b>"Dagegen: "</b>{t}</p> })}
+                            <ul class="audit-evidence">
+                                {a.evidence.into_iter().map(|e| {
+                                    let label = short_source_label(&e.source);
+                                    let meta = [
+                                        e.direction.map(|d| match d.as_str() {
+                                            "+" => format!("spricht für {}", axis(&a.axis).high),
+                                            "-" => format!("spricht für {}", axis(&a.axis).low),
+                                            _ => "ausgewogen".to_string(),
+                                        }),
+                                        e.date,
+                                        (!e.page_opened).then(|| "nur Suchtreffer".to_string()),
+                                    ]
+                                    .into_iter()
+                                    .flatten()
+                                    .collect::<Vec<_>>()
+                                    .join(" · ");
+                                    view! {
+                                        <li>
+                                            {e.position}
+                                            <span class="small muted">{format!(" ({meta}) ")}</span>
+                                            {is_link(&e.source).then(|| external(e.source.clone(), label))}
+                                        </li>
+                                    }
+                                }).collect_view()}
+                            </ul>
+                        </details>
+                    </li>
+                }
+            }).collect_view()}
+        </ul>
+    }
+}
+
 /// All rounds side by side, newest first.
 fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
     let cell = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "—".into());
@@ -291,6 +349,11 @@ fn dossier_view(p: Person, full: bool, manifest: &Manifest) -> impl IntoView + u
             {appearances.map(|(n, body)| section("appearances", format!("Auftritte ({n})"), body))}
             {note.map(|t| section("note", "Anmerkung".into(), view! { <p>{t}</p> }.into_any()))}
             {history.map(|body| section("standings", "Einordnungen im Verlauf".into(), body))}
+            {(!p.audits.is_empty()).then(|| section(
+                "audits",
+                format!("Gegenprüfungen ({})", p.audits.len()),
+                audits_view(p.audits).into_any(),
+            ))}
             {(full && !verified.is_empty()).then(|| section(
                 "verified",
                 format!("Geprüfte Fakten ({})", verified.len()),
