@@ -96,6 +96,7 @@ pub struct Guest {
     pub lr: Option<f64>,
     pub la: Option<f64>,
     pub ki: Option<f64>,
+    pub ip: Option<f64>,
     pub confidence: Option<String>,
     pub on_map: bool,
 }

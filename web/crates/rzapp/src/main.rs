@@ -12,6 +12,8 @@ mod router;
 mod ui;
 mod viewer;
 
+use std::time::Duration;
+
 use leptos::prelude::*;
 use leptos::task::spawn_local;
 use rzcore::{Manifest, queries};
@@ -57,7 +59,14 @@ fn App() -> impl IntoView {
             Err(e) => manifest_error.set(Some(e)),
         }
     });
-    let podcasts: Live<Vec<Podcast>> = kb.live(queries::podcasts);
+    // The worker answers one query after the other; this slow one must not hold up the map.
+    let after_map = RwSignal::new(false);
+    Effect::new(move |_| {
+        if kb.maps_ready.get() {
+            set_timeout(move || after_map.set(true), Duration::ZERO);
+        }
+    });
+    let podcasts: Live<Vec<Podcast>> = kb.live_when(move || after_map.get(), queries::podcasts);
     provide_context(podcasts);
 
     let selected = RwSignal::new(None::<String>);
@@ -193,7 +202,7 @@ fn About() -> impl IntoView {
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
                 <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2,0 kollektivistisch, +2,0 individualistisch, vor allem Wirtschaft und Soziales."</li>
-                <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen."</li>
+                <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen. Die Ansichten mit „I–P“ zeigen diese Achse."</li>
             </ul>
             <p class="small muted">
                 "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "

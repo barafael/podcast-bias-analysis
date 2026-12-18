@@ -1,11 +1,11 @@
-//! Loads the exported dataset exactly like the browser worker, seals it, and verifies:
+//! Loads the exported dataset exactly like the browser worker and verifies:
 //! all tables are present, every example query runs as guest, and write attempts fail.
 
 use std::path::PathBuf;
 use std::time::Instant;
 
 use rzcore::gallery::GALLERY;
-use rzcore::{Kb, Manifest, Source, TABLES, queries};
+use rzcore::{Kb, Manifest, Phase, Source, TABLES, queries};
 
 struct Files(PathBuf);
 
@@ -28,11 +28,43 @@ async fn main() {
     println!("Dataset: {}", dir.display());
 
     let t0 = Instant::now();
-    let mut kb = match Kb::open().await {
-        Ok(kb) => kb,
+    let (kb, loader) = match Kb::open().await {
+        Ok(x) => x,
         Err(e) => fail(&format!("open database: {e}")),
     };
-    let (manifest, tables): (Manifest, _) = match kb.load(&Files(dir), |_| {}).await {
+    // Maps are shown while the details still load, so their queries run at that point, too.
+    let (signal, usable) = tokio::sync::oneshot::channel();
+    let mut signal = Some(signal);
+    let files = Files(dir.clone());
+    let load = loader.load(&files, move |p| {
+        if p.phase == Phase::Details
+            && let Some(s) = signal.take()
+        {
+            let _ = s.send(());
+        }
+    });
+    let early = async {
+        if usable.await.is_err() {
+            return vec![];
+        }
+        let manifest: Manifest =
+            serde_json::from_str(&Files(dir).text("manifest.json").await.unwrap_or_default())
+                .unwrap_or_else(|e| fail(&format!("manifest: {e}")));
+        let mut out = vec![];
+        for (title, sql) in queries::samples(&manifest.podcasts) {
+            if title.starts_with("person") || title.ends_with("narrowed") {
+                continue;
+            }
+            let r = kb.query(&sql).await.into_last();
+            out.push((title, sql, r));
+        }
+        let _ = kb
+            .query("DELETE standing; CREATE person CONTENT { name: 'Mallory' };")
+            .await;
+        out
+    };
+    let (loaded, early) = tokio::join!(load, early);
+    let (manifest, tables): (Manifest, _) = match loaded {
         Ok(x) => x,
         Err(e) => fail(&format!("load dataset: {e}")),
     };
@@ -58,10 +90,15 @@ async fn main() {
         }
     }
 
-    if let Err(e) = kb.seal().await {
-        fail(&format!("seal: {e}"));
+    if early.is_empty() {
+        fail("no queries ran while loading");
     }
-    println!("sealed (guest, SELECT only)");
+    for (title, sql, before) in early {
+        if before.is_err() || before != kb.query(&sql).await.into_last() {
+            fail(&format!("{title}: different result while loading"));
+        }
+        println!("  ok while loading: {title}");
+    }
 
     let mut failed = 0;
     let gallery = GALLERY.iter().map(|(t, q)| (t.to_string(), q.to_string()));

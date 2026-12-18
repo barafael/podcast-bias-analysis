@@ -433,6 +433,10 @@ main {
   color: var(--ink);
   border-color: var(--line-2);
 }
+.mini-toggle:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
 .mini-toggle.on {
   color: var(--ink);
   background: var(--panel-2);
@@ -1296,6 +1300,7 @@ ol.rows {
   }
   .mode-tabs {
     width: 100%;
+    flex-wrap: wrap;
     justify-content: space-between;
   }
   .mode-tab {

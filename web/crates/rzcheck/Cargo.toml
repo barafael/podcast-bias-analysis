@@ -9,4 +9,4 @@ publish.workspace = true
 [dependencies]
 rzcore = { workspace = true, features = ["engine"] }
 serde_json.workspace = true
-tokio = { version = "1", features = ["macros", "rt", "fs"] }
+tokio = { version = "1", features = ["macros", "rt", "fs", "sync"] }

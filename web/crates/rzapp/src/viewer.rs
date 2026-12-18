@@ -21,7 +21,7 @@ use crate::router::{Route, href};
 const CONF_NAMES: [&str; 4] = ["hoch", "mittel", "niedrig", "ohne Beleg"];
 const STATUSES: [&str; 2] = ["eingeordnet", "teilweise"];
 
-const MODES: [(&str, &str, &str); 4] = [
+const MODES: [(&str, &str, &str); 7] = [
     ("lr_la", "L–R × L–A", "Links–Rechts gegen Liberal–Autoritär"),
     (
         "lr_ki",
@@ -34,6 +34,17 @@ const MODES: [(&str, &str, &str); 4] = [
         "Liberal–Autoritär gegen Kollektiv–Individualistisch",
     ),
     ("3d", "3D-Raum", "Die drei Kernachsen im drehbaren Raum"),
+    (
+        "ip",
+        "I–P",
+        "Israel/Palästina allein: alle, zu denen eine Position erfasst ist",
+    ),
+    ("lr_ip", "L–R × I–P", "Links–Rechts gegen Israel/Palästina"),
+    (
+        "la_ip",
+        "L–A × I–P",
+        "Liberal–Autoritär gegen Israel/Palästina",
+    ),
 ];
 
 #[derive(Clone, PartialEq, Serialize)]
@@ -43,6 +54,8 @@ struct PlotPoint {
     x: f64,
     y: f64,
     z: f64,
+    /// Israel/Palestine
+    w: f64,
     conf: &'static str,
     hover: String,
 }
@@ -63,6 +76,9 @@ fn axes_of(mode: &str) -> &'static [&'static str] {
         "lr_la" => &["lr", "la"],
         "lr_ki" => &["lr", "ki"],
         "la_ki" => &["la", "ki"],
+        "ip" => &["ip"],
+        "lr_ip" => &["lr", "ip"],
+        "la_ip" => &["la", "ip"],
         _ => &["lr", "la", "ki"],
     }
 }
@@ -89,6 +105,7 @@ fn plot_point(p: &MapPoint) -> PlotPoint {
         x: p.lr.unwrap_or(0.0),
         y: p.la.unwrap_or(0.0),
         z: p.ki.unwrap_or(0.0),
+        w: p.ip.unwrap_or(0.0),
         conf: conf_label(p.confidence.as_deref()),
         hover: hover_for(p),
     }
@@ -112,6 +129,16 @@ fn render_cloud(el: &web_sys::HtmlDivElement, points: &[PlotPoint], opts: &Opts)
     );
 }
 
+/// Frees a plot that is about to leave the page.
+fn purge_cloud(el: &web_sys::HtmlDivElement) {
+    let f = web_sys::window()
+        .and_then(|w| js_sys::Reflect::get(&w, &JsValue::from_str("rzCloudPurge")).ok())
+        .and_then(|f| f.dyn_into::<js_sys::Function>().ok());
+    if let Some(f) = f {
+        let _ = f.call1(&JsValue::NULL, el.as_ref());
+    }
+}
+
 fn truncate(s: &str, max: usize) -> String {
     let mut chars = s.chars();
     let head: String = chars.by_ref().take(max).collect();
@@ -122,9 +149,13 @@ fn truncate(s: &str, max: usize) -> String {
     }
 }
 
-fn guest_row(g: Guest, selection: RwSignal<Option<String>>) -> impl IntoView {
+fn guest_row(
+    g: Guest,
+    selection: RwSignal<Option<String>>,
+    mode: RwSignal<&'static str>,
+) -> impl IntoView {
     let role = truncate(g.identity.as_deref().unwrap_or(""), 68);
-    let pill = |label: &str, v: Option<f64>| {
+    let pill = move |label: &'static str, v: Option<f64>| {
         v.map(|v| view! { <span class="ax-pill">{format!("{label} {}", signed(v))}</span> })
     };
     let rated = g.lr.or(g.la).or(g.ki).is_some();
@@ -138,6 +169,7 @@ fn guest_row(g: Guest, selection: RwSignal<Option<String>>) -> impl IntoView {
                     {pill("LR", g.lr)}
                     {pill("LA", g.la)}
                     {pill("KI", g.ki)}
+                    {move || axes_of(mode.get()).contains(&"ip").then(|| pill("IP", g.ip))}
                     {(!rated).then(|| view! { <span class="ax-pill muted-pill">"n. e."</span> })}
                 </span>
             </div>
@@ -192,10 +224,22 @@ pub fn Viewer(
             statuses: chosen(&STATUSES, &status.get()),
         }
     });
-    let points: Live<Vec<MapPoint>> = kb.live(move || queries::map_points(&filter.get()));
-    let guests: Live<Vec<Guest>> = kb.live(move || queries::guest_list(&filter.get()));
+    // Only the search looks at the stances, which load last.
+    let ready = move || {
+        if filter.with(|f| f.search.trim().is_empty()) {
+            kb.maps_ready.get()
+        } else {
+            kb.ready.get()
+        }
+    };
+    let points: Live<Vec<MapPoint>> =
+        kb.live_when(ready, move || queries::map_points(&filter.get()));
+    let guests: Live<Vec<Guest>> = kb.live_when(ready, move || queries::guest_list(&filter.get()));
     let key = podcast.clone();
-    let counts: Live<Vec<FilterCount>> = kb.live(move || queries::filter_counts(&key));
+    let counts: Live<Vec<FilterCount>> = kb.live_when(
+        move || kb.maps_ready.get(),
+        move || queries::filter_counts(&key),
+    );
     // `None` until the counts are in.
     let count = move |pick: &dyn Fn(&FilterCount) -> bool| -> Option<usize> {
         let all = counts.get()?.ok()?;
@@ -203,6 +247,13 @@ pub fn Viewer(
     };
 
     let cloud_ref = NodeRef::<leptos::html::Div>::new();
+    // Kept separately: the node reference is already gone when the page is cleaned up.
+    let drawn = StoredValue::new_local(None::<web_sys::HtmlDivElement>);
+    on_cleanup(move || {
+        if let Some(Some(el)) = drawn.try_get_value() {
+            purge_cloud(&el);
+        }
+    });
     Effect::new(move |_| {
         let plot: Vec<PlotPoint> = rows(points).iter().map(plot_point).collect();
         let opts = Opts {
@@ -214,6 +265,7 @@ pub fn Viewer(
         };
         if let Some(el) = cloud_ref.get() {
             render_cloud(&el, &plot, &opts);
+            drawn.set_value(Some(el));
         }
     });
 
@@ -325,6 +377,7 @@ pub fn Viewer(
                             <button
                                 class="mini-toggle"
                                 class:on=move || jitter.get()
+                                disabled=move || mode.get() == "ip"
                                 title="Punkte auf derselben Koordinate ringförmig entzerren"
                                 on:click=move |_| jitter.update(|b| *b = !*b)
                             >
@@ -346,10 +399,11 @@ pub fn Viewer(
 
                     <div class="chart-foot small muted">
                         <span>
-                            {move || if mode.get() == "3d" {
-                                "Ziehen = drehen · Mausrad = zoomen · Punkt anklicken = Dossier."
-                            } else {
-                                "Punkt anklicken = Dossier · 0 = Mitte · fehlende Werte erscheinen nicht auf der Karte."
+                            {move || match mode.get() {
+                                "3d" => "Ziehen = drehen · Mausrad = zoomen · Punkt anklicken = Dossier.",
+                                "ip" => "Nur wo eine Position erfasst ist, einige Werte sind vorläufig · Die Höhe hat keine Bedeutung · Konfidenz gilt nur für die Kernachsen.",
+                                "lr_ip" | "la_ip" => "Nur wo beide Werte erfasst sind, einige I–P-Werte sind vorläufig · Konfidenz gilt nur für die Kernachsen.",
+                                _ => "Punkt anklicken = Dossier · 0 = Mitte · fehlende Werte erscheinen nicht auf der Karte.",
                             }}
                         </span>
                         <span class="foot-note">
@@ -394,7 +448,7 @@ pub fn Viewer(
                                     None => view! { <p class="loading small">"Die Gästeliste erscheint, sobald die Datenbank bereit ist."</p> }.into_any(),
                                     Some(Err(e)) => view! { <p class="error">{e}</p> }.into_any(),
                                     Some(Ok(g)) if g.is_empty() => view! { <p class="empty-state small muted">"Keine Gäste für diese Filter."</p> }.into_any(),
-                                    Some(Ok(g)) => g.into_iter().map(|g| guest_row(g, selected)).collect_view().into_any(),
+                                    Some(Ok(g)) => g.into_iter().map(|g| guest_row(g, selected, mode)).collect_view().into_any(),
                                 }}
                             </div>
                         }.into_any(),

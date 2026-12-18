@@ -107,7 +107,7 @@ pub fn guest_list(f: &Filter) -> String {
         format!("WHERE {}\n", conds.join("\n  AND "))
     };
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, identity, s.lr AS lr, s.la AS la, s.ki AS ki,
+        "{}{lets}SELECT record::id(id) AS key, name, identity, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip,
   s.confidence AS confidence, ({}) AS on_map
 FROM $people
 {filter}ORDER BY on_map DESC, name;",

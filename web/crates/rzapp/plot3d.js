@@ -16,9 +16,76 @@
       low: "kollektiv",
       high: "individualistisch",
     },
+    ip: {
+      title: "Israel / Palästina",
+      low: "pro-palästinensisch",
+      high: "pro-israelisch",
+    },
   };
 
+  // Confidence, which colours the other maps, is about the three core axes only.
+  const IP_COLOR = "#c4b5fd";
+
   const MODE_2D = {
+    lr_ip: {
+      xKey: "x",
+      yKey: "w",
+      xAxis: AXIS_META.lr,
+      yAxis: AXIS_META.ip,
+      color: IP_COLOR,
+      quadrants: [
+        {
+          x: -2.52,
+          y: -2.48,
+          text: "links · pro-palästinensisch",
+          align: "left",
+        },
+        {
+          x: 2.52,
+          y: -2.48,
+          text: "rechts · pro-palästinensisch",
+          align: "right",
+        },
+        { x: -2.52, y: 2.48, text: "links · pro-israelisch", align: "left" },
+        { x: 2.52, y: 2.48, text: "rechts · pro-israelisch", align: "right" },
+      ],
+    },
+    la_ip: {
+      xKey: "y",
+      yKey: "w",
+      xAxis: AXIS_META.la,
+      yAxis: AXIS_META.ip,
+      color: IP_COLOR,
+      quadrants: [
+        {
+          x: -2.52,
+          y: -2.48,
+          text: "liberal · pro-palästinensisch",
+          align: "left",
+        },
+        {
+          x: 2.52,
+          y: -2.48,
+          text: "autoritär · pro-palästinensisch",
+          align: "right",
+        },
+        { x: -2.52, y: 2.48, text: "liberal · pro-israelisch", align: "left" },
+        {
+          x: 2.52,
+          y: 2.48,
+          text: "autoritär · pro-israelisch",
+          align: "right",
+        },
+      ],
+    },
+    // One axis: the height has no meaning, it only keeps the names apart.
+    ip: {
+      xKey: "w",
+      xAxis: AXIS_META.ip,
+      color: IP_COLOR,
+      strip: true,
+      quadrants: [],
+    },
     lr_la: {
       xKey: "x",
       yKey: "y",
@@ -71,6 +138,9 @@
       ],
     },
   };
+
+  const STRIP_RANGE = [-2.2, 2.75]; // room for the names at the right end
+  const STRIP_SPAN = STRIP_RANGE[1] - STRIP_RANGE[0];
 
   function esc(s) {
     return String(s).replace(
@@ -165,6 +235,25 @@
       pos.set(arr[i].id, { x: arr[i].x, y: arr[i].y, textpos });
     }
     return pos;
+  }
+
+  // Places everyone at their exact value, in the row nearest to the middle where the name fits.
+  function stackRows(points, key, width, labels) {
+    const perUnit = Math.max(width - 60, 200) / STRIP_SPAN;
+    const rows = []; // per row, the x value up to which it is taken
+    const row = (i) => (i % 2 ? (i + 1) / 2 : -i / 2); // 0, 1, -1, 2, -2, …
+    const pos = new Map();
+    const sorted = [...points].sort(
+      (a, b) => a[key] - b[key] || a.name.localeCompare(b.name, "de"),
+    );
+    for (const p of sorted) {
+      const name = labels ? shortName(p.name).length * 6.2 + 8 : 0;
+      let i = 0;
+      while (rows[i] !== undefined && rows[i] > p[key] - 9 / perUnit) i++;
+      rows[i] = p[key] + (9 + name) / perUnit;
+      pos.set(p.id, { x: p[key], y: row(i), textpos: "middle right" });
+    }
+    return { pos, reach: Math.max(4, Math.ceil(rows.length / 2)) + 0.8 };
   }
 
   function spread3D(points, spread) {
@@ -263,7 +352,11 @@
   }
 
   function render2D(el, points, opts, cfg) {
-    const positions = spread2D(points, cfg.xKey, cfg.yKey, opts.jitter);
+    const strip =
+      cfg.strip && stackRows(points, cfg.xKey, el.clientWidth, opts.labels);
+    const positions = strip
+      ? strip.pos
+      : spread2D(points, cfg.xKey, cfg.yKey, opts.jitter);
     const ids = [];
     const xs = [],
       ys = [],
@@ -283,7 +376,7 @@
       ys.push(pt.y);
       labels.push(esc(shortName(p.name)));
       textpos.push(pt.textpos);
-      colors.push(COLORS[p.conf] || COLORS.ohne);
+      colors.push(cfg.color || COLORS[p.conf] || COLORS.ohne);
       sizes.push(isSel ? 14 : 10);
       hover.push(`<b>${esc(p.name)}</b><br>${p.hover}`);
       lineColors.push(isSel ? "#f8fafc" : "rgba(7, 12, 22, 0.85)");
@@ -370,9 +463,19 @@
         font: { color: "#e2e8f0", size: 12 },
       },
       xaxis: axis2D(cfg.xAxis),
-      yaxis: axis2D(cfg.yAxis),
+      yaxis: strip
+        ? {
+            visible: false,
+            fixedrange: true,
+            range: [-strip.reach, strip.reach],
+          }
+        : { ...axis2D(cfg.yAxis), automargin: true },
       annotations,
     };
+    if (strip) {
+      lay.xaxis.range = STRIP_RANGE;
+      lay.margin.l = 24;
+    }
 
     const config = {
       responsive: true,
@@ -523,20 +626,88 @@
     el.__rzInitialized = true;
     el.removeAllListeners && el.removeAllListeners("plotly_click");
     el.removeAllListeners && el.removeAllListeners("plotly_relayout");
+    el.removeAllListeners && el.removeAllListeners("plotly_hover");
+    el.removeAllListeners && el.removeAllListeners("plotly_unhover");
     el.on("plotly_relayout", (ev) => {
       if (ev && ev["scene.camera"]) el.__rzCamera = ev["scene.camera"];
     });
-    el.on("plotly_click", (ev) => {
-      if (!ev.points || !ev.points.length) return;
-      const pt = ev.points[0];
-      if (!pt.data || pt.data.name !== "Gäste") return;
-      const id = (el.__rzIds || [])[pt.pointNumber];
-      if (id && window.rzOnSelect) window.rzOnSelect(id);
-    });
+    // Plotly's 3D scenes emit plotly_click on every redraw while a button is down over a point, also
+    // during a drag. Selecting right there redraws, which emits the next click: an endless loop that
+    // freezes the page. So events only note the point under the pointer, and bindPointer() selects it
+    // on release. 2D plots emit plotly_click once, after the release.
+    if (el.__rzMode !== "3d") {
+      el.on("plotly_click", (ev) => select(guestAt(el, ev)));
+      return;
+    }
+    el.__rzHover = null;
+    const note = (ev) => (el.__rzHover = guestAt(el, ev));
+    el.on("plotly_hover", note);
+    el.on("plotly_click", note);
+    el.on("plotly_unhover", () => (el.__rzHover = null));
+    bindPointer(el);
   }
 
+  function guestAt(el, ev) {
+    const pt = ev && ev.points && ev.points[0];
+    if (!pt || !pt.data || pt.data.name !== "Gäste") return null;
+    return (el.__rzIds || [])[pt.pointNumber] || null;
+  }
+
+  function select(id) {
+    if (id && window.rzOnSelect) window.rzOnSelect(id);
+  }
+
+  // A press and release in the same place selects the point there; anything else was a rotation.
+  function bindPointer(el) {
+    if (el.__rzPointer) return;
+    el.__rzPointer = true;
+    let down = null;
+    el.addEventListener(
+      "pointerdown",
+      (ev) => {
+        down =
+          ev.isPrimary && ev.button === 0 ? [ev.clientX, ev.clientY] : null;
+      },
+      true,
+    );
+    el.addEventListener(
+      "pointerup",
+      (ev) => {
+        const from = down;
+        down = null;
+        if (!from || el.__rzMode !== "3d") return;
+        if (Math.hypot(ev.clientX - from[0], ev.clientY - from[1]) > 4) return;
+        // Plotly finds the point under the pointer a few frames later, which matters on touchscreens.
+        setTimeout(() => {
+          if (el.__rzMode === "3d") select(el.__rzHover);
+        }, 80);
+      },
+      true,
+    );
+  }
+
+  // Frees a plot that leaves the page and stops its draw loop.
+  window.rzCloudPurge = function (el) {
+    if (!el || !window.Plotly || !el.__rzInitialized) return;
+    el.__rzInitialized = false;
+    el.__rzMode = null;
+    Plotly.purge(el);
+  };
+
+  // Plotly loads in the background; until then only the latest plot is remembered.
+  let waiting = null;
+  window.rzCloudReady = function () {
+    const args = waiting;
+    waiting = null;
+    if (args && args[0].isConnected) window.rzCloudRender(...args);
+  };
+
   window.rzCloudRender = function (el, pointsJson, optsJson) {
-    if (!el || !window.Plotly) return;
+    if (!el) return;
+    if (!window.Plotly) {
+      waiting = [el, pointsJson, optsJson];
+      return;
+    }
     const points = JSON.parse(pointsJson);
     const opts = JSON.parse(optsJson);
     const mode = opts.mode || "lr_la";

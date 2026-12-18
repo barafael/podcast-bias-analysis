@@ -33,8 +33,26 @@
     <link data-trunk rel="css" href="style.css" />
     <link data-trunk rel="copy-dir" href="public/data" />
     <link data-trunk rel="copy-dir" href="public/vendor" />
-    <script src="vendor/plotly-gl3d-2.35.2.min.js"></script>
-    <script src="plot3d.js"></script>
+    <script>
+      // Start the database before the app itself has loaded; kb.rs takes the worker over, together
+      // with the messages that have arrived by then.
+      window.rzWorker = new Worker("./rzworker_loader.js?v=dev");
+      window.rzMessages = [];
+      rzWorker.onmessage = (ev) => rzMessages.push(ev.data);
+      rzWorker.onerror = (ev) =>
+        rzMessages.push(
+          JSON.stringify({
+            type: "failed",
+            error: ev.message || "Datei nicht erreichbar",
+          }),
+        );
+    </script>
+    <script defer src="plot3d.js"></script>
+    <script
+      async
+      src="vendor/plotly-gl3d-2.35.2.min.js"
+      onload="window.rzCloudReady && rzCloudReady()"
+    ></script>
   </head>
   <body></body>
 </html>

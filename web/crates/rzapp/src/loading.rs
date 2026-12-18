@@ -7,11 +7,12 @@ use rzcore::{Phase, Progress};
 
 use crate::kb::{Kb, Status, now};
 
-const STEPS: [(Phase, &str); 4] = [
+const STEPS: [(Phase, &str); 5] = [
     (Phase::Engine, "Datenbank-Engine laden"),
     (Phase::Start, "Engine starten"),
     (Phase::Data, "Datensatz laden"),
     (Phase::Records, "Datensätze einlesen"),
+    (Phase::Details, "Positionen und Werke einlesen"),
 ];
 
 fn megabytes(bytes: u64) -> String {
@@ -38,7 +39,9 @@ fn amount(p: &Progress) -> String {
             format!("{} / {} MB", megabytes(p.done), megabytes(p.total))
         }
         Phase::Engine | Phase::Data if p.done > 0 => format!("{} MB", megabytes(p.done)),
-        Phase::Records => format!("{} / {}", thousands(p.done), thousands(p.total)),
+        Phase::Records | Phase::Details => {
+            format!("{} / {}", thousands(p.done), thousands(p.total))
+        }
         _ => String::new(),
     }
 }

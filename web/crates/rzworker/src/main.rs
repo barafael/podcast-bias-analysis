@@ -1,14 +1,11 @@
-//! The corpus worker: loads `data/manifest.json` and the files it lists into in-memory SurrealDB,
-//! seals it read-only, then answers queries. Messages are JSON strings: a [`Request`] in, a
+//! The corpus worker: fills an in-memory SurrealDB with the dataset that `rzworker_loader.js`
+//! downloads and answers read-only queries. Messages are JSON strings: a [`Request`] in, a
 //! [`Reply`] out (see rzcore).
 
 use std::cell::RefCell;
-use std::collections::HashMap;
 use std::rc::Rc;
 
-use js_sys::Promise;
-use rzcore::web::response_text;
-use rzcore::{Kb, Manifest, QueryResult, Reply, Request, Source};
+use rzcore::{Kb, QueryResult, Reply, Request, Source};
 use wasm_bindgen::JsCast;
 use wasm_bindgen::prelude::*;
 use wasm_bindgen_futures::spawn_local;
@@ -27,67 +24,51 @@ fn post(reply: &Reply) {
     let _ = scope().post_message(&JsValue::from_str(&json));
 }
 
-/// Fetches dataset files relative to the worker script; once the manifest is in, every listed file
-/// is requested at once so downloads overlap with loading.
-struct Fetcher {
-    base: String,
-    query: String,
-    pending: RefCell<HashMap<String, Promise>>,
+#[wasm_bindgen]
+extern "C" {
+    /// Text of a dataset file, downloaded by `rzworker_loader.js` alongside the engine.
+    #[wasm_bindgen(js_name = rzFile, catch)]
+    async fn rz_file(path: &str) -> Result<JsValue, JsValue>;
+    /// Resolves after the messages that are already waiting have been handled.
+    #[wasm_bindgen(js_name = rzPause)]
+    async fn rz_pause();
 }
 
-impl Fetcher {
-    fn start(&self, path: &str) -> Promise {
-        scope().fetch_with_str(&format!("{}{}{}", self.base, path, self.query))
-    }
-}
+struct Files;
 
-impl Source for Fetcher {
+impl Source for Files {
     async fn text(&self, path: &str) -> Result<String, String> {
-        let p = self
-            .pending
-            .borrow_mut()
-            .remove(path)
-            .unwrap_or_else(|| self.start(path));
-        let text = response_text(p, path).await?;
-        if path == "manifest.json" {
-            let m: Manifest = serde_json::from_str(&text).map_err(|e| e.to_string())?;
-            let mut pending = self.pending.borrow_mut();
-            for f in &m.files {
-                pending.insert(f.path.clone(), self.start(&f.path));
-            }
+        match rz_file(path).await {
+            Ok(text) => text.as_string().ok_or_else(|| format!("{path}: not text")),
+            Err(e) => Err(e
+                .dyn_ref::<js_sys::Error>()
+                .map_or_else(|| format!("{path}: {e:?}"), |e| String::from(e.message()))),
         }
-        Ok(text)
+    }
+
+    async fn pause(&self) {
+        rz_pause().await;
     }
 }
 
 async fn boot() {
     let t0 = js_sys::Date::now();
-    let query = scope().location().search();
-    let fetcher = Fetcher {
-        base: "data/".into(),
-        query,
-        pending: RefCell::new(HashMap::new()),
-    };
     let result = async {
-        let mut kb = Kb::open().await?;
-        let (manifest, tables) = kb.load(&fetcher, |p| post(&Reply::Progress(p))).await?;
-        kb.seal().await?;
-        Ok::<_, rzcore::Error>((kb, manifest, tables))
+        let (kb, loader) = Kb::open().await?;
+        KB.with(|k| *k.borrow_mut() = Some(Rc::new(kb)));
+        loader.load(&Files, |p| post(&Reply::Progress(p))).await
     }
     .await;
-    match result {
-        Ok((kb, manifest, tables)) => {
-            KB.with(|k| *k.borrow_mut() = Some(Rc::new(kb)));
-            post(&Reply::Ready {
-                manifest,
-                tables,
-                ms: js_sys::Date::now() - t0,
-            });
-        }
-        Err(e) => post(&Reply::Failed {
+    post(&match result {
+        Ok((manifest, tables)) => Reply::Ready {
+            manifest,
+            tables,
+            ms: js_sys::Date::now() - t0,
+        },
+        Err(e) => Reply::Failed {
             error: e.to_string(),
-        }),
-    }
+        },
+    });
 }
 
 fn main() {

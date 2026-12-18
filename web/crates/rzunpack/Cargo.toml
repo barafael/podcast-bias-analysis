@@ -1,0 +1,13 @@
+[package]
+name = "rzunpack"
+description = "Kleiner Brotli-Entpacker (WASM) für Engine und Datensatz; GitHub Pages liefert nur gzip"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+brotli-decompressor = "5"

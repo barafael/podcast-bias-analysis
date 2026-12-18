@@ -24,9 +24,11 @@ pub enum Status {
 #[derive(Clone, Copy)]
 pub struct Kb {
     pub status: RwSignal<Status>,
-    /// Whether the corpus is loaded.
+    /// Whether the corpus is loaded completely.
     pub ready: Memo<bool>,
-    /// `performance.now()` when loading began.
+    /// Whether the maps' queries work already; only `Phase::Details` may be missing.
+    pub maps_ready: Memo<bool>,
+    /// `performance.now()` when loading began: 0 for the page's own start.
     pub started: RwSignal<f64>,
 }
 
@@ -66,6 +68,22 @@ pub async fn fetch_manifest() -> Result<Manifest, String> {
     serde_json::from_str(&text).map_err(|e| format!("manifest.json: {e}"))
 }
 
+/// The worker started by index.html, with the messages it has sent so far.
+fn early_worker() -> Option<(Worker, Vec<String>)> {
+    let win = web_sys::window()?;
+    let take = |name: &str| {
+        let value = js_sys::Reflect::get(&win, &JsValue::from_str(name)).ok()?;
+        js_sys::Reflect::delete_property(&win, &JsValue::from_str(name)).ok()?;
+        Some(value)
+    };
+    let worker = take("rzWorker")?.dyn_into::<Worker>().ok()?;
+    let messages = take("rzMessages")?.dyn_into::<js_sys::Array>().ok()?;
+    Some((
+        worker,
+        messages.iter().filter_map(|m| m.as_string()).collect(),
+    ))
+}
+
 impl Kb {
     /// Starts the worker right away: every page needs the database.
     pub fn start() -> Kb {
@@ -73,9 +91,16 @@ impl Kb {
         let kb = Kb {
             status,
             ready: Memo::new(move |_| status.with(|s| matches!(s, Status::Ready { .. }))),
-            started: RwSignal::new(now()),
+            maps_ready: Memo::new(move |_| {
+                status.with(|s| match s {
+                    Status::Ready { .. } => true,
+                    Status::Loading(p) => p.phase == Phase::Details,
+                    Status::Failed { .. } => false,
+                })
+            }),
+            started: RwSignal::new(0.0),
         };
-        kb.spawn_worker();
+        kb.spawn_worker(early_worker());
         kb
     }
 
@@ -89,7 +114,7 @@ impl Kb {
         self.started.set(now());
         self.status
             .set(Status::Loading(Progress::new(Phase::Engine, 0, 0)));
-        self.spawn_worker();
+        self.spawn_worker(None);
     }
 
     /// Reports an error against the step that was running.
@@ -97,35 +122,39 @@ impl Kb {
         let phase = match self.status.get_untracked() {
             Status::Loading(p) => p.phase,
             Status::Failed { .. } => return,
-            Status::Ready { .. } => Phase::Records,
+            Status::Ready { .. } => Phase::Details,
         };
         self.status.set(Status::Failed { phase, error });
     }
 
-    fn spawn_worker(&self) {
+    /// Listens to the worker that the page has already started, or starts one.
+    fn spawn_worker(&self, early: Option<(Worker, Vec<String>)>) {
         let kb = *self;
-        let worker = match Worker::new(&format!("./rzworker_loader.js?v={BUILD}")) {
-            Ok(w) => w,
-            Err(e) => return kb.fail(format!("Datenbank-Worker startet nicht: {e:?}")),
+        let (worker, missed) = match early {
+            Some(early) => early,
+            None => match Worker::new(&format!("./rzworker_loader.js?v={BUILD}")) {
+                Ok(w) => (w, vec![]),
+                Err(e) => return kb.fail(format!("Datenbank-Worker startet nicht: {e:?}")),
+            },
+        };
+        let receive = move |text: &str| match serde_json::from_str::<Reply>(text) {
+            Err(e) => kb.fail(format!("ungültige Antwort vom Worker: {e}")),
+            Ok(Reply::Progress(p)) => kb.status.set(Status::Loading(p)),
+            Ok(Reply::Ready { tables, .. }) => kb.status.set(Status::Ready {
+                records: tables.values().sum(),
+                ms: now() - kb.started.get_untracked(),
+            }),
+            Ok(Reply::Failed { error }) => kb.fail(error),
+            Ok(Reply::Result { id, result }) => {
+                let tx = INNER.with(|i| i.borrow_mut().as_mut()?.pending.remove(&id));
+                if let Some(tx) = tx {
+                    let _ = tx.send(result);
+                }
+            }
         };
         let onmessage = Closure::<dyn FnMut(MessageEvent)>::new(move |ev: MessageEvent| {
-            let Some(text) = ev.data().as_string() else {
-                return;
-            };
-            match serde_json::from_str::<Reply>(&text) {
-                Err(e) => kb.fail(format!("ungültige Antwort vom Worker: {e}")),
-                Ok(Reply::Progress(p)) => kb.status.set(Status::Loading(p)),
-                Ok(Reply::Ready { tables, .. }) => kb.status.set(Status::Ready {
-                    records: tables.values().sum(),
-                    ms: now() - kb.started.get_untracked(),
-                }),
-                Ok(Reply::Failed { error }) => kb.fail(error),
-                Ok(Reply::Result { id, result }) => {
-                    let tx = INNER.with(|i| i.borrow_mut().as_mut()?.pending.remove(&id));
-                    if let Some(tx) = tx {
-                        let _ = tx.send(result);
-                    }
-                }
+            if let Some(text) = ev.data().as_string() {
+                receive(&text);
             }
         });
         let onerror = Closure::<dyn FnMut(web_sys::Event)>::new(move |ev: web_sys::Event| {
@@ -146,6 +175,9 @@ impl Kb {
                 _onerror: onerror,
             })
         });
+        for text in missed {
+            receive(&text);
+        }
     }
 
     pub async fn query(&self, q: String) -> QueryResult {
@@ -174,13 +206,26 @@ impl Kb {
     where
         T: DeserializeOwned + Send + Sync + 'static,
     {
+        let ready = self.ready;
+        self.live_when(move || ready.get(), sql)
+    }
+
+    /// Like [`Kb::live`], but runs as soon as `ready` says so.
+    pub fn live_when<T>(
+        &self,
+        ready: impl Fn() -> bool + 'static,
+        sql: impl Fn() -> String + Send + Sync + 'static,
+    ) -> Live<T>
+    where
+        T: DeserializeOwned + Send + Sync + 'static,
+    {
         let kb = *self;
         let out: Live<T> = RwSignal::new(None);
         let sql = Memo::new(move |_| sql());
         let latest = StoredValue::new(0u64);
         Effect::new(move |_| {
             let q = sql.get();
-            if !kb.ready.get() {
+            if !ready() {
                 return;
             }
             let turn = latest.get_value() + 1;

@@ -15,7 +15,7 @@ use serde_json::Value;
 #[cfg(feature = "engine")]
 mod engine;
 #[cfg(feature = "engine")]
-pub use engine::{Error, Kb, Source, TABLES};
+pub use engine::{Error, Kb, Loader, Source, TABLES};
 #[cfg(feature = "web")]
 pub mod web;
 
@@ -58,8 +58,10 @@ pub enum Phase {
     Start,
     /// Downloading the dataset (bytes).
     Data,
-    /// Inserting the dataset (records).
+    /// Inserting what the maps need (records).
     Records,
+    /// Inserting the rest (records). Maps already work.
+    Details,
 }
 
 /// Loading progress within one step. `total` is 0 when unknown.
