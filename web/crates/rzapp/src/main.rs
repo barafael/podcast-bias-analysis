@@ -44,6 +44,19 @@ fn install_select_callback(selected: RwSignal<Option<String>>) {
     cb.forget();
 }
 
+/// `plot3d.js` reports the 3D camera's eye after each turn, via `window.rzOnCamera(x, y, z)`.
+fn install_camera_callback(camera: RwSignal<Option<[f64; 3]>>) {
+    let cb = Closure::<dyn FnMut(f64, f64, f64)>::new(move |x: f64, y: f64, z: f64| {
+        if [x, y, z].iter().all(|n| n.is_finite()) {
+            camera.set(Some([x, y, z]));
+        }
+    });
+    if let Some(w) = web_sys::window() {
+        let _ = js_sys::Reflect::set(&w, &JsValue::from_str("rzOnCamera"), cb.as_ref());
+    }
+    cb.forget();
+}
+
 #[component]
 fn App() -> impl IntoView {
     let kb = Kb::start();
@@ -71,11 +84,15 @@ fn App() -> impl IntoView {
 
     let selected = RwSignal::new(None::<String>);
     provide_context(Selection(selected));
-    provide_context(viewer::MapView::new());
+    let map_view = viewer::MapView::new();
+    provide_context(map_view);
     install_select_callback(selected);
+    install_camera_callback(map_view.camera);
+    // A map takes its selection from the address when it opens; other pages have none.
     Effect::new(move |_| {
-        let _ = route.get();
-        selected.set(None);
+        if !matches!(route.get(), Route::Podcast(_)) {
+            selected.set(None);
+        }
     });
 
     // The podcast a route shows: the named one, or the first.
@@ -256,7 +273,9 @@ fn About() -> impl IntoView {
                 "Diese Seite ist reines Static Hosting. Beim Öffnen startet SurrealDB 3.3 als WebAssembly in einem Web-Worker, "
                 "lädt den Datensatz und wird schreibgeschützt versiegelt; danach beantwortet sie alle Abfragen im Browser. "
                 "Die Engine bleibt im Browser-Speicher, damit der nächste Besuch schneller startet. "
-                "Die Diagramme zeichnet Plotly (gl3d-Teilpaket). Kein Server sieht deine Abfragen. Gebaut mit Leptos."
+                "Die Diagramme zeichnet Plotly (gl3d-Teilpaket). Kein Server sieht deine Abfragen. Gebaut mit Leptos. "
+                "Die Adresse in der Browserzeile hält die ganze Ansicht fest (Achsen, Filter, Suche, gewählte Person, Blickwinkel im Raum); "
+                "wer sie kopiert, teilt genau das, was auf dem Bildschirm steht."
             </p>
         </article>
     }

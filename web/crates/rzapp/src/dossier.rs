@@ -261,7 +261,7 @@ fn audits_view(audits: Vec<Audit>) -> impl IntoView {
 fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
     let cell = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "—".into());
     view! {
-        <table class="result history">
+        <div class="table-wrap"><table class="result history">
             <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"links/rechts"</th><th>"liberal/autoritär"</th><th>"kollektiv/individ."</th><th>"Israel/Palästina"</th><th>"Ukraine/Russland"</th><th>"Konfidenz"</th></tr></thead>
             <tbody>
                 {standings.iter().map(|s| view! {
@@ -277,7 +277,7 @@ fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
                     </tr>
                 }).collect_view()}
             </tbody>
-        </table>
+        </table></div>
     }
 }
 

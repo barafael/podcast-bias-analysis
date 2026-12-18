@@ -1283,12 +1283,26 @@ ol.rows {
 
 /* ------------------------------------------------------------------ responsive */
 @media (max-width: 1120px) {
+  /* minmax(0, …): a wide table in the dossier scrolls instead of widening the page. */
   .workspace-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
+  /* The dossier reads as part of the page; only the long guest list keeps its own scroll. */
   .inspector-panel {
     position: static;
-    max-height: 540px;
+    max-height: none;
+    overflow: visible;
+    scroll-margin-top: 6.5rem;
+  }
+  .inspector-body {
+    overflow: visible;
+  }
+  /* Room for the dossier while it loads, so scrolling to it lands at its top. */
+  .inspector-panel.showing {
+    min-height: 90vh;
+  }
+  .guest-list {
+    max-height: 70vh;
   }
   .cloud {
     height: 58vh;
@@ -1319,6 +1333,24 @@ ol.rows {
 @media (max-width: 560px) {
   main {
     padding: 0.75rem 0.65rem 2rem;
+  }
+  /* On a phone the header scrolls away and all tabs stay visible, in two rows if needed. */
+  .site-header {
+    position: static;
+  }
+  .site-header nav {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+  .tab {
+    padding: 0.32rem 0.55rem;
+  }
+  .inspector-panel {
+    scroll-margin-top: 0.5rem;
+  }
+  .cloud {
+    height: 70vh;
+    min-height: 360px;
   }
   .brand .subtitle {
     display: none;

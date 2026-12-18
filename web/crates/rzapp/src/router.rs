@@ -1,6 +1,8 @@
 //! Hash routes: each view is a shareable link, the site stays static hosting.
 //! `#/` (first podcast), `#/<podcast>`, `#/person/<key>`, `#/notebook?q=…`, `#/about`.
 //! Older links `#/<podcast>/person/<key>` lead to the one page of that person.
+//! A map's view (axes, filters, selection, camera) follows the path as `?key=value&…`, see
+//! `viewer::share_params`, so copying the address shares exactly what is on screen.
 
 use leptos::prelude::*;
 use wasm_bindgen::prelude::*;
@@ -96,6 +98,47 @@ impl Router {
         }
         on_change.forget();
         Router(route)
+    }
+}
+
+/// The `key=value` pairs after `?` in the address, decoded.
+pub fn params() -> Vec<(String, String)> {
+    let hash = current_hash();
+    let Some((_, query)) = hash.split_once('?') else {
+        return Vec::new();
+    };
+    query
+        .split('&')
+        .filter(|p| !p.is_empty())
+        .map(|p| {
+            let (k, v) = p.split_once('=').unwrap_or((p, ""));
+            (decode(k), decode(v))
+        })
+        .collect()
+}
+
+/// Replace what follows `?` in the address, keeping the path; no navigation, no history entry.
+pub fn replace_params(pairs: &[(&str, String)]) {
+    let hash = current_hash();
+    let path = hash.split_once('?').map_or(hash.as_str(), |(p, _)| p);
+    let path = if path.is_empty() { "#/" } else { path };
+    let query: Vec<String> = pairs
+        .iter()
+        // Commas stay readable (`konfidenz=hoch,mittel`); they mean nothing in a hash.
+        .map(|(k, v)| format!("{}={}", encode(k), encode(v).replace("%2C", ",")))
+        .collect();
+    let url = if query.is_empty() {
+        path.to_string()
+    } else {
+        format!("{path}?{}", query.join("&"))
+    };
+    if url == hash {
+        return;
+    }
+    if let Some(w) = web_sys::window() {
+        let _ = w
+            .history()
+            .and_then(|h| h.replace_state_with_url(&JsValue::NULL, "", Some(&url)));
     }
 }
 

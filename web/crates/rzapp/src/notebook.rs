@@ -59,9 +59,9 @@ pub fn Notebook(initial: Option<String>) -> impl IntoView {
                     </div>
                     <div class="q-actions">
                         <button on:click=move |_| run() disabled=move || busy.get()>
-                            {move || if busy.get() { "läuft …" } else { "ausführen (Strg+Enter)" }}
+                            {move || if busy.get() { "läuft …" } else { "ausführen" }}
                         </button>
-                        <span class="small muted">"Beispiele rechts anklicken — sie ersetzen den Editor und laufen sofort."</span>
+                        <span class="small muted">"Strg+Enter führt aus. Ein Beispiel anklicken ersetzt den Editor und führt es sofort aus."</span>
                     </div>
                     <div class="results">
                         {move || {

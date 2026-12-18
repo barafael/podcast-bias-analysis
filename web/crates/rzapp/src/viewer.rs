@@ -17,7 +17,7 @@ use crate::data::{
 use crate::dossier::PersonDossier;
 use crate::kb::{Kb, Live};
 use crate::loading::LoadSteps;
-use crate::router::{Route, href};
+use crate::router::{Route, href, valid_key};
 
 const CONF_NAMES: [&str; 4] = ["hoch", "mittel", "niedrig", "ohne Beleg"];
 const STATUSES: [&str; 2] = ["eingeordnet", "teilweise"];
@@ -33,6 +33,140 @@ const KINDS: [(&str, &str, &str); 3] = [
     ),
 ];
 
+/// The view kinds as they are spelled in a link.
+const KIND_SLUGS: [(&str, &str); 3] = [("2d", "flaeche"), ("3d", "raum"), ("1d", "achse")];
+
+/// Everything a map shows, as it is written after `?` in the address. Only what differs from
+/// the defaults is written, so an untouched map keeps a bare `#/<podcast>`.
+#[derive(Clone, PartialEq)]
+struct Shared {
+    kind: &'static str,
+    x: &'static str,
+    y: &'static str,
+    one: &'static str,
+    jitter: bool,
+    labels: bool,
+    unknown: bool,
+    camera: Option<[f64; 3]>,
+    search: String,
+    conf: [bool; 4],
+    status: [bool; 2],
+    person: Option<String>,
+}
+
+/// `key=value` pairs for `router::replace_params`.
+fn share_params(v: &Shared) -> Vec<(&'static str, String)> {
+    let mut out = Vec::new();
+    let off = |b: bool| (!b).then(|| "aus".to_string());
+    let list = |names: &[&str], on: &[bool]| {
+        on.contains(&false).then(|| {
+            names
+                .iter()
+                .zip(on)
+                .filter(|(_, on)| **on)
+                .map(|(n, _)| *n)
+                .collect::<Vec<_>>()
+                .join(",")
+        })
+    };
+    let mut put = |k: &'static str, v: Option<String>| {
+        if let Some(v) = v {
+            out.push((k, v));
+        }
+    };
+    let slug = KIND_SLUGS
+        .iter()
+        .find(|(k, _)| *k == v.kind)
+        .map(|(_, s)| *s);
+    put(
+        "ansicht",
+        (v.kind != "2d").then(|| slug.unwrap_or("flaeche").to_string()),
+    );
+    if v.kind == "2d" {
+        put("x", (v.x != "lr").then(|| v.x.to_string()));
+        put("y", (v.y != "la").then(|| v.y.to_string()));
+        put("unbekannte", off(v.unknown));
+    }
+    if v.kind == "1d" {
+        put("achse", (v.one != "ip").then(|| v.one.to_string()));
+    } else {
+        put("entzerren", off(v.jitter));
+    }
+    put("namen", off(v.labels));
+    if v.kind == "3d" {
+        put(
+            "kamera",
+            v.camera.map(|c| c.map(|n| format!("{:.2}", n)).join(",")),
+        );
+    }
+    let search = v.search.trim();
+    put("suche", (!search.is_empty()).then(|| search.to_string()));
+    put("konfidenz", list(&CONFIDENCES, &v.conf));
+    put("status", list(&STATUSES, &v.status));
+    put("person", v.person.clone());
+    out
+}
+
+/// Applies a link's parameters. Map settings it leaves out stay as they are, so switching
+/// podcast keeps the view; filters and the selection belong to one podcast and start empty.
+fn read_params(view: MapView) -> (String, [bool; 4], [bool; 2], Option<String>) {
+    let params = crate::router::params();
+    let get = |k: &str| params.iter().find(|(n, _)| n == k).map(|(_, v)| v.as_str());
+    let axis_key = |k: &str| {
+        get(k)
+            .and_then(|v| AXES.iter().find(|a| a.key == v))
+            .map(|a| a.key)
+    };
+    let flag = |k: &str, signal: RwSignal<bool>| match get(k) {
+        Some("aus") => signal.set(false),
+        Some("an") => signal.set(true),
+        _ => {}
+    };
+    if let Some(kind) = get("ansicht").and_then(|v| KIND_SLUGS.iter().find(|(_, s)| *s == v)) {
+        view.kind.set(kind.0);
+    }
+    if let Some(x) = axis_key("x") {
+        view.x_axis.set(x);
+    }
+    if let Some(y) = axis_key("y").filter(|y| *y != view.x_axis.get_untracked()) {
+        view.y_axis.set(y);
+    }
+    if let Some(a) = axis_key("achse") {
+        view.one_axis.set(a);
+    }
+    flag("entzerren", view.jitter);
+    flag("namen", view.labels);
+    flag("unbekannte", view.unknown);
+    let camera = get("kamera").and_then(|v| {
+        let n: Vec<f64> = v.split(',').filter_map(|n| n.trim().parse().ok()).collect();
+        let ok = n.len() == 3 && n.iter().all(|n| n.is_finite() && n.abs() <= 20.0);
+        ok.then(|| [n[0], n[1], n[2]])
+    });
+    if camera.is_some() {
+        view.camera.set(camera);
+    }
+    let chosen = |k: &str, names: &[&str]| -> Option<Vec<bool>> {
+        let v = get(k)?;
+        let on: Vec<&str> = v.split(',').collect();
+        Some(names.iter().map(|n| on.contains(n)).collect())
+    };
+    let mut conf = [true; 4];
+    if let Some(c) = chosen("konfidenz", &CONFIDENCES) {
+        conf.copy_from_slice(&c);
+    }
+    let mut status = [true; 2];
+    if let Some(c) = chosen("status", &STATUSES) {
+        status.copy_from_slice(&c);
+    }
+    let person = get("person").filter(|k| valid_key(k)).map(str::to_string);
+    (
+        get("suche").unwrap_or_default().to_string(),
+        conf,
+        status,
+        person,
+    )
+}
+
 /// How the maps are drawn. Shared by all podcasts, so switching podcast keeps the view.
 #[derive(Clone, Copy)]
 pub struct MapView {
@@ -45,6 +179,8 @@ pub struct MapView {
     labels: RwSignal<bool>,
     /// In views with `ip` or `ur`: show people without a core value too, at 0.
     unknown: RwSignal<bool>,
+    /// Where the 3D camera's eye is, once the view was turned; `plot3d.js` reports it.
+    pub camera: RwSignal<Option<[f64; 3]>>,
 }
 
 impl MapView {
@@ -57,6 +193,7 @@ impl MapView {
             jitter: RwSignal::new(true),
             labels: RwSignal::new(true),
             unknown: RwSignal::new(true),
+            camera: RwSignal::new(None),
         }
     }
 }
@@ -83,6 +220,8 @@ struct Opts {
     jitter: bool,
     labels: bool,
     selected: Option<String>,
+    /// The 3D camera's eye from a shared link, used when a 3D plot is first drawn.
+    camera: Option<[f64; 3]>,
     /// No result yet: draw the empty axes without "no guests".
     loading: bool,
 }
@@ -235,9 +374,12 @@ pub fn Viewer(
     let kb = expect_context::<Kb>();
     let selected = expect_context::<Selection>().0;
     let podcasts = expect_context::<Live<Vec<Podcast>>>();
-    let search = RwSignal::new(String::new());
-    let conf = RwSignal::new([true; 4]);
-    let status = RwSignal::new([true; 2]);
+    let view = expect_context::<MapView>();
+    let (start_search, start_conf, start_status, start_person) = read_params(view);
+    selected.set(start_person);
+    let search = RwSignal::new(start_search.clone());
+    let conf = RwSignal::new(start_conf);
+    let status = RwSignal::new(start_status);
     let MapView {
         kind,
         x_axis,
@@ -246,7 +388,8 @@ pub fn Viewer(
         jitter,
         labels,
         unknown,
-    } = expect_context::<MapView>();
+        camera,
+    } = view;
     let mode = Memo::new(move |_| match kind.get() {
         "3d" => "3d".to_string(),
         "1d" => one_axis.get().to_string(),
@@ -334,11 +477,47 @@ pub fn Viewer(
             jitter: jitter.get(),
             labels: labels.get(),
             selected: selected.get(),
+            camera: camera.get_untracked(),
             loading: points.with(Option::is_none),
         };
         if let Some(el) = cloud_ref.get() {
             render_cloud(&el, &plot, &opts);
             drawn.set_value(Some(el));
+        }
+    });
+
+    // The address always describes what is on screen.
+    Effect::new(move |_| {
+        let shared = Shared {
+            kind: kind.get(),
+            x: x_axis.get(),
+            y: y_axis.get(),
+            one: one_axis.get(),
+            jitter: jitter.get(),
+            labels: labels.get(),
+            unknown: unknown.get(),
+            camera: camera.get(),
+            search: search.get(),
+            conf: conf.get(),
+            status: status.get(),
+            person: selected.get(),
+        };
+        crate::router::replace_params(&share_params(&shared));
+    });
+    // In one column the list and dossier sit below the map: bring a chosen person into view.
+    let inspector = NodeRef::<leptos::html::Aside>::new();
+    Effect::new(move |first: Option<()>| {
+        let chosen = selected.get().is_some();
+        let narrow = web_sys::window()
+            .and_then(|w| w.inner_width().ok())
+            .and_then(|w| w.as_f64())
+            .is_some_and(|w| w <= 1120.0);
+        if chosen
+            && narrow
+            && first.is_some()
+            && let Some(el) = inspector.get_untracked()
+        {
+            el.scroll_into_view_with_bool(true);
         }
     });
 
@@ -384,6 +563,7 @@ pub fn Viewer(
                     <input
                         type="search"
                         placeholder="Name, Rolle, Partei …"
+                        value=start_search
                         node_ref=search_box
                         on:input={
                             let mut set_search = set_search;
@@ -520,7 +700,7 @@ pub fn Viewer(
                     {move || map_error().map(|e| view! { <p class="error">{e}</p> })}
                 </div>
 
-                <aside class="panel inspector-panel">
+                <aside class="panel inspector-panel" class:showing=move || selected.with(Option::is_some) node_ref=inspector>
                     {move || match selected.get() {
                         Some(key) => view! {
                             <div class="inspector-nav">

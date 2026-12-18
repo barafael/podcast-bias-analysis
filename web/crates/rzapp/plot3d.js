@@ -380,6 +380,8 @@
       plot_bgcolor: "rgba(9, 15, 27, 0.55)",
       margin: { l: 56, r: 24, t: 18, b: 48 },
       showlegend: false,
+      // The axes are fixed, so a drag has nothing to do: let it scroll the page on touchscreens.
+      dragmode: false,
       hovermode: "closest",
       hoverlabel: {
         bgcolor: "#0b1220",
@@ -487,8 +489,11 @@
       }
     }
 
+    const eye = opts.camera
+      ? { x: opts.camera[0], y: opts.camera[1], z: opts.camera[2] }
+      : { x: 1.6, y: 1.5, z: 1.05 };
     const camera = el.__rzCamera || {
-      eye: { x: 1.6, y: 1.5, z: 1.05 },
+      eye,
       up: { x: 0, y: 0, z: 1 },
       center: { x: 0, y: 0, z: 0 },
     };
@@ -553,7 +558,11 @@
     el.removeAllListeners && el.removeAllListeners("plotly_hover");
     el.removeAllListeners && el.removeAllListeners("plotly_unhover");
     el.on("plotly_relayout", (ev) => {
-      if (ev && ev["scene.camera"]) el.__rzCamera = ev["scene.camera"];
+      const cam = ev && ev["scene.camera"];
+      if (!cam) return;
+      el.__rzCamera = cam;
+      // The address keeps the angle, so a copied link shows the same view.
+      if (window.rzOnCamera && cam.eye) window.rzOnCamera(cam.eye.x, cam.eye.y, cam.eye.z);
     });
     // Plotly's 3D scenes emit plotly_click on every redraw while a button is down over a point, also
     // during a drag. Selecting right there redraws, which emits the next click: an endless loop that
