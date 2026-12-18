@@ -59,7 +59,9 @@
   }
 
   const STRIP_RANGE = [-2.2, 2.75]; // room for the names at the right end
-  const STRIP_SPAN = STRIP_RANGE[1] - STRIP_RANGE[0];
+  const STRIP_RANGE_COMPACT = [-2.3, 3.15]; // narrow plots need more room per character
+  const stripRange = (width) =>
+    width > 0 && width < COMPACT_WIDTH ? STRIP_RANGE_COMPACT : STRIP_RANGE;
 
   function esc(s) {
     return String(s).replace(
@@ -158,7 +160,8 @@
 
   // Places everyone at their exact value, in the row nearest to the middle where the name fits.
   function stackRows(points, key, width, labels) {
-    const perUnit = Math.max(width - 60, 200) / STRIP_SPAN;
+    const [lo, hi] = stripRange(width);
+    const perUnit = Math.max(width - 60, 200) / (hi - lo);
     const rows = []; // per row, the x value up to which it is taken
     const row = (i) => (i % 2 ? (i + 1) / 2 : -i / 2); // 0, 1, -1, 2, -2, …
     const pos = new Map();
@@ -214,17 +217,24 @@
     return pos;
   }
 
-  function axis2D(meta) {
+  // Below this plot width the pole words leave the ticks and the corners (see poleLabels).
+  const COMPACT_WIDTH = 520;
+
+  function axis2D(meta, compact) {
     return {
-      title: {
-        text: meta.title,
-        font: { size: 12, color: "#cbd5e1" },
-        standoff: 10,
-      },
-      range: [-2.6, 2.6],
+      title: compact
+        ? { text: "" }
+        : {
+            text: meta.title,
+            font: { size: 12, color: "#cbd5e1" },
+            standoff: 10,
+          },
+      range: compact ? [-2.35, 2.35] : [-2.6, 2.6],
       tickvals: [-2, -1, 0, 1, 2],
-      ticktext: [`−2 ${meta.low}`, "−1", "0", "+1", `+2 ${meta.high}`],
-      tickfont: { size: 11, color: "#94a3b8" },
+      ticktext: compact
+        ? ["−2", "−1", "0", "+1", "+2"]
+        : [`−2 ${meta.low}`, "−1", "0", "+1", `+2 ${meta.high}`],
+      tickfont: { size: compact ? 10 : 11, color: "#94a3b8" },
       gridcolor: "rgba(51, 65, 85, 0.42)",
       gridwidth: 1,
       zeroline: true,
@@ -271,7 +281,60 @@
     ];
   }
 
+  // Narrow plots: the pole words sit outside the plot, along each axis, pointing outwards.
+  function poleLabels(cfg, strip) {
+    const font = { size: 10.5, color: "#a8b3c7" };
+    const x = cfg.xAxis;
+    const out = [
+      { x: 0, xanchor: "left", text: `← ${x.low}` },
+      { x: 1, xanchor: "right", text: `${x.high} →` },
+    ].map((a) => ({
+      ...a,
+      xref: "paper",
+      yref: "paper",
+      y: 0,
+      yanchor: "top",
+      yshift: -20,
+      showarrow: false,
+      font,
+    }));
+    out.push({
+      x: 0.5,
+      xref: "paper",
+      yref: "paper",
+      y: 0,
+      yanchor: "top",
+      yshift: -36,
+      showarrow: false,
+      text: x.title,
+      font: { size: 10.5, color: "rgba(148, 163, 184, 0.7)" },
+    });
+    if (!strip) {
+      const y = cfg.yAxis;
+      for (const [pos, text] of [
+        [0, `← ${y.low}`],
+        [1, `${y.high} →`],
+      ]) {
+        out.push({
+          x: 0,
+          xref: "paper",
+          yref: "paper",
+          y: pos,
+          xanchor: "right",
+          yanchor: pos ? "top" : "bottom",
+          xshift: -22,
+          textangle: -90,
+          showarrow: false,
+          text,
+          font,
+        });
+      }
+    }
+    return out;
+  }
+
   function render2D(el, points, opts, cfg) {
+    const compact = el.clientWidth > 0 && el.clientWidth < COMPACT_WIDTH;
     const strip =
       cfg.strip && stackRows(points, cfg.xKey, el.clientWidth, opts.labels);
     const positions = strip
@@ -351,7 +414,9 @@
       cliponaxis: false,
     });
 
-    const annotations = cfg.quadrants.map((q) => ({
+    const annotations = compact
+      ? poleLabels(cfg, strip)
+      : cfg.quadrants.map((q) => ({
       x: q.x,
       y: q.y,
       xref: "x",
@@ -388,19 +453,22 @@
         bordercolor: "#334155",
         font: { color: "#e2e8f0", size: 12 },
       },
-      xaxis: axis2D(cfg.xAxis),
+      xaxis: axis2D(cfg.xAxis, compact),
       yaxis: strip
         ? {
             visible: false,
             fixedrange: true,
             range: [-strip.reach, strip.reach],
           }
-        : { ...axis2D(cfg.yAxis), automargin: true },
+        : { ...axis2D(cfg.yAxis, compact), automargin: !compact },
       annotations,
     };
     if (strip) {
-      lay.xaxis.range = STRIP_RANGE;
+      lay.xaxis.range = stripRange(el.clientWidth);
       lay.margin.l = 24;
+    }
+    if (compact) {
+      lay.margin = { l: strip ? 8 : 40, r: 8, t: 6, b: 54 };
     }
 
     const config = {
@@ -644,6 +712,17 @@
     const points = JSON.parse(pointsJson);
     const opts = JSON.parse(optsJson);
     const mode = opts.mode || "lr_la";
+    el.__rzLast = [pointsJson, optsJson];
+    el.__rzCompact = el.clientWidth > 0 && el.clientWidth < COMPACT_WIDTH;
+    if (!el.__rzResize && window.ResizeObserver) {
+      // Turning a phone can cross COMPACT_WIDTH: then the axes need a new layout, not just a resize.
+      el.__rzResize = new ResizeObserver(() => {
+        const compact = el.clientWidth > 0 && el.clientWidth < COMPACT_WIDTH;
+        if (compact !== el.__rzCompact && el.__rzInitialized && el.__rzLast)
+          window.rzCloudRender(el, ...el.__rzLast);
+      });
+      el.__rzResize.observe(el);
+    }
     if (mode === "3d") {
       render3D(el, points, opts);
     } else {

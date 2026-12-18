@@ -1348,9 +1348,14 @@ ol.rows {
   .inspector-panel {
     scroll-margin-top: 0.5rem;
   }
+  /* The map gets the full width: no frame inside the panel, and a height that keeps it near square. */
+  .chart-panel {
+    padding: 0.45rem;
+  }
   .cloud {
-    height: 70vh;
+    height: min(70vh, 125vw);
     min-height: 360px;
+    border: none;
   }
   .brand .subtitle {
     display: none;
