@@ -162,7 +162,7 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
   Status und Konfidenz und wurde blind gegengeprüft, bei 62 von 73 Personen aber nur mit begrenzter Suche; einige Werte sind vorläufig. Fehlt das Feld in einer Importdatei, bleibt der bisherige Wert
   stehen; `null` entfernt ihn. Herkunft: [`archive/ip_axis/`](archive/ip_axis/README.md).
 - `ur` (−2 klar russlandnah … −1 gegen Waffenlieferungen, für sofortige Verhandlungen … +1 für Unterstützung der Ukraine
-  … +2 klar pro-ukrainisch) ist ebenso optional und gilt nur für 90 Personen. Die Werte stammen allein aus den erfassten
+  … +2 klar pro-ukrainisch) ist ebenso optional und gilt nur für 91 Personen. Die Werte stammen allein aus den erfassten
   Positionen zum Ukraine-Krieg und sind noch nicht gegengeprüft. Herkunft: [`archive/ur_axis/`](archive/ur_axis/README.md).
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.

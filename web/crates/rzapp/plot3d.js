@@ -90,8 +90,8 @@
     const arr = points.map((p) => ({
       id: p.id,
       name: p.name,
-      x: p.v[xKey],
-      y: p.v[yKey],
+      x: p.v[xKey] ?? 0,
+      y: p.v[yKey] ?? 0,
     }));
     if (spread && arr.length > 1) {
       const minDist = 0.14;
@@ -163,7 +163,8 @@
     const row = (i) => (i % 2 ? (i + 1) / 2 : -i / 2); // 0, 1, -1, 2, -2, …
     const pos = new Map();
     const sorted = [...points].sort(
-      (a, b) => a.v[key] - b.v[key] || a.name.localeCompare(b.name, "de"),
+      (a, b) =>
+        (a.v[key] ?? 0) - (b.v[key] ?? 0) || a.name.localeCompare(b.name, "de"),
     );
     for (const p of sorted) {
       const name = labels ? shortName(p.name).length * 6.2 + 8 : 0;
@@ -285,7 +286,8 @@
       sizes = [],
       hover = [],
       lineColors = [],
-      lineWidths = [];
+      lineWidths = [],
+      symbols = [];
 
     for (const p of points) {
       const pt = positions.get(p.id);
@@ -298,8 +300,10 @@
       colors.push(cfg.color || COLORS[p.conf] || COLORS.ohne);
       sizes.push(isSel ? 14 : 10);
       hover.push(`<b>${esc(p.name)}</b><br>${p.hover}`);
+      // An open ring is drawn in the marker colour, with the line width as its stroke.
+      symbols.push(p.open ? "circle-open" : "circle");
       lineColors.push(isSel ? "#f8fafc" : "rgba(7, 12, 22, 0.85)");
-      lineWidths.push(isSel ? 2.5 : 1.3);
+      lineWidths.push(p.open ? 2 : isSel ? 2.5 : 1.3);
     }
 
     const data = [];
@@ -341,6 +345,7 @@
       marker: {
         size: sizes,
         color: colors,
+        symbol: symbols,
         line: { color: lineColors, width: lineWidths },
       },
       cliponaxis: false,

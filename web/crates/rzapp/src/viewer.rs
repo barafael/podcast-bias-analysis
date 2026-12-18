@@ -43,6 +43,8 @@ pub struct MapView {
     one_axis: RwSignal<&'static str>,
     jitter: RwSignal<bool>,
     labels: RwSignal<bool>,
+    /// In views with `ip` or `ur`: show people without a core value too, at 0.
+    unknown: RwSignal<bool>,
 }
 
 impl MapView {
@@ -54,6 +56,7 @@ impl MapView {
             one_axis: RwSignal::new("ip"),
             jitter: RwSignal::new(true),
             labels: RwSignal::new(true),
+            unknown: RwSignal::new(true),
         }
     }
 }
@@ -69,6 +72,8 @@ struct PlotPoint {
     v: std::collections::BTreeMap<&'static str, Option<f64>>,
     conf: &'static str,
     hover: String,
+    /// A value on a shown axis is unknown and drawn at 0.
+    open: bool,
 }
 
 #[derive(Serialize)]
@@ -100,13 +105,14 @@ fn values(p: &MapPoint) -> [(&'static str, Option<f64>); 5] {
     ]
 }
 
-fn hover_for(p: &MapPoint) -> String {
+fn hover_for(p: &MapPoint, shown: &[&str]) -> String {
     let mut lines: Vec<String> = values(p)
         .into_iter()
-        .filter(|(k, v)| v.is_some() || !axis(k).optional)
+        .filter(|(k, v)| v.is_some() || !axis(k).optional || shown.contains(k))
         .map(|(k, v)| {
             let value = match v {
                 Some(v) => format!("{} ({})", signed(v), axis_word(k, v)),
+                None if shown.contains(&k) => "unbekannt, hier bei 0".to_string(),
                 None => "—".to_string(),
             };
             format!("{}: {value}", axis(k).name)
@@ -119,16 +125,18 @@ fn hover_for(p: &MapPoint) -> String {
     lines.join("<br>")
 }
 
-fn plot_point(p: &MapPoint) -> PlotPoint {
+fn plot_point(p: &MapPoint, shown: &[&str]) -> PlotPoint {
+    let known = values(p);
     PlotPoint {
         id: p.key.clone(),
         name: p.name.clone(),
         x: p.lr.unwrap_or(0.0),
         y: p.la.unwrap_or(0.0),
         z: p.ki.unwrap_or(0.0),
-        v: values(p).into_iter().collect(),
+        v: known.into_iter().collect(),
         conf: conf_label(p.confidence.as_deref()),
-        hover: hover_for(p),
+        hover: hover_for(p, shown),
+        open: known.iter().any(|(k, v)| v.is_none() && shown.contains(k)),
     }
 }
 
@@ -237,12 +245,16 @@ pub fn Viewer(
         one_axis,
         jitter,
         labels,
+        unknown,
     } = expect_context::<MapView>();
     let mode = Memo::new(move |_| match kind.get() {
         "3d" => "3d".to_string(),
         "1d" => one_axis.get().to_string(),
         _ => format!("{}_{}", x_axis.get(), y_axis.get()),
     });
+    // A plane with Israel/Palestine or Ukraine/Russia on it.
+    let topic_view =
+        move || kind.get() == "2d" && mode.with(|m| axes_of(m).iter().any(|k| axis(k).optional));
     // Choosing the axis the other select shows swaps the two.
     let set_x = move |k: &'static str| {
         if k == y_axis.get_untracked() {
@@ -277,6 +289,7 @@ pub fn Viewer(
         Filter {
             podcast: key.clone(),
             axes: mode.with(|m| axes_of(m)),
+            optional_only: unknown.get() && kind.get() == "2d",
             topics: topics_matching(&search),
             search,
             confidences: chosen(&CONFIDENCES, &conf.get()),
@@ -314,7 +327,8 @@ pub fn Viewer(
         }
     });
     Effect::new(move |_| {
-        let plot: Vec<PlotPoint> = rows(points).iter().map(plot_point).collect();
+        let shown = mode.with(|m| axes_of(m));
+        let plot: Vec<PlotPoint> = rows(points).iter().map(|p| plot_point(p, &shown)).collect();
         let opts = Opts {
             mode: mode.get(),
             jitter: jitter.get(),
@@ -452,6 +466,15 @@ pub fn Viewer(
                             >
                                 "Entzerren"
                             </button>
+                            <button
+                                class="mini-toggle"
+                                class:on=move || unknown.get()
+                                disabled=move || !topic_view()
+                                title="In Ansichten mit Israel/Palästina oder Ukraine/Russland auch zeigen, wer auf der anderen Achse keinen Wert hat; er steht dort auf 0 (hohler Punkt)"
+                                on:click=move |_| unknown.update(|b| *b = !*b)
+                            >
+                                "Unbekannte auf 0"
+                            </button>
                             <span class="chart-count">
                                 {move || points.get().and_then(Result::ok).map(|p| {
                                     let unit = if mode.get() == "3d" { "im 3D-Raum" } else { "auf Karte" };
@@ -475,6 +498,7 @@ pub fn Viewer(
                                     ("3d", _) => "Ziehen = drehen · Mausrad = zoomen · Punkt anklicken = Dossier.",
                                     ("1d", true) => "Nur wo eine Position erfasst ist, einige Werte sind vorläufig · Die Höhe hat keine Bedeutung · Konfidenz gilt nur für die Kernachsen.",
                                     ("1d", false) => "Die Höhe hat keine Bedeutung, sie hält nur die Namen auseinander · Punkt anklicken = Dossier.",
+                                    ("2d", true) if unknown.get() => "Hohler Punkt = ein Wert ist unbekannt und steht auf 0 · Punkt anklicken = Dossier · Konfidenz gilt nur für die Kernachsen.",
                                     (_, true) => "Nur wo beide Werte erfasst sind, einige Werte sind vorläufig · Konfidenz gilt nur für die Kernachsen.",
                                     _ => "Punkt anklicken = Dossier · 0 = Mitte · fehlende Werte erscheinen nicht auf der Karte.",
                                 }

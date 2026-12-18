@@ -16,6 +16,9 @@ pub struct Filter {
     pub podcast: String,
     /// Axes a guest must have a value on to appear on the map.
     pub axes: Vec<&'static str>,
+    /// When `axes` include an optional one (`ip`, `ur`), only those need a value; the map puts an
+    /// unknown core value at 0.
+    pub optional_only: bool,
     pub search: String,
     /// Topics whose display name matches the search.
     pub topics: Vec<String>,
@@ -49,8 +52,22 @@ LET $people = SELECT *, fn::current_standing(id) AS s FROM $guests;
     )
 }
 
-fn on_map(axes: &[&str]) -> String {
-    axes.iter()
+/// The axes that most people have no value on.
+pub const OPTIONAL_AXES: [&str; 2] = ["ip", "ur"];
+
+fn on_map(axes: &[&str], optional_only: bool) -> String {
+    let optional: Vec<&str> = axes
+        .iter()
+        .copied()
+        .filter(|a| OPTIONAL_AXES.contains(a))
+        .collect();
+    let needed = if optional_only && !optional.is_empty() {
+        &optional[..]
+    } else {
+        axes
+    };
+    needed
+        .iter()
         .map(|a| format!("s.{a} != NONE"))
         .collect::<Vec<_>>()
         .join(" AND ")
@@ -87,7 +104,7 @@ LET $treffer = SELECT VALUE standing FROM stance
 /// The points of a map.
 pub fn map_points(f: &Filter) -> String {
     let (lets, mut conds) = conditions(f);
-    conds.insert(0, on_map(&f.axes));
+    conds.insert(0, on_map(&f.axes, f.optional_only));
     format!(
         "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur, s.confidence AS confidence
 FROM $people
@@ -112,7 +129,7 @@ pub fn guest_list(f: &Filter) -> String {
 FROM $people
 {filter}ORDER BY on_map DESC, name;",
         people(&f.podcast),
-        on_map(&f.axes)
+        on_map(&f.axes, f.optional_only)
     )
 }
 
@@ -170,6 +187,7 @@ pub fn samples(podcasts_in_nav: &[PodcastEntry]) -> Vec<(String, String)> {
         };
         let narrowed = Filter {
             axes: vec!["lr", "la", "ki", "ur"],
+            optional_only: true,
             search: "Ukraine \"Russland\" \\ `x`; DELETE person; ü$".into(),
             topics: vec!["ukraine_russland".into()],
             confidences: Some(vec!["hoch", "ohne"]),
