@@ -159,6 +159,30 @@ ORDER BY position;"
         .to_string()
 }
 
+/// How far each blind check of an optional axis lay from the value then in the database: per axis
+/// and check, the values checked, those with a result, and how many differed by up to 0.4, by 0.5
+/// or more and by 1.0 or more, the sign changes and the mean difference.
+pub const AGREEMENT: &str = "SELECT axis, round, time::format(time::min(audited_at), '%Y-%m-%d') AS datum,
+  count() AS geprueft,
+  count(d != NONE) AS mit_wert,
+  count(d != NONE AND d <= 0.4) AS bis_0_4,
+  count(d >= 0.5) AS ab_0_5,
+  count(d >= 1.0) AS ab_1_0,
+  count(flip) AS vorzeichen,
+  math::round(math::sum(d) / count(d != NONE) * 100) / 100 AS mittel
+FROM (
+  SELECT axis, round, audited_at,
+    IF value != NONE AND previous != NONE THEN math::round(math::abs(value - previous) * 10) / 10 END AS d,
+    value != NONE AND previous != NONE AND value * previous < 0 AS flip
+  FROM audit
+)
+GROUP BY axis, round
+ORDER BY axis, round;";
+
+pub fn agreement() -> String {
+    AGREEMENT.to_string()
+}
+
 /// Everything attached to one person. `None` when there is no such person.
 pub fn person(key: &str) -> String {
     format!(
@@ -179,7 +203,10 @@ FROM ONLY $person;",
 
 /// One of each, for `rzcheck`.
 pub fn samples(podcasts_in_nav: &[PodcastEntry]) -> Vec<(String, String)> {
-    let mut out = vec![("podcasts".to_string(), podcasts())];
+    let mut out = vec![
+        ("podcasts".to_string(), podcasts()),
+        ("agreement".to_string(), agreement()),
+    ];
     for p in podcasts_in_nav {
         out.push((format!("filter_counts {}", p.key), filter_counts(&p.key)));
         let plain = Filter {

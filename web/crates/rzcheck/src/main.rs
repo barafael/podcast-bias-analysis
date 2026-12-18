@@ -52,7 +52,8 @@ async fn main() {
                 .unwrap_or_else(|e| fail(&format!("manifest: {e}")));
         let mut out = vec![];
         for (title, sql) in queries::samples(&manifest.podcasts) {
-            if title.starts_with("person") || title.ends_with("narrowed") {
+            // `person` and `agreement` read tables of `Phase::Details`, which the app waits for.
+            if title.starts_with("person") || title == "agreement" || title.ends_with("narrowed") {
                 continue;
             }
             let r = kb.query(&sql).await.into_last();

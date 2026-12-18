@@ -19,7 +19,7 @@ use leptos::task::spawn_local;
 use rzcore::{Manifest, queries};
 use wasm_bindgen::prelude::*;
 
-use data::{Podcast, german_date};
+use data::{Agreement, Podcast, german_date};
 use kb::{Kb, Live};
 use loading::LoadStatus;
 use notebook::Notebook as NotebookPage;
@@ -167,6 +167,87 @@ fn App() -> impl IntoView {
     }
 }
 
+/// The spread of the blind checks, from `queries::agreement`.
+#[component]
+fn AgreementTable() -> impl IntoView {
+    let kb = expect_context::<Kb>();
+    let rows: Live<Vec<Agreement>> = kb.live(queries::agreement);
+    let share = |n: u64, of: u64| {
+        if of == 0 {
+            n.to_string()
+        } else {
+            format!("{} % ({n})", (n as f64 * 100.0 / of as f64).round())
+        }
+    };
+    let axis_name = |a: &str| match a {
+        "ip" => "Israel/Palästina",
+        "ur" => "Ukraine/Russland",
+        _ => "?",
+    };
+    // Per axis, the check that found the most values: the full one.
+    let summary = move || {
+        let rows = rows.get().and_then(Result::ok).unwrap_or_default();
+        let mut parts = Vec::new();
+        for axis in queries::OPTIONAL_AXES {
+            if let Some(r) = rows
+                .iter()
+                .filter(|r| r.axis == axis)
+                .max_by_key(|r| r.mit_wert)
+                && r.mit_wert > 0
+            {
+                parts.push(format!(
+                    "{} {} % (Prüfung {}, {} Werte)",
+                    axis_name(axis),
+                    (r.ab_0_5 as f64 * 100.0 / r.mit_wert as f64).round(),
+                    r.round,
+                    r.mit_wert
+                ));
+            }
+        }
+        parts.join(", ")
+    };
+    view! {
+        {move || match rows.get() {
+            None => view! { <p class="small muted">"Abfrage läuft …"</p> }.into_any(),
+            Some(Err(e)) => view! { <p class="error">{e}</p> }.into_any(),
+            Some(Ok(list)) => view! {
+                <div class="table-wrap">
+                    <table class="result compact-table">
+                        <thead><tr>
+                            <th>"Achse"</th><th>"Prüfung"</th><th title="Werte mit Ergebnis / geprüfte Werte">"Werte"</th>
+                            <th title="Abweichung bis 0,4">"≤ 0,4"</th><th title="Abweichung ab 0,5">"≥ 0,5"</th>
+                            <th title="Abweichung ab 1,0">"≥ 1,0"</th><th title="Vorzeichen gewechselt">"± gewechselt"</th>
+                            <th title="mittlere Abweichung">"Ø"</th>
+                        </tr></thead>
+                        <tbody>
+                            {list.into_iter().map(|r| view! {
+                                <tr>
+                                    <td>{axis_name(&r.axis)}</td>
+                                    <td>{format!("{} · {}", r.round, german_date(&r.datum))}</td>
+                                    <td class="num">{format!("{} / {}", r.mit_wert, r.geprueft)}</td>
+                                    <td class="num">{share(r.bis_0_4, r.mit_wert)}</td>
+                                    <td class="num">{share(r.ab_0_5, r.mit_wert)}</td>
+                                    <td class="num">{share(r.ab_1_0, r.mit_wert)}</td>
+                                    <td class="num">{r.vorzeichen}</td>
+                                    <td class="num">{r.mittel.map(|m| format!("{m:.2}").replace('.', ",")).unwrap_or_default()}</td>
+                                </tr>
+                            }).collect_view()}
+                        </tbody>
+                    </table>
+                </div>
+                <p class="small muted">
+                    "Werte: Prüfungen mit Ergebnis / geprüfte Werte. Spalten 4–6: wie weit das Ergebnis vom damaligen Wert abwich, "
+                    "Anteil an den Werten mit Ergebnis. ± gewechselt: Ergebnis und damaliger Wert auf verschiedenen Seiten der Mitte. Ø: mittlere Abweichung."
+                </p>
+                <p>
+                    "Anteil der Werte, die um 0,5 oder mehr abwichen, in der jeweils vollständigen Prüfung: " {summary} ". "
+                    <a href=href(&Route::Notebook(Some(queries::agreement())))>"Abfrage ansehen"</a>
+                </p>
+            }.into_any(),
+        }}
+    }
+}
+
 #[component]
 fn About() -> impl IntoView {
     let podcasts = expect_context::<Live<Vec<Podcast>>>();
@@ -226,7 +307,7 @@ fn About() -> impl IntoView {
             <p class="small muted">
                 "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
                 "eigenen, späteren Durchsicht der erfassten Positionen und wurden blind gegengeprüft, teils nur mit begrenzter Suche; einige sind vorläufig. "
-                "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen. Beide Achsen wurden im Dezember 2026 vollständig blind gegengeprüft (je r = 0,96); "
+                "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen. Beide Achsen wurden im Dezember 2026 vollständig blind gegengeprüft (Ergebnis unten); "
                 "jede Prüfung steht mit ihren Quellen auf der Personenseite unter „Gegenprüfungen“. "
                 "Auf der Karte lassen sich unter „Fläche“ zwei beliebige Achsen gegeneinander stellen, unter „Eine Achse“ jede allein. Sonstige Außen- und "
                 "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
@@ -235,10 +316,23 @@ fn About() -> impl IntoView {
 
             <h2>"Qualitätssicherung & Audit"</h2>
             <p>
-                "Alle eingeordneten Gäste wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
+                "Die drei Kernachsen wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
                 "Prüfer ohne Einsicht in bestehende Werte/Belege, wo anwendbar). Die Übereinstimmung lag über die Achsen bei "
                 "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); größere Abweichungen wurden "
-                "anhand von Primärquellen abgeglichen und dokumentiert (siehe Audit-Dateien im Repository)."
+                "anhand von Primärquellen abgeglichen. Diese Prüfungen sind nur in den Audit-Dateien im Repository dokumentiert, nicht in der Datenbank."
+            </p>
+            <h3>"Wie genau ist ein einzelner Wert?"</h3>
+            <p>
+                "Für Israel/Palästina und Ukraine/Russland steht jede Blind-Prüfung mit ihren Quellen in der Tabelle "<code>"audit"</code>". "
+                "Die Tabelle vergleicht das Ergebnis jeder Prüfung mit dem Wert, der zu diesem Zeitpunkt in der Datenbank stand; "
+                "die Prüfenden kannten ihn nicht."
+            </p>
+            <AgreementTable />
+            <p>
+                "Ein einzelner Wert ist deshalb als ungefähre Lage zu lesen, nicht als Messpunkt: Liegen zwei Personen weniger als etwa 0,5 auseinander, "
+                "ist der Unterschied nicht belastbar. Größere Abweichungen wurden übernommen, wenn die Belege der Prüfung stark genug waren "
+                "(„übernommen“ auf der Personenseite). Die Tabelle zeigt also, wie stark unabhängige Recherchen nach derselben Methode streuen, "
+                "nicht unmittelbar, wie genau die heutigen Werte sind. Ein Abgleich mit einem unabhängigen Maßstab, etwa Abstimmungsverhalten, fehlt bisher."
             </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>

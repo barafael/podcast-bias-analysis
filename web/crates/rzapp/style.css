@@ -1398,3 +1398,9 @@ ol.rows {
 .audit-evidence li {
   margin-bottom: 0.25rem;
 }
+
+/* A small table of figures: no wrapping inside a cell. */
+.compact-table td,
+.compact-table th {
+  white-space: nowrap;
+}

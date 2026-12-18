@@ -27,6 +27,10 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT name, s.ur AS ur, s.lr AS lr, s.ip AS ip,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"ukraine_russland\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ur != NONE\nORDER BY ur, name;",
     ),
     (
+        "Gegenprüfungen: wie weit lagen die Blind-Prüfungen daneben?",
+        crate::queries::AGREEMENT,
+    ),
+    (
         "Gegenprüfungen: wo das Blind-Audit am stärksten abwich",
         "SELECT person.name AS name, axis, round AS pruefung, previous AS bisher, value AS audit, outcome,\n  math::abs(value - previous) AS abweichung, evidence.source AS quellen\nFROM audit\nWHERE value != NONE AND previous != NONE\nORDER BY abweichung DESC\nLIMIT 20;",
     ),

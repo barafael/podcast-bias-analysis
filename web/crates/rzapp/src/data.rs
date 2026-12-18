@@ -142,6 +142,21 @@ pub struct FilterCount {
     pub n: usize,
 }
 
+/// `queries::agreement`: one blind check of one optional axis.
+#[derive(Clone, Debug, PartialEq, Deserialize)]
+pub struct Agreement {
+    pub axis: String,
+    pub round: u32,
+    pub datum: String,
+    pub geprueft: u64,
+    pub mit_wert: u64,
+    pub bis_0_4: u64,
+    pub ab_0_5: u64,
+    pub ab_1_0: u64,
+    pub vorzeichen: u64,
+    pub mittel: Option<f64>,
+}
+
 /// `queries::podcasts`.
 #[derive(Clone, Debug, PartialEq, Deserialize)]
 pub struct Podcast {
