@@ -91,3 +91,37 @@ So wurden 13 Werte auf `ur` und 14 auf `ip` übernommen, zusammen bei 26 Persone
 - Ein erster Durchlauf brach ab, als das gemeinsame Suchkontingent erschöpft war; die nicht recherchierten Personen
   wurden in einem zweiten Durchlauf vollständig geprüft. Platzhalter ohne Recherche wurden verworfen, nicht als „kein Wert“ gezählt.
 - Je Person meist 3–5 Suchen; mehrere Belege sind nur Suchtreffer (`page_opened: false`) oder stammen aus parteiischen Quellen, was im Beleg vermerkt ist.
+
+## Nachprüfung der Fälle ohne Wert (`nachpruefung/`)
+
+Die 13 Fälle, in denen der Prüfer oben keine eigene Position fand (9 Ukraine/Russland, 4 Israel/Palästina), wurden
+am selben Tag noch einmal blind geprüft, diesmal mit bis zu etwa 12 Suchen je Person und der ausdrücklichen Anweisung,
+auch Interviews, Talkshow-Berichte, Podcast-Seiten und Videobeschreibungen zu öffnen (`*_instructions.md`, letzter Absatz).
+Den Prüfern war nicht gesagt, dass es um eine Nachprüfung ging. Dieselbe Übernahmeregel wie oben ergab Runde `r8`
+(`r8.jsonl`, gebaut mit `python3 ../build_r7.py nachpruefung`), gespeichert als Prüfung Nr. 2 (Ukraine/Russland)
+bzw. Nr. 4 (Israel/Palästina) in der Tabelle `audit`.
+
+| Person | Achse | bisher | Nachprüfung | Konfidenz | Ergebnis |
+|---|---|---|---|---|---|
+| Jan Fleischhauer | Ukraine/Russland | +0.8 | +1.5 | hoch | übernommen |
+| Gerhard Conrad | Ukraine/Russland | +0.5 | +1.0 | mittel | übernommen |
+| Jürgen Angelow | Ukraine/Russland | +0.2 | −1.2 | mittel | übernommen |
+| Martin Wehrle | Ukraine/Russland | −0.8 | −1.5 | mittel | übernommen |
+| Stefan Thumann | Ukraine/Russland | +1.6 | +1.5 | hoch | bestätigt |
+| Golineh Atai | Ukraine/Russland | +0.8 | +0.7 | niedrig | bestätigt |
+| Philip Hopf | Ukraine/Russland | −0.8 | −1.0 | niedrig | bestätigt |
+| Béla Anda | Ukraine/Russland | +0.5 | — | — | nicht übernommen |
+| Marina Kormbaki | Ukraine/Russland | +1.2 | — | — | nicht übernommen |
+| Isabel Cademartori | Israel/Palästina | −0.8 | −1.3 | hoch | übernommen |
+| Nina Maleika | Israel/Palästina | −1.5 | −2.0 | hoch | übernommen |
+| Düzen Tekkal | Israel/Palästina | +0.8 | +0.8 | mittel | bestätigt |
+| Torsten Heinrich | Israel/Palästina | +1.0 | +0.9 | mittel | bestätigt |
+
+- Angelow wechselt das Vorzeichen: Der bisherige Wert stützte sich nur auf die Beschreibung seiner Jung-&-Naiv-Folge
+  (Dezember 2026). Die Nachprüfung fand seine eigenen nd-Beiträge (2022, 2023), in denen er das Aussetzen von
+  Waffenlieferungen und Sanktionen und einen Waffenstillstand auf dem Status quo fordert.
+- Wehrles Belege sind Videobeschreibungen und Zusammenfassungen bis 2024, teils auf parteiischen Plattformen.
+- Für Anda und Kormbaki fand sich auch diesmal keine eigene Positionierung; ihre Werte bleiben. Für Kormbaki waren
+  spiegel.de und X nicht abrufbar, für Anda das Tagesspiegel-Interview von 2024 und seine Cicero-Kolumnen nicht.
+- Drei Prüfer wurden von einem Nutzungslimit unterbrochen und danach an derselben Stelle fortgesetzt; bei Wehrle und
+  Heinrich reichte das Suchkontingent für 7 bzw. 9 statt 12 Suchen.

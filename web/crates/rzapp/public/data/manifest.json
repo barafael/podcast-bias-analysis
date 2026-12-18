@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "6bff9f08c141ec7d",
+ "version": "4b759db951884d1a",
  "as_of": "2026-12-18",
  "podcasts": [
   {
@@ -44,18 +44,18 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 1984752,
-   "records": 1282
+   "bytes": 2007285,
+   "records": 1288
   },
   {
    "path": "data/stance.surql",
-   "bytes": 1169885,
-   "records": 2304
+   "bytes": 1193765,
+   "records": 2351
   },
   {
    "path": "data/audit.surql",
-   "bytes": 453636,
-   "records": 235
+   "bytes": 492760,
+   "records": 248
   },
   {
    "path": "data/appeared_in.surql",

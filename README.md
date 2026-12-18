@@ -165,8 +165,9 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
   … +2 klar pro-ukrainisch) ist ebenso optional und gilt nur für 91 Personen. Die Werte stammen allein aus den erfassten
   Positionen zum Ukraine-Krieg. Herkunft: [`archive/ur_axis/`](archive/ur_axis/README.md).
 - Beide optionalen Achsen wurden am 18.12.2026 vollständig blind gegengeprüft (je r = 0,96); 27 Werte wurden als Runde `r7`
-  übernommen: [`archive/topic_audit_2026-12-18/`](archive/topic_audit_2026-12-18/README.md). Jede Prüfung steht mit allen
-  Belegen in der Tabelle `audit` und auf der Personenseite unter „Gegenprüfungen“.
+  übernommen: [`archive/topic_audit_2026-12-18/`](archive/topic_audit_2026-12-18/README.md). Die 13 Fälle ohne
+  Prüfwert wurden danach gründlicher nachgeprüft; 6 Werte kamen als Runde `r8` hinzu, 2 Fälle blieben ohne Beleg.
+  Jede Prüfung steht mit allen Belegen in der Tabelle `audit` und auf der Personenseite unter „Gegenprüfungen“.
 - Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
   Dokumentation: die Audits unter `archive/research/`.
 - Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.

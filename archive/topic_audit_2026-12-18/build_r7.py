@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""One-off: the values this audit took over, as a research file for round r7 (written to stdout).
+"""The values an audit took over, as a research file for a new round (written to stdout).
+
+    python3 build_r7.py              # this folder: round r7
+    python3 build_r7.py nachpruefung # the careful re-check of the nulls: round r8
 
 Records are the current ones with the new `ur` or `ip`, the auditors' reasoning, and the pages they opened as positions
 without an axis value. decisions.json lists who was taken over; the README says why.
@@ -16,12 +19,14 @@ import db  # noqa: E402
 TOPIC = {"ur": "ukraine_russland", "ip": "israel_nahost"}
 NAME = {"ur": "Ukraine/Russland", "ip": "Israel/Palästina"}
 
-decisions = json.load(open(os.path.join(HERE, "decisions.json"), encoding="utf-8"))
+DIR = os.path.join(HERE, sys.argv[1]) if len(sys.argv) > 1 else HERE
+decisions = json.load(open(os.path.join(DIR, "decisions.json"), encoding="utf-8"))
 audits = {
     (axis, a["person"]): a
     for axis in TOPIC
+    if os.path.exists(os.path.join(DIR, f"{axis}_results.jsonl"))
     for a in map(
-        json.loads, open(os.path.join(HERE, f"{axis}_results.jsonl"), encoding="utf-8")
+        json.loads, open(os.path.join(DIR, f"{axis}_results.jsonl"), encoding="utf-8")
     )
 }
 people = sorted({k for axis in TOPIC for k in decisions[axis]["adopted"]})
