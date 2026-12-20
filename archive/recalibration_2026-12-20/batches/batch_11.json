@@ -1,0 +1,425 @@
+[
+ {
+  "person": "boris_von_jutrzenka_trzebiatowski",
+  "name": "Boris von Jutrzenka-Trzebiatowski",
+  "identity": "Politischer YouTuber, Livestreamer und neurechter Kommentator (Pseudonym „Boris von Morgenstern“)",
+  "affiliation": "AfD-Vorfeld / Neue Rechte / Krautzone-Umfeld (parteilos)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Boris von Jutrzenka-Trzebiatowski betreibt unter dem Pseudonym „Boris von Morgenstern“ reichweitenstarke politische Video- und Podcastformate im rechten bis neurechten Spektrum. Er arbeitet eng mit dem neurechten Magazin „Krautzone“ zusammen und tritt im vorpolitischen Raum der AfD auf (u. a. bei Influencer- und Vernetzungsformaten von AfD-Landtagsfraktionen in Baden-Württemberg und Mecklenburg-Vorpommern). Investigative Medien und Monitoring-Projekte (u. a. Correctiv, Belltower.News, Kontext Wochenzeitung) stufen ihn als Akteur des rechtsextremen Online-Milieus ein; inhaltlich stehen scharfe Migrations- und Asylkritik, Anti-Gender-Polemik sowie System- und ÖRR-Kritik im Vordergrund.",
+  "note": "Wirtschafts- und sozialpolitische Achse (ki) mangels belastbarer Belege auf null belassen.",
+  "verified": [
+   "Pseudonym Boris von Morgenstern",
+   "Zusammenarbeit mit dem neurechten Magazin Krautzone",
+   "Auftritte bei Vernetzungsformaten von AfD-Landtagsfraktionen",
+   "Einordnung durch Correctiv, Belltower.News und Kontext Wochenzeitung im rechtsextremen Online-Milieu"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Agiert im vorpolitischen Raum der AfD und kooperiert mit AfD-Landtagsfraktionen sowie dem neurechten Magazin Krautzone.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.kontextwochenzeitung.de/gesellschaft/776/zielgruppe-schulkinder-10723.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Betreibt scharfe migrations- und asylkritische sowie islamkritische Polemik auf seinen Online-Kanälen.",
+    "quote": null,
+    "date": null,
+    "source": "https://correctiv.org/aktuelles/neue-rechte/2024/08/19/rechte-influencer-auf-youtube-welche-werbung-ideologische-botschaften-finanziert/"
+   }
+  ]
+ },
+ {
+  "person": "joachim_steinhoefel",
+  "name": "Joachim Steinhöfel",
+  "identity": "Rechtsanwalt (Schwerpunkt Medien- und Wettbewerbsrecht) und Publizist",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Langjährig dokumentiertes staatskritisches, konservativ-libertäres Profil (Wikipedia, Welt, NZZ, Schweizer Monat, Buch „Der Staat gegen Steinhöfel“ 2026). Kein Parteimitglied, aber publizistisch und juristisch eng im rechtskonservativ-liberalen Spektrum vernetzt (u. a. Mandate für Tichys Einblick, Nius, Nähe zu Achse des Guten, Auftritte bei Kontrafunk und als Sachverständiger der AfD-Bundestagsfraktion). Bekämpft kompromisslos staatliche Eingriffe in die Meinungsfreiheit (NetzDG, Klarnamenpflicht, Hausdurchsuchungen, staatlich finanzierte NGOs).",
+  "note": "Wirtschaftspolitische Positionen (ki) nicht ausreichend direkt belegt; bei la dominiert seine kompromisslos bürgerrechtlich-staatskritische Linie gegen staatliche Repression und Zensur, obwohl er zugleich regierungskritische Positionen bei Migration vertritt. Blind-Audit-Abgleich: la von […] auf […] kalibriert (starke Meinungsfreiheits-/Zensurkritik neben rechtskonservativer Migrations- und Kulturkritik).",
+  "verified": [
+   "Medien- und Wettbewerbsrechtler sowie Bestsellerautor (Der Staat gegen Steinhöfel, 2026)",
+   "juristische Vertretung von Tichys Einblick und Nius, Sachverständiger bei AfD-Bundestagsfraktion",
+   "scharfe Kritik an NetzDG, Klarnamenpflicht, Hausdurchsuchungen und staatlicher NGO-Finanzierung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt kompromisslos die Meinungs- und Pressefreiheit gegen staatliche Regulierung, NetzDG, Klarnamenpflicht, Hausdurchsuchungen und staatlich finanzierte NGOs.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://ostdeutscheallgemeine.com/article/meinungsfreiheit-der-staat-als-feind-10055397"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Positioniert sich als scharfer Kritiker der etablierten Parteien und Regierungspolitik im konservativ-libertären Medienspektrum.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/article6963ba6530937d11a92a65e0/aussagen-ueber-nius-rechtsanwalt-steinhoefel-geht-juristisch-gegen-ministerpraesident-guenther-vor.html"
+   }
+  ]
+ },
+ {
+  "person": "kai_ambos",
+  "name": "Kai Ambos",
+  "identity": "Deutscher Straf- und Völkerrechtler, Lehrstuhlinhaber an der Georg-August-Universität Göttingen und Richter am Kosovo-Sondertribunal in Den Haag",
+  "affiliation": "Georg-August-Universität Göttingen (Professor für Strafrecht, Strafprozessrecht, Rechtsvergleichung, internationales Strafrecht und Völkerrecht); Kosovo Specialist Chambers, Den Haag (Richter seit 2017)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Kai Ambos vertritt als Straf- und Völkerrechtler ein ausgeprägt rechtsstaatlich-bürgerrechtliches und völkerrechtliches Profil (la […]): Er lehnt Konzepte eines „Feindstrafrechts“, Rettungsfolter und Grundrechtsabbau im Antiterrorkampf strikt ab und argumentiert in seinem Buch „Staatsräson nach Gaza“, dass politische Staatsräson niemals die verfassungsrechtlich über Art. 25 GG verankerte Bindung Deutschlands an das humanitäre Völkerrecht und die Menschenrechte aushebeln darf. Als parteipolitisch ungebundener Rechtsgelehrter und internationaler Richter ohne wirtschafts- oder sozialpolitisches Forderungsprogramm bleiben lr und ki auf null. ip […] (Konfidenz mittel): Ambos argumentiert juristisch, aber seine Haltung hat sich deutlich verschoben. Im Januar 2024 wies er Südafrikas Genozidvorwurf vor dem IGH als 'unhaltbar' zurück und hielt den Vorwurf gegen die Hamas für überzeugender. Ab 2025 schreibt er, die Indizien eines Genozids hätten sich 'verdichtet' und die Umstände sprächen 'eher für statt gegen einen Genozid'; außerdem kritisiert er die deutsche Staatsräson ('Staatsräson nach Gaza', 2026) und einen Netanjahu-Besuch trotz IStGH-Haftbefehl. Der Wert gibt die neuere, klar Israel-kritische Haltung wieder, gedämpft durch seine juristische Vorsicht und die frühere Gegenposition.",
+  "note": "Außen- und völkerstrafrechtliche Analysen zu Gaza/Israel und zum russischen Angriffskrieg gegen die Ukraine sind als Stances mit axis: null erfasst, fließen über die strikte Verteidigung universeller Menschenrechts- und Rechtsstaatsbindungen aber in la ein. Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.4. Einschränkend: Im Januar 2024 verteidigte er Israel gegen den Genozidvorwurf vor dem IGH und verwies auf israelische Evakuierungswarnungen. Er überlässt die abschließende Genozidfrage ausdrücklich den Gerichten. Seine Haltung zu Iran konnte ich nicht prüfen, weil das Suchkontingent erschöpft war.",
+  "verified": [
+   "Lehrstuhlinhaber für Strafrecht, Strafprozessrecht, Rechtsvergleichung, internationales Strafrecht und Völkerrecht an der Universität Göttingen",
+   "Richter an den Kosovo Specialist Chambers (Kosovo-Sondertribunal) in Den Haag",
+   "Autor von „Staatsräson nach Gaza: Das deutsch-israelische Verhältnis und das Völkerrecht“ sowie Gast bei Jung & Naiv #869 (Dezember 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Lehnt die normative Legitimierung eines „Feindstrafrechts“ sowie Grundrechts- und Verfahrensverkürzungen im Sicherheits- und Antiterrorrecht als unvereinbar mit Menschenwürde und Rechtsstaatsprinzip ab.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.department-ambos.uni-goettingen.de/data/documents/Veroeffentlichungen/epapers/Ambos_Feindstrafrecht_ZStrR_124_2006_1-30(1).pdf"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert eine rechtlich entgrenzte Berufung auf die deutsche „Staatsräson“ und fordert, deutsche Unterstützung und Waffenlieferungen an Israel strikt an die Einhaltung des humanitären Völkerrechts und Art. 25 GG zu knüpfen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://verfassungsblog.de/israel-volksverhetzung-leugnung-meinungsfreiheit/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Befürwortet die konsequente völkerstrafrechtliche Verfolgung russischer Kriegsverbrechen und des Verbrechens der Aggression gegen die Ukraine unter Wahrung konsistenter internationaler Rechtsstandards.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://verfassungsblog.de/ukraine-sondertribunal-mit-legitimationsproblemen/"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "In einem Gastbeitrag für die Welt ('Unhaltbare Vorwürfe') schreibt er, Südafrika stelle mit seiner Klage das Völkerrecht auf den Kopf, die Genozid-Anschuldigung treffe nicht zu, und der Vorwurf gegen die Hamas sei überzeugender; zugleich fordert er die Entlassung von Ben-Gvir und Smotrich.",
+    "quote": null,
+    "date": "2024-01-16",
+    "source": "https://www.department-ambos.uni-goettingen.de/data/documents/Ambos, Welt, 16.1.24, 3.pdf"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Mit Stefanie Bock schreibt er, die Indizien eines Genozids hätten sich verdichtet und die Umstände sprächen in der Gesamtschau mittlerweile eher für als gegen einen Genozid; der Bezug zum Hamas-Angriff werde mit der Dauer der Gewalt schwächer.",
+    "quote": null,
+    "date": "2025-05-28",
+    "source": "https://verfassungsblog.de/genozid-in-gaza/"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "In 'Staatsräson nach Gaza' lehnt er die Staatsräson als Leitprinzip ab, sieht mindestens einen begründeten Verdacht genozidaler Absicht und bindet Deutschlands Unterstützung Israels an Völkerrecht und Menschenrechte (laut LTO-Rezension).",
+    "quote": null,
+    "date": "2026-07-03",
+    "source": "https://www.lto.de/recht/feuilleton/f/rezension-kai-ambos-staatsraeson-nach-gaza-deutschland-israel-voelkerrecht?r=rss"
+   }
+  ]
+ },
+ {
+  "person": "peer_steinbrueck",
+  "name": "Peer Steinbrück",
+  "identity": "Ehemaliger Bundesfinanzminister (2005–2009), NRW-Ministerpräsident (2002–2005) und SPD-Kanzlerkandidat 2013",
+  "affiliation": "SPD; MdB 2009–2016; Mitinitiator der 'Initiative für einen handlungsfähigen Staat' (2025)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: SPD-Spitzenpolitiker (Finanzminister, Kanzlerkandidat). ki […]: fordert 2025 eine Sozialstaatsreform mit besseren Arbeitsanreizen und Kopplung des Rentenalters an die Lebenserwartung ('sonst wird der Sozialstaat selbst zum Sozialfall'), zugleich gezielte Unterstützung Bedürftiger (ZDF 2025/Initiative Staatsreform).",
+  "note": "Gesellschaftspolitische Achse nicht ausreichend belegt. R1 übernommen.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt",
+   "R1-lr[…]/ki[…] durch Sozialstaatsreform-Aussagen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Fordert Sozialstaatsreform mit besseren Arbeitsanreizen und Kopplung des Rentenalters an die Lebenserwartung",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-wissler-sozialstaat-debatte-steinbrueck-100.html"
+   }
+  ]
+ },
+ {
+  "person": "ricarda_lang",
+  "name": "Ricarda Lang",
+  "identity": "Grünen-Politikerin, Bundestagsabgeordnete (seit 2021, 2025 wiedergewählt), ehem. Bundesvorsitzende von Bündnis 90/Die Grünen (2022–2024)",
+  "affiliation": "Bündnis 90/Die Grünen; Sprecherin Grüne Jugend 2017–2019; stellv. Bundesvorsitzende 2019–2022; Bundesvorsitzende Feb. 2022–Nov. 2024; MdB seit 2021 (2025 wiedergewählt), ordentliches Mitglied im Ausschuss für Arbeit und Soziales",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Ehem. Bundesvorsitzende von Bündnis 90/Die Grünen (2022–2024, zuvor Grüne Jugend/linker Parteiflügel), MdB seit 2021. ki […]: Arbeitet seit 2025 im Bundestagsausschuss für Arbeit und Soziales, versteht den Sozialstaat als gesellschaftlichen Stabilitätsanker, lehnt radikale Bürgergeld-Kürzungen ('soziale Kälte') zugunsten von Qualifizierung und fairer Arbeit ab und kritisiert die Schuldenbremse als Investitionsbremse zugunsten höherer staatlicher Zukunftsinvestitionen. la […]: Vertritt eine liberale, pluralistische und rechtsstaatliche Gesellschaftspolitik, warnt vor rechtspopulistischen Kulturkämpfen (u. a. Kritik am Unionsvorgehen in der Causa Brosius-Gersdorf 2025) und betont humanitäre Schutzpflichten sowie Integration, räumt 2024–2026 zugleich selbstkritisch Versäumnisse bei Integration und kommunaler Überlastung ein.",
+  "note": "Schloss im Sept. 2025 ihr Jurastudium (Bachelor of Laws) ab und begann ein Masterstudium an der FernUniversität in Hagen. Kritisierte Mitte/Herbst 2025 das Scheitern der Verfassungsrichter-Wahl von Frauke Brosius-Gersdorf als Nachgeben der Union gegenüber rechten Kampagnen. Quellenbasis gegenüber R1 (nur Wikipedia) in R2 breit abgesichert.",
+  "verified": [
+   "Wiederwahl in den Bundestag 2025 und ordentliche Mitgliedschaft im Ausschuss für Arbeit und Soziales bestätigt (Grüne Bundestagsfraktion, Abgeordnetenwatch, Wikipedia)",
+   "Studienabschluss Bachelor of Laws im September 2025 bestätigt (Wikipedia)",
+   "Positionen 2024–2026 zu Bürgergeld, Schuldenbremse, Klimaschutz, Migration (inkl. Selbstkritik zu Integration/Kommunen) und Causa Brosius-Gersdorf bestätigt (Spiegel, WELT, ZDF, Tagesspiegel, KStA)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Warf der Union im Sommer/Herbst 2025 rund um die gescheiterte Verfassungsrichter-Wahl von Frauke Brosius-Gersdorf vor, sich von rechten Kampagnen treiben zu lassen und damit Parlament und Demokratie zu schaden.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://www.zdf.de/video/talk/markus-lanz-114/markus-lanz-vom-16-oktober-2025-100"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Hält an zentralen Klimazielen wie dem Ausstieg aus fossilen Energien, dem Ausbau erneuerbarer Energien und dem PKW-Verbrenner-Aus fest und verbindet Klimaschutz mit sozialer Verträglichkeit.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.welt.de/politik/deutschland/video68e8e48c0bda2290ccea6d8f/ricarda-lang-bei-welt-tv-die-regierung-setzt-eher-auf-ein-qualifizierungsverbot-und-auf-soziale-kaelte.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Betont humanitäre Schutzpflichten, Rechtsstaatlichkeit, Vielfalt und den Ausbau von Sprachkursen sowie Arbeitsmarktintegration, räumt 2024–2026 aber auch Versäumnisse der Grünen bei Integrationsdefiziten und kommunaler Überlastung ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article247004318/Ricarda-Lang-Einige-sind-an-Belastungsgrenze-Gruenen-Chefin-fordert-mehr-Unterstuetzung-fuer-Kommunen.html"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Lehnt radikale Kürzungen und Verschärfungen beim Bürgergeld ('soziale Kälte') strikt ab, betont den Sozialstaat als Stabilitätsanker und setzt auf Qualifizierung, Weiterbildung und Arbeitsmarktintegration.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video250630903/Ricarda-Lang-zur-geplanten-Buergergeld-Reform-Dass-Union-auf-soziale-Kaelte-setzt-ist-nicht-neu.html"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die Schuldenbremse in ihrer bisherigen Form als Investitionsbremse und plädiert für Reformen bzw. höhere staatliche Investitionen in Infrastruktur und Klimaschutz.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/wirtschaft/soziales/ricarda-lang-gruenenchefin-fordert-investitionen-per-schattenhaushalt-a-eab89657-3573-41ba-a652-5f663cf981e4"
+   }
+  ]
+ },
+ {
+  "person": "bela_anda",
+  "name": "Béla Anda",
+  "identity": "Deutscher Journalist und Kommunikationsberater; Regierungssprecher unter Gerhard Schröder (2002–2005, Stellvertreter 1999–2002), stellv. BILD-Chefredakteur (2012–2015), seit 2016 Inhaber der PR-Agentur Anda Business Communication GmbH (ABC)",
+  "affiliation": "SPD-Mitglied seit Oktober 2002 (kein Parteiaustritt belegt; 2024–2026 ohne Parteiamt oder Mandat)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Eintritt in die SPD im Oktober 2002 im Zuge der Berufung zum Regierungssprecher der rot-grünen Bundesregierung unter Gerhard Schröder (bis 2005); kein späterer Parteiaustritt belegt. Eigene aktuelle wirtschafts- oder gesellschaftspolitische Positionen sind jenseits seiner beratenden und kommunikationsanalytischen Medienrolle nicht dokumentiert.",
+  "note": "R1 bestätigt: SPD-Eintritt Okt. 2002 verifiziert, aktueller Mitgliedsstatus 2026 jedoch nicht aktiv bestätigt; Konfidenz bleibt daher 'niedrig' (Regierungsamt über 20 Jahre zurück, heute überparteilicher Krisen-/Litigation-PR-Berater und Medienanalyst). Distanzierte sich im März 2022 von Gerhard Schröders Russland-Haltung und beendete den gemeinsamen Podcast „Die Agenda“ sofort.",
+  "verified": [
+   "SPD-Eintritt im Oktober 2002 (nach parteiloser Tätigkeit als stellv. Regierungssprecher ab 1999) verifiziert; kein Austritt belegt",
+   "Aktuelle Tätigkeit 2024–2026 als Inhaber von Anda Business Communication GmbH (Krisen-/Litigation-PR) und Medienanalyst ohne Parteiamt verifiziert",
+   "Sofortige Einstellung des Podcasts 'Die Agenda' mit Gerhard Schröder im März 2022 nach Russlands Überfall auf die Ukraine bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "ukraine_russland",
+    "position": "Distanzierte sich nach Beginn des russischen Angriffskriegs auf die Ukraine von Gerhard Schröders Russland-Haltung und stellte den gemeinsamen Podcast „Die Agenda“ sofort ein.",
+    "quote": null,
+    "date": "2022-03",
+    "source": "https://www.spiegel.de/kultur/gerhard-schroeder-bela-anda-stellt-gemeinsamen-podcast-mit-altkanzler-ein-a-6ebb2691-2fcf-44ff-9fec-df0b185af09a"
+   }
+  ]
+ },
+ {
+  "person": "matthias_beerbaum",
+  "name": "Matthias Beerbaum",
+  "identity": "Deutscher Immobilieninvestor, Unternehmer und Coach aus dem Raum Jena/Saale-Holzland-Kreis (Thüringen)",
+  "affiliation": "parteilos (AfD-nah; 2024 AfD-Landratskandidat im Saale-Holzland-Kreis)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "Obwohl offiziell parteilos, war Beerbaum als sachkundiger Bürger für die AfD-Fraktion im Kreistag des Saale-Holzland-Kreises (Ausschuss für Bau, Wirtschaft und Infrastruktur sowie Haushalts- und Finanzausschuss) aktiv und wurde am 3. Februar 2024 vom AfD-Kreisverband Saale-Holzland-Kreis (Thüringen) offiziell als Landratskandidat nominiert; wenige Tage später zog er die Kandidatur wegen einer angegebenen Bedrohungslage für seine Familie zurück. Inhaltlich kritisierte er vor allem Verwaltungsbürokratie und forderte Investitionen in Schulen, Digitalisierung und Infrastruktur.",
+  "note": "Verortung auf lr ([…]) stützt sich auf dokumentierte kommunalpolitische Zusammenarbeit mit der AfD-Fraktion und offizielle Landratsnominierung durch die AfD Thüringen; ki und la mangels breiterer programmatischer Belege auf null belassen.",
+  "verified": [
+   "Sachkundiger Bürger für AfD-Fraktion im Kreistag Saale-Holzland-Kreis",
+   "AfD-Landratskandidat Saale-Holzland-Kreis (nominiert 03.02.2024, kurz darauf zurückgezogen)",
+   "Immobilieninvestor und Unternehmer in Thüringen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sonstiges",
+    "position": "Kritisiert schwerfällige Kommunalverwaltung, überbordende Bürokratie und teure Verwaltungsneubauten; fordert stattdessen Investitionen in Schulsanierung, Digitalisierung und regionale Infrastruktur.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://afd-thueringen.de/kv-gera-jena-shk/2024/02/parteiloser-matthias-beerbaum-zum-landrats-kandidaten-fuer-den-shk-gewaehlt/"
+   }
+  ]
+ },
+ {
+  "person": "gerhard_schindler",
+  "name": "Gerhard Schindler",
+  "identity": "Jurist, Präsident des Bundesnachrichtendienstes (BND, Dez. 2011 bzw. 2012 bis Juni 2016); heute Sicherheitsberater, Unternehmer und Autor",
+  "affiliation": "FDP-Mitglied seit dem Studium; Gemeinderat Nörvenich 1989–1994; BND-Präsident 7.12.2011–30.6.2016",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr ([…]): Langjähriges FDP-Mitglied seit dem Studium, Gründer eines FDP-Ortsverbands und früheres Gemeinderatsmitglied in Nörvenich (1989–1994). la ([…]): Kritisiert die Flüchtlingspolitik von 2015 und unkontrollierte Zuwanderung als Gefahr für innere Sicherheit und Zusammenhalt; befürwortet automatisierte Gesichtserkennung an Bahnhöfen und in Verkehrsmitteln sowie stärkere technische Befugnisse der Sicherheitsbehörden gegenüber strengen Datenschutzbedenken (u. a. Streitschrift 'Wer hat Angst vorm BND?', 2020).",
+  "note": "Korrektur R1: Konfidenz von mittel auf niedrig herabgestuft, da lr=[…] allein auf passiver FDP-Mitgliedschaft und einem über 30 Jahre zurückliegenden Kommunalmandat (Gemeinderat 1989–1994) beruht (das BND-Präsidentenamt 2011–2016 war ein überparteiliches Beamtenamt) und la=[…] im Wesentlichen auf sicherheits- und migrationspolitischen Aussagen von 2020 basiert, die zudem teils im Spannungsverhältnis zur klassisch-bürgerrechtlichen FDP-Linie stehen. ki nicht belegt. Die Folgenbeschreibung nennt verkürzt '2012 bis 2016', offizieller Amtsantritt war der 7.12.2011 (Amtszeit bis 30.6.2016). Außenpolitisch (fließt nicht in Achsen ein): stuft China langfristig als größere Gefahr ein als Russland, betonte früher die Bedeutung von Nord Stream 2 und vermutete nach der Pipeline-Sabotage im Sept. 2022 Russland als wahrscheinlichsten Urheber.",
+  "verified": [
+   "FDP-Mitgliedschaft seit dem Studium und Gemeinderat Nörvenich (1989–1994) bestätigt (Wikipedia, Munzinger)",
+   "BND-Präsidentschaft 7.12.2011–30.6.2016 bestätigt (Folgenbeschreibung nennt verkürzt 2012–2016)",
+   "Scharfe Kritik an Merkels Flüchtlingspolitik 2015 und Befürwortung von Gesichtserkennung an Bahnhöfen/in Verkehrsmitteln bestätigt (Tagesspiegel, t-online, Focus)",
+   "Einschätzung Chinas als langfristig größere Gefahr als Russland sowie frühere Nord-Stream-2-Befürwortung und Sabotage-Einschätzung 2022 bestätigt",
+   "Korrektur R1: Konfidenz wegen altem Kommunalmandat (1989–1994), überparteilichem BND-Amt und älteren Einzelbelegen (2020) auf niedrig herabgestuft"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "china",
+    "position": "Wirft deutscher Politik und Wirtschaft Naivität gegenüber Peking (u. a. bei Huawei/5G) vor und stuft die langfristige strategische Bedrohung durch China als gravierender ein als die durch Russland.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.tagesspiegel.de/politik/schindler-hat-schwere-zweifel-an-deutscher-sicherheitsarchitektur-6600604.html"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Spricht sich für automatisierte Gesichtserkennung an Bahnhöfen und in Verkehrsmitteln sowie stärkere technische Befugnisse der Sicherheitsbehörden aus und hält strenge Datenschutzbedenken angesichts der Terror- und Kriminalitätsbekämpfung für überzogen.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.t-online.de/nachrichten/deutschland/id_88736864/ex-bnd-chef-gerhard-schindler-wir-sollten-wachsam-sein-.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert die Flüchtlingspolitik der Bundesregierung unter Angela Merkel ab 2015 und unkontrollierte Zuwanderung als Gefahr für die innere Sicherheit und Belastung für den gesellschaftlichen Zusammenhalt.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.tagesspiegel.de/politik/schindler-hat-schwere-zweifel-an-deutscher-sicherheitsarchitektur-6600604.html"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Betonte früher die energiepolitische Bedeutung von Nord Stream 2; hielt nach den Sabotageakten im September 2022 Russland für den wahrscheinlichsten staatlichen Urheber.",
+    "quote": null,
+    "date": "2022-09",
+    "source": "https://www.focus.de/politik/ausland/ukraine-krise/riesige-gas-lecks-sabotierte-spezialtruppe-nord-stream-was-wir-ueber-putins-kampftaucher-wissen_id_155915765.html"
+   }
+  ]
+ },
+ {
+  "person": "naomi_seibt",
+  "name": "Naomi Seibt",
+  "identity": "Webvideoproduzentin und politische Aktivistin; lebt in den USA (beantragte dort im Herbst 2025 politisches Asyl); im Nov. 2026 in Deutschland rechtskräftig wegen Volksverhetzung verurteilt",
+  "affiliation": "Offene AfD-Anhängerin und -Unterstützerin; Reden/Auftritte auf AfD-Veranstaltungen (u. a. bei der AfD-Bundestagsfraktion 2020); formelle Parteimitgliedschaft nicht belegt; 2019/2020 Zusammenarbeit mit dem US-Thinktank Heartland Institute",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Offene AfD-Unterstützerin, Auftritte bei der AfD und internationale Werbung für die Partei (u. a. über Elon Musk); Fremdeinschätzung von Der Spiegel, Tagesspiegel und weiteren Medien als rechtsextrem. ki […]: Bezeichnet sich selbst als libertär bzw. dem Anarchokapitalismus nahestehend und kooperierte mit dem marktliberal-konservativen Heartland Institute (schmalere Beleglage als bei lr, daher insgesamt Konfidenz 'mittel'). la bleibt null: widersprüchliches Profil zwischen libertär-antistaatlicher Selbstbeschreibung, Zensurkritik und Ablehnung von Corona-Maßnahmen einerseits sowie stark nationalistischen und migrantenfeindlichen Äußerungen (Strafbefehl wegen Volksverhetzung, rechtskräftig Nov. 2026) andererseits.",
+  "note": "R1-Angaben über unabhängige Medien (ms-aktuell.de, Tagesspiegel, WELT, Spiegel, IDZ Jena) verifiziert: US-Asylantrag im Herbst 2025, rechtskräftiger Strafbefehl des AG Münster wegen Volksverhetzung (2.400 Euro, 60 Tagessätze à 40 Euro) nach Einspruchsrücknahme am 09.11.2026 wegen eines X-Posts vom 14.07.2025. Leugnet den menschengemachten Klimawandel ('Anti-Greta'), verbreitete Corona-Falschbehauptungen und Verschwörungsnarrative (u. a. QAnon-Nähe); plant laut Medienberichten Ende 2026 ein US-Mediennetzwerk ('Freedom TV').",
+  "verified": [
+   "US-Asylantrag im Herbst 2025 über Tagesspiegel und WELT bestätigt",
+   "Strafbefehl wegen Volksverhetzung (X-Post vom 14.07.2025; 60 Tagessätze à 40 Euro = 2.400 Euro; rechtskräftig am 09.11.2026 nach Einspruchsrücknahme am AG Münster) über ms-aktuell.de bestätigt",
+   "Fremdeinschätzung als rechtsextrem (Der Spiegel, Tagesspiegel) und Elon-Musk-Verbindung über mehrere Medien bestätigt",
+   "Heartland-Institute-Kooperation, Klimawandel-Leugnung und AfD-Auftritt im Bundestag 2020 bestätigt",
+   "R1-Detail zu eigener Befürwortung legaler Einwanderung in R2-Suche nicht separat verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Unterstützt die AfD offen und bewirbt deren Positionen international (u. a. im Kontakt mit Elon Musk) als politische Rettung für Deutschland.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article255074496/Deutschland-ist-aktuell-zu-gefaehrlich-fuer-mich-sagt-die-selbst-ernannte-Musk-Fluesterin.html"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Erhebt gegen den deutschen Staat Zensur- und Verfolgungsvorwürfe, lehnte Corona-Maßnahmen ab und beantragte im Herbst 2025 politisches Asyl in den USA.",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.tagesspiegel.de/internationales/rechtsextreme-aktivistin-naomi-seibt-beantragt-offenbar-asyl-in-den-usa-14698421.html"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Leugnet den menschengemachten Klimawandel und positioniert sich als 'Anti-Greta' gegen Klimaschutzpolitik.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.idz-jena.de/fileadmin/user_upload/PDFS_WsD9/Idz_WsD_09_WEB.pdf"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Verbreitet migrantenfeindliche Narrative; ein X-Post vom 14.07.2025 führte zu einem rechtskräftigen Strafbefehl wegen Volksverhetzung (2.400 Euro, Nov. 2026).",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://ms-aktuell.de/muenster/naomi-seibt-wegen-volksverhetzung-zu/"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Bezeichnet sich selbst als libertär bzw. dem Anarchokapitalismus nahestehend und kooperierte mit dem konservativ-marktliberalen Heartland Institute.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://de.wikipedia.org/wiki/Naomi_Seibt"
+   }
+  ]
+ },
+ {
+  "person": "korbinian_frenzel",
+  "name": "Korbinian Frenzel",
+  "identity": "Journalist bei Deutschlandradio (geb. 1978); seit 2016 Leiter der Redaktion „Primetime“ bei Deutschlandfunk Kultur, Moderator von „Studio 9“; Ko-Autor von „Defekte Debatten“ (2024, mit Julia Reuschenbach)",
+  "affiliation": "Arbeitete während der Regierung Schröder I für Bundestagsabgeordnete der Regierungsfraktionen; ab 2005 mehrere Jahre Redenschreiber und Referent des Grünen-Europaabgeordneten Michael Cramer; Vorsitz der Fachgruppe Rundfunk im DJV Berlin-Brandenburg; keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Mehrjährige frühere politische Mitarbeit für Abgeordnete der rot-grünen Regierungskoalition (Schröder I) sowie ab 2005 rund vier Jahre als Redenschreiber und Referent des Grünen-MdEP Michael Cramer (über Wikipedia und woxx.lu bestätigt). Zu Wirtschafts- und Gesellschaftspolitik liegen keine eigenen parteipolitischen Festlegungen vor.",
+  "note": "Identität trotz fehlender Folgenbeschreibung im Input bestätigt: Frenzel trat tatsächlich als politischer Beobachter im Podcast „RONZHEIMER.“ auf. R1-Einordnung (lr […], niedrig) bleibt unverändert schwach, da die politische Mitarbeit über 15 Jahre zurückliegt und er heute als DLF-Kultur-Journalist sowie überparteilicher Debattenautor („Defekte Debatten“, 2024) agiert.",
+  "verified": [
+   "Bestätigt: Gastauftritt im Podcast „RONZHEIMER.“ (youtube.com, podwise.ai)",
+   "Bestätigt über Zweitquelle: Tätigkeit als Redenschreiber/Referent für Grünen-MdEP Michael Cramer (woxx.lu, wikipedia.org)",
+   "Bestätigt: Buch „Defekte Debatten“ (Suhrkamp, Herbst 2024) mit Julia Reuschenbach (fes.de, progressives-zentrum.org)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Argumentiert in „Defekte Debatten“ (2024), dass der demokratische Vertrauensverlust nicht allein der AfD anzulasten sei; auch etablierte Parteien der Mitte und Medien müssten ihre eigene Kommunikation korrigieren, statt sich nur reflexhaft gegen die AfD zu positionieren.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.fes.de/asd/buch-essenz/reuschenbach-frenzel-defekte-debatten"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Plädiert in „Defekte Debatten“ (2024) für eine bessere demokratische Streitkultur, mehr Fehlerkultur und eine Stärkung der Parlamente als echte Orte des Aushandelns statt polarisierter Echokammern.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.progressives-zentrum.org/buchdiskussion-defekte-debatten/"
+   }
+  ]
+ }
+]

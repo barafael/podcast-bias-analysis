@@ -1,0 +1,488 @@
+[
+ {
+  "person": "evan_osnos",
+  "name": "Evan Osnos",
+  "identity": "US-amerikanischer Journalist („The New Yorker“) und Sachbuchautor („Age of Ambition“, „Wildland“, „The Haves and Have-Yachts“)",
+  "affiliation": "The New Yorker (Staff Writer, seit 2008)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "In seinem Buch „The Haves and Have-Yachts“ und seinen „New Yorker“-Essays kritisiert Osnos scharf die extreme Vermögenskonzentration, Steuervermeidung von Superreichen, Trumps regressive Steuersenkungen sowie die Deregulierung zugunsten von Tech- und Finanzmilliardären (ki […]). Zugleich warnt er vor einer „sultanistischen Oligarchie“ unter Donald Trump und verteidigt liberale Demokratie, Rechtsstaatlichkeit und institutionelle Kontrolle wirtschaftlicher Macht (la […]). Als überparteilich auftretender Reporter legt er sich nicht formell parteipolitisch fest (lr null).",
+  "note": "National-Book-Award-Preisträger (2014 für „Age of Ambition“) und Joe-Biden-Biograf; verbindet investigative Reportage mit sozialliberaler Oligarchie- und Demokratiekritik.",
+  "verified": [
+   "Staff Writer beim Magazin „The New Yorker“ (seit 2008), zuvor Korrespondent in Peking und Washington",
+   "Gewann 2014 den National Book Award für „Age of Ambition: Chasing Fortune, Truth, and Faith in the New China“",
+   "Autor von „The Haves and Have-Yachts: Dispatches on the Ultrarich“ (2025/2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert Trumps Steuersenkungen für Spitzenverdiener, Steuervermeidungsstrategien von Milliardären und die Umverteilung von unten nach oben zulasten stagnierender Medianeinkommen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.wnycstudios.org/podcasts/tnyradiohour/articles/americas-oligarch-problem"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Warnt vor der Verschmelzung von Tech-Plutokratie und politischer Macht unter Donald Trump zu einer „sultanistischen Oligarchie“, die demokratische Normen und Kartellaufsicht untergräbt.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://3quarksdaily.com/3quarksdaily/2025/06/the-haves-and-have-yachts-inside-the-world-of-the-ultrarich.html"
+   }
+  ]
+ },
+ {
+  "person": "duezen_tekkal",
+  "name": "Düzen Tekkal",
+  "identity": "Deutsche Menschenrechtsaktivistin, Journalistin, Autorin und Filmemacherin (kurdisch-jesidischer Herkunft); Gründerin von HÁWAR.help, GermanDream (2019) und Mut:Republik (2022)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; 2016 im CDU-Schattenkabinett von Julia Klöckner (RLP), 2017 im CDU-Schattenkabinett von Bernd Althusmann (Niedersachsen); November 2026 von der Grünen-Landtagsfraktion Niedersachsen als Delegierte zur Bundesversammlung nominiert",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Zwei Berufungen in CDU-Schattenkabinette (2016 RLP, 2017 Niedersachsen) und Konzept des „weltoffenen Patriotismus“ bei gleichzeitig fehlender Parteimitgliedschaft und Nominierung durch die Grünen-Landtagsfraktion Niedersachsen zur Bundesversammlung (Nov. 2026) – insgesamt leicht mitte-rechts ([…]). la bleibt null wegen ausgeprägter Ambivalenz zwischen Minderheitenschutz/Gleichstellung und ordnungsorientierter Anti-Islamismus-/Leitkultur-Haltung. ip […] (Konfidenz mittel): Tekkal positioniert sich nach dem 7. Oktober klar gegen die Hamas und solidarisch mit jüdischen und israelischen Opfern und übernahm eine Geiselpatenschaft. Sie betont zugleich eine differenzierte Sicht, Dialog und Sicherheit für Israelis und Palästinenser. Aussagen zur israelischen Kriegführung oder Regierungspolitik wurden kaum gefunden, daher nur moderat positiv.",
+  "note": "Korrektur R1: R1-Angabe zur Ehrenmitgliedschaft der Konrad-Adenauer-Stiftung nicht unabhängig bestätigt (belegt ist Mitwirkung an KAS-Formaten/Publikationen); Nominierung durch die Grünen-Landtagsfraktion Niedersachsen für die Bundesversammlung (Nov. 2026) präzisiert. lr […] mit Konfidenz „niedrig“ und la offen (null) beibehalten, da das Profil zwischen Minderheitenschutz/Gleichstellung und ordnungsorientierter Integrations- und Anti-Islamismus-Haltung ambivalent bleibt. Blind-Audit-Abgleich: lr von […] auf […] angepasst (CDU-Schattenkabinette stärker gewichtet; Blind-Angabe „CDU-Mitglied“ bleibt unbelegt, Grünen-Nominierung 2026 bestätigt). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Sie betont Dialog und Respekt für andere Sichtweisen (MZEE-Interview 2024) sowie den gleichzeitigen Kampf gegen Islamismus und Islamfeindlichkeit. Eigene scharfe Kritik an Israel wurde nicht gefunden, eine ausdrückliche Unterstützung der israelischen Militärpolitik oder der Angriffe auf Iran aber ebenfalls nicht.",
+  "verified": [
+   "CDU-Schattenkabinette 2016 (Klöckner, RLP) und 2017 (Althusmann, Niedersachsen) bestätigt",
+   "Nominierung durch die Grünen-Landtagsfraktion Niedersachsen für die Bundesversammlung (Nov. 2026) bestätigt",
+   "Forderung nach dauerhaftem Abschiebestopp und Schutzstatus für Jesiden (2024–2026, u.a. Bundestagsanhörungen) bestätigt",
+   "Berichte über Morddrohungen aus rechtsextremen, islamistischen und propalästinensischen Kreisen bestätigt",
+   "Syrien-Einordnung zur Gewalt gegen religiöse Minderheiten/Drusen in Suwaida (Juli 2025) bestätigt",
+   "Ehrenmitgliedschaft der Konrad-Adenauer-Stiftung (R1) nicht unabhängig bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Positioniert sich in scharfer Opposition zur AfD, wirft ihr Instrumentalisierung der Migrationsdebatte vor und warnt vor einer Gefährdung des demokratischen Zusammenhalts.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/podcast-moreno-1-mit-aktvistin-duezen-tekkal-18-prozent-fuer-die-afd-und-erdogans-wahlsieg-a-86b2b04f-c342-4c70-b1c0-aca215f5161e"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Tritt öffentlich gegen Antisemitismus und Extremismus ein und dokumentiert massive Hasskampagnen sowie Morddrohungen aus rechtsextremen, islamistischen und propalästinensischen Kreisen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bild.de/leben-wissen/beschimpft-und-entmenschlicht-stirb-du-teufelsanbeterin-6afac2374495f9bd85b820af"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Befürwortet eine gesetzliche Frauenquote, um die strukturelle Unterrepräsentanz von Frauen in Führungspositionen in Wirtschaft und Politik zu überwinden.",
+    "quote": null,
+    "date": null,
+    "source": "https://ewmd-society.org/hall-of-fame/duezen-tekkal-journalistin/"
+   },
+   {
+    "index": 3,
+    "topic": "gesellschaft_identitaet",
+    "position": "Bezeichnet Islamismus und Rechtsextremismus als „böse Zwillinge“, fordert werteorientierte Integration („Fordern und Fördern“) gegen patriarchale Parallelgesellschaften und betont die Unterscheidung zwischen Islamismus und Muslimen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bild.de/politik/ausland/isis-terroristen/pt-1-integrations-interview-duezen-tekkal-47064050.bild.html"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Warnt angesichts der Kämpfe in der syrischen Provinz Suwaida zwischen Regierungstruppen, sunnitischen Beduinen und Drusen vor existenziellen Gefahren für religiöse Minderheiten in der Region.",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://www.wienerzeitung.at/a/gewalt-in-syrien-wenn-minderheiten-zur-zielscheibe-werden"
+   },
+   {
+    "index": 5,
+    "topic": "migration",
+    "position": "Kritisiert Abschiebungen von Jesiden in den Irak scharf und fordert einen dauerhaften Abschiebestopp sowie verlässlichen Schutzstatus für verfolgte Minderheiten.",
+    "quote": null,
+    "date": "2024-08",
+    "source": "https://www.deutschlandfunk.de/menschenrechtsaktivistin-kritisiert-abschiebungen-von-jesiden-in-den-irak-100.html"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Sie beklagt, dass eine differenzierte Sicht auf den Konflikt bekämpft werde, und dass sie für das Trauern um jüdische Opfer angefeindet wurde.",
+    "quote": null,
+    "date": "2023-11-15",
+    "source": "https://www.turi2.de/?p=4040826"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Sie bezeichnet den 7. Oktober als schlimmstes Pogrom seit dem Holocaust, macht die Hamas verantwortlich und wünscht einen Frieden mit Sicherheit für Israelis und Palästinenser.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.linkedin.com/posts/duezentekkal_gaza-juden-shoah-activity-7133490537063436288-6FjD"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Sie kritisiert in einer Dankesrede, dass Verbrechen der Hamas kleingeredet, beschwiegen oder geleugnet werden.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.zeit-stiftung-bucerius.de/themen/thema/83-worte-der-freiheit-marion-doenhoff-preis-2023"
+   },
+   {
+    "index": 9,
+    "topic": "israel_nahost",
+    "position": "Sie berichtet von Hass wegen ihrer Patenschaft für eine entführte Geisel.",
+    "quote": null,
+    "date": "2024-01-05",
+    "source": "https://www.juedische-allgemeine.de/politik/duezen-tekkal-fuer-solidaritaet-mit-juden-angefeindet/"
+   },
+   {
+    "index": 10,
+    "topic": "israel_nahost",
+    "position": "Sie sieht das iranische Regime so geschwächt wie nie und warnt vor einem iranischen Verzweiflungsschlag gegen Israel; eine Bewertung israelischer oder US-Angriffe enthält das nicht.",
+    "quote": null,
+    "date": "2026-01-02",
+    "source": "https://www.zdfheute.de/politik/ausland/iran-proteste-regime-wirtschaft-gewalt-100.html"
+   }
+  ]
+ },
+ {
+  "person": "tobias_huch",
+  "name": "Tobias Huch",
+  "identity": "Deutscher Politiker (FDP), Publizist, Aktivist und ehemaliger IT-Unternehmer; Vertreter der Vereinigung Liberale Vielfalt im FDP-Bundesvorstand und Gründer von Liberale Flüchtlingshilfe e.V.",
+  "affiliation": "FDP (Bundesvorstand / Liberale Vielfalt)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Laut FDP-Profil und Medienberichten (Welt, Spiegel, Wikipedia) ist Huch Mitglied im FDP-Bundesvorstand als Vertreter der Vereinigung Liberale Vielfalt und war in der AG Europa- und Kapitalmarktpolitik des Bundesfachausschusses Finanzpolitik aktiv. Er vertritt eine klassisch marktwirtschaftliche FDP-Linie sowie eine stark pro-israelische, pro-kurdische und scharf anti-islamistische Position; zugleich engagiert er sich humanitär über die Liberale Flüchtlingshilfe e.V. und fordert von Zuwanderern eine strikte Akzeptanz des Grundgesetzes.",
+  "note": "Klare Verortung im klassischen FDP-Spektrum; gesellschaftlich ausgewogen zwischen bürgerrechtlich-humanitärem Engagement und harter Kante gegen Islamismus.",
+  "verified": [
+   "FDP-Bundesvorstand (Liberale Vielfalt)",
+   "Gründer Liberale Flüchtlingshilfe e.V.",
+   "Beirat Kurdische Gemeinde Deutschland",
+   "AG Europa- und Kapitalmarktpolitik im FDP-Bundesfachausschuss Finanzpolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Kompromisslos pro-israelische Haltung, Unterstützung kurdischer Kräfte gegen den IS und scharfe Kritik an Islamismus sowie der türkischen Regierung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Tobias_Huch"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Verbindet humanitäre Flüchtlingshilfe (Liberale Flüchtlingshilfe e.V.) mit einer wehrhaften, integrationsorientierten Migrationspolitik und scharfer Ablehnung von Islamismus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.fdp.de/person/tobias-huch"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt klassische FDP-Grundsätze zu Marktwirtschaft, Bürokratieabbau und Eigenverantwortung; Mitarbeit in der AG Europa- und Kapitalmarktpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.liberalevielfalt.de/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Organisierte nach dem russischen Angriff 2022 mit der Liberalen Flüchtlingshilfe Medikamentenlieferungen (Antibiotika, Schmerzmittel, OP-Material) in die Ukraine und drängte öffentlich auf schnellere Ausfuhrgenehmigungen.",
+    "quote": null,
+    "date": "2022-03",
+    "source": "https://www.merkurist.de/mainz/gesellschaft/mainzer-tobias-huch-setzt-twitter-hilferuf-ab-karl-lauterbach-schaltet-sich-ein-art-3935"
+   }
+  ]
+ },
+ {
+  "person": "michelle_gollan",
+  "name": "Michelle Gollan",
+  "identity": "Deutsche Webvideoproduzentin, Influencerin und Podcasterin (bekannt unter dem Pseudonym „eingollan“ bzw. „Eingollan“)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Medien- und Monitoringberichte von taz, Belltower.News, der Amadeu Antonio Stiftung sowie eine Recherche des Y-Kollektivs (ARD/WDR) ordnen Gollan einem Netzwerk neurechter bzw. rechtsoffener junger Influencer zu. Sie arbeitet u. a. mit Leonard Jäger („Ketzer der Neuzeit“) zusammen, tritt vereinzelt bei AfD-nahen Veranstaltungen auf und kritisiert in Straßenumfragen und Videos regelmäßig Zuwanderung, Feminismus, LGBTQ+-/Diversitätsdiskurse, Klimapolitik sowie den öffentlich-rechtlichen Rundfunk; pauschale Einordnungen als Extremistin weist sie selbst zurück. Zu Wirtschafts- und Sozialpolitik liegt kein eigenständiges belegbares Profil vor.",
+  "note": "Neurechte/rechtsoffene Influencerin ohne offizielles Parteiamt; lr und la über mehrere unabhängige Medien- und Zivilgesellschaftsquellen belegt, ki nicht belegbar.",
+  "verified": [
+   "Webvideoproduzentin und Podcasterin ('eingollan')",
+   "Von taz, Belltower.News, Amadeu Antonio Stiftung und Y-Kollektiv dem neurechten/rechtsoffenen Influencer-Spektrum zugeordnet",
+   "Keine offizielle Parteifunktionärin"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt laut Belltower.News und taz anti-feministische sowie anti-LGBTQ+- und anti-diversitätsbezogene Positionen in Videos und Straßenumfragen.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.belltower.news/jung-und-reaktionaer-die-nachwuchs-rechts-fluencer-150781/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert Zuwanderung und fördert laut taz und Amadeu Antonio Stiftung migrationskritische Narrative im Umfeld von AfD-nahen Diskursen.",
+    "quote": null,
+    "date": null,
+    "source": "https://taz.de/AfD-bekaempft-Diversitaet-live-und-online/!6088347/"
+   }
+  ]
+ },
+ {
+  "person": "cetin_gueltekin",
+  "name": "Çetin Gültekin",
+  "identity": "Bruder des beim rechtsextremistischen Terroranschlag von Hanau (19. Februar 2020) ermordeten Gökhan Gültekin; Autor (Geboren, aufgewachsen und ermordet in Deutschland) und prominenter Aktivist der Initiative 19. Februar Hanau.",
+  "affiliation": "Initiative 19. Februar Hanau",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Laut Heinrich-Böll-Stiftung, Friedrich-Ebert-Stiftung, Spiegel, taz und Tagesspiegel engagiert sich Gültekin seit dem rassistischen Anschlag von Hanau 2020 als zentrale Stimme gegen strukturellen Rassismus, Rechtsextremismus (insbesondere die AfD) sowie Polizei- und Behördenversagen. In seinem Buch (2024) und der Initiative 19. Februar fordert er personelle und politische Konsequenzen ('Es gibt keine Gerechtigkeit ohne Konsequenzen') sowie gleichberechtigte gesellschaftliche Zugehörigkeit.",
+  "note": "Überparteiliches, aber klar gesellschaftsliberal-antirassistisches und behördenkritisches Profil auf der la-Achse; keine dokumentierten partei- oder wirtschaftspolitischen Positionen für lr oder ki.",
+  "verified": [
+   "Hinterbliebener des Anschlags von Hanau (Bruder von Gökhan Gültekin)",
+   "Aktivist der Initiative 19. Februar Hanau",
+   "Autor von Geboren, aufgewachsen und ermordet in Deutschland (2024)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor der Normalisierung rechtsextremer Ideologien und verbaler Brandstiftung durch die AfD und fordert eine klare gesellschaftliche Haltung gegen Rechtsextremismus.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/panorama/hanau-19-02-cetin-gueltekin-hat-bei-dem-attentat-von-hanau-seinen-bruder-verloren-a-0570227b-fa05-46f0-8ee3-5d925c36e952"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Bekämpft strukturellen und alltäglichen Rassismus, betont gleichberechtigte Zugehörigkeit aller Bürgerinnen und Bürger und warnt vor gesellschaftlichem Rechtsruck.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.fes.de/veranstaltungen/veranstaltungsdetail/292144"
+   },
+   {
+    "index": 2,
+    "topic": "innere_sicherheit",
+    "position": "Prangert massives Polizei-, Behörden- und Justizversagen in der Tatnacht von Hanau sowie fehlende personelle Konsequenzen an.",
+    "quote": "Es gibt keine Gerechtigkeit ohne Konsequenzen.",
+    "date": "2024",
+    "source": "https://heimatkunde.boell.de/de/2024/02/19/keine-gerechtigkeit-ohne-konsequenzen"
+   }
+  ]
+ },
+ {
+  "person": "dan_savage",
+  "name": "Dan Savage",
+  "identity": "US-amerikanischer Journalist, Autor („Savage Love“) und LGBTQ+-Bürgerrechtsaktivist, Gründer des „It Gets Better Project“",
+  "affiliation": "Savage Lovecast / The Stranger; Gründer It Gets Better Project (2010)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Savage positioniert sich seit Jahrzehnten als progressiver Unterstützer der US-Demokraten (lr […]), der eine selbstbewusst urbane, progressive Parteistrategie („Urban Archipelago“) fordert. Gesellschaftspolitisch ist er einer der prominentesten LGBTQ+-Bürgerrechtsaktivisten der USA, Gründer des „It Gets Better Project“ sowie scharfer Gegner der christlichen Rechten und des Trump-Autoritarismus (la […]). Wirtschaftspolitisch unterstützt er soziale Sicherungsnetze, Gewerkschaften, öffentlichen Nahverkehr und eine angebotsorientierte urbane Wohnungsbaupolitik gegen lokalen NIMBYismus (ki […]).",
+  "note": "Im US-Parteienspektrum klar im progressiven, urban-linksliberalen Flügel der Demokraten verortet; kein Antikapitalist, sondern sozial-progressiver YIMBY-Urbanist.",
+  "verified": [
+   "Kolumnist („Savage Love“) und Host des „Savage Lovecast“",
+   "Gründer der internationalen LGBTQ+-Jugendinitiative „It Gets Better Project“ (2010)",
+   "Prägte den Slogan „ITMFA“ gegen George W. Bush und Donald Trump sowie das Konzept des „Urban Archipelago“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kämpft für umfassende LGBTQ+-Gleichberechtigung, sexuelle Selbstbestimmung und den Schutz queerer Jugendlicher gegen religiös-konservative Einschränkungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.volts.wtf/p/dan-savage-on-blue-america-in-the"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Bekämpft Donald Trump und die MAGA-Bewegung als autoritäre, demokratiegefährdende Bedrohung für Bürgerrechte und Minderheiten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://journals.law.harvard.edu/jlg/wp-content/uploads/sites/88/2026/08/HJLG_49_Knauer.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert für demokratisch regierte Großstädte massiven Wohnungsbau durch Abbau von NIMBY-Bauvorschriften kombiniert mit öffentlicher Infrastruktur und sozialer Absicherung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://democracyjournal.org/magazine/47/yes-red-state-liberals-exist/"
+   }
+  ]
+ },
+ {
+  "person": "karim_el_gawhary",
+  "name": "Karim El-Gawhary",
+  "identity": "Deutsch-ägyptischer Journalist, Sachbuchautor und langjähriger Nahost-Korrespondent in Kairo (u. a. Leiter des ORF-Nahostbüros 2004–2026)",
+  "affiliation": "Freier Nahost-Korrespondent und Podcaster („Nahost. Nah Dran“); ORF-Nahostbüro Kairo (Leiter 2004–06/2026)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Karim El-Gawhary bezieht in seinen Büchern (u. a. „Repression und Rebellion“) und öffentlichen Stellungnahmen ein klares menschenrechtliches, pressefreiheitliches und antiautoritäres Profil (la […]): Er definiert universelle Menschenrechte, Demokratie und Pressefreiheit ausdrücklich als journalistischen Kompass, kritisiert sowohl arabische Militär- und Autokratenregime als auch europäische Migrationsabwehr-Abkommen mit Diktatoren und prangert im Gaza-Krieg Besatzung sowie eine einseitige Verengung deutschsprachiger Nahost-Debatten an. Mangels Parteibindung und mangels eigenständiger wirtschafts- oder fiskalpolitischer Programmpositionen bleiben lr und ki auf null.",
+  "note": "Seine Nahost-Berichterstattung und Social-Media-Posts zum Gaza-Krieg lösten in Österreich heftige Kontroversen über journalistische Distanz aus; außenpolitische Nahost-Aussagen sind mit axis: null erfasst, während seine explizite Verteidigung von Menschenrechten, Pressefreiheit und Geflüchtetenschutz la begründet.",
+  "verified": [
+   "Seit 1991 Nahost-Korrespondent in Kairo (u. a. für taz und Die Presse), von 2004 bis Juni 2026 Leiter des ORF-Nahostbüros",
+   "Autor mehrerer Sachbücher zum Arabischen Frühling und zur Region, darunter „Repression und Rebellion. Arabische Revolution – was nun?“",
+   "Gast bei Jung & Naiv #857 (Oktober 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Betont, dass Journalismus gegenüber Menschenrechtsverletzungen, Repression und Angriffen auf die Pressefreiheit nicht wertneutral sein darf, sondern demokratische Grundrechte verteidigen muss.",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.deutschlandfunk.de/arabellion-fuer-karim-el-gawhary-gehen-die-aufstaende-weiter-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Beklagt eine starke „Israel-Schlagseite“ deutschsprachiger Medien und thematisiert nachdrücklich israelische Besatzungspolitik sowie das Leid der palästinensischen Zivilbevölkerung in Gaza.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.diepresse.com/37373339/karim-el-gawhary-nahost-berichterstattung-in-oesterreichischen-medien"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert die Europäische Union scharf dafür, zur Migrationsabwehr und vermeintlichen Stabilisierung mit autoritären Regimen im Nahen Osten und Nordafrika zu paktieren.",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.kremayr-scheriau.at/bucher-e-books/titel/repression-und-rebellion/"
+   }
+  ]
+ },
+ {
+  "person": "constantin_buschmann",
+  "name": "Constantin Buschmann",
+  "identity": "Deutscher Unternehmer, Inhaber und Geschäftsführer der Luxus- und Fahrzeugveredelungsmarke BRABUS (Bottrop).",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Positioniert sich in Wirtschaftsmedien und Podcasts (u. a. WirtschaftsWoche Chefgespräch, Mittelstars) wiederholt klar wirtschafts- und leistungsorientiert: kritisiert ausufernde Bürokratie, hohe Steuern und Abgaben, warnt vor einer 'Leistungskrise' in Deutschland und fordert bessere Rahmenbedingungen für Gründer und Unternehmen.",
+  "note": "Nur auf der Wirtschaftsachse klar belegbar; keine parteipolitische oder gesellschaftspolitische Gesamtverortung außerhalb von Unternehmer- und Standortfragen.",
+  "verified": [
+   "Geschäftsführer und Inhaber von BRABUS in Bottrop",
+   "Wiederholte Kritik an Bürokratie, Abgabenlast und mangelnder Leistungsbereitschaft u. a. im WirtschaftsWoche Chefgespräch"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert hohe staatliche Abgaben- und Steuerquoten als Widerspruch zu Forderungen nach mehr Leistungsbereitschaft.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://blog.muenzkauf.de/BRABUS-Chef-Constantin-Buschmann-warnt-vor-Deutschlands-Leistungskrise--Work-Life"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert massiven Bürokratieabbau, mehr Eigenverantwortung, Leistungsanreize und wettbewerbsfähige Standortbedingungen für Unternehmen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://blog.muenzkauf.de/BRABUS-Chef-Constantin-Buschmann-warnt-vor-Deutschlands-Leistungskrise--Work-Life"
+   }
+  ]
+ },
+ {
+  "person": "christina_morina",
+  "name": "Christina Morina",
+  "identity": "Deutsche Zeithistorikerin und Professorin für Allgemeine Geschichte unter besonderer Berücksichtigung der Zeitgeschichte an der Universität Bielefeld",
+  "affiliation": "Universität Bielefeld (Professorin für Allgemeine Geschichte / Zeitgeschichte, seit 2019)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Morina verteidigt in ihren Sachbüchern ('Tausend Aufbrüche', 2023; 'Das amerikanische Beben', 2026) und Debattenbeiträgen nachdrücklich die pluralistische, rechtsstaatliche liberale Demokratie gegen autoritär-völkische Bestrebungen (AfD) und den US-Trumpismus, plädiert zugleich für erweiterte demokratische Partizipation (z. B. Bürgerräte) und wendet sich gegen eine pauschale Stigmatisierung Ostdeutschlands (la […]). Eine parteipolitische Festlegung (lr) oder ein eigenes wirtschafts-/fiskalpolitisches Forderungsprogramm (ki) liegt nicht vor.",
+  "note": "Obwohl sie soziale Unsicherheit als Nährboden für Rechtspopulismus analysiert und zur Geschichte des Marxismus forschte, formuliert sie öffentlich keine eigenen wirtschafts- oder steuerpolitischen Programmziele (ki: null).",
+  "verified": [
+   "Seit 2019 Professorin für Allgemeine Geschichte / Zeitgeschichte an der Universität Bielefeld; 2024/2025 Gastprofessorin an der New School for Social Research",
+   "Deutscher Sachbuchpreis 2024 für 'Tausend Aufbrüche. Die Deutschen und ihre Demokratie seit den 1980er Jahren'",
+   "Autorin von 'Das amerikanische Beben' (Mai 2026); zu Gast in Jung & Naiv #828 (Mai 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Ordnet den Kern der AfD als autoritär-völkisch und gesamtdeutsche Gefahr für die freiheitliche Demokratie ein, warnt aber vor einer pauschalen Abstempelung Ostdeutschlands.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.uni-bielefeld.de/fakultaeten/geschichtswissenschaft/abteilung/arbeitsbereiche/zeitgeschichte/in-den-medien/Berliner-Zeitung_30.09.-Morina_Tausend-Aufbruche.pdf"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Analysiert die zweite Präsidentschaft Donald Trumps als autoritäre Erschütterung liberal-demokratischer Institutionen und mahnt zur Stärkung demokratischer Resilienz in Deutschland.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://taz.de/taz-Talk-zur-Demokratie-in-den-USA/!vn6204047/"
+   }
+  ]
+ },
+ {
+  "person": "sascha_lobo",
+  "name": "Sascha Lobo",
+  "identity": "Autor, Blogger, Digital-Experte und SPIEGEL-Kolumnist („Die Mensch-Maschine“)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; Mitglied im Online-Beirat der SPD (2007–2009); Initiative D21 (2008–2010); Mitinitiator der Charta der Digitalen Grundrechte der EU (2016); Gründungsmitglied im digitalRat.niedersachsen (ab 2017)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Langjährige, vielfach in eigenen SPIEGEL-Kolumnen und öffentlichen Initiativen belegte bürgerrechtlich-liberale Position gegen staatliche Massenüberwachung, Internetsperren (2009) und anlasslose Vorratsdatenspeicherung („dysfunktional, grundrechtswidrig“, „vorauseilende Volksüberwachung“); Mitinitiator der Charta der Digitalen Grundrechte der EU (2016) sowie konsequente Abgrenzung gegen Rechtsextremismus. Einschränkend: äußerte im Nov. 2019 bei Maybrit Illner im Kontext von Hatespeech, man brauche „eine bestimmte Form von Regulierung der Meinung“. ki und lr bleiben null: wirtschafts- und sozialpolitisch ambivalent (kritisiert Überregulierung, Bürokratie und deutsche „Festanstellungssucht“, fordert aber auch eine Digitalsteuer auf Tech-Konzerne und eine Anpassung des Sozialstaats an KI); keine Parteimitgliedschaft.",
+  "note": "Konfidenz gegenüber R1 von niedrig auf mittel angehoben, da la […] über mehr als 15 Jahre durch zahlreiche Primärquellen (SPIEGEL-Kolumnen, DLF, Netzpolitik) gut dokumentiert ist. Korrektur R1: Der digitalRat.niedersachsen wurde Ende 2023 grundlegend neu aufgestellt (Lobo war ab 2017 Gründungsmitglied). Im Ronzheimer-Podcast (Okt. 2026) warnte er vor Überregulierung, Innovationsangst und gefährlicher Abhängigkeit Europas von US-Tech-Konzernen.",
+  "verified": [
+   "Langjährige Ablehnung von anlassloser Vorratsdatenspeicherung und staatlicher Massenüberwachung über spiegel.de und deutschlandfunk.de bestätigt",
+   "Aussage bei Maybrit Illner (Nov. 2019) zu „einer bestimmten Form von Regulierung der Meinung“ über Wikipedia bestätigt",
+   "Korrektur R1: Berufung in den digitalRat.niedersachsen ab 2017 bestätigt, Gremium Ende 2023 neu aufgestellt (aktuelle Fortdauer der Mitgliedschaft nicht separat belegt)",
+   "Ronzheimer-Podcast-Auftritt (Okt. 2026) zu KI, Überregulierung und US-Tech-Macht sowie SPIEGEL-Kolumnen 2025/2026 zu AfD, Wirtschaft und Sozialstaat recherchiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor einer Normalisierung rechtsextremistischer Begriffe und Positionen, fordert offensive Gegenstrategien insbesondere von Konservativen und Wirtschaftsliberalen und hält ein AfD-Verbotsverfahren langfristig für eine ernsthafte Option.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/thema/sascha_lobo/p6/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Lehnt anlasslose Vorratsdatenspeicherung und staatliche Massenüberwachung als wirkungslos und grundrechtswidrig ab.",
+    "quote": null,
+    "date": "2015",
+    "source": "https://www.spiegel.de/netzwelt/web/vorratsdatenspeicherung-sascha-lobo-ueber-politiker-denken-a-1024126.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert Renten- und Sozialstaatsdebatten als realitätsfern gegenüber technologischer KI-Disruption und bemängelt eine starre, bürokratische deutsche „Festanstellungssucht“.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/netzwelt/netzpolitik/rente-was-in-der-rentendebatte-beharrlich-ignoriert-wird-die-lobo-kolumne-a-09fb78d0-661f-46f0-bae5-b9acd8ec8335"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Forderte eine wirksame Digitalsteuer gegen die internationale Steuervermeidung großer Technologiekonzerne.",
+    "quote": null,
+    "date": "2019",
+    "source": "https://www.spiegel.de/netzwelt/netzpolitik/digitalsteuer-wie-deutschland-es-wieder-einmal-verhorstet-hat-a-1257597.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert deutsche und europäische Überregulierung, Bürokratie und Innovationsangst bei Künstlicher Intelligenz; warnt vor wirtschaftlichem Anschlussverlust und gefährlicher Abhängigkeit von US-Tech-Konzernen.",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://winfuture.de/news,162346.html"
+   }
+  ]
+ }
+]

@@ -1,0 +1,431 @@
+[
+ {
+  "person": "jasmin_friesen",
+  "name": "Jasmin Friesen",
+  "identity": "Gründerin von „Liebe zur Bibel“, evangelikale christliche Influencerin („Christfluencerin“) und Verlegerin",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Laut Berichten von ZDF, Deutschlandfunk und FAZ vertritt Friesen eine stark bibeltreue, fundamental-konservative Theologie mit klaren gesellschaftspolitischen Positionen: Sie propagiert ein traditionelles, patriarchales Familien- und Rollenbild sowie Purity Culture und lehnt LGBTQ+-Rechte, Feminismus und Schwangerschaftsabbrüche strikt ab. Zu Wirtschafts- oder Parteipolitik äußert sie sich nicht direkt.",
+  "note": "Keine Parteibindung und keine wirtschaftspolitischen Positionen belegt (lr und ki daher null); gesellschaftspolitisch klar religiös-konservativ bis fundamentalistisch ausgerichtet.",
+  "verified": [
+   "Gründerin von Liebe zur Bibel",
+   "traditionelles Rollenbild und Ablehnung von LGBTQ+-Rechten, Feminismus und Abtreibung (ZDF, Deutschlandfunk, FAZ)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt bibeltreues, traditionelles Familien- und Geschlechterbild und lehnt LGBTQ+-Rechte, Feminismus sowie Schwangerschaftsabbrüche ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/christfluencer-evangelikale-rechtspopulismus-patriarchal-bibeltreu-keusch-100.html"
+   }
+  ]
+ },
+ {
+  "person": "peter_tschentscher",
+  "name": "Peter Tschentscher",
+  "identity": "Deutscher Politiker (SPD), Erster Bürgermeister der Freien und Hansestadt Hamburg",
+  "affiliation": "SPD; Erster Bürgermeister von Hamburg (seit 2018), zuvor Senator der Finanzbehörde Hamburg (2011–2018)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: SPD-Politiker (Hamburger Regierungschef), sozialdemokratisches Profil. ki […]: befürwortet aktiven öffentlichen Sektor/investive Daseinsvorsorge (Wohnungsbau, ÖPNV, öffentlicher Hafen/HHLA-Politik mit staatlicher Kontrolle) bei haushaltspolitischer Nüchternheit. la […]: Mischprofil aus bürgerrechtlich-liberalen SPD-Positionen und klarer Ordnungspolitik in Sicherheits-/Innenpolitik (konsequente Strafverfolgung, restriktivere Linie bei Protest-/Sicherheitsfragen in Hamburg) ohne illiberale Grundausrichtung.",
+  "note": "Landespolitische Einordnung (Hamburg). la nahe Mitte wegen Mischung aus sozialdemokratischer Liberalität und ordnungspolitischer Härte.",
+  "verified": [
+   "SPD-Politiker; Erster Bürgermeister Hamburgs seit 2018",
+   "Zuvor Finanzsenator Hamburgs (2011–2018)",
+   "Mediziner (Dr. med.), vor politischer Karriere in der Medizin tätig"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Vertritt in Hamburg eine konsequente Ordnungspolitik mit starkem Gewicht auf Sicherheit, Strafverfolgung und Durchsetzung staatlicher Regeln.",
+    "quote": null,
+    "date": "2018-2025",
+    "source": "https://de.wikipedia.org/wiki/Peter_Tschentscher"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Befürwortet einen handlungsfähigen Sozial- und Investitionsstaat (u. a. öffentlicher Wohnungsbau, Daseinsvorsorge) im Rahmen solider Haushaltspolitik.",
+    "quote": null,
+    "date": "2018-2025",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/senat/der-hamburger-senat/peter-tschentscher-210516"
+   }
+  ]
+ },
+ {
+  "person": "alex_fischer",
+  "name": "Alex Fischer",
+  "identity": "Deutscher Immobilieninvestor, Unternehmer, Bestsellerautor ('Reicher als die Geissens') und Finanz-/Steuer-Coach ('Alex Düsseldorf Fischer').",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Positioniert sich in eigenen Publikationen, Videos und Interviews wiederholt marktorientiert und steuerkritisch: beklagt hohe Steuer- und Abgabenlast, Bürokratie sowie staatliche Eingriffe im Immobiliensektor und betont unternehmerische Eigenverantwortung ('Steuern sind Chefsache'). Keine Parteizugehörigkeit und keine belastbaren gesellschaftspolitischen Positionen außerhalb des Podcasts belegt.",
+  "note": "Einordnung beschränkt sich auf die wirtschafts- und steuerpolitische Achse (ki) mit niedriger Konfidenz, da Fischer primär als Immobilien- und Steuer-Coach ohne breite parteipolitische Programmatik agiert.",
+  "verified": [
+   "Immobilieninvestor, Unternehmer und Autor ('Reicher als die Geissens')",
+   "Keine Parteimitgliedschaft belegt",
+   "Wiederholte öffentliche Kritik an deutscher Steuerlast und Regulierung im Immobiliensektor"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die deutsche Steuerlast und Gesetzgebung als belastend für Unternehmer und Investoren; propagiert Eigenverantwortung und legale Steuergestaltung.",
+    "quote": "Steuern sind Chefsache",
+    "date": null,
+    "source": "https://wissen.alex-fischer-duesseldorf.de/steuern/alex-fischer-im-interview-warum-sind-steuern-chefsache-dafuer-gibt-es-doch-steuerberater"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Warnt vor überbordender Bürokratie und staatlichen Eingriffen im Bau- und Immobiliensektor und plädiert für unternehmerische Freiheit.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.expertenmarkt.de/experte/alex-dusseldorf-fischer-monheim-am-rhein/erfahrung"
+   }
+  ]
+ },
+ {
+  "person": "rainer_muehlhoff",
+  "name": "Rainer Mühlhoff",
+  "identity": "Deutscher Philosoph, Mathematiker und KI-Ethiker; Professor für Ethik der Künstlichen Intelligenz an der Universität Osnabrück",
+  "affiliation": "Universität Osnabrück (Professor für Ethik der KI, Institut für Kognitionswissenschaft/Philosophie)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Mühlhoff vertritt eine explizit machtkritische, antiautoritäre und antifaschistische Position (Buch 'Künstliche Intelligenz und der neue Faschismus', Kritik an Tech-Oligopolen/Autoritarismus). Er fordert Demokratisierung digitaler Infrastrukturen, strenge Regulierung von KI/Plattformmacht, Datenschutz/Grundrechte und kritisiert staatliche wie privatwirtschaftliche Überwachungs- und Ausgrenzungslogiken; klare linke, anti-autoritäre Grundorientierung. ki auf Basis von Anti-Oligopol-/Anti-Ausbeutungs-/Demokratisierungspositionen im Tech-Kapitalismus.",
+  "note": "Einordnung aus publizistischen/wissenschaftlichen Positionen (KI-Ethik, Antifaschismus, Datenschutz), keine Parteimitgliedschaft. ki bezieht sich vor allem auf Macht-/Eigentumsfragen digitaler Ökonomie.",
+  "verified": [
+   "Professor für Ethik der Künstlichen Intelligenz, Universität Osnabrück",
+   "Autor von 'Künstliche Intelligenz und der neue Faschismus' (2025)",
+   "Forschung zu KI-Ethik, Datenschutz, Machtverhältnissen, Tech-Faschismus/Digitaler Autoritarismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Analysiert und kritisiert faschistoide/autoritäre Tendenzen in Tech-Politik und Gesellschaft und positioniert sich klar antifaschistisch zugunsten der freiheitlich-demokratischen Grundordnung.",
+    "quote": "Das ist im Grunde ... gegen die freiheitlich demokratische Grundordnung...",
+    "date": "2024-2026",
+    "source": "https://rainermuehlhoff.de/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Fordert strikte Begrenzung von KI-Überwachung, Datenschutz, Rechtsstaatlichkeit und demokratische Kontrolle, um diskriminierende und autoritäre Machtmissbräuche durch KI zu verhindern.",
+    "quote": "Wir brauchen öffentliche Regulierungen, gut gemachte checks and balances...",
+    "date": "2025-07-15",
+    "source": "https://asta-zeitung.de/artikel/no-limits-fuer-kuenstliche-intelligenz-eine-warnung"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert die Machtkonzentration privater Tech-Oligopole und plädiert für Demokratisierung/Regulierung digitaler Infrastrukturen statt Marktmacht weniger Konzerne.",
+    "quote": "Künstliche Intelligenz darf nicht durch private Konzerne oder autoritäre Regierungen monopolisiert werden, sondern muss unter demokratische Kontrolle gestellt werden.",
+    "date": "2025",
+    "source": "https://www.fes.de/asd/buch-essenz/muehlhoff-kuenstliche-intelligenz-und-der-neue-faschismus"
+   }
+  ]
+ },
+ {
+  "person": "felix_banaszak",
+  "name": "Felix Banaszak",
+  "identity": "Grünen-Politiker, Bundesvorsitzender von Bündnis 90/Die Grünen (seit 16.11.2024, im Dez. 2026 wiedergewählt, gemeinsam mit Franziska Brantner), MdB seit 2021 (2025 wiedergewählt)",
+  "affiliation": "Bündnis 90/Die Grünen seit 2009; Bundessprecher Grüne Jugend 2013–2014; NRW-Landesvorsitzender 2018–2022; MdB seit 2021 (2025 wiedergewählt); Bundesvorsitzender seit Nov. 2024 (Dez. 2026 wiedergewählt)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): Bundesvorsitzender von Bündnis 90/Die Grünen (im Dez. 2026 mit 81,77 % wiedergewählt); wird von Medien wie Spiegel und WELT dem linken Parteiflügel zugerechnet, agiert als Parteichef aber integrierend. ki ([…]): Fordert eine Reform/Modernisierung der Schuldenbremse für staatliche Zukunftsinvestitionen (Infrastruktur, Klimaschutz, Bildung), verteidigt das Bürgergeld und den Sozialstaat und unterstützt stärkere Abgaben auf Höchstvermögen (Vermögensteuer). la ([…]): Kritisierte im Dez. 2025 scharf die Verschärfung der EU-Asylregeln (Drittstaatenverfahren/„Ruanda-Modell“) wegen Gefährdung von Menschenrechten, setzte 2013 gegen die Parteispitze einen Parteitagsbeschluss gegen V-Leute des Verfassungsschutzes durch und engagiert sich für LGBTIQ*-Rechte (Festnahme bei der Istanbul Pride 2016).",
+  "note": "Korrektur R1: ki von null auf […] ergänzt (Schuldenbremse-Reform, Bürgergeld-Verteidigung, Vermögensteuer/Umverteilung sowie Fremdeinschätzung laut Spiegel/WELT als Vertreter des linken Flügels), la=[…] durch aktuelle EU-Asyl-Kritik (12/2025) zusätzlich breit belegt und Konfidenz auf hoch angehoben. Aktualisierung Stand 12/2026: Wiederwahl zum Bundesvorsitzenden beim Berliner Bundesparteitag im Dezember 2026 (81,77 %). Verifiziert: Im Juni 2026 leitete die Staatsanwaltschaft Berlin Ermittlungen wegen seit 2022 zu wenig gezahlter Berliner Zweitwohnungssteuer ein, was Banaszak öffentlich einräumte. Im Ronzheimer-Podcast (02/2026) Verteidigung der AfD-Brandmauer als Machtfrage sowie scharfe Kritik an der US-Behörde ICE.",
+  "verified": [
+   "Bundesvorsitzender von Bündnis 90/Die Grünen (seit 11/2024) und MdB-Wiederwahl 2025 bestätigt",
+   "Wirtschafts-/Finanzpositionen (Schuldenbremse-Reform, Bürgergeld-Verteidigung, Vermögensteuer/Abgaben auf Höchstvermögen) sowie Fremdeinschätzung als linker Flügel (Spiegel, WELT) verifiziert – ki=[…] ergänzt",
+   "Parteitagsbeschluss 2013 gegen V-Leute des Verfassungsschutzes und Festnahme bei Istanbul Pride 06/2016 bestätigt",
+   "Staatsanwaltschaftliche Ermittlungen 06/2026 wegen zu wenig gezahlter Berliner Zweitwohnungssteuer (seit 2022) und Banaszaks Eingeständnis bestätigt",
+   "Ronzheimer-Podcast-Auftritt 02/2026 zu AfD-Brandmauer und US-Einwanderungsbehörde ICE bestätigt",
+   "Wiederwahl als Bundesvorsitzender von Bündnis 90/Die Grünen Anfang Dezember 2026 (81,77 %, gemeinsam mit Franziska Brantner) bestätigt",
+   "Aktuelle la-Positionen Ende 2025 (scharfe Kritik an EU-Asylverschärfungen/Drittstaatenverfahren und Warnung vor Gleichsetzung von Migration und Kriminalität) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Verteidigt die Brandmauer zur AfD als Machtfrage, um Rechtsextremisten von Regierungsverantwortung fernzuhalten, betont aber, dass Abgrenzung ohne konkrete Problemlösung nicht genügt.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.welt.de/politik/deutschland/article69876a493d6dd556b41a1420/ronzheimer-podcast-das-weckt-in-mir-erinnerungen-wie-sa-und-ss-hier-aufgetreten-sind-mahnt-banaszak.html"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Setzte 2013 als Bundessprecher der Grünen Jugend gegen die damalige Parteispitze einen Parteitagsbeschluss für einen vollständigen Stopp des Einsatzes von V-Leuten beim Verfassungsschutz durch.",
+    "quote": null,
+    "date": "2013",
+    "source": "https://de.wikipedia.org/wiki/Felix_Banaszak"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisierte im Dezember 2025 die Verschärfung des EU-Asyl- und Migrationspakets (inkl. Drittstaatenverfahren nach dem „Ruanda-Modell“) scharf, da grundlegende Menschenrechte Schutzsuchender aufs Spiel gesetzt würden, und wandte sich gegen eine Politik, die „nur noch blind auf massive Verschärfungen setzt“.",
+    "quote": "nur noch blind auf massive Verschärfungen setzt",
+    "date": "2025-12",
+    "source": "https://www.welt.de/politik/deutschland/article694481c0f6fc544dba9ace66/felix-banaszak-gruenen-chef-kritisiert-eu-asyl-verschaerfung-in-europa-gibt-es-keine-brandmauer-mehr.html"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Verteidigt das Bürgergeld sowie den Sozialstaat und befürwortet stärkere Besteuerung großer Vermögen zur Finanzierung öffentlicher Aufgaben und sozialer Gerechtigkeit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.spiegel.de/politik/deutschland/bundestagswahl-2025-gruenen-chef-felix-banaszak-ist-stolz-aufs-buergergeld-a-3e02b8ba-a088-4bbd-8d9a-9aeb1b5a754f"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Reform bzw. Modernisierung der Schuldenbremse, um höhere staatliche Zukunftsinvestitionen in Infrastruktur, Klimaschutz, Schulen und Kitas zu ermöglichen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/schuldenbremse-die-gruenen-signalisieren-unterstuetzung-fuer-umfassende-reform-a-05e82f76-023a-427a-bda0-58655c34ee8e"
+   },
+   {
+    "index": 5,
+    "topic": "usa_trump",
+    "position": "Kritisierte im Ronzheimer-Podcast im Februar 2026 das Vorgehen der US-Einwanderungsbehörde ICE unter Donald Trump scharf und zog historische Vergleiche zur Weimarer Republik.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.tagesspiegel.de/politik/vorgehen-der-us-einwanderungsbehorde-ice-grunen-chef-banaszak-fuhlt-sich-an-ns-truppe-erinnert-15229483.html"
+   }
+  ]
+ },
+ {
+  "person": "lea_ypi",
+  "name": "Lea Ypi",
+  "identity": "Albanisch-britische Politikwissenschaftlerin, Philosophin und Buchautorin („Free“, „Indignity“); Professorin für Politische Theorie an der London School of Economics (LSE)",
+  "affiliation": "London School of Economics and Political Science – LSE (Professorin für Politische Theorie)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Lea Ypi vertritt als politische Philosophin ausdrücklich einen demokratischen, kantianisch-marxistisch begründeten „moralischen Sozialismus“ (lr […]). Sie kritisiert den globalen Kapitalismus und die neoliberale Schocktherapie postsozialistischer Staaten fundamental als Zerstörung menschlicher Würde und demokratischer Selbstbestimmung (ki […]). Vor dem Hintergrund ihrer Kindheit im stalinistischen Albanien lehnt sie zugleich jeden autoritären Staatssozialismus scharf ab und plädiert für individuelle moralische Freiheit, kosmopolitische Bewegungsfreiheit und die Überwindung starrer nationalstaatlicher Grenzregime (la […]).",
+  "note": "Verbindet in „Free“ (2021) und akademischen Werken eine radikal antikapitalistische Wirtschaftskritik mit einer dezidiert antiautoritären, kosmopolitisch-freiheitlichen Grundhaltung.",
+  "verified": [
+   "1979 in Tirana geboren; Professorin für Politische Theorie an der London School of Economics (LSE)",
+   "Autorin der international ausgezeichneten Bücher „Free: Coming of Age at the End of History“ (2021) und „Indignity: A Life Reimagined“ (2025)",
+   "Gast bei Jung & Naiv #794 (November 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verwirft sowohl den autoritären Überwachungs- und Einparteienstaat realsozialistischer Prägung als auch einen bloß negativen neoliberalen Freiheitsbegriff zugunsten kollektiver und individueller Selbstbestimmung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://laviedesidees.fr/Moral-Socialism"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert restriktive nationalstaatliche Grenzregime als Ausdruck globaler Klassen- und Wohlstandsungleichheit und tritt für kosmopolitische Freizügigkeit und globale Gerechtigkeit ein.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.icmigrations.cnrs.fr/wp-content/uploads/2024/04/YPI-lea-Borders-of-class.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Argumentiert, dass kapitalistische Marktstrukturen Menschen bloß als Mittel zum Zweck behandeln und wahre Freiheit einen demokratischen „moralischen Sozialismus“ jenseits von Marktzwang erfordert.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://english.elpais.com/culture/2026-03-21/lea-ypi-writer-the-two-major-problems-of-the-21st-century-are-capitalism-and-the-nation-state.html"
+   }
+  ]
+ },
+ {
+  "person": "harald_martenstein",
+  "name": "Harald Martenstein",
+  "identity": "Journalist, langjähriger Kolumnist (u. a. Tagesspiegel, Die Zeit, später Welt und Bild) und Buchautor",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Jahrzehntelang öffentlich dokumentiertes publizistisches Profil. Einst in den 1970ern links (u. a. DKP), heute liberal-konservativer Kritiker von ungesteuerter Migration, Identitätspolitik und Gendersprache; verteidigt Marktwirtschaft als Grundlage des Sozialstaats. Hielt im Februar 2026 im Hamburger Thalia-Theater eine vielbeachtete Rede gegen ein AfD-Verbot und warnte vor einer „gelenkten Demokratie“.",
+  "note": "Verbindet strikte Kritik an Migrationspolitik und Identitätspolitik (ordnungsorientiert/konservativ) mit einer stark freiheitlichen Haltung bei Meinungsfreiheit und gegen Parteiverbote.",
+  "verified": [
+   "Langjähriger Kolumnist bei Tagesspiegel und Die Zeit, später bei Welt und Bild",
+   "Rede gegen ein AfD-Verbot beim Theaterprojekt „Prozess gegen Deutschland“ im Februar 2026",
+   "Buch „Gelenkte Demokratie. Ein Plädoyer für die Freiheit“ (2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Plädiert scharf gegen ein AfD-Verbot, warnt vor einer „gelenkten Demokratie“ und betont, es sei demokratisch legitim, rechts oder sehr rechts zu sein.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.cicero.de/kultur/harald-martensteins-anti-afd-verbot-rede-mit-der-begrundung-man-verteidige-die-demokratie-kann-man-die-demokratie-auch-abschaffen"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Verteidigt vehement Meinungsfreiheit, lehnt Cancel Culture ab und kritisiert Hausdurchsuchungen wegen Politikerbeleidigungen als „absurdes Theater“.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.nzz.ch/international/harald-martenstein-warnt-vor-afd-verbot-und-einem-engerem-meinungskorridor-ld.1926766"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert scharf ungesteuerte Zuwanderung seit 2015, warnt vor Überforderung Europas und spricht teils von „Eroberungsmigration“, unterscheidet aber qualifizierte Fachkräftezuwanderung.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://www.welt.de/politik/deutschland/harald-martenstein/plus6a7584dfe04765407d9a21f2/eroberungsmigration-es-wird-europa-zerstoeren-fuer-immer-das-ist-schade.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Verteidigt Kapitalismus und soziale Marktwirtschaft; betont, dass exzessive Steuern und teure Sozialleistungen wie die Rente mit 63 die Finanzierungsbasis des Sozialstaats gefährden.",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.tagesspiegel.de/politik/ohne-reiche-gabe-es-keinen-sozialstaat-6884812.html"
+   }
+  ]
+ },
+ {
+  "person": "joana_cotar",
+  "name": "Joana Cotar",
+  "identity": "Politikerin, ehemalige Bundestagsabgeordnete (2017–2025; bis Nov. 2022 AfD, danach fraktionslos) und Autorin („Inside Bundestag“)",
+  "affiliation": "parteilos (ehem. AfD, bis 2022)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Mitglied des Deutschen Bundestages von 2017 bis März 2025 (gewählt über AfD-Landesliste Hessen, Austritt aus Partei und Fraktion im November 2022 wegen Russland-/China-Nähe und Überschreitens roter Linien). Selbstverständnis freiheitlich-konservativ (u. a. Unterstützung von Frauke Petrys „Team Freiheit“): fordert schlanken Staat, deutliche Steuersenkungen, Eigenverantwortung statt ausuferndem Sozialstaat und leitet „Bitcoin im Bundestag“ (gegen EU-Regulierung, für strategische Bitcoin-Reserve). Digitalpolitisch stark bürgerrechtlich (gegen Chatkontrolle, Mitgründerin „Free Speech Aid“), zugleich aus der AfD-Zeit restriktive Migrationshaltung.",
+  "note": "Auf der la-Achse gegenläufiges Profil aus stark bürgerrechtlicher Digital-/Meinungsfreiheitspolitik und ehemals restriktiver AfD-Migrationslinie, im Saldo nahe der Mitte leicht ordnungsorientiert. Blind-Audit-Abgleich: la von […] auf […] angehoben (restriktive Migrationspolitik aus AfD-Zeit neben starkem digital-bürgerrechtlichem Engagement gegen Chatkontrolle).",
+  "verified": [
+   "MdB 2017–2025 (AfD bis Nov. 2022, danach fraktionslos)",
+   "Initiatorin von Bitcoin im Bundestag und Mitgründerin von Free Speech Aid",
+   "Autorin von Inside Bundestag (2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Trat 2022 aus der AfD aus wegen deren Anbiederung an diktatorische Regime (Russland, China, Iran) und verortet sich freiheitlich-konservativ außerhalb etablierter Parteien.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-politikerin-joana-cotar-tritt-aus-partei-und-bundestagsfraktion-aus-a-fa8b9c59-7024-4739-9abb-508bd9524432"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Lehnt staatliche Überwachung wie Chatkontrolle ab und engagiert sich mit Free Speech Aid gegen Zensurtendenzen im Internet.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/themen/joana-cotar/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert einen schlanken Staat, Bürokratieabbau, Eigenverantwortung und die Anerkennung von Bitcoin als strategisches Reserve-Asset ohne EU-Verbote.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.blocktrainer.de/blog/exklusivinterview-mit-mdb-joana-cotar"
+   }
+  ]
+ },
+ {
+  "person": "mathilda_huss",
+  "name": "Mathilda Huss",
+  "identity": "Promovierte Biologin und Unternehmerin (Betreiberin bzw. Mit-Eigentümerin des Landhauses Adlon / Gästehaus am Lehnitzsee in Potsdam)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Huss ist Betreiberin des Potsdamer Landhauses Adlon, das über Jahre regelmäßig als Tagungsort für rechte und rechtsextreme Organisationen (u. a. Junge Alternative, WerteUnion) sowie am 25. November 2023 als Schauplatz des durch Correctiv bekannt gewordenen „Remigration“-Treffens diente. Laut Recherchen von Tagesspiegel und ARD/Kontraste verbreitete sie – teils unter dem Pseudonym „Augusta Presteid“ auf radikal rechten Kanälen – genetisch-deterministische und rassenkundliche Thesen (u. a. zu Intelligenzquotienten und vermeintlich biologisch bedingter Demokratiefähigkeit) und pflegte Kontakte ins Umfeld der Neuen Rechten sowie zu AfD-Politiker Maximilian Krah; das Objekt und Netzwerk gerieten in den Fokus des Verfassungsschutzes.",
+  "note": "Wirtschaftspolitische Positionen (ki) sind nicht dokumentiert und bleiben null; die Einordnung auf lr und la stützt sich auf übereinstimmende Recherchen von Tagesspiegel, T-Online, Berliner Zeitung und Wikipedia.",
+  "verified": [
+   "Betreiberin des Landhauses Adlon in Potsdam (Ort des Potsdamer Treffens vom 25.11.2023)",
+   "Laut Tagesspiegel- und ARD/Kontraste-Recherchen Verbreitung rassenkundlicher/genetisch-deterministischer Thesen (teils unter Pseudonym „Augusta Presteid“)",
+   "Dokumentierte Kontakte ins rechtsextreme/neue-rechte Milieu und zu Maximilian Krah (Tagesspiegel, Berliner Zeitung)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Verbreitete laut Medienrecherchen unter Pseudonym rassenkundliche und genetisch-deterministische Thesen zu Intelligenz und biologisch bedingter Demokratiefähigkeit.",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.tagesspiegel.de/potsdam/landeshauptstadt/chefin-des-landhaus-adlon-in-potsdam-verbreitet-sie-unter-falscher-identitat-gefahrliche-rassenideologie-11050510.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Stellte ihr Landhaus Adlon wiederholt rechtsextremen/neurechten Akteuren sowie dem Potsdamer „Remigration“-Treffen (Nov. 2023) zur Verfügung und pflegte Kontakte ins Umfeld der Neuen Rechten und zu Maximilian Krah.",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.tagesspiegel.de/potsdam/landeshauptstadt/rechts-ist-geil-trifft-rassenkunde-nahe-zwischen-potsdamer-adlon-chefin-und-afd-spitzenpolitiker-krah-11156662.html"
+   }
+  ]
+ },
+ {
+  "person": "anita_engels",
+  "name": "Anita Engels",
+  "identity": "Deutsche Soziologin und Klimaforscherin, Professorin für Soziologie an der Universität Hamburg",
+  "affiliation": "Universität Hamburg (Professorin für Soziologie, Exzellenzcluster CLICCS); Hamburger Klimabeirat",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Anita Engels tritt als parteilose Wissenschaftlerin ohne parteipolitische Bindung auf (lr null), bezieht in ihren Publikationen (u. a. Die Klimawende JETZT organisieren) und Interviews aber klar Stellung zum Verhältnis von Markt, Kapitalismus und Staat: Sie hält rein marktbasierte Instrumente wie CO2-Preise ohne starke staatliche Ordnungs- und Umverteilungspolitik für unzureichend, um fossile Profitstrukturen aufzubrechen und die Klimawende sozial gerecht zu gestalten (ki […]). Zugleich plädiert sie für demokratische Partizipation, zivilgesellschaftlichen Druck von unten und Klimaklagen (la […]).",
+  "note": "Vergleichbar mit anderen öffentlich intervenierenden Sozialwissenschaftlern im Korpus: keine Parteiverortung (lr null), aber deutliche normative Positionierung für staatliche Marktregulierung, sozialen Ausgleich und zivilgesellschaftliche Teilhabe.",
+  "verified": [
+   "W3-Professorin für Soziologie (Globalisierung, Umwelt und Gesellschaft) an der Universität Hamburg und Forscherin im Exzellenzcluster CLICCS",
+   "Mitglied bzw. Sprecherin des Hamburger Klimabeirats",
+   "Mitautorin des Buches Die Klimawende JETZT organisieren. Strategien gegen Stillstand und Ohnmacht (oekom Verlag)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Befürwortet kollektives zivilgesellschaftliches Handeln von unten, Bürgerbeteiligung und Klimaklagen als legitime Hebel demokratischer Transformation.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Soziologin-ueber-Klimakrise/!6203935/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Argumentiert, dass reine Marktmechanismen wie CO2-Bepreisung die Klimawende nicht leisten können und der Staat rechtliche sowie ökonomische Rahmenbedingungen aktiv verändern muss, um fossile Geschäftsmodelle unprofitabel zu machen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.oekom.de/_files_media/titel/leseproben/9783987265488.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Betont, dass Klimapolitik zwingend mit sozialem Ausgleich verbunden werden muss, da ungleich verteilte Transformationskosten gesellschaftlichen Widerstand schüren.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/wissenschaft/natur/kampf-gegen-die-klimakrise-in-deutschland-kann-ein-ein-co-armes-leben-nicht-gelingen-a-0a850f1d-addc-4891-a4c8-27fe78dddb1d"
+   }
+  ]
+ }
+]

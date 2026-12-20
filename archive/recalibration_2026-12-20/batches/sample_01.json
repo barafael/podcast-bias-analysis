@@ -1,0 +1,549 @@
+[
+ {
+  "person": "ahmad_mansour",
+  "name": "Ahmad Mansour",
+  "identity": "Deutsch-israelischer Psychologe arabischer Herkunft (geb. 1976), Extremismus- und Antisemitismusexperte sowie Autor; Mitgründer von MIND Prevention (2017) und PEN Berlin (2022)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; 2021 im Praktikerteam von CDU-Spitzenkandidat Christian Baldauf (RLP); Co-Leiter CDU-'Netzwerk Integration und Chancen'; 2023 Wahlkampfunterstützung für FDP-Spitzenkandidat Sebastian Czaja (Berlin); Mitinitiator/Autor der liberal-konservativen Denkfabrik Republik21",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: wiederholte Beratung und Wahlkampfunterstützung im bürgerlich-konservativen und liberalen Spektrum (CDU-Praktikerteam Baldauf 2021, CDU-Netzwerk Integration, Berliner FDP unter Czaja 2023, Mitinitiator der liberal-konservativen Denkfabrik Republik21). la […]: plädiert für klare Integrationserwartungen, konsequentes staatliches Vorgehen gegen den politischen Islam und unterstützt Kopftuchverbote für Kinder sowie im Staatsdienst/für Lehrerinnen (Begründung: Gleichberechtigung, staatliche Neutralität, Schutz Minderjähriger). Keine belastbaren wirtschaftspolitischen Positionen (ki null). ip […] (Konfidenz hoch): Mansour fordert starke Solidarität mit Israel, weist den Apartheid-Vorwurf zurück, sieht pro-palästinensische Bewegungen im Westen als Friedenshindernis und lehnt eine Anerkennung Palästinas derzeit ab. Zugleich kritisiert er die Kriegführung in Gaza, Netanjahu und rechtsextreme Minister deutlich und hält eine Zweistaatenlösung langfristig für unausweichlich. Daher klar pro-israelisch, aber nicht am Skalenende.",
+  "note": "R1-Angaben in R2 gegenprüfbar bestätigt: Correctiv-Berichte (Herbst 2025) zur Bundesförderung des MIND-Projekts 'Dis-Ident' (MIND weist Unregelmäßigkeiten zurück) sowie Medienberichte (SZ/taz) zu Berliner Fördermittelkontroversen. Kritiker (u. a. Volksverpetzer, Campact) werfen Republik21 eine Aufweichung der AfD-Brandmauer vor; Mansour weist dies für sich zurück und bezeichnet die AfD als politischen Gegner. Kritisierte im März 2026 scharf den Berliner Empfang des syrischen Übergangspräsidenten Ahmed al-Sharaa. Lebt unter Polizeischutz. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Deutliche Kritik an Netanjahu, an Ministern im Kabinett und am planlosen Gaza-Krieg. Laut einer Blog-Zusammenfassung (hanniel.ch, 26.11.2026) fordert er zudem, Siedlergewalt ebenso entschieden zu bekämpfen wie palästinensischen Terror. Zur Rechtmäßigkeit der Angriffe auf Iran wurde keine Aussage gefunden.",
+  "verified": [
+   "R1-Identität und Nähe zu CDU/FDP/Republik21 über Wikipedia, WELT und R21 bestätigt",
+   "Correctiv-Berichterstattung (Herbst 2025) zur Bundesförderung ('Dis-Ident') sowie SZ-/taz-Berichte zu Berliner Förderkontroversen bestätigt",
+   "Kritik an Republik21/Brandmauer sowie Mansours eigene Abgrenzung von der AfD über Volksverpetzer und FOCUS verifiziert",
+   "R1-Achsen lr […] und la […] (Konfidenz mittel) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Weist Vorwürfe gegen Republik21 hinsichtlich einer Aufweichung der Brandmauer für seine Person zurück und bezeichnet die AfD als politischen Gegner, nicht als Partner",
+    "quote": null,
+    "date": null,
+    "source": "https://www.focus.de/perspektiven/gastbeitrag-von-ahmad-mansour-islam-experte-mansour-warum-ich-mit-jedem-diskutiere-nur-nicht-mit-der-afd_id_195142901.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Unterstützt Kopftuchverbote für Kinder sowie für Lehrerinnen und im staatlichen Dienst mit Verweis auf staatliche Neutralität, Gleichberechtigung und Schutz vor politischem Islam",
+    "quote": null,
+    "date": null,
+    "source": "https://www.tagesspiegel.de/politik/das-kopftuch-ist-nicht-neutral-4247668.html"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Kritisierte den offiziellen Empfang des syrischen Übergangspräsidenten Ahmed al-Sharaa (ehem. HTS-Anführer) durch Steinmeier und Merz in Berlin scharf",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/experte-warnt-die-allahu-akbar-rufe-der-syrer-sind-ein-problem-69cb8f6c54f8bff84c532cf4"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Er bezeichnet den Apartheid-Vorwurf von Amnesty gegen Israel als historisch wie faktisch falsch.",
+    "quote": null,
+    "date": "2022-02-17",
+    "source": "https://www.juedische-allgemeine.de/israel/ahmad-mansour-kritisiert-amnesty-bericht/"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Er sieht pro-palästinensische Bewegungen im Westen als Hindernis für Frieden und kritisiert die palästinensische Führung scharf.",
+    "quote": null,
+    "date": "2024-12-19",
+    "source": "https://www.juedische-allgemeine.de/politik/frieden-zwischen-palaestinensern-und-israelis-ist-moeglich"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er fordert starke Solidarität mit Israel als Land, das sich gegen Feinde wehrt, und nennt Iran die stärkste Bedrohung jüdischen Lebens.",
+    "quote": null,
+    "date": "2025-06-29",
+    "source": "https://www.juedische-allgemeine.de/politik/ahmad-mansour-prangert-deutsche-debattenkultur-ueber-israel-an/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Er nennt die Kritik am Gaza-Krieg nicht antisemitisch, sondern absolut berechtigt, und bemängelt fehlende Perspektiven für die Menschen in Gaza.",
+    "quote": null,
+    "date": "2025-07-08",
+    "source": "https://www.juedische-allgemeine.de/politik/ahmad-mansour-kritik-an-israels-gaza-krieg-ist-absolut-berechtigt/"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Eine Anerkennung Palästinas würde aus seiner Sicht derzeit die Hamas belohnen; zugleich wirft er Israel Planlosigkeit vor (Sekundärwiedergabe eines Presse-Interviews).",
+    "quote": null,
+    "date": "2025-08-13",
+    "source": "https://fokusisrael.ch/news/die-presse-interview-mit-ahmad-mansour-israel-agiert-gerade-voellig-ohne-plan/"
+   }
+  ]
+ },
+ {
+  "person": "joachim_steinhoefel",
+  "name": "Joachim Steinhöfel",
+  "identity": "Rechtsanwalt (Schwerpunkt Medien- und Wettbewerbsrecht) und Publizist",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Langjährig dokumentiertes staatskritisches, konservativ-libertäres Profil (Wikipedia, Welt, NZZ, Schweizer Monat, Buch „Der Staat gegen Steinhöfel“ 2026). Kein Parteimitglied, aber publizistisch und juristisch eng im rechtskonservativ-liberalen Spektrum vernetzt (u. a. Mandate für Tichys Einblick, Nius, Nähe zu Achse des Guten, Auftritte bei Kontrafunk und als Sachverständiger der AfD-Bundestagsfraktion). Bekämpft kompromisslos staatliche Eingriffe in die Meinungsfreiheit (NetzDG, Klarnamenpflicht, Hausdurchsuchungen, staatlich finanzierte NGOs).",
+  "note": "Wirtschaftspolitische Positionen (ki) nicht ausreichend direkt belegt; bei la dominiert seine kompromisslos bürgerrechtlich-staatskritische Linie gegen staatliche Repression und Zensur, obwohl er zugleich regierungskritische Positionen bei Migration vertritt. Blind-Audit-Abgleich: la von […] auf […] kalibriert (starke Meinungsfreiheits-/Zensurkritik neben rechtskonservativer Migrations- und Kulturkritik).",
+  "verified": [
+   "Medien- und Wettbewerbsrechtler sowie Bestsellerautor (Der Staat gegen Steinhöfel, 2026)",
+   "juristische Vertretung von Tichys Einblick und Nius, Sachverständiger bei AfD-Bundestagsfraktion",
+   "scharfe Kritik an NetzDG, Klarnamenpflicht, Hausdurchsuchungen und staatlicher NGO-Finanzierung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt kompromisslos die Meinungs- und Pressefreiheit gegen staatliche Regulierung, NetzDG, Klarnamenpflicht, Hausdurchsuchungen und staatlich finanzierte NGOs.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://ostdeutscheallgemeine.com/article/meinungsfreiheit-der-staat-als-feind-10055397"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Positioniert sich als scharfer Kritiker der etablierten Parteien und Regierungspolitik im konservativ-libertären Medienspektrum.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/article6963ba6530937d11a92a65e0/aussagen-ueber-nius-rechtsanwalt-steinhoefel-geht-juristisch-gegen-ministerpraesident-guenther-vor.html"
+   }
+  ]
+ },
+ {
+  "person": "julia_kloeckner",
+  "name": "Julia Klöckner",
+  "identity": "CDU-Politikerin, Präsidentin des Deutschen Bundestages (seit März 2025), ehem. Bundeslandwirtschaftsministerin (2018–2021) und ehem. wirtschaftspolitische Sprecherin der Unionsfraktion",
+  "affiliation": "CDU",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Langjährige Spitzenpolitikerin der CDU (Bundesschatzmeisterin, wirtschaftspolitische Sprecherin, seit 25. März 2025 Bundestagspräsidentin). Wirtschaftspolitisch klar marktorientiert: verteidigt die Schuldenbremse, kritisiert das Bürgergeld scharf und fordert strengere Sanktionen, Bürokratieabbau sowie Entlastungen für den Mittelstand. Gesellschafts- und ordnungspolitisch konservativ: fordert strikte Begrenzung irregulärer Migration und Ausweitung der Abschiebehaft, stimmte 2017 gegen die „Ehe für alle“; wahrt strikte Abgrenzung zur AfD, äußerte sich aber skeptisch zu einem AfD-Verbotsverfahren.",
+  "note": "Klassisches CDU-Profil; übt seit März 2025 das überparteiliche Amt der Bundestagspräsidentin aus.",
+  "verified": [
+   "Präsidentin des Deutschen Bundestages seit 25. März 2025",
+   "CDU-Bundesschatzmeisterin und ehem. wirtschaftspolitische Sprecherin der Unionsfraktion",
+   "Befürworterin von Schuldenbremse, Bürgergeld-Abschaffung und strikter Migrationsbegrenzung",
+   "klare Abgrenzung zur AfD, skeptisch gegenüber AfD-Verbotsverfahren"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Vertritt strikte Abgrenzung zur AfD ohne Koalitionen, warnt jedoch vor einem überstürzten AfD-Verbotsverfahren wegen hoher rechtlicher Hürden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.juedische-allgemeine.de/politik/julia-kloeckner-afd-verbotsverfahren-nicht-aus-dem-bauch-heraus-starten/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für eine spürbare Begrenzung irregulärer Migration und strengere Regeln u. a. bei der Abschiebehaft für vollziehbar Ausreisepflichtige.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://julia-kloeckner.de/haltung/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das Bürgergeld als Fehlkonstruktion mit falschen Arbeitsanreizen und unterstützt strengere Sanktionen im Rahmen einer neuen Grundsicherung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.stuttgarter-zeitung.de/politik/politik-kloeckner-sieht-buergergeld-als-hindernis-fuer-wirtschaft-79136584.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Verteidigt die Schuldenbremse als unverzichtbar für eine nachhaltige, generationengerechte Finanzpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/julia-kloeckner/fragen-antworten/wuerde-eine-veraenderung-der-schuldenbremse-dahingehend-dass-schulden-in-hoehe-der-investionen-erlaubt-sind"
+   }
+  ]
+ },
+ {
+  "person": "hasnain_kazim",
+  "name": "Hasnain Kazim",
+  "identity": "Journalist, Buchautor und SPIEGEL-Kolumnist ('Post von Kazim'), langjähriger SPIEGEL-Auslandskorrespondent (u.a. Islamabad, Istanbul, Wien), seit Ende 2019 freier Autor",
+  "affiliation": "1998 FDP-Kandidat bei der Landtagswahl Niedersachsen (Wahlkreis 70; […] % Erststimmen), zwei Monate später Austritt aus der FDP; seither parteilos",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Langjähriges, konsistent dokumentiertes Engagement gegen Rassismus und Rechtspopulismus sowie für Pluralismus und demokratische Streitkultur (u.a. Leseshow 'Hate Poetry', 'Schule ohne Rassismus', Bücher 'Grünkohl und Curry' 2009, 'Auf sie mit Gebrüll!' 2020, 'Deutschlandtour' 2024); plädiert in seiner SPIEGEL-Kolumne (09/2026) für eine pragmatische Migrationspolitik ohne Generalverdacht gegen Bevölkerungsgruppen sowie für inhaltliche Auseinandersetzung statt AfD-Verbot. Keine belastbare wirtschafts-/sozialpolitische oder aktuelle parteipolitische Verortung (FDP-Austritt 1998).",
+  "note": "Lehnt sowohl bei Maybrit Illner (2024) als auch in seiner SPIEGEL-Kolumne (09/2026) ein AfD-Verbotsverfahren ab, da es Rechtsextremismus nicht stoppe. Übte im Ronzheimer-Podcast (09/2024) Selbstkritik an der Medienberichterstattung seit der Flüchtlingskrise 2015. Frühere Medienkontroversen: Ostdeutschland-Kommentar 2017, Tweet über Russlanddeutsche 2020 (entschuldigt); 'Tichys Einblick' bezeichnete ihn als 'radikalste Stimme' (Fremdeinschätzung eines rechten Mediums).",
+  "verified": [
+   "FDP-Kandidatur 1998 (Wahlkreis 70, […] % Erststimmen) und Austritt zwei Monate später über Wikipedia verifiziert",
+   "SPIEGEL-Kolumne 'Post von Kazim' (11.09.2026) zu AfD-Verbot und Migrationspolitik verifiziert",
+   "Buch 'Deutschlandtour' und Ronzheimer-Podcast-Auftritt (09/2024) zur Medienkritik seit 2015 verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt ein AfD-Verbotsverfahren und eine pauschale Anti-AfD-Koalition ab; fordert stattdessen mutige Sachpolitik und direkte argumentative Auseinandersetzung mit der AfD.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-im-aufwind-warum-ein-parteiverbot-den-rechtsextremismus-nicht-stoppt-meinung-a-f29710f9-587d-4a7f-93a7-ddb0fa8be9b5"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Engagiert sich langjährig gegen Rassismus und Hass im Netz sowie für eine offene, pluralistische Streitkultur (u.a. 'Hate Poetry', 'Schule ohne Rassismus', Buch 'Auf sie mit Gebrüll!').",
+    "quote": null,
+    "date": "2020",
+    "source": "https://de.wikipedia.org/wiki/Hasnain_Kazim"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Plädiert für eine sachliche, pragmatische Migrationspolitik, die Migration weder romantisiert noch pauschal für alle Probleme verantwortlich macht; fordert konsequente Kriminalitätsbekämpfung ohne Generalverdacht gegen ganze Bevölkerungsgruppen.",
+    "quote": "ohne ganze Bevölkerungsgruppen unter Generalverdacht zu stellen",
+    "date": "2026-09",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-im-aufwind-warum-ein-parteiverbot-den-rechtsextremismus-nicht-stoppt-meinung-a-f29710f9-587d-4a7f-93a7-ddb0fa8be9b5"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Übte im Ronzheimer-Podcast Selbstkritik an der deutschen Medienberichterstattung während der Flüchtlingskrise ab 2015, die teils nicht kritisch und differenziert genug gewesen sei.",
+    "quote": null,
+    "date": "2024-09",
+    "source": "https://www.youtube.com/watch?v=RhAr0M1Wji4"
+   }
+  ]
+ },
+ {
+  "person": "christoph_werner",
+  "name": "Christoph Werner",
+  "identity": "Deutscher Unternehmer; Vorsitzender der Geschäftsführung von dm-drogerie markt (seit 2019); ältester Sohn des dm-Gründers Götz W. Werner",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (gemischtes, eigenständiges Profil): Einerseits deutliche wirtschaftsliberale Kritik an staatlicher Überregulierung und Bürokratie (EU-Lieferkettengesetz als 'Holzweg'/'übergriffig', Kritik am Standort-Reformstau 2024–2026); andererseits aktive Befürwortung eines bedingungslosen Grundeinkommens (bGE) zur Stärkung von Selbstbestimmung und als Antwort auf KI-bedingten Arbeitsmarktwandel (in Anknüpfung an seinen Vater Götz W. Werner). Keine Parteibindung und keine belastbaren Belege für lr oder la.",
+  "note": "Korrektur R1: ki von […] auf […] angepasst, da Werner neben seiner Kritik an Bürokratie und EU-Lieferkettengesetz auch das bedingungslose Grundeinkommen (bGE) befürwortet, was eine rein marktorientierte (+1) Einordnung nicht trägt; Konfidenz bleibt wegen des unkonventionellen, parteiunabhängigen Profils niedrig. Kontroversen 2025/2026 um AfD-Gesprächsbereitschaft von Verbänden und Campact-Boykott-/Werbeentzugskampagnen gegen dm sind als Stances dokumentiert.",
+  "verified": [
+   "Kritik am EU-Lieferkettengesetz ('Holzweg') und Forderung nach Bürokratieabbau (2024–2026) über Wikipedia und Ludwig-Erhard-Stiftung bestätigt",
+   "Korrektur R1: Aktive Befürwortung des bedingungslosen Grundeinkommens (bGE, u. a. mit Blick auf KI und Selbstbestimmung) über dm.de, Wikipedia und Focus nachrecherchiert; ki entsprechend von […] auf 0 korrigiert",
+   "Debatte Nov./Dez. 2025 um Verband der Familienunternehmer (dm bereits Monate zuvor ausgetreten), AfD-Dialog und Campact-Boykottaufrufe sowie 2026-Kontroverse um Werbeverbote auf YouTube-Kanälen über Berliner Zeitung, Spiegel und Welt bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt Positionen der AfD ab, verteidigt aber den demokratischen Dialog mit gewählten Parlamentariern aller Bundestagsparteien gegen pauschale Ausgrenzung; stellte zugleich klar, dass dm bereits zuvor aus dem Verband der Familienunternehmer ausgetreten war.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.berliner-zeitung.de/article/drogeriekettenchef-berichtet-von-angriffen-und-drohungen-ich-lasse-mich-nicht-unter-druck-setzen-10008900"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Weist Boykott- und Werbeentzugskampagnen der NGO Campact (u. a. gegen bestimmte YouTube-Kanäle) zurück und betont, sich von Aktivisten nicht unter Druck setzen zu lassen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/plus6a8da10cd8b561d61897174a/dm-drogerie-chef-werner-gegen-campact-ich-lasse-mich-von-einer-ngo-nicht-verhoeren-und-bedrohen.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Befürwortet das bedingungslose Grundeinkommen (bGE) zur Stärkung von Selbstbestimmung und Arbeitsbereitschaft sowie als Antwort auf KI-bedingten Arbeitsmarktwandel, statt sanktionsbehaftetem Bürgergeld.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://newsroom.dm.de/news/christoph-werner-bedingungsloses-grundeinkommen-staerkt-arbeitsbereitschaft-und-selbstbestimmung-496603"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert das EU-Lieferkettengesetz als 'Holzweg' bzw. Überregulierung und fordert einen radikalen Abbau von Bürokratie und Reformstau am Wirtschaftsstandort Deutschland.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.ludwig-erhard.de/lesetipp-ich-erlebe-bei-behoerden-wirklich-handwerkliche-unzulaenglichkeiten-interview-mit-dm-chef-christoph-werner/"
+   }
+  ]
+ },
+ {
+  "person": "christian_angermayer",
+  "name": "Christian Angermayer",
+  "identity": "Deutscher Unternehmer, Investor und Filmproduzent (Gründer des Family Office Apeiron Investment Group, Mitgründer von atai Life Sciences und der Enhanced Games; Wohnsitz seit 2024 in der Schweiz)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; laut Correctiv-Recherche (07/2025) knapp 300.000 Euro Spenden an die CDU (privat und über Firmen), eng vernetzt mit Unions-Fraktionschef Jens Spahn sowie dem Umfeld von Donald Trump und Peter Thiel",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Spender von knapp 300.000 Euro an die CDU (Correctiv 07/2025), enge Vernetzung mit Jens Spahn, Selbstbeschreibung als „konservativer Libertärer“ sowie politische Nähe zum Lager Donald Trumps (Correctiv, manager magazin). ki […]: dezidierter Verfechter von Marktwirtschaft und Deregulierung, verließ Großbritannien nach der Reform des Non-Dom-Steuerstatus Richtung Schweiz (Bilanz), kritisiert staatliche Überregulierung als Innovationsbremse; gilt laut Correctiv/Wikipedia als dem rechtslibertären Netzwerk Peter Thiels nahestehend (Fremdeinschätzung). la bewusst null: ambivalent und zu dünn belegt – einer einzelnen Sekundärzuschreibung bei Correctiv (07/2025, europäische Einwanderungspolitik als „Selbstmord für Europa“) und der Nähe zum Trump-Lager stehen seine Selbstverortung als „konservativer Libertärer“ sowie sein prominentes Engagement für Psychedelika-Legalisierung/-Medikalisierung (atai Life Sciences) und deregulierte körperliche Selbstbestimmung (Enhanced Games) gegenüber.",
+  "note": "Korrektur R1: la von […] auf null korrigiert, da la […] allein auf einem Sekundärbeleg (Correctiv 07/2025) und US-Lager-Nähe beruhte, während sein libertäres Profil (u. a. Psychedelika-Engagement, Enhanced Games) gesellschaftspolitisch ambivalent ist. Konfidenz für die verbleibenden Achsen lr […] und ki […] gegenüber R[…] von 'niedrig' auf 'mittel' angehoben nach Gegenprüfung über Correctiv (07/2025), Bilanz, manager magazin und Ronzheimer-Podcast (Spätherbst 2026). Correctiv präzisiert die CDU-Spenden auf knapp 300.000 Euro und beleuchtete Verbindungen zu Jens Spahn im Kontext eines Corona-Antikörper-Deals (2021). Im Ronzheimer-Podcast verteidigte er Elon Musk (u. a. Starlink/Ukraine) und warnte vor KI- und Finanzsystemrisiken.",
+  "verified": [
+   "Correctiv-Recherche (07/2025) bestätigt: knapp 300.000 Euro CDU-Spenden, Vernetzung mit Jens Spahn sowie Darstellung seiner Migrationshaltung ('Selbstmord für Europa')",
+   "Umzug von London in die Schweiz (Tessin) nach Reform des britischen Non-Dom-Steuerstatus über Bilanz bestätigt",
+   "Enge Kontakte zu Donald Trump, Elon Musk und Peter Thiel sowie Auftritt im Ronzheimer-Podcast (Spätherbst 2026) über manager magazin, Bild und Apple Podcasts bestätigt",
+   "Korrektur R1: la von […] auf null entfernt, da Migrationszitat nur einfach sekundär belegt ist und im Kontrast zum libertären Psychedelika-/Enhanced-Games-Profil steht",
+   "Korrektur R1: la von […] auf null zurückgestuft (einzelnes Sekundärzitat zur Migration vs. libertäres Profil zu Psychedelika/Enhanced Games)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Bezeichnete laut Correctiv-Recherche die europäische Einwanderungspolitik als 'Selbstmord für Europa' (Sekundärzitat).",
+    "quote": "Selbstmord für Europa",
+    "date": "2025-07",
+    "source": "https://correctiv.org/thema/unkategorisiert/parteispenden/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisierte die Abschaffung bzw. Einschränkung des britischen Non-Dom-Steuerstatus scharf und verlegte nach 15 Jahren in London seinen Wohnsitz aus steuerlichen Gründen in die Schweiz (Tessin).",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bilanz.ch/archiv/wegen-neuer-steuerregeln-reiche-non-doms-fluechten-aus-grossbritannien-auch-in-die/2j913r3"
+   },
+   {
+    "index": 2,
+    "topic": "usa_trump",
+    "position": "Pflegt enge Verbindungen zum Umfeld von Donald Trump, Elon Musk und Peter Thiel und verteidigte im Ronzheimer-Podcast Elon Musk gegen Kritik an dessen Rolle im Ukraine-Krieg (Starlink).",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://podcasts.apple.com/de/podcast/inside-trump-ein-deutscher-milliard%C3%A4r-packt-aus-mit/id1700432142?i=1000804302016"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Positioniert sich als Verfechter eines innovationsgetriebenen Kapitalismus und warnt vor wirtschaftlicher Stagnation in Deutschland und Europa durch überbordende Bürokratie und Regulierung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.manager-magazin.de/unternehmen/tech/donald-trump-und-christian-angermayer-so-eng-ist-der-investor-mit-der-trump-familie-a-dbe1598e-9ccc-4b66-9a0c-d0981928887a"
+   }
+  ]
+ },
+ {
+  "person": "jan_monchi_gorkow",
+  "name": "Jan „Monchi“ Gorkow",
+  "identity": "Sänger der Punkband Feine Sahne Fischfilet (Mecklenburg-Vorpommern); Buchautor („Jenseits der Brandmauer“, August 2026)",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Langjähriges antifaschistisches Engagement gegen Rechtsextremismus mit Feine Sahne Fischfilet; der Verfassungsschutz Mecklenburg-Vorpommern führte die Band ca. 2011–2015 wegen staats- und polizeikritischer Texte unter Linksextremismus (Fremdeinschätzung, ab ca. 2015 nicht mehr gelistet). In „Jenseits der Brandmauer“ (08/2026) und Interviews distanziert er sich selbstkritisch von früheren radikalen Parolen („Wohlstandsverwahrlosung“) und der linken Szene, kritisiert den pauschalen „Brandmauer“-Diskurs im Dorfleben und plädiert für Dialog mit AfD-Wählern bei klarer antifaschistischer Haltung – daher moderat links ([…]). Für ki und la keine belastbaren eigenen Positionen belegt.",
+  "note": "Korrektur R1: Die 2022 über einen anonymen Instagram-Account erhobenen Vorwürfe sexualisierter Gewalt/Machtmissbrauchs gegen Gorkow wurden im November 2022 vom Landgericht Stralsund als Verleumdung und Beleidigung eingestuft (Account gesperrt); spätere Prüfungen (2023) fanden keine belastbaren oder strafbaren Vorwürfe. Präzisierung Verfassungsschutz: Erwähnung im Verfassungsschutzbericht M-V betraf die frühen Bandjahre (ab ca. 2011/2012) und endete ab ca. 2015. Konfidenz bleibt ‚niedrig‘, da keine Parteibindung oder programmatische Positionierung (ki/la) vorliegt und sich Gorkow 2026 ausdrücklich von der linken Szene distanziert.",
+  "verified": [
+   "Korrektur R1: 2022-Vorwürfe über anonymen Instagram-Account wurden vom LG Stralsund (11/2022) als Verleumdung und Beleidigung gewertet; keine belastbaren Vorwürfe verblieben (SPIEGEL, Deutschlandfunk Kultur)",
+   "Verfassungsschutz-Beobachtung M-V verifiziert: Band ca. 2011–2015 im Bericht erwähnt, ab ca. 2015 gestrichen (Deutschlandfunk, Endstation Rechts, Humanistische Union)",
+   "Buch „Jenseits der Brandmauer“ (08/2026, Spiegel-Bestseller) und Distanzierung von radikaler linker Szene/starrer Brandmauer über Deutschlandfunk, WELT, Tagesspiegel und Freitag bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Engagiert sich mit Feine Sahne Fischfilet seit über einem Jahrzehnt antifaschistisch gegen Rechtsextremismus in Mecklenburg-Vorpommern; frühe, staats- und polizeikritische Texte führten ca. 2011–2015 zur Erwähnung im Verfassungsschutzbericht M-V.",
+    "quote": null,
+    "date": "2015",
+    "source": "https://www.deutschlandfunk.de/punkband-feine-sahne-fischfilet-kulturminister-sachsen-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert in „Jenseits der Brandmauer“ (2026) das Konzept einer starren „Brandmauer“ und pauschale Ausgrenzung von AfD-Wählern im Alltag der ostdeutschen Provinz; wirbt für Dialog und Pragmatismus bei gleichzeitiger antifaschistischer Haltung.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://www.deutschlandfunk.de/jenseits-der-brandmauer-monchi-ueber-mv-vor-den-wahlen-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Distanziert sich selbstkritisch von früheren radikalen Parolen seiner Band (wie „Deutschland ist scheiße“), bezeichnet diese rückblickend als „Wohlstandsverwahrlosung“ und sieht sich nicht mehr als Teil der linken Szene, hält aber am Antifaschismus fest.",
+    "quote": "Wohlstandsverwahrlosung",
+    "date": "2026-08",
+    "source": "https://www.welt.de/kultur/plus6a855b56c9a2e30783dab3f7/jan-monchi-gorkow-hab-nicht-das-gefuehl-dass-54-prozent-hier-idioten-sind-die-brandmauer-in-den-koepfen-der-anderen.html"
+   }
+  ]
+ },
+ {
+  "person": "ulrike_guerot",
+  "name": "Ulrike Guérot",
+  "identity": "Deutsche Politikwissenschaftlerin, Publizistin und ehemalige Professorin für Europapolitik (u. a. Universität Bonn); Erstunterzeichnerin des 'Manifests für Frieden' und prominente Unterstützerin im Umfeld des BSW.",
+  "affiliation": "BSW-Umfeld (parteilos)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Laut Deutschlandfunk, bpb, taz und Wikipedia kritisierte Guérot zunächst die neoliberale Ausrichtung und soziale Spaltung der EU ('Warum Europa eine Republik werden soll') und näherte sich ab 2023 stark dem Bündnis Sahra Wagenknecht (BSW) an, das sie öffentlich unterstützt und auf dessen Veranstaltungen sie auftritt. Sie lehnt Waffenlieferungen an die Ukraine ab, kritisiert NATO/USA-Dominanz sowie die Corona-Maßnahmen scharf und verbindet sozialstaatliche, globalisierungskritische Positionen mit Kritik an ungesteuerter Migration und 'Cancel Culture'.",
+  "note": "Wirtschafts- und sozialpolitisch klar links/sozialstaatlich (BSW-nah); auf der Liberal-Autoritär-Achse (la) wegen gegenläufiger Positionen (scharfe Grundrechtskritik an Corona-Maßnahmen einerseits, BSW-nahe Migrationskritik andererseits) nicht eindeutig skalierbar.",
+  "verified": [
+   "Ehemalige Professorin für Europapolitik (Universität Bonn)",
+   "Erstunterzeichnerin 'Manifest für Frieden' (2023)",
+   "Öffentliche Unterstützerin und Rednerin im BSW-Umfeld"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Scharfe Kritik an staatlichen Corona-Maßnahmen ('Wer schweigt, stimmt zu'), Einschränkungen von Grundrechten sowie an 'Cancel Culture' in Medien und Wissenschaft.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.deutschlandfunkkultur.de/ulrike-guerot-buch-corona-massnahmen-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert die neoliberale Ausrichtung der EU und der Globalisierung sowie den Abstieg der Mittelschicht; fordert stärkere soziale Grundrechte und Umverteilung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://de.wikipedia.org/wiki/Ulrike_Gu%C3%A9rot"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Lehnt westliche Waffenlieferungen an die Ukraine ab, fordert sofortige Friedensverhandlungen und kritisiert eine Unterordnung Europas unter US-/NATO-Interessen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://bsw-vg.de/sahra-trifft-ulrike-guerot-kriegsvasall-oder-friedensmacht-europa-am-scheideweg/"
+   }
+  ]
+ },
+ {
+  "person": "tucker_carlson",
+  "name": "Tucker Carlson",
+  "identity": "US-Kommentator, früherer Fox-News-Moderator (2016–2023), Host von „The Tucker Carlson Show“, Mitgründer des „Daily Caller“",
+  "affiliation": "Laut Wählerregistrierung Demokrat (2006–2020), Republikaner (2020–2026); seit Mitte 2026 parteiunabhängig (Bruch mit Trump und GOP wegen des Iran-Kriegs)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] (US-Spektrum): rechtsnational-populistische Leitfigur, verbreitet laut Washington Post Narrative der „Great Replacement“-Theorie; auch nach dem Bruch mit Trump Mitte 2026 klar rechtsnational-isolationistisch positioniert. ki […]: seit 2019 ausgeprägter Wirtschaftspopulismus statt klassischem Marktfundamentalismus („market capitalism is not a religion“, Kritik an Wall Street und Konzernmacht, partielles Lob für Elizabeth Warrens Wirtschaftspläne) – gemischt zwischen Markt- und Protektionismus-/Populismus-Elementen. la […]: stark restriktive, identitär aufgeladene Migrationspositionen; zugleich scharfe Verteidigung der Meinungsfreiheit gegen staatliche „Hate Speech“-Verfolgung durch US-Justizministerin Pam Bondi (Sept. 2025) – daher […], nicht im äußersten autoritären Bereich. ip […] (Konfidenz hoch): Carlson wirft Israel die Tötung Tausender Kinder in Gaza vor, lehnt US-Militärhilfe ab und macht Israel für den Iran-Krieg 2026 verantwortlich. Die Linie ist seit 2025 konsistent und sehr scharf. Sie speist sich stark aus einer „America First“-Haltung und weniger aus ausdrücklicher Palästina-Solidarität, deshalb kein Maximalwert. ur […] (Konfidenz hoch): Carlson lehnt US-Hilfe für die Ukraine seit Jahren ab, rahmt den Krieg als NATO-Krieg gegen Russland, gibt den USA bzw. der NATO-Perspektive der Ukraine die Schuld und nennt Selenskyj einen Diktator. 2024 führte er ein weitgehend unkritisches Interview mit Putin in Moskau, 2025 sagte er, er sei 'definitely more sympathetic to Putin than Zelensky'. Das ist durchgängig und bis in die jüngste Zeit eine klar russlandnahe Haltung.",
+  "note": "Außenpolitisch strikt isolationistisch: Putin-Interview (Feb. 2024), Interview mit Irans Präsident Masoud Pezeshkian (Mitte 2025), scharfe Kritik an US-Unterstützung für Israel und am US-Iran-Krieg 2026, was zum offenen Bruch mit Trump und der Republikanischen Partei vor den Midterms 2026 führte. R1-Angaben im Wesentlichen bestätigt und durch mehrere nicht-Wikipedia-Quellen ergänzt. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Im Libanonkrieg 2006 äußerte er laut Wikipedia noch eine gewisse Unterstützung für die israelische Armee (https://en.wikipedia.org/wiki/Tucker_Carlson). Blind-Audit Ukraine/Russland, 18.12.2026: bisher -1.3. Einschränkend: Keine Gegenbelege gefunden. Mehrere Belege stammen aus Carlson-kritischen Medien; das Zitat von 2025 stammt aus einem eigenen Interview.",
+  "verified": [
+   "Wählerregistrierung Demokrat (2006–2020) und Republikaner (2020–2026) sowie Bruch mit Trump/GOP Mitte 2026 wegen Iran-Krieg bestätigt",
+   "Great-Replacement-Narrativ (Washington Post) bestätigt",
+   "Wirtschaftspopulismus-Monolog Jan. 2019 und Lob für Elizabeth Warren bestätigt",
+   "Kritik an Pam Bondi wegen Hate-Speech-Aussagen Sept. 2025 bestätigt",
+   "Interviews mit Wladimir Putin (Feb. 2024) und Masoud Pezeshkian (2025) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verurteilte im September 2025 Äußerungen von US-Justizministerin Pam Bondi zur Verfolgung von „Hate Speech“ nach der Ermordung Charlie Kirks als gefährlichen staatlichen Angriff auf die Meinungsfreiheit.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.newsweek.com/tucker-carlson-jimmy-kimmel-abc-trump-free-speech-2131881"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert US-Militärinterventionen im Nahen Osten sowie israelische Einflussnahme auf Washington scharf; führte Mitte 2025 ein umstrittenes Interview mit Irans Präsident Masoud Pezeshkian.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.iranintl.com/en/202507084327"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt strikt restriktive Einwanderungspositionen und verbreitet Narrative der „Great Replacement“-Theorie, wonach politische Eliten die US-Demografie gezielt durch Migration veränderten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.washingtonpost.com/politics/2022/05/18/tucker-carlson-plays-dumb-replacement-theory-and-then-espouses-it/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Führte im Februar 2024 als erster westlicher Medienvertreter seit Kriegsbeginn ein Interview mit Wladimir Putin in Moskau und lehnt US-Interventionismus im Ukraine-Konflikt ab.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://carnegieendowment.org/russia-eurasia/politika/2024/02/why-putins-interview-with-tucker-carlson-didnt-go-to-plan"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Brach Mitte 2026 wegen des US-Krieges gegen den Iran offen mit Donald Trump und der Republikanischen Partei, warf Trump Verrat an „America First“ vor und lehnte eine Unterstützung der GOP für die Midterms 2026 ab.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.independent.co.uk/news/world/americas/us-politics/tucker-carlson-iran-war-donald-trump-b3001894.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisierte den traditionellen Marktfundamentalismus der Republikaner, wandte sich gegen Wall-Street- und Konzernmacht und lobte Teile von Elizabeth Warrens wirtschaftspopulistischem Programm.",
+    "quote": "Republican leaders will have to acknowledge that market capitalism is not a religion.",
+    "date": "2019-01",
+    "source": "https://www.patheos.com/blogs/geneveith/2019/01/tucker-carlson-conservatives-should-stop-idolizing-capitalism/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Israel habe in Gaza Tausende Kinder „ermordet“, sei keine Demokratie und „wahrscheinlich“ das gewalttätigste Land der Welt; US-Geld für Israel lehnt er ab.",
+    "quote": null,
+    "date": "2026-05-20",
+    "source": "https://www.algemeiner.com/2026/05/20/tucker-carlson-israeli-tv-us-israel-not-democracies-israel-most-violent-country-world/"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Über den Iran-Krieg sagt er: „This is Israel's war. This is not the United States' war“; Israel wolle den Nahen Osten kontrollieren.",
+    "quote": null,
+    "date": "2026-03-03",
+    "source": "https://www.timesofisrael.com/isolationist-us-right-wing-commentators-decry-iran-war-trump-says-he-doesnt-care/amp/"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Der Krieg gegen den Iran sei der größte Fehler eines US-Präsidenten zu seinen Lebzeiten und auf Verlangen Israels geführt worden.",
+    "quote": null,
+    "date": "2026-04-12",
+    "source": "https://jpost.com/international/article-892721"
+   },
+   {
+    "index": 9,
+    "topic": "ukraine_russland",
+    "position": "Carlson sagte, er sei 'definitely more sympathetic to Putin than Zelensky', Russland gedeihe für ein Land im Krieg, und nannte Selenskyj wiederholt einen Diktator.",
+    "quote": null,
+    "date": "2025-03-07",
+    "source": "https://www.yahoo.com/news/tucker-carlson-says-definitely-more-171550463.html"
+   }
+  ]
+ },
+ {
+  "person": "dror_etkes",
+  "name": "Dror Etkes",
+  "identity": "Israelischer Menschenrechts- und Anti-Besatzungs-Aktivist, Gründer und Leiter der NGO Kerem Navot zur Erforschung der israelischen Siedlungspolitik",
+  "affiliation": "Kerem Navot (Gründer und Direktor, seit 2012); zuvor Peace Now (2002–2007) und Yesh Din",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Etkes gehört seit über zwei Jahrzehnten zum klar linken, besatzungskritischen Menschenrechtslager Israels und kritisiert auch die traditionelle zionistische Mitte-links-Politik wegen ihrer Mitverantwortung für den Siedlungsbau (lr […]). Mit Peace Now, Yesh Din und seiner NGO Kerem Navot bekämpft er staatlich gestützte Landenteignung, Siedlergewalt und ethnonationalistische Entrechtung im Westjordanland zugunsten universeller Menschen- und Bürgerrechte für Palästinenser (la […]). Zur allgemeinen Wirtschafts-, Steuer- und Sozialstaatspolitik liegen keine eigenständigen programmatischen Positionierungen vor (ki null).",
+  "note": "Eigentumsfragen behandelt Etkes spezifisch im völker- und menschenrechtlichen Kontext palästinensischer Landenteignung unter Besatzung, nicht als allgemeine makroökonomische Programmatik.",
+  "verified": [
+   "Leitete von 2002 bis 2007 das Projekt „Settlement Watch“ bei Peace Now und war danach bei Yesh Din tätig",
+   "Gründete 2012 die israelische NGO Kerem Navot zur kartografischen und juristischen Analyse der Landnahme im Westjordanland",
+   "Veröffentlicht regelmäßig Berichte und Analysen u. a. bei Kerem Navot und +972 Magazine"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert die uneingeschränkte Geltung universeller Menschenrechte und politischer Gleichberechtigung für Palästinenser gegen die israelische Besatzungs- und Siedlerpolitik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.972mag.com/whats-so-threatening-about-human-rights/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Dokumentiert den israelischen Siedlungs- und Außenpostenbau im Westjordanland als systematische staatlich-bürokratische Landenteignung, die eine Zweistaatenlösung faktisch zerstört habe.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.972mag.com/the-man-on-the-heels-of-israels-settlement-enterprise/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,527 @@
+[
+ {
+  "person": "tim_heldt",
+  "name": "Tim Heldt",
+  "identity": "YouTuber und Meinungsblogger („KuchenTV“)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Betreibt den Meinungs-YouTube-Kanal „KuchenTV“ (über 1 Mio. Abonnenten) ohne Parteimitgliedschaft. Äußerte in seinen Formaten Sympathien für wirtschaftsliberale Positionen und die FDP (niedrigere Steuern, Leistungsprinzip, weniger Regulierung), kritisiert linke Identitätspolitik/Wokeness und verteidigt eine sehr weitreichende Meinungs- und Satirefreiheit (nach eigenen Geldstrafen u. a. wegen Volksverhetzung/Beleidigung), grenzt sich aber zugleich von der AfD ab.",
+  "note": "Konfidenz niedrig, da kein politisches Amt und Profil primär aus YouTube-Kommentaren besteht; auf la gemischtes Bild zwischen stark libertärer Meinungsfreiheits-Position und konservativer Kritik an Identitätspolitik/Migration (daher null).",
+  "verified": [
+   "Betreiber des Meinungs-YouTube-Kanals „KuchenTV“",
+   "Wirtschaftsliberale/FDP-nahe und anti-woke Kommentare",
+   "Wiederholte juristische Auseinandersetzungen um Meinungsfreiheit/Satire"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert deutsche Strafgesetze zu Beleidigung und Volksverhetzung sowie Plattform-Sperren als zu weitreichende Einschränkung von Meinungsfreiheit und Satire.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://www.vice.com/de/article/kuchen-tv-volksverhetzung-geldstrafe-rostocker-gericht/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Äußerte Sympathien für wirtschaftsliberale Ansätze und die FDP mit Fokus auf niedrigere Steuern, Leistungsprinzip und weniger staatliche Regulierung.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.reddit.com/r/Staiy/comments/1ir23f9/ein_reicher_youtuber_wie_kuchentv_empfiehlt/"
+   }
+  ]
+ },
+ {
+  "person": "ralf_stegner",
+  "name": "Ralf Stegner",
+  "identity": "SPD-Bundestagsabgeordneter (seit 2021, 2025 über Landesliste wiedergewählt), Außenpolitiker, Ko-Vorsitzender des Erhard-Eppler-Kreises; ehem. Landesminister (Finanzen 2003–2005, Inneres 2005–2008) und SPD-Landesvorsitzender Schleswig-Holstein (2007–2019)",
+  "affiliation": "SPD (seit 1982); MdB seit 2021 (2025 über Landesliste wiedergewählt); Parlamentarische Linke; Ko-Vorsitzender Erhard-Eppler-Kreis (mit Gernot Erler); Mitglied Parlamentarisches Kontrollgremium (PKGr) bis Juni 2025; stellv. SPD-Bundesvorsitzender 2014–2019; SPD-Landesvorsitzender SH 2007–2019; Finanzminister SH 2003–2005, Innenminister SH 2005–2008",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Langjähriger SPD-Spitzenpolitiker des linken Flügels (Parlamentarische Linke, ehem. stellv. Bundesvorsitzender, MdB seit 2021, Ko-Vorsitzender Erhard-Eppler-Kreis). ki […]: Langjährig dokumentierte verteilungs- und investitionsorientierte Wirtschafts- und Sozialpolitik – fordert Vermögen- und Erbschaftsteuer für Superreiche (Abgeordnetenwatch), höheren Mindestlohn und Tarifstärkung statt Druck auf Sozialleistungsbezieher (WELT, Tagesspiegel), kritisiert die Schuldenbremse scharf als 'Entmündigung des Parlaments' (BILD) und verlangt Vorrang für Sozialstaat und öffentliche Investitionen vor Aufrüstung. la bleibt null wegen gegenläufiger Signale (Schutz des Asylgrundrechts und AfD-Brandmauer einerseits; konsequente Abschiebeforderungen bei Straftätern, frühere Innenminister-Linie sowie umstrittene Baku-Gespräche mit russischen Regimevertretern andererseits).",
+  "note": "Alle R1-Angaben für 2025 bestätigt: Baku-Reise (April 2025, im Mai 2025 öffentlich geworden) mit Ex-Politikern (u. a. Platzeck, Pofalla) zu Gesprächen über eine Wiederbelebung des Petersburger Dialogs; Erstunterzeichner des SPD-'Manifests' (Juni 2025); Ende Juni 2025 von der SPD-Fraktion nicht erneut für das PKGr nominiert. Ergänzung 2026: Im Herbst 2026 erschien das von Gernot Erler und Stegner herausgegebene Buch 'Gemeinsame Sicherheit heute! Manifest für den Frieden' (Westend Verlag).",
+  "verified": [
+   "R1-Angabe zur Baku-Reise (April/Mai 2025) und Treffen mit russischen Regimevertretern bestätigt (FOCUS, t-online)",
+   "R1-Angabe zum SPD-'Manifest' (Juni 2025) und Ko-Vorsitz im Erhard-Eppler-Kreis bestätigt (ZDFheute, Erhard-Eppler-Kreis, Berliner Zeitung)",
+   "R1-Angabe zum Verlust des PKGr-Sitzes (Ende Juni 2025, Nicht-Nominierung durch SPD-Fraktion) bestätigt (Berliner Zeitung, taz)",
+   "R1-Angaben zu Steuer-, Mindestlohn- und Schuldenbremsen-Positionen (ki […]) bestätigt und aktualisiert (WELT, BILD, Abgeordnetenwatch)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Befürwortet gesteuerte Arbeitsmigration, leichteren Arbeitsmarktzugang für Bleibeberechtigte und den Schutz des Asylgrundrechts, fordert zugleich konsequente und schnelle Abschiebungen bei schweren Straftätern und Gefährdern",
+    "quote": null,
+    "date": null,
+    "source": "https://www.welt.de/politik/deutschland/article255613822/Ralf-Stegner-zu-Sondierungen-Illegale-Migration-eindaemmen-Mit-SPD-gibt-es-weder-Schaebigkeitswettbewerb-noch-Inhumanitaet.html"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Kritisiert ausufernde Rüstungsausgaben und 'militärische Alarmrhetorik' zugunsten von Sozialstaat, öffentlichen Investitionen und Rüstungskontrolle",
+    "quote": null,
+    "date": "2025-06",
+    "source": "https://www.berliner-zeitung.de/article/manifest-ralf-stegner-parlamentarisches-kontrollgremium-2336260"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Fordert einen höheren Mindestlohn und die Stärkung von Tariflöhnen statt Kürzungen oder erhöhtem Druck auf Bürgergeldbeziehende",
+    "quote": null,
+    "date": null,
+    "source": "https://www.welt.de/politik/deutschland/article255613822/Ralf-Stegner-zu-Sondierungen-Illegale-Migration-eindaemmen-Mit-SPD-gibt-es-weder-Schaebigkeitswettbewerb-noch-Inhumanitaet.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt die bestehende Schuldenbremse scharf ab und fordert grundlegende Reformen bzw. Ausnahmen für staatliche Investitionen",
+    "quote": "Entmündigung des Parlaments",
+    "date": null,
+    "source": "https://www.bild.de/politik/talk-kritik/talk-kritk/stegner-bei-hart-aber-fair-schuldenbremse-ist-entmuendigung-86243258.bild.html"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Setzt sich für Vermögen- und Erbschaftsteuer für Superreiche zur Finanzierung öffentlicher Aufgaben wie Bildung und Kinderbetreuung ein",
+    "quote": null,
+    "date": null,
+    "source": "https://www.abgeordnetenwatch.de/profile/ralf-stegner/fragen-antworten/vermoegens-und-erbschaftssteuer-wann-wird-das-thema-vermoegens-und-erbschaftssteuer-fuer-superreiche-endlich"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Fordert als Erstunterzeichner des SPD-'Manifests' (Juni 2025) und Ko-Vorsitzender des Erhard-Eppler-Kreises eine Abkehr vom Kurs der 'Kriegstüchtigkeit', Ablehnung neuer US-Mittelstreckenraketen sowie verstärkte diplomatische Initiativen und Rüstungskontrolle mit Russland",
+    "quote": null,
+    "date": "2025-06",
+    "source": "https://www.zdfheute.de/politik/deutschland/spd-russland-manifest-stegner-100.html"
+   }
+  ]
+ },
+ {
+  "person": "gerd_gantefoer",
+  "name": "Gerd Ganteför",
+  "identity": "Deutsch-schweizerischer Experimentalphysiker, emeritierter Professor der Universität Konstanz und YouTuber („Grenzen des Wissens“)",
+  "affiliation": "FDP.Die Liberalen (Schweiz); Mitglied im Netzwerk Wissenschaftsfreiheit",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Mitglied der Schweizer FDP.Die Liberalen sowie des Netzwerks Wissenschaftsfreiheit. Vertritt marktliberale, technologieoffene Positionen, kritisiert die deutsche Klimapolitik („Netto-Null“) und die Grünen als ideologiegetrieben bzw. planwirtschaftlich, warnt vor Deindustrialisierung und plädiert vehement für den Ausbau moderner Kernkraft. Äußert sich zudem kritisch zu Identitätspolitik an Universitäten und zur Migrationspolitik.",
+  "note": "Marktliberal-konservatives Profil (FDP-Mitglied) mit Schwerpunkt auf Energie-, Klima- und Wissenschaftspolitik.",
+  "verified": [
+   "Mitglied der FDP.Die Liberalen (Schweiz)",
+   "Mitglied im Netzwerk Wissenschaftsfreiheit",
+   "Scharfer Kritiker des deutschen Atomausstiegs und der Netto-Null-Klimapolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Engagiert sich im Netzwerk Wissenschaftsfreiheit gegen Identitätspolitik und wahrgenommene Cancel Culture an Universitäten.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Gerd_Gantef%C3%B6r"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Erkennt den physikalischen Treibhauseffekt im Kern an, lehnt aber Netto-Null-Ziele bis 2045 als wirtschaftsschädigend ab und befürwortet moderne Kernkraft (Generation IV).",
+    "quote": null,
+    "date": null,
+    "source": "http://gerd-gantefoer.de/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Warnt vor Deindustrialisierung durch staatliche Regulierung und wirft der deutschen Klimapolitik ökologisches Planwirtschaftsdenken vor.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.landschaft-artenschutz.de/prof-dr-gerd-gantefoer-begeistert-publikum-in-erbendorf/"
+   }
+  ]
+ },
+ {
+  "person": "jan_van_aken",
+  "name": "Jan van Aken",
+  "identity": "Promovierter Biologe, ehemaliger UN-Biowaffeninspekteur, Politiker (Die Linke), Bundestagsabgeordneter (seit 2025, zuvor 2009–2017) und ehemaliger Ko-Parteivorsitzender der Linken (Okt. 2024–Juni 2026)",
+  "affiliation": "Die Linke",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "War von Oktober 2024 bis Juni 2026 Ko-Vorsitzender der Linken (Rücktritt vom Parteivorsitz aus gesundheitlichen Gründen, weiter MdB) und Spitzenkandidat zur Bundestagswahl 2025. Vertritt eine klar linke Umverteilungspolitik („Es sollte keine Milliardäre geben“, Vermögensteuer bis 12 %, Mietendeckel, öffentliche Investitionen), eine migrationsfreundliche und bürgerrechtlich-antirassistische Gesellschaftspolitik sowie strikte Ablehnung von Waffenlieferungen und Aufrüstung. ur […] (Konfidenz mittel): Van Aken verurteilt den russischen Angriffskrieg und Putins großrussische Ambitionen, lehnt aber Waffenlieferungen an die Ukraine konsequent ab und setzt auf Diplomatie. Zugleich fordert er schärfere Sanktionen (v. a. gegen Oligarchen), finanzielle Unterstützung und Wiederaufbau der Ukraine und lehnt einen Diktatfrieden zu Russlands Bedingungen ab. Nach den Vorgaben zählt die Ablehnung von Waffenlieferungen negativ, die Sanktions- und Hilfsforderungen mildern das ab.",
+  "note": "Legte im Juni 2026 den Ko-Parteivorsitz der Linken aus gesundheitlichen Gründen nieder, behielt jedoch sein Bundestagsmandat. Blind-Audit Ukraine/Russland, 18.12.2026: bisher -1.0. Einschränkend: Fordert strengere Sanktionen und finanzielle Hilfe für die Ukraine und lehnt einen Diktatfrieden ab; verurteilt Putins Imperialismus deutlich.",
+  "verified": [
+   "Ko-Vorsitzender der Partei Die Linke (Oktober 2024 bis Juni 2026)",
+   "Spitzenkandidat zur Bundestagswahl 2025 und MdB (Landesliste Hamburg)",
+   "Fünf-Punkte-Plan zur Abschaffung von Milliardären und Vermögensteuer (Februar 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Fordert von allen demokratischen Parteien eine kompromisslose Abgrenzung gegenüber der AfD und warnt vor einer Normalisierung rechtsextremer Positionen.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.deutschlandfunkkultur.de/politiker-jan-van-aken-wir-muessen-klare-positionen-haben-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Betont Migration als Chance, plädiert für humane Asylverfahren statt Abschottung und lehnt die pauschale Verknüpfung von Kriminalität und Zuwanderung ab.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.berliner-zeitung.de/article/bevor-die-grenzen-zugemacht-wurden-faktencheck-ueber-jan-van-akens-aussagen-in-einem-podcast-migration-kriminalitaet-und-statistik-was-jan-van-aken-im-podcast-sagt-und-wirklich-ist-10024001"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Fordert wirksame Mietendeckel, massiven kommunalen Wohnungsbau und eine Stärkung des Sozialstaats sowie öffentliche Investitionen in Infrastruktur und Bildung.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://jan-van-aken.com/"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Fordert die Wiedereinführung einer progressiven Vermögensteuer (bis 12 % über 1 Mrd. €), eine einmalige Vermögensabgabe und schärfere Erbschaftssteuern mit dem Ziel „Es sollte keine Milliardäre geben“.",
+    "quote": "Es sollte keine Milliardäre geben",
+    "date": "2025-02",
+    "source": "https://taz.de/Fuenfpunkteplan-beschlossen/!6068032/"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Lehnt deutsche Waffenlieferungen an die Ukraine, NATO-Bodentruppen und militärische Aufrüstung strikt ab; schlägt stattdessen diplomatische Lösungen und UN-Blauhelme vor.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.welt.de/politik/deutschland/article694139075d051a3e3193acee/jan-van-aken-dieses-risiko-ist-unkalkulierbar-linke-chef-warnt-vor-nato-soldaten-in-der-ukraine.html"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Van Aken nannte den Krieg einen Angriffskrieg Putins, lehnte die Lieferung von Panzerfäusten als 'Politik-Ersatz' ab und forderte stattdessen harte Sanktionen gegen die russische Elite (Konten, Yachten).",
+    "quote": null,
+    "date": "2022-03-03",
+    "source": "https://www.freitag.de/autoren/elsa-koester/gebt-alle-luxusyachten-russischer-oligarchen-an-seawatch"
+   },
+   {
+    "index": 6,
+    "topic": "ukraine_russland",
+    "position": "Laut Wikipedia (gestützt auf nd 2024, Zeit 01/2025, Freitag) lehnt er Waffenlieferungen ab, will aber die Unterstützung der Ukraine nicht beenden, fordert strengere Sanktionen und finanzielle Hilfe und lehnt einen Diktatfrieden ab.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://de.wikipedia.org/wiki/Jan_van_Aken"
+   }
+  ]
+ },
+ {
+  "person": "katherina_reiche",
+  "name": "Katherina Reiche",
+  "identity": "Deutsche Politikerin (CDU) und ehemalige Energiemanagerin; Bundesministerin für Wirtschaft und Energie im Kabinett Merz (seit 6. Mai 2025); zuvor Westenergie-CEO und VKU-Hauptgeschäftsführerin",
+  "affiliation": "CDU (seit 1996); MdB 1998–2015; stv. Unionsfraktionsvorsitzende 2005–2009; Parl. Staatssekretärin BMU 2009–2013 und BMVI 2013–2015; Bundeswirtschaftsministerin seit Mai 2025",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjährige CDU-Abgeordnete, Parl. Staatssekretärin und seit Mai 2025 CDU-Bundeswirtschaftsministerin im Kabinett Merz. ki […]: Marktwirtschaftlicher Kurs als Ministerin (Forderung nach längerer Lebensarbeitszeit und Debatten zu Teilzeit/Kündigungsschutz ab 2025; geplante Abschaffung fester EEG-Einspeisevergütungen für neue kleine PV-Anlagen, gegen deren parlamentarische 5-Jahres-Übergangslösung sie sich im Dez. 2026 wegen hoher Systemkosten weiter stemmt; Streichung/Reduzierung sozial-ökologischer Indikatoren im Jahreswirtschaftsbericht 2026; Ausbau von Gaskraftwerken; früheres Eintreten für Grüne Gentechnik). la […] (historisch/schmaler belegt): Lehnte als CDU-Familienexpertin 2002 (und laut R1/Wikipedia 2012) die Gleichstellung eingetragener Lebenspartnerschaften mit der Ehe sowie ein Adoptionsrecht gleichgeschlechtlicher Paare ab.",
+  "note": "Korrektur R1: Konfidenz von 'hoch' auf 'mittel' kalibriert, da lr […] und ki […] zwar hervorragend über aktuelle 2025/2026-Belege gestützt sind, la […] jedoch auf älteren familienpolitischen Aussagen (2002/2012) ohne neuere Migrations- oder Sicherheitsbelege beruht. Verifiziert: BVerfG-Eilbeschluss vom 14.10.2026 (2 BvE 5/26) gegen ein Linken-kritisches Instagram-Video des BMWE wegen Verletzung des Neutralitätsgebots; Kritik im Mai 2026 wegen Teilens eines INSM-Videos auf dem X-Account des Ministeriums.",
+  "verified": [
+   "Amtsführung 2025/2026 als Bundeswirtschaftsministerin bestätigt (Lebensarbeitszeit, Widerstand gegen 5-Jahres-Übergangskompromiss bei EEG-Einspeisevergütung Dez. 2026, Gaskraftwerke, Atomausstieg als Fehler/SMR-Offenheit, Reduzierung sozial-ökologischer Indikatoren im Jahreswirtschaftsbericht 2026)",
+   "BVerfG-Eilentscheidung vom 14.10.2026 (Az. 2 BvE 5/26, vorläufige Löschung des Linken-kritischen BMWE-Instagram-Videos wegen Neutralitätsgebot; Hauptsache offen) über beck-aktuell.de und Deutschlandfunk bestätigt",
+   "INSM-Video-Kontroverse (Mai 2026, Teilen eines INSM-Videos durch BMWE auf X) über Spiegel und Welt bestätigt",
+   "Frühere Befürwortung Grüner Gentechnik (differenziert bei roter Gentechnik) und Ablehnung der Gleichstellung eingetragener Lebenspartnerschaften (Juli 2002, Welt/Spiegel) bestätigt",
+   "Korrektur R1: Konfidenz wegen veralteter/schmaler Beleglage auf la von 'hoch' auf 'mittel' herabgestuft"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnte als CDU-Bundestagsabgeordnete 2002 die rechtliche Gleichstellung eingetragener Lebenspartnerschaften mit der Ehe sowie ein Adoptionsrecht gleichgeschlechtlicher Paare ab.",
+    "quote": "Angriff auf Ehe und Familie, wie sie im Grundgesetz geschützt werden",
+    "date": "2002-07",
+    "source": "https://www.welt.de/print-welt/article400399/Katherina-Reiche-lehnt-Homo-Ehe-ab.html"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Will feste EEG-Einspeisevergütungen für neue kleine PV-Dachanlagen abschaffen und stemmt sich im Dez. 2026 gegen einen parlamentarischen Koalitionskompromiss mit 5-jähriger Übergangsfrist wegen geschätzter Mehrkosten von rund 20 Mrd. Euro; treibt neue Gaskraftwerke voran und bezeichnet den Atomausstieg als Fehler (offen für SMRs).",
+    "quote": null,
+    "date": "2026-12",
+    "source": "https://www.tagesspiegel.de/politik/reiche-gratscht-rein-wie-die-koalition-die-zentrale-einigung-zur-energiewende-verstolperte-16351219.html"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Griff die Linkspartei im Sept. 2026 nach der Berlin-Wahl in einem BMWE-Instagram-Video scharf an (u. a. Vorwurf von Enteignungsplänen und offenem Antisemitismus); das BVerfG untersagte das Video am 14.10.2026 per Eilbeschluss (2 BvE 5/26) wegen Verletzung des Neutralitätsgebots.",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2BvE526-katharina-reiche-instagram-video-die-linke-2026-10-15"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Forderte ab Sommer 2025 eine Verlängerung der Lebensarbeitszeit angesichts des demografischen Wandels sowie Debatten über längere Arbeitszeiten, Teilzeit und Kündigungsschutz.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/ministerin-reiche-menschen-muessen-laenger-und-mehr-arbeiten-102.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Reduzierte bzw. strich im Jahreswirtschaftsbericht 2026 sozial-ökologische Wohlstandsindikatoren jenseits des BIP und setzt auf angebotsorientierte Standortreformen.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://background.tagesspiegel.de/finance/briefing/wohlstandsindikatoren-gestrichen"
+   }
+  ]
+ },
+ {
+  "person": "anat_saragusti",
+  "name": "Anat Saragusti",
+  "identity": "Israelische Journalistin, Dokumentarfilmerin, Juristin und Bürgerrechtlerin; Leiterin des Bereichs Pressefreiheit der israelischen Journalistengewerkschaft",
+  "affiliation": "Union of Journalists in Israel (Ressortleiterin Pressefreiheit); zuvor u. a. ACRI (Vorstand), Itach-Maaki (Mitgründerin) und Agenda (CEO)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Anat Saragusti kämpft als Verantwortliche für Pressefreiheit der israelischen Journalistengewerkschaft, ehemaliges Vorstandsmitglied der Bürgerrechtsorganisation ACRI sowie Friedens- und Frauenrechtsaktivistin entschieden für Presse- und Meinungsfreiheit, Minderheitenschutz und ein Ende der Besatzung (la […]). Über ihre Mitgründung von Itach-Maaki (Juristinnen für soziale Gerechtigkeit), ihre Führung von Agenda und gewerkschaftlich-feministische Initiativen gegen Lohn- und soziale Ungleichheit ist zudem eine klar sozialstaatlich-egalitäre Position belegt (ki […]); mangels Parteiamt bleibt lr auf null.",
+  "note": "Zivilgesellschaftlich eng im linksliberalen israelischen Friedens- und Bürgerrechtslager verankert, jedoch ohne formale Parteibindung oder politisches Mandat (daher lr null).",
+  "verified": [
+   "Leiterin des Bereichs Pressefreiheit bei der israelischen Journalistengewerkschaft (Union of Journalists in Israel)",
+   "Ehemaliges Vorstandsmitglied der Association for Civil Rights in Israel (ACRI) und Mitgründerin von Itach-Maaki (Women Lawyers for Social Justice)",
+   "Regisseurin des Dokumentarfilms The Citizen Aloni über die Bürgerrechtlerin Schulamit Aloni"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Eingriffe in die Medienaufsicht, Einschüchterungsklagen und wirtschaftlichen Druck gegen kritische Medien wie Haaretz als systematischen Angriff auf Pressefreiheit und Demokratie.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.peacenowcanada.org/past-webinars/anat-saragusti-on-the-erosion-of-press-freedom-in-isreal/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Setzt sich für eine friedliche politische Lösung des israelisch-palästinensischen Konflikts ein und kritisiert die mediale Ausblendung der humanitären Folgen von Besatzung und Gaza-Krieg in Israel.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.peacenowcanada.org/newsletter/when-the-press-is-silenced-peace-is-at-risk/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Engagiert sich über Organisationen wie Itach-Maaki und gewerkschaftliche Medieninitiativen für soziale Gerechtigkeit, Abbau von Lohnlücken und die Stärkung marginalisierter Gruppen.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://en.wikipedia.org/wiki/Anat_Saragusti"
+   }
+  ]
+ },
+ {
+  "person": "thomas_kemmerich",
+  "name": "Thomas Kemmerich",
+  "identity": "Politiker, Vorsitzender der Kleinpartei „Team Freiheit“, ehem. FDP-Landesvorsitzender und kurzzeitiger Ministerpräsident Thüringens (2020)",
+  "affiliation": "Team Freiheit (seit Sept. 2025; zuvor FDP bis Sept. 2025)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Trat nach rund 20 Jahren im September 2025 aus der FDP aus und übernahm den Vorsitz der von Frauke Petry mitgegründeten libertär-nationalliberalen Kleinpartei „Team Freiheit“. Vertritt radikal anti-etatistische, an Javier Milei angelehnte Wirtschaftsforderungen (Flat-Tax, drastischer Bürokratieabbau, Abschaffung von Rundfunkbeitrag und NGO-Förderung), lehnt jede Brandmauer ab und fordert eine streng restriktive Migrationspolitik samt Leistungskürzungen für Zuwanderer.",
+  "note": "Verbindet extremen Wirtschaftslibertarismus (ki) und Ablehnung staatlicher Regulierung mit strikt restriktiver Migrationspolitik (la moderat positiv).",
+  "verified": [
+   "Ehem. Ministerpräsident Thüringens (2020) und FDP-Landesvorsitzender",
+   "FDP-Austritt September 2025 und Übernahme des Vorsitzes bei „Team Freiheit“",
+   "Libertäre Steuer-/Deregulierungsprogrammatik und restriktive Migrationslinie"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt mit Team Freiheit jegliche „Brandmauern“ zu anderen politischen Formationen ab.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Tritt für eine strenge staatliche Begrenzung von Zuwanderung sowie deutliche Kürzungen staatlicher Versorgungsleistungen (u. a. Bürgergeld) für Zuwanderer und Geflüchtete ein.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert mit Team Freiheit drastische Steuersenkungen (u. a. 25-%-Flat-Tax), radikalen Bürokratieabbau („Kettensäge“) und Abschaffung von Rundfunkbeitrag sowie NGO-Förderung.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.thepioneer.de/originals/others/articles/liberalismus-fdp-auswandert-duerr-lindner-fuehrung"
+   }
+  ]
+ },
+ {
+  "person": "fred_goecken",
+  "name": "Fred Göcken",
+  "identity": "Ehemaliger Arbeitsvermittler im Jobcenter Bremen (ca. 20 Jahre), nach Kritik am Bürgergeld in ZDF-Doku 'Am Puls' im Mai 2026 fristlos gekündigt",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: kritisierte öffentlich das Bürgergeld-System ('Leben ohne Leistung'), schätzte, 30–40 % der Leistungsbeziehenden machten falsche Angaben, und beklagte fehlende Mitwirkungspflichten – implizit für mehr Eigenverantwortung/Sanktionen (ZDF/Nordkurier 2026).",
+  "note": "Keine Parteibindung gefunden. Jobcenter bestreitet seine Größenordnung als unbelegt; Kündigung vom 28.05.2026, arbeitsgerichtliches Verfahren. Fall wurde stark von rechten Medien aufgegriffen.",
+  "verified": [
+   "R1-Identität/Fall bestätigt (ZDF, Nordkurier)",
+   "R1-ki[…] als niedrige Konfidenz beibehalten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das Bürgergeld als zu nachsichtig und fordert stärkere Mitwirkungspflichten/Sanktionen gegen Missbrauch",
+    "quote": null,
+    "date": "2026-05",
+    "source": "https://www.zdfheute.de/politik/deutschland/jobcenter-bremen-mitarbeiter-kuendigung-am-puls-sarah-tacke-100.html"
+   }
+  ]
+ },
+ {
+  "person": "alexander_graf_lambsdorff",
+  "name": "Alexander Graf Lambsdorff",
+  "identity": "Deutscher Diplomat und FDP-Politiker; deutscher Botschafter in Russland (August 2023–Sommer 2026), seit Juli 2026 deutscher Botschafter in Israel (Tel Aviv, Nachfolger von Steffen Seibert); zuvor MdEP (2004–2017, ab 2014 EP-Vizepräsident) und MdB (2017–2023, stv. FDP-Fraktionsvorsitzender)",
+  "affiliation": "FDP-Mitglied seit 1987 (ehem. FDP-Präsidiumsmitglied, MdEP 2004–2017, MdB 2017–2023 und stv. Fraktionsvorsitzender, Vorsitzender Deutsch-Israelische Parlamentariergruppe); Kuratorium Friedrich-Naumann-Stiftung seit 2009",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger FDP-Spitzenpolitiker (Mitglied seit 1987, Präsidium, MdEP 2004–2017, stv. FDP-Fraktionsvorsitzender im Bundestag 2017–2023, Friedrich-Naumann-Stiftung). ki […]: Dokumentierte marktwirtschaftlich-fiskalpolitische Linie – vehement für Freihandel und TTIP, Soziale Marktwirtschaft/Wettbewerb, Haushaltsdisziplin/Fiskalpakt, gegen Eurobonds und gegen pauschale Finanztransaktionssteuer (‚falsches Instrument‘, 2012), für Steuerentlastungen wie Soli-Abschaffung. la […]: Bürgerrechtlich-gesellschaftsliberales FDP-Profil – scharfer Gegner der anlasslosen Vorratsdatenspeicherung (warnte vor ‚Überwachungsmonstern‘), für modernes Einwanderungsgesetz und Englisch als Verwaltungssprache zur Fachkräftegewinnung (2014) sowie für LSBTIQ*-Gleichstellung/CSD.",
+  "note": "Korrektur R1: ki ([…]) und la ([…]) gegenüber R[…] anhand dokumentierter Parlaments- und Medienquellen ergänzt (Wirtschafts-/Fiskalpolitik, Bürgerrechte/Vorratsdatenspeicherung, Fachkräftezuwanderung, LSBTIQ*-Rechte); Konfidenz bleibt ‚mittel‘, da die innen- und wirtschaftspolitischen Belege aus der Zeit vor seinem Eintritt in die diplomatische Neutralität ab 08/2023 stammen. R1-Wechsel als deutscher Botschafter von Moskau nach Tel Aviv (Israel) zum Juli/August 2026 in R2 über diplo.de, Zeit, Table.Media und Spiegel verifiziert (Nachfolger in Moskau: Clemens von Goetze; Vorgänger in Tel Aviv: Steffen Seibert). Außenpolitische Positionen (Türkei-EU-Beitrittsabbruch, Ukraine) bleiben als Stances ohne Achsenwert.",
+  "verified": [
+   "Botschafterwechsel von Moskau (2023–2026) nach Israel/Tel Aviv (seit 07/08/2026, Nachfolger von Steffen Seibert) über diplo.de, zeit.de, table.media und spiegel.de bestätigt",
+   "Korrektur R1: ki ([…]) und la ([…]) über dokumentierte FDP-Mandatspositionen (Freihandel/TTIP, Haushaltsdisziplin, Ablehnung anlassloser Vorratsdatenspeicherung, Einwanderungsgesetz/Englisch als Verwaltungssprache, LSBTIQ*-Rechte) über bundestag.de, das-parlament.de, deutschlandfunk.de, deutschlandfunkkultur.de, tagesspiegel.de, spiegel.de, welt.de und fdp.de verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Lehnte als Europa- und Bundestagsabgeordneter die anlasslose Vorratsdatenspeicherung scharf als unverhältnismäßigen Grundrechtseingriff ab, begrüßte das EuGH-Urteil zum Schutz der Privatsphäre und warnte vor neuen ‚Überwachungsmonstern‘.",
+    "quote": "Überwachungsmonster",
+    "date": "2014",
+    "source": "https://www.deutschlandfunkkultur.de/datenschutz-eugh-kippt-vorratsdatenspeicherung-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Sprach sich als EP-Vizepräsident wiederholt für den offiziellen Abbruch der EU-Beitrittsgespräche mit der Türkei (‚Zombie-Prozess‘) wegen Verstößen gegen Rechtsstaatlichkeit, Gewaltenteilung und Pressefreiheit unter Erdoğan aus, zugunsten eines neuen Grundlagenvertrags.",
+    "quote": "Zombie-Prozess",
+    "date": "2015",
+    "source": "https://www.fdp.de/pressemitteilung/lambsdorff-ende-der-eu-beitrittsgespraeche-mit-der-tuerkei-herbeifuehren"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Forderte ein modernes Einwanderungsgesetz für qualifizierte Arbeitsmigration sowie Ende 2014 Englisch als Verwaltungssprache zur Stärkung der Willkommenskultur für internationale Fachkräfte, bei geordneter Steuerung humanitärer Zuwanderung.",
+    "quote": null,
+    "date": "2014",
+    "source": "https://www.welt.de/videos/video135543622/FDP-Politiker-fordert-Englisch-als-Amtssprache.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Plädierte für Haushaltsdisziplin, Schuldenobergrenzen und den europäischen Fiskalpakt, lehnte Schuldenvergemeinschaftung (Eurobonds) sowie eine pauschale Finanztransaktionssteuer als ‚falsches Instrument‘ ab und forderte steuerliche Entlastungen wie die Abschaffung des Solidaritätszuschlags.",
+    "quote": "falsches Instrument",
+    "date": "2012",
+    "source": "https://www.deutschlandfunk.de/lambsdorff-fiskalpakt-nicht-durch-debatte-um-boersensteuer-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Verurteilte den russischen Angriffskrieg 2022 als schweren Völkerrechtsbruch, unterstützte umfassende Sanktionen sowie militärische und finanzielle Hilfe für die Ukraine und warnte nach seiner Moskauer Botschafterzeit 2026 vor anhaltender Repression und Russlands Ausrichtung als Kriegswirtschaft.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.focus.de/politik/ausland/deutscher-botschafter-war-drei-jahre-in-moskau-vor-dem-weggang-widerlegt-er-putin-geruechte_be729d44-4220-45c8-af58-cc854161e67e.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Vertrat als FDP-Politiker konsequent freien Welthandel, das Abkommen TTIP und die Soziale Marktwirtschaft auf Basis von Wettbewerb und Bürokratieabbau und wandte sich gegen Protektionismus.",
+    "quote": null,
+    "date": null,
+    "source": "https://aktiencheck.de/exklusiv/Artikel-FDP_Praesidiumsmitglied_Lambsdorff_TTIP_bietet_riesige_Chancen-6293588"
+   }
+  ]
+ },
+ {
+  "person": "marie_agnes_strack_zimmermann",
+  "name": "Marie-Agnes Strack-Zimmermann",
+  "identity": "FDP-Politikerin und Verteidigungspolitikerin; seit 2024 MdEP (Renew Europe) und Vorsitzende des Ausschusses für Sicherheit und Verteidigung (SEDE; bis Ende 2024 Unterausschuss)",
+  "affiliation": "FDP seit 1990; stellv. Bundesvorsitzende 2013–2019; FDP-Präsidium seit 2024; MdB 2017–2024 (Vorsitz Verteidigungsausschuss 2021–2024); Spitzenkandidatin und MdEP seit 2024; Kandidatin für den FDP-Bundesvorsitz am 30.05.2026 (39,36 %, Unterliegen gegen Wolfgang Kubicki mit 59,27 %)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Langjährige FDP-Spitzenpolitikerin (Mitglied seit 1990, stellv. Bundesvorsitzende 2013–2019, Präsidium, MdB, MdEP, Vorsitzkandidatin 05/2026; FDP-Mitte-Flügel). ki […]: Klare markt- und finanzliberale Linie – kategorische Ablehnung der Mietpreisbremse und breiter Rekommunalisierung, Eintreten für Neubau, Bürokratieabbau und steuerliche Gebäudeabschreibung sowie vehemente Ablehnung gemeinsamer EU-Schuldenfonds. la null: Gesellschafts-, migrations- und bürgerrechtspolitisch kein konsistent dokumentiertes eigenes Profil (2023 Kritik an Merz' Geflüchteten-Rhetorik; 11/12/2026 Auslegungsstreit mit Kubicki/Hagen über den revidierten FDP-AfD-Beschluss).",
+  "note": "Korrektur R1: Ihre Aachener Karnevalsrede 02/2023 ('Wider den tierischen Ernst') wurde wegen des scharfen persönlichen Tons gegen Friedrich Merz ('Flugzwerg aus dem Mittelstand') kritisiert, nicht wegen eigener Äußerungen gegen Einwanderer – vielmehr kritisierte sie dort Merz' Wortwahl gegenüber Geflüchteten ('Sozialtourist', 'Grundschulpascha'). Korrektur R1: Sie leitet im EU-Parlament inzwischen den vollwertigen Ausschuss für Sicherheit und Verteidigung (SEDE), nicht mehr nur den früheren Unterausschuss. Verifiziert: FDP-Vorsitzwahl 30.05.2026 (39,36 % gegen Kubicki 59,27 %) sowie Auslegungsstreit nach dem revidierten FDP-Vorstandsbeschluss zum Umgang mit AfD-Stimmen (11–12/2026), in dessen Folge sie sich Anfang Dezember 2026 eine erneute Vorsitzkandidatur für 2027 offenhielt.",
+  "verified": [
+   "FDP-Bundesvorsitzwahl am 30.05.2026 (77. Bundesparteitag Berlin): 39,36 % (259 Stimmen) gegen Wolfgang Kubicki mit 59,27 % (390 Stimmen) bestätigt",
+   "SEDE-Vorsitz im EU-Parlament inzwischen als vollwertiger Ausschuss für Sicherheit und Verteidigung bestätigt (Korrektur R1)",
+   "Karnevalsrede 02/2023 in Aachen: Kritik galt dem Ton gegen Merz, während sie Merz' Rhetorik zu Geflüchteten angriff (Korrektur R1)",
+   "Ablehnung von Mietpreisbremse, Rekommunalisierung und gemeinsamen EU-Schulden bestätigt",
+   "Umgang mit revidiertem FDP-Vorstandsbeschluss zur AfD-Abgrenzung (11–12/2026) präzisiert: verteidigte den einstimmigen Beschluss zwar als sachorientierte Politik, geriet aber sofort in offenen Auslegungsstreit mit Kubicki und Hagen über ein striktes Nein zu AfD-Anträgen und hielt sich eine erneute Vorsitzkandidatur 2027 offen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Verteidigte Ende November 2026 zwar den einstimmigen FDP-Vorstandsbeschluss zur sachorientierten Abstimmung als „Sachpolitik“ („AfD bleibt politischer Gegner“), pochte im sofort folgenden Auslegungsstreit mit Wolfgang Kubicki und Martin Hagen jedoch darauf, keinen AfD-Anträgen zuzustimmen und keine Mehrheiten auf die AfD zu bauen; Anfang Dezember 2026 hielt sie sich wegen des Kursstreits eine erneute Vorsitzkandidatur 2027 offen.",
+    "quote": null,
+    "date": "2026-12",
+    "source": "https://www.bayerische-staatszeitung.de/staatszeitung/politik/detailansicht-politik/artikel/fdp-lockert-brandmauer-zur-afd-strack-zimmermann-verteidigt-kurswechsel.html"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Treibt als SEDE-Vorsitzende die europäische Rüstungszusammenarbeit (ReArm Europe / Bereitschaft 2030) und höhere Verteidigungsausgaben voran.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.europarl.europa.eu/meps/en/256926/MARIE-AGNES_STRACK-ZIMMERMANN/home"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Positioniert sich vehement gegen gemeinsame EU-Schuldenfonds und eine Aufweichung der europäischen Haushaltsdisziplin zugunsten von Wachstum und soliden Finanzen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.fdp.de/die-eu-braucht-mehr-wachstum-nicht-mehr-schulden"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Fordert umfassende und schnelle militärische Unterstützung für die Ukraine und kritisierte im Dezember 2025 bei Ronzheimer zögerliches Handeln des Westens gegenüber Putin.",
+    "quote": null,
+    "date": "2025-12",
+    "source": "https://www.bild.de/politik/inland/wegen-putin-heftiger-ukraine-zoff-eskaliert-6943ba27cb169accae7fea8d"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Lehnt die Mietpreisbremse als wirkungslos sowie flächendeckende Rekommunalisierungen von Wohnungsbeständen ab und fordert stattdessen Neubau, Bürokratieabbau und steuerliche Abschreibungsanreize.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.strackzimmermann.de/jamaika-sondierungen-das-sind-die-fdp-plane-der-sozialpolitik"
+   }
+  ]
+ }
+]

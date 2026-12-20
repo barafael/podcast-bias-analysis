@@ -1,0 +1,451 @@
+[
+ {
+  "person": "birgit_mahnkopf",
+  "name": "Birgit Mahnkopf",
+  "identity": "Deutsche Politikwissenschaftlerin und emeritierte Professorin für Europäische Gesellschaftspolitik an der Hochschule für Wirtschaft und Recht (HWR) Berlin (geb. 1950).",
+  "affiliation": "Wissenschaftlicher Beirat der Rosa-Luxemburg-Stiftung; Wissenschaftlicher Beirat von Attac Deutschland",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Jahrzehntelang profilierte linke Politikwissenschaftlerin im wissenschaftlichen Beirat der Rosa-Luxemburg-Stiftung und von Attac Deutschland sowie regelmäßige Autorin der „Zeitschrift Luxemburg“ und der „Blätter“. ki […]: Fundamentale Kritik am globalen Kapitalismus, an der neoliberalen EU-Vertragsarchitektur und am „grünen Kapitalismus“ (European Green Deal); fordert das Durchbrechen kapitalistischer Wachstums- und Verwertungslogik zugunsten von Gemeinwirtschaft und sozial-ökologischer Transformation. la […]: Kritisiert EU-Grenzabschottung gegen Schutzsuchende, Sicherheits- und Überwachungsregime („neuer Autoritarismus“) sowie militärische Aufrüstung scharf aus menschenrechtlicher und antimilitaristischer Perspektive.",
+  "note": "Unterzeichnete 2023 u. a. friedenspolitische Appelle gegen Waffenlieferungen im Ukraine-Krieg („Manifest für Frieden“), vertritt in der Migrations- und Gesellschaftspolitik jedoch im Unterschied zum BSW klar universell-menschenrechtliche, abschottungskritische Positionen.",
+  "verified": [
+   "Emeritierte Professorin für Europäische Gesellschaftspolitik an der HWR Berlin; Co-Autorin von „Grenzen der Globalisierung“ (mit Elmar Altvater)",
+   "Mitglied im wissenschaftlichen Beirat der Rosa-Luxemburg-Stiftung und von Attac Deutschland",
+   "Gast bei Jung & Naiv #747 (Januar 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Kritisiert die Europäische Union als neoliberal verfasste Wettbewerbsordnung, die Sozialstaaten unter Druck setzt und sich zunehmend geopolitisch-militärisch ausrichtet.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.rosalux.de/mediathek/media/element/2509"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Verwirft Konzepte eines „grünen Kapitalismus“ (wie den European Green Deal) als Illusion und fordert eine Abkehr vom kapitalistischen Wachstumszwang zugunsten gemeinwirtschaftlicher sozial-ökologischer Transformation.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zeitschrift-luxemburg.de/autorinnen/birgitmahnkopf"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Analysiert Flucht als strukturelle Folge globaler Ausbeutung und ökologischer Zerstörung und kritisiert europäische Grenzabschottung sowie den Abbau universeller Menschenrechte scharf.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.blaetter.de/ausgabe/2016/januar/zerstoerung-und-flucht"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Wendet sich als Mitunterstützerin friedenspolitischer Appelle („Manifest für Frieden“) gegen Waffenlieferungen und militärische Aufrüstung und fordert diplomatische Verhandlungslösungen.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://nie-wieder-krieg.org/2024/08/20/unterstuetzer-3-10-2024/"
+   }
+  ]
+ },
+ {
+  "person": "albrecht_von_lucke",
+  "name": "Albrecht von Lucke",
+  "identity": "Deutscher Politikwissenschaftler, Jurist, Publizist und Redakteur der Blätter für deutsche und internationale Politik",
+  "affiliation": "Blätter für deutsche und internationale Politik (Redakteur)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Albrecht von Lucke positioniert sich als Redakteur der Blätter für deutsche und internationale Politik sowie in Büchern (u. a. Die schwarze Republik und das Versagen der deutschen Linken) klar im linksdemokratischen Spektrum (lr […]). Er fordert einen starken, aktiv investierenden und regulierenden Sozialstaat gegen neoliberale Deregulierung und wachsende Ungleichheit (ki […]) und verteidigt vehement die liberale Rechtsstaatsdemokratie sowie eine kompromisslose Brandmauer gegen die AfD (la […]).",
+  "note": "Parteiloser Publizist, der die Zersplitterung der deutschen Linken regelmäßig kritisch analysiert, programmatisch aber fest im linksrepublikanischen und sozialstaatlichen Lager verankert ist.",
+  "verified": [
+   "Jurist, Politikwissenschaftler und langjähriger Redakteur der Blätter für deutsche und internationale Politik in Berlin",
+   "Autor u. a. von Die schwarze Republik und das Versagen der deutschen Linken",
+   "Stammgast des Politikformats Der Entscheidende Punkt bei Jung & Naiv sowie im ARD-Presseclub"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt eindringlich vor jeder Normalisierung oder parlamentarischen Einbindung der AfD durch die Union und bewertet Brandmauer-Brüche als Gefährdung der liberalen Republik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.blaetter.de/autoren/albrecht-von-lucke?page=3"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Verteidigt die wehrhafte, pluralistische Verfassungsdemokratie gegen autoritäre und rechtsextreme Erosionsprozesse.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.podcast.de/podcast/2558181/blaetter-podcast"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Plädiert für einen starken, sozial ausgleichenden und aktiv regulierenden Staat, da soziale Spaltung und Neoliberalismus die demokratischen Institutionen untergraben.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.blaetter.de/autoren/albrecht-von-lucke"
+   }
+  ]
+ },
+ {
+  "person": "gerd_kommer",
+  "name": "Gerd Kommer",
+  "identity": "Deutscher Wirtschaftswissenschaftler, Vermögensverwalter und Finanzautor („Souverän investieren mit Indexfonds und ETFs“)",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Parteiunabhängiger Ökonom und Vermögensverwalter mit klarem ordnungs- und marktwirtschaftlichem Profil in Wirtschafts- und Finanzfragen: bezeichnet die gesetzliche Umlagerente als demografisch überfordertes „Schneeballsystem“, plädiert für kapitalgedeckte Altersvorsorge via Aktien-ETFs und Eigenverantwortung, kritisiert hohe Bürokratie, Steuererhöhungsdebatten (u. a. Vermögensteuer) sowie chronisch hohe Staatsverschuldung. Keine partei- oder gesellschaftspolitische Gesamtverortung.",
+  "note": "Nur auf der Wirtschafts-/Sozialachse (ki) klar belegbar; lr und la mangels partei- und gesellschaftspolitischer Positionierung nicht vergeben.",
+  "verified": [
+   "Kein Parteimitglied; trennt explizit Politik und Geldanlage",
+   "Kritisiert gesetzliche Umlagerente und fordert kapitalgedeckte Altersvorsorge",
+   "Kritisiert Bürokratie, Steuererhöhungsdebatten und Staatsverschuldung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Bezeichnet die umlagefinanzierte gesetzliche Rente als demografisch überfordertes „Schneeballsystem“ und plädiert für kapitalgedeckte Altersvorsorge am Aktienmarkt.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.spiegel.de/start/oekonom-gerd-kommer-ueber-altersvorsorge-wer-unter-30-ist-muss-noch-nicht-sparen-a-43ded986-a477-4856-8d7c-c41097a97a84"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert Steuererhöhungsdebatten (wie Vermögensteuer), hohe Abgabenlast und chronisch hohe Staatsverschuldung als schädlich für Standort und Investoren.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.investiertinwissen.de/mein-gespraech-mit-gerd-kommer/"
+   }
+  ]
+ },
+ {
+  "person": "alena_buyx",
+  "name": "Alena Buyx",
+  "identity": "Deutsche Medizinethikerin, Professorin an der TU München und ehemalige Vorsitzende des Deutschen Ethikrats (2020–2024)",
+  "affiliation": "TU München (Professorin für Ethik der Medizin und Gesundheitstechnologien); Deutscher Ethikrat (Vorsitzende 2020–2024)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Alena Buyx äußert sich parteipolitisch ungebunden (lr null), vertritt aber eine klar solidaritätsorientierte Sozial- und Public-Health-Ethik, die den Schutz vulnerabler Gruppen und gerechte Verteilung im Gesundheitswesen betont (ki […]). Gesellschaftspolitisch verbindet sie ein pluralistisch-wehrhaftes Demokratieverständnis — bis hin zum Eintreten für ein AfD-Parteiverbot bei der Palastrevolution 2024 — mit der Befürwortung staatlicher Schutzpflichten und einer allgemeinen Impfpflicht Ende 2021, woraus ein moderat liberaler Gesamtwert resultiert (la […]).",
+  "note": "Als Medizinethikerin kein parteipolitisches Gesamtprogramm (lr null), aber durch öffentliche Interventionen zu Impfpflicht, Solidarität und AfD-Verbot klar jenseits reiner Fachwissenschaft positioniert.",
+  "verified": [
+   "Professorin für Ethik der Medizin und Gesundheitstechnologien an der TU München",
+   "Vorsitzende des Deutschen Ethikrats von 2020 bis 2024",
+   "Sprach sich bei der Jung-&-Naiv-Veranstaltung Palastrevolution 2024 in einer Pro-&-Contra-Debatte für ein AfD-Verbot aus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Plädierte in der Debatte bei der Palastrevolution 2024 für ein Verbotsverfahren gegen die AfD zum Schutz der freiheitlich-demokratischen Grundordnung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.youtube.com/watch?v=wQx4Cby3od8"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Befürwortete Ende 2021 nach anfänglicher Ablehnung eine ausgeweitete gesetzliche Corona-Impfpflicht mit dem Argument einer langfristig besseren Freiheitsbilanz.",
+    "quote": null,
+    "date": "2021-12",
+    "source": "https://www.deutschlandfunknova.de/beitrag/ethikrat-fuer-impfpflicht"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Betont gesellschaftliche Solidarität, den Schutz vulnerabler Gruppen und gerechte Verteilungskriterien im Gesundheitswesen, verweist aber auf die Notwendigkeit staatlicher Rahmenregeln bei erschöpfter Freiwilligkeit.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.deutschlandfunkkultur.de/medizinethikerin-ueber-herausforderungen-der-pandemie-100.html"
+   }
+  ]
+ },
+ {
+  "person": "martyna_linartas",
+  "name": "Martyna Linartas",
+  "identity": "Deutsche Politikwissenschaftlerin, Ungleichheitsforscherin, Gründerin von ungleichheit.info und Buchautorin ('Unverdiente Ungleichheit', 2025)",
+  "affiliation": "ungleichheit.info (Gründerin seit 2022); FU Berlin / Hochschule für Gesellschaftsgestaltung; früher Bündnis 90/Die Grünen (Mitarbeiterin Bundesgeschäftsstelle 2017, Bundestagsbüro Annalena Baerbock 2018–2021)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Auf der Wirtschaftsachse (ki: […]) vertritt Linartas in ihrem Buch 'Unverdiente Ungleichheit' (2025) und auf ungleichheit.info ein stark umverteilungsorientiertes Programm: Sie fordert eine deutliche Erhöhung der Erbschaft- und Schenkungsteuer unter Abschaffung von Verschonungsprivilegien für große Betriebsvermögen, die Wiedereinführung einer progressiven Vermögensteuer sowie ein staatlich finanziertes Grunderbe für alle jungen Erwachsenen. Gesellschaftspolitisch (la: […]) begründet sie Umverteilung mit dem Schutz der pluralistischen Demokratie gegen übermäßigen Lobbyeinfluss Superreicher und Rechtsextremismus sowie mit Klimagerechtigkeit. Ihr konsistentes linksökologisch-egalitäres Gesamtprofil und ihre frühere Tätigkeit bei den Grünen stützen lr: […].",
+  "note": "Aktuell als Wissenschaftlerin und Publizistin ohne Parteiamt tätig, positioniert sich aber in Büchern, Medien und politischen Debatten explizit normativ im linken Verteilungs- und Gerechtigkeitsspektrum.",
+  "verified": [
+   "2023 Promotion in Politikwissenschaft an der FU Berlin ('The Deserving Rich'); Gründerin von ungleichheit.info (2022)",
+   "2017 Ausbildung zur Pressereferentin in der Bundesgeschäftsstelle von Bündnis 90/Die Grünen, 2018–2021 Mitarbeiterin im Bundestagsbüro von Annalena Baerbock",
+   "Autorin von 'Unverdiente Ungleichheit: Wie der Weg aus der Erbengesellschaft gelingen kann' (Rowohlt, April 2025); Gast bei Jung & Naiv #765 am 5. Juni 2025"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Kritisiert den überproportional hohen CO2-Ausstoß Überreicher und verknüpft Reichtumsbesteuerung direkt mit Klimagerechtigkeit und dem Schutz der Demokratie vor Rechtsextremismus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://bilder.deutschlandfunk.de/b1/08/c7/62/b108c762-690e-45e7-8e4a-5645757df4b9/martyna-linartas-unverdiente-ungleicheit-100.pdf"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Schlägt ein aus der Besteuerung großer Erbschaften finanziertes staatliches Grunderbe als Startkapital für alle jungen Erwachsenen zur Herstellung von Chancengleichheit vor.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.fes.de/asd/buch-essenz/linartas-unverdiente-ungleichheit"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine scharfe Reform der Erbschaft- und Schenkungsteuer ohne Ausnahmen für große Betriebsvermögen sowie die Wiedereinführung einer progressiven Vermögensteuer.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.rowohlt.de/buch/martyna-linartas-unverdiente-ungleichheit-9783498007355"
+   }
+  ]
+ },
+ {
+  "person": "christoph_safferling",
+  "name": "Christoph Safferling",
+  "identity": "Deutscher Straf- und Völkerrechtler, Professor an der FAU Erlangen-Nürnberg und Direktor der Internationalen Akademie Nürnberger Prinzipien",
+  "affiliation": "FAU Erlangen-Nürnberg (Professor für Straf- und Völkerrecht); Internationale Akademie Nürnberger Prinzipien (Direktor)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Safferling vertritt in Büchern ('Ohnmacht des Völkerrechts') und Medienauftritten ein konsequent rechtsstaatlich-menschenrechtliches und völkerstrafrechtliches Grundverständnis: Er fordert die universelle Durchsetzung des humanitären Völkerrechts und des Weltrechtsprinzips sowohl gegenüber dem russischen Angriffskrieg in der Ukraine als auch gegenüber völkerrechtswidriger Kriegsführung in Gaza sowie eine kritische Aufarbeitung von NS-Kontinuitäten in der deutschen Justiz (la […]). Parteipolitische (lr) oder wirtschafts- und sozialpolitische Positionierungen (ki) liegen nicht vor.",
+  "note": "Rechts- und Völkerrechtler ohne bekannte Parteimitgliedschaft; lr und ki bleiben mangels eigener öffentlicher Positionierungen null.",
+  "verified": [
+   "Lehrstuhlinhaber für Strafrecht, Strafprozessrecht, Internationales Strafrecht und Völkerrecht an der FAU Erlangen-Nürnberg",
+   "Direktor der Internationalen Akademie Nürnberger Prinzipien und Mitautor der Rosenburg-Studie zur NS-Vergangenheit des Bundesjustizministeriums",
+   "Zu Gast in Jung & Naiv #826 (Mai 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt die Bindung staatlicher Macht an die Nürnberger Prinzipien, universelle Menschenrechte und die internationale Strafgerichtsbarkeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bpb.de/shop/zeitschriften/apuz/voelkerrecht-2026/579961/geschichte-und-gegenwart-des-modernen-voelkerrechts/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert Teile der israelischen Kriegsführung im Gazastreifen als Überschreitung des humanitären Völkerrechts und mahnt universelle völkerstrafrechtliche Maßstäbe an.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/ausland/gaza-krieg-voelkerrechtler-christoph-safferling-ueber-die-folgen-von-merz-kritik-an-israel-a-09b6552a-0489-4d91-a0c7-52eba8e02266"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Wertet den russischen Angriffskrieg gegen die Ukraine als eklatanten Bruch des Völkerrechts und fordert die konsequente strafrechtliche Verfolgung der Kriegs- und Aggressionsverbrechen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/christoph-safferling-wie-das-voelkerrecht-den-frieden-schuetzt-accg-110818314.html"
+   }
+  ]
+ },
+ {
+  "person": "daniel_thym",
+  "name": "Daniel Thym",
+  "identity": "Staatsrechtler, Professor für Öffentliches Recht, Europa- und Völkerrecht an der Universität Konstanz (seit 2010), Migrationsrechtsexperte",
+  "affiliation": "Sachverständigenrat für Integration und Migration 2016–2022 (stellv. Vorsitz 2019–2022); Fachkommission Integrationsfähigkeit der Bundesregierung 2019–2021; keine Parteimitgliedschaft belegt (laut Wikipedia Beratungskontakte zur Fachebene von CDU/CSU)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: plädierte im Frühjahr 2025 (u. a. im Spiegel) ausdrücklich dafür, Menschenrechte im Asylbereich kontextbezogener und „weniger streng“ zu handhaben und notfalls die EMRK über Reformen oder Zusatzprotokolle anzupassen, um die staatliche Steuerungsfähigkeit bei Kontrollen, Transitzentren und Zurückweisungen wiederherzustellen; fordert zudem 2026 Strukturreformen bei Behörden und Abschiebungen sowie strengere Außengrenzen bei gleichzeitigen legalen Zugangswegen (KAS-Interview 2024).",
+  "note": "Ein-Themen-Positionierung aus wissenschaftlicher Politikberatung, daher Konfidenz niedrig und lr/ki offen. Zugleich klar rechtsstaatlich-differenziert: bewertete 2025 die Grenzzurückweisungen nach dem VG-Berlin-Beschluss mangels Begründung als „rechtlich riskant“ und nannte 2026 Friedrich Merz’ Ziel einer Rückkehr von 80 % der Syrer „völlig illusorisch“ bzw. „unrealistisch“.",
+  "verified": [
+   "Aussage zur weniger strengen Handhabung von Menschenrechten und möglichen EMRK-Reformen/Protokollen (Spiegel Frühjahr 2025, Verfassungsblog, HSS) bestätigt",
+   "Juristische Einordnung des VG-Berlin-Beschlusses zu Grenzzurückweisungen (Juni 2025, u. a. bei Ronzheimer und beck-aktuell) verifiziert",
+   "Einschätzung 2026, Kanzler Merz’ Rückkehrziel von 80 % der Syrer sei „völlig illusorisch“ bzw. „unrealistisch“, bestätigt (ZDFheute, NZZ)",
+   "Kritik im Frühjahr 2026 an ungelösten Strukturproblemen im deutschen Asyl-„Maschinenraum“ (Focus) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Plädiert für eine weniger rigide, kontextbezogene Handhabung menschenrechtlicher Standards im Asylrecht – notfalls über EMRK-Reformen oder Zusatzprotokolle –, um den staatlichen Steuerungsspielraum zu erweitern.",
+    "quote": "Wir müssen die Menschenrechte weniger streng handhaben",
+    "date": "2025",
+    "source": "https://www.spiegel.de/panorama/migration-experte-daniel-thym-fordert-haerteren-kurs-in-der-asylpolitik-a-48d16b94-e53e-4046-a38e-19559cbcac8c"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Ordnete die pauschalen Grenzzurückweisungen der Bundesregierung nach dem Eilbeschluss des VG Berlin (Juni 2025) als schlecht vorbereitet und „rechtlich riskant“ ein, hält Zurückweisungen nach Art. 72 AEUV aber bei solider Begründung grundsätzlich für prüfbar.",
+    "quote": "rechtlich riskant",
+    "date": "2025-06",
+    "source": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/dobrindt-zurueckweisungen-asylsuchende-grenze-urteil-vg-berlin-2025-06-03"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Betonte im Frühjahr 2026, sinkende Erstantragszahlen reichten nicht für eine echte Asylwende; erforderlich seien Strukturreformen im deutschen „Maschinenraum“ bei Ausländerbehörden, Gerichtsverfahren und Abschiebestrukturen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.focus.de/politik/asyl-problem-fast-geloest-migrationsexperte-daniel-thym-widerspricht-merz_c582d522-d10d-4e70-b90b-38f6f5cb2b80.html"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Bezeichnete 2026 Friedrich Merz’ Ziel einer Rückkehr von 80 % der Syrer als „völlig illusorisch“ und „unrealistisch“, da viele bereits eingebürgert oder fest im Arbeitsmarkt integriert seien.",
+    "quote": "völlig illusorisch",
+    "date": "2026",
+    "source": "https://www.zdfheute.de/politik/deutschland/syrien-rueckkehr-integration-abschiebung-deutschland-100.html"
+   }
+  ]
+ },
+ {
+  "person": "christian_duerr",
+  "name": "Christian Dürr",
+  "identity": "Deutscher Politiker (FDP); ehem. Vorsitzender der FDP-Bundestagsfraktion (2021–2025) und FDP-Bundesvorsitzender (Mai 2025 bis Frühjahr 2026), anschließend Wechsel in die Privatwirtschaft",
+  "affiliation": "FDP",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Christian Dürr war bis zum Bundestags-Ausscheiden der FDP im Februar 2025 Fraktionsvorsitzender und ab Mai 2025 bis Frühjahr 2026 Bundesvorsitzender der FDP, bevor er im Sommer 2026 in die Wirtschaft wechselte. Er steht für eine klar marktwirtschaftliche Reformpolitik (Entbürokratisierung, Steuersenkungen, Technologieoffenheit/E-Fuels, digitale Verwaltung), eine strikte Begrenzung irregulärer Migration (Asylprüfung außerhalb der EU, konsequente Rückführungen, Einwanderung in den Arbeitsmarkt statt in Sozialsysteme) sowie eine scharfe Abgrenzung von der AfD.",
+  "note": "Klassisch wirtschaftsliberaler FDP-Spitzenpolitiker der bürgerlichen Mitte-Rechts; in der Migrationspolitik ordnungsorientiert, zugleich klare demokratische Abgrenzung gegen die AfD. Blind-Audit-Abgleich: la von […] auf […] kalibriert (FDP-Bürgerrechtsliberalismus im Gleichgewicht mit strengerer Migrationssteuerung).",
+  "verified": [
+   "FDP-Bundesvorsitzender Mai 2025 bis Frühjahr 2026",
+   "Ehem. FDP-Bundestagsfraktionsvorsitzender (bis Feb. 2025)",
+   "Wechsel in die Privatwirtschaft (E-Fuels-Start-up) im Sommer 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die AfD scharf ab und bezeichnet deren Wirtschafts- und EU-Programm als schädlich für Deutschland",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp-nds.de/christian-duerr-der-migrationspolitik-darf-es-keine-trippelschritte-mehr-geben"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für strikte Begrenzung irregulärer Migration, Asylverfahren außerhalb der EU, konsequente Rückführungen und Fokus auf Arbeitsmarktmigration statt Sozialsysteme",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp.de/migrationspolitik-braucht-ein-umdenken"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert umfassende Wirtschaftswende mit Entbürokratisierung, Steuersenkungen, digitaler Verwaltung und marktwirtschaftlicher Technologieoffenheit",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp-nds.de/christian-duerr-der-migrationspolitik-darf-es-keine-trippelschritte-mehr-geben"
+   }
+  ]
+ },
+ {
+  "person": "oskar_lafontaine",
+  "name": "Oskar Lafontaine",
+  "identity": "Deutscher Politiker, ehemaliger Ministerpräsident des Saarlandes (1985–1998), ehemaliger SPD-Vorsitzender und Bundesfinanzminister (1998–1999), Mitbegründer von Die Linke und Unterstützer des BSW (ab Herbst 2026 umbenannt in Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft)",
+  "affiliation": "BSW (ehem. SPD, Die Linke)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Lafontaine prägte über Jahrzehnte als SPD-Linker, Linken-Mitbegründer und maßgeblicher Unterstützer des BSW ein klar sozialstaatliches, umverteilungsorientiertes Wirtschaftsprofil (höhere Löhne, starke Arbeitnehmerrechte, höhere Steuern für Vermögende und Großkonzerne, Ausbau des Sozialstaats; ki = […]). Gesellschafts- und migrationspolitisch vertritt er im BSW einen restriktiven, ordnungsorientierten Kurs zur deutlichen Begrenzung von Zuwanderung und Kürzung bzw. Umstellung von Sozialleistungen für Geflüchtete auf Sachleistungen (la = […]). Außenpolitisch lehnt er Waffenlieferungen an die Ukraine und Russland-Sanktionen strikt ab; im Sommer 2026 plädierte er zudem für eine Überwindung der pauschalen AfD-Brandmauer, was sein historisch linkes Gesamtprofil in Richtung eines „linkskonservativen“ Quer-Profils verschiebt (lr = […]).",
+  "note": "Langjährig vielfach dokumentiertes Spitzenpolitiker-Profil (SPD, Die Linke, BSW) mit Kombination aus klar linker Sozial-/Wirtschaftspolitik und restriktiver Migrations- sowie unorthodoxer Außen- und Brandmauer-Politik.",
+  "verified": [
+   "Ehemaliger Ministerpräsident des Saarlandes, SPD-Vorsitzender und Bundesfinanzminister",
+   "Mitbegründer von Die Linke und maßgeblicher Unterstützer des BSW (2024–2026)",
+   "Klar belegte Positionen zu Sozialstaat, Migration, Ukraine/Russland und AfD-Brandmauer bis 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Plädierte im Sommer 2026 für die Überwindung der pauschalen Brandmauer gegenüber der AfD und bezeichnete die AfD in Teilen der Außenpolitik (Ablehnung von Waffenlieferungen) als „links“.",
+    "quote": null,
+    "date": "2026-07",
+    "source": "https://www.ruhrbarone.de/von-willy-brandt-nach-magdeburg-oskar-lafontaine-und-das-bsw/274339/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Fordert eine deutliche Begrenzung und strengere Kontrolle von Zuwanderung sowie Leistungskürzungen bzw. Sachleistungen für Geflüchtete, um Sozialstaat und Arbeitsmarkt zu schützen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article161818446/Zuwanderung-Oskar-Lafontaine-fordert-konsequente-Steuerung.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Vertritt mit dem BSW eine klar sozialstaatliche und umverteilungsorientierte Wirtschaftspolitik (höhere Löhne, stabile Renten, stärkere Besteuerung von Vermögenden und Großkonzernen, Ausbau des Sozialstaats).",
+    "quote": null,
+    "date": "2025",
+    "source": "https://klexikon.zum.de/wiki/B%C3%BCndnis_Soziale_Gerechtigkeit_und_Wirtschaftliche_Vernunft"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Lehnt deutsche Waffenlieferungen an die Ukraine (u. a. Taurus), US-Mittelstreckenraketen und Wirtschaftssanktionen gegen Russland strikt ab und fordert Verhandlungen mit Russland; löste Anfang 2026 Kontroversen aus, als er „Russenhass“ moralisch mit Antisemitismus verglich.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.juedische-allgemeine.de/politik/lafontaine-sorgt-mit-aussage-zu-antisemitismus-fuer-empoerung/"
+   }
+  ]
+ },
+ {
+  "person": "markus_frohnmaier",
+  "name": "Markus Frohnmaier",
+  "identity": "AfD-Politiker, MdB, stellv. Vorsitzender der AfD-Bundestagsfraktion, Co-Landesvorsitzender AfD Baden-Württemberg, Spitzenkandidat zur Landtagswahl BW 2026",
+  "affiliation": "AfD; MdB seit 2017; JA-Bundesvorsitzender 2015–2018; Co-Landesvorsitzender BW seit 2022; stellv. Fraktionsvorsitzender seit 2025; Spitzenkandidat BW 2026",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: AfD-Spitzenfunktionär. la […]: forderte 2016 ein generelles Einreiseverbot für Muslime in die EU und eine Ausgangssperre für Flüchtlinge unter 50; Verfassungsschutz sah 2019 Verstöße gegen die Menschenwürdegarantie (Wikipedia-Quellenlage). ki […]: warb 2017 für 'Volkskapitalismus', ALG II teilweise als rückzahlbaren Kredit und Sozialleistungen für Ausländer erst nach zehn Beitragsjahren.",
+  "note": "Ausgeprägte Russland-Kontakte (Dugin 2015, Donezk/Krim-Reisen, Yalta-Forum-Komitee 2019; russisches Papier nannte ihn 'unter absoluter Kontrolle' – von ihm bestritten). Lehnt Waffenhilfe für Ukraine ab (außenpolitische Stance, nicht Achse). R1 übernommen.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt (Wikipedia)",
+   "R1-Achsen lr[…]/ki[…]/la[…] durch dokumentierte Positionen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Forderte 2016 ein generelles Einreiseverbot für Muslime in die EU und scharfe Restriktionen für Flüchtlinge",
+    "quote": null,
+    "date": "2016-12",
+    "source": "https://de.wikipedia.org/wiki/Markus_Frohnmaier"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Forderte stärkere Eigenverantwortung im Sozialstaat (ALG II teils als Darlehen) und Sozialleistungen für Ausländer erst nach langer Beitragszeit",
+    "quote": null,
+    "date": "2017-04",
+    "source": "https://de.wikipedia.org/wiki/Markus_Frohnmaier"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Lehnt Waffenhilfe für die Ukraine ab und pflegte auffällige Russlandkontakte",
+    "quote": null,
+    "date": "2022-03",
+    "source": "https://de.wikipedia.org/wiki/Markus_Frohnmaier"
+   }
+  ]
+ }
+]

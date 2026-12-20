@@ -1,0 +1,429 @@
+[
+ {
+  "person": "stephan_detjen",
+  "name": "Stephan Detjen",
+  "identity": "Deutscher Journalist und Jurist; langjähriger Chefkorrespondent von Deutschlandradio im Hauptstadtstudio, seit 2026 Frankreich-Korrespondent",
+  "affiliation": "Deutschlandradio (Chefredakteur Deutschlandfunk 2008–2012; Chefkorrespondent Hauptstadtstudio 2012–2025; Frankreich-Korrespondent seit 2026)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "lr/ki None: Detjen ist Journalist/Korrespondent ohne Parteibindung oder konsistentes wirtschafts-/parteiideologisches Programm; Kommentierungen betreffen vor allem Rechtsstaat, Medien- und Außenpolitik. la […] (niedrig): öffentlich verteidigt er rechtsstaatliche/Meinungsfreiheits-Positionen (Buch 'Die Zauberlehrlinge' gegen 'Rechtsbruch'-Narrativ in der Flüchtlingspolitik; Kritik an BDS-Bundestagsbeschluss wegen Meinungsfreiheit/Überdehnung des Antisemitismusbegriffs) und mahnt völkerrechts-/menschenrechtsbasierte Korrekturen der Nahostpolitik an; dies begründet eine vorsichtig liberal-rechtsstaatliche Zuordnung, aber kein breites Aktivistenprofil. ip […] (Konfidenz mittel): Laut einer Kolumne in der Jüdischen Allgemeinen sagte Detjen in einem Deutschlandfunk-Kommentar (Herbst 2025), Israel sei in Regierung und Armee »auch zu einem Staat der Täter« geworden, und deutsche Politiker erkennten die Realität des israelischen Vorgehens in Gaza nicht an. Das ist eine deutlich israelkritische Haltung zur Gaza-Kriegsführung und zur deutschen Israelpolitik. Den Originalkommentar beim Deutschlandfunk habe ich nicht gefunden. Die Zitate stammen aus einer ihm gegenüber feindseligen Meinungsquelle, deshalb nur mittlere Sicherheit.",
+  "note": "Journalist mit meinungsstarken Kommentaren (Rechtsstaat, Israel/Palästina, Meinungsfreiheit), daher nicht n.e.; Achsen außer la bleiben null mangels belastbarer Eigenposition. Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.4. Einschränkend: Keine gegenläufigen Belege gefunden. Die Belege stammen ausschließlich aus kritischen Kommentaren der Jüdischen Allgemeinen; die Originaltexte habe ich nicht eingesehen.",
+  "verified": [
+   "Deutschlandradio-Journalist, früher Chefredakteur Deutschlandfunk",
+   "Co-Autor von 'Die Zauberlehrlinge. Der Streit um die Flüchtlingspolitik und der Mythos vom Rechtsbruch' (2019)",
+   "Kritische DLF-Kommentare zu BDS-Beschluss und deutscher Nahostpolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert den BDS-Beschluss des Bundestages als problematische Einschränkung politisch begründeter Kritik und warnt vor einer Überdehnung des Antisemitismusbegriffs.",
+    "quote": null,
+    "date": "2019-2024",
+    "source": "https://www.deutschlandfunk.de/kommentar-israelkritik-antisemitismus-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Forderte eine Korrektur der deutschen Israel-Politik im Gaza-Krieg mit stärkerer Distanz zur Netanjahu-Regierung und Betonung humanitärer/völkerrechtlicher Maßstäbe.",
+    "quote": "Deutschland muss seine Nahostpolitik korrigieren.",
+    "date": "2024-03-09",
+    "source": "https://www.deutschlandfunk.de/deutschland-nahostpolitik-korrektur-gazastreifen-israel-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Verteidigt die Rechtmäßigkeit der deutschen Flüchtlingspolitik von 2015 gegen den Vorwurf des Rechtsbruchs und argumentiert rechtsstaatlich.",
+    "quote": null,
+    "date": "2019",
+    "source": "https://de.wikipedia.org/wiki/Stephan_Detjen"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Im Deutschlandfunk-Kommentar zur deutschen Israelpolitik sagte er laut JA, Israel sei »auch zu einem Staat der Täter in seiner Regierung und Armee geworden«; das Weinen von Kanzler Merz zur Schoah zeige die »Selbstverblendung Deutschlands«; deutsche Politiker erkennten die Realität in Gaza nicht an (nur über eine kritische Kolumne belegt).",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.juedische-allgemeine.de/meinung/wiederholungstaeter-2/"
+   }
+  ]
+ },
+ {
+  "person": "reiner_holznagel",
+  "name": "Reiner Holznagel",
+  "identity": "Politikwissenschaftler, seit 2012 Präsident des Bundes der Steuerzahler (BdSt)",
+  "affiliation": "Präsident Bund der Steuerzahler (seit 2012); früher Pressesprecher der CDU Mecklenburg-Vorpommern (Anstellung, Parteimitgliedschaft nicht belegt)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: vertritt, der Staat habe 'kein Einnahmen-, sondern ein Ausgabenproblem', fordert Wachstum durch Anreize für Leistung statt staatliche Ausgaben, vollständige Abschaffung des Soli, harte Ausgabenprioritäten und lehnt Vermögensteuer ab (BdSt/Heidelberg24/turi2).",
+  "note": "Frühere Tätigkeit als CDU-Pressesprecher ist eine Anstellung; aktuelle Parteimitgliedschaft nicht belegt, daher lr null. R[…] übernommen.",
+  "verified": [
+   "R1-Identität/Rolle bestätigt",
+   "R1-ki[…] durch BdSt-Positionen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt höhere Steuern/Vermögensteuer ab, fordert Soli-Abschaffung und strikte Ausgabenbegrenzung",
+    "quote": null,
+    "date": "2025-04",
+    "source": "https://steuerzahler.de/aktuelles/detail/wir-brauchen-knallharte-prioritaeten/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert Wachstum durch Leistungsanreize und weniger staatliche Ausgaben statt neuer Staatsprogramme",
+    "quote": null,
+    "date": "2025-06",
+    "source": "https://www.heidelberg24.de/politik-und-wirtschaft/reiner-holznagel-wachstum-durch-anreize-fuer-leistung-nicht-durch-staatliche-ausgaben-zr-94280766.html"
+   }
+  ]
+ },
+ {
+  "person": "markus_krall",
+  "name": "Markus Krall",
+  "identity": "Deutscher Volkswirt, Buchautor, ehemaliger Geschäftsführer der Degussa Goldhandel GmbH, Gründer der Atlas-Initiative und Politiker",
+  "affiliation": "Bündnis Deutschland (seit 2024; zuvor WerteUnion)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Krall zählt zu den profiliertesten rechtslibertären und radikal-marktwirtschaftlichen Akteuren in Deutschland. Er war an der Gründung der Partei WerteUnion beteiligt (Austritt Februar 2024), trat im Spätsommer 2024 Bündnis Deutschland bei und unterstützte die Partei im Bundestagswahlkampf. Über seine „Atlas-Initiative“ und Publikationen fordert er einen radikalen Staatsabbau, die Abschaffung großer Teile des Sozialstaats, drastische Steuersenkungen und lehnt die Klimapolitik sowie den menschengemachten Klimawandel ab. Gesellschaftlich-politisch vertritt er eine harte Anti-Migrations-Linie, kritisiert die „Brandmauer“ der Union und forderte den Ausschluss staatlicher Transferleistungsempfänger vom Wahlrecht.",
+  "note": "Langjährig dokumentiertes rechtslibertäres bis stark rechtskonservatives Profil mit Parteimitgliedschaft (Bündnis Deutschland, ehem. WerteUnion) und eigener politischer Initiative (Atlas-Initiative).",
+  "verified": [
+   "Mitglied von Bündnis Deutschland (seit 2024), zuvor Mitgründer/Mitglied der WerteUnion (Austritt Feb. 2024)",
+   "Initiator und Vorstand der Atlas-Initiative",
+   "Fordert massiven Staatsabbau, Kürzung des Sozialstaats und Wahlrechtseinschränkung für Transferempfänger (Wikipedia, Lobbypedia, Bündnis Deutschland)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Forderte öffentlich, Bezieher staatlicher Transferleistungen und Subventionen vom Wahlrecht auszuschließen (Wahlrecht nur für Netto-Steuerzahler).",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=Pxikh4_adOM"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Lehnt die geltende Klimapolitik sowie den wissenschaftlichen Konsens zum menschengemachten Klimawandel ab.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Markus_Krall"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert strikten Grenzschutz, Streichung von Sozialleistungen für Migranten ohne Beitragsleistung und restriktive Zuwanderung nach ökonomischer Nützlichkeit.",
+    "quote": null,
+    "date": null,
+    "source": "https://lobbypedia.de/wiki/Atlas-Initiative"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Hält den deutschen Sozialstaat in seiner jetzigen Form für unfinanzierbar und schädlich; fordert radikalen Staatsabbau.",
+    "quote": null,
+    "date": null,
+    "source": "https://buendnis-deutschland.de/markus-krall-ist-mitglied-bei-buendnis-deutschland/"
+   }
+  ]
+ },
+ {
+  "person": "miriam_rehm",
+  "name": "Miriam Rehm",
+  "identity": "Österreichische Ökonomin, Professorin für Sozioökonomie (Empirische Ungleichheitsforschung) an der Universität Duisburg-Essen und Mitglied des österreichischen Fiskalrates",
+  "affiliation": "Universität Duisburg-Essen, Institut für Sozioökonomie (Professorin seit 2019); Österreichischer Fiskalrat (Mitglied seit 2019); früher Arbeiterkammer Wien (2011–2018)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Als parteiunabhängige Wissenschaftlerin nimmt Rehm keine parteipolitische Selbstverortung vor (lr: null). Wirtschafts- und fiskalpolitisch (ki: […]) vertritt sie in Bundestags-Stellungnahmen, Fachaufsätzen und Interviews eine klar linkskeynesianisch-umverteilungsorientierte Linie: Sie plädiert für die Wiedereinführung einer progressiven Vermögensteuer und Erbschaftsteuerreformen, kritisiert regressive Steuerprivilegien bei Kapital- und Immobilienvermögen, warnt vor Austeritätspolitik in Krisenzeiten und fordert öffentliche Investitionen in soziale Infrastruktur. Gesellschaftspolitisch (la: […]) setzt sie sich prononciert für feministische Ökonomie, den Abbau des Gender Wealth Gap, Gender-Budgeting, die Aufwertung und Umverteilung unbezahlter Care-Arbeit sowie eine sozial gerechte Klimatransformation ein.",
+  "note": "Obwohl ihre Forschung eng an die Arbeiterkammer Wien und progressive ökonomische Netzwerke anknüpft, bleibt lr mangels Parteimitgliedschaft oder Mandat gemäß Methodik null.",
+  "verified": [
+   "Seit 2019 Professorin für Sozioökonomie mit Schwerpunkt Empirische Ungleichheitsforschung an der Universität Duisburg-Essen sowie Mitglied des österreichischen Fiskalrates",
+   "Von 2011 bis 2018 Referentin für Wirtschaftswissenschaft und Statistik in der Arbeiterkammer Wien",
+   "Gast bei Jung & Naiv Folge #859 am 23. Oktober 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Fordert eine geschlechtergerechte Finanz- und Wirtschaftspolitik (Gender-Budgeting) sowie strukturelle Maßnahmen gegen den Gender Wealth Gap und die ungleiche Verteilung unbezahlter Sorgearbeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.uni-due.de/soziooekonomie/rehm.php"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Warnt vor einseitiger staatlicher Sparpolitik (Austerität) in wirtschaftlichen Schwächephasen und fordert öffentliche Zukunftsinvestitionen in soziale Infrastruktur und Care-Berufe.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.diskurs-wissenschaftsnetz.at/wp-content/uploads/2025/05/Medienmappe-Budgetkonsolidierung.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Befürwortet in Sachverständigen-Stellungnahmen die Wiedereinführung einer progressiven Nettovermögensteuer mit hohen Freibeträgen sowie den Abbau regressiver Steuerprivilegien bei Kapital- und Immobilienvermögen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bundestag.de/resource/blob/833960/05-Rehm.pdf"
+   }
+  ]
+ },
+ {
+  "person": "ulrike_herrmann",
+  "name": "Ulrike Herrmann",
+  "identity": "Deutsche Wirtschaftsjournalistin und Autorin; Wirtschaftskorrespondentin der taz, bekannt für wachstumskritische und ordoliberalismuskritische Positionen",
+  "affiliation": "taz (Wirtschaftskorrespondentin); Autorin (u.a. 'Der Sieg des Kapitals', 'Das Ende des Kapitalismus')",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […] / la […]: Herrmann begründet in „Das Ende des Kapitalismus“ (2022) einen kontrollierten Rückbau von Wachstum mit staatlicher Lenkung; gesellschaftspolitisch progressiv-demokratisch. lr bleibt ohne Parteibindung null.",
+  "note": "Audit 2: lr ([…]) ohne Parteibezug auf null; Konfidenz hoch → mittel.",
+  "verified": [
+   "Wirtschaftskorrespondentin der taz",
+   "Autorin von 'Das Ende des Kapitalismus' (2022) und 'Der Sieg des Kapitals' (2013)",
+   "Studierte Volkswirtschaft und Geschichte, Banklehre bei der Commerzbank"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert Kapitalismus und Marktwachstumszwang als ökologisch und sozial untragbar und argumentiert für eine postkapitalistische, stärker geplante Wirtschaftsordnung.",
+    "quote": null,
+    "date": "2022-2026",
+    "source": "https://www.kiwi-verlag.de/autor/ulrike-herrmann-4003207"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Sieht wirksamen Klimaschutz als unvereinbar mit grünem Wachstum und fordert demokratisch legitimierte staatliche Steuerung von Produktion und Konsum.",
+    "quote": null,
+    "date": "2022-2026",
+    "source": "https://de.wikipedia.org/wiki/Ulrike_Herrmann"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert neoliberale Ungleichheit und befürwortet Umverteilung sowie stärkere öffentliche Kontrolle wirtschaftlicher Prioritäten.",
+    "quote": null,
+    "date": "2013-2026",
+    "source": "https://taz.de/Ulrike-Herrmann/!a37/"
+   }
+  ]
+ },
+ {
+  "person": "maral_koohestanian",
+  "name": "Maral Koohestanian",
+  "identity": "Deutsch-iranische Politikerin (Volt), Wiesbadener Dezernentin und Stadträtin sowie bundesweite Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025",
+  "affiliation": "Volt Deutschland (Spitzenkandidatin zur Bundestagswahl 2025); Landeshauptstadt Wiesbaden (Dezernentin und hauptamtliche Stadträtin für Smart City, Europa und Ordnung, seit 2023)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Maral Koohestanian steht als Spitzenkandidatin von Volt Deutschland zur Bundestagswahl 2025 für einen progressiv-sozialliberalen, europäisch-föderalistischen Reformkurs links der bürgerlichen Mitte (lr […]). Wirtschafts- und fiskalpolitisch verbindet sie Forderungen nach einer Reform der Schuldenbremse für grüne Zukunftsinvestitionen, Streichung klimaschädlicher Subventionen, Reformen bei Vermögens-/Erbschaftssteuern und existenzsichernden Sozialmodellen mit marktorientierter Innovationsförderung, Bürokratieabbau und radikaler Verwaltungsdigitalisierung nach estnischem Vorbild (ki […]). Gesellschafts- und migrationspolitisch verteidigt sie offensiv Vielfalt, doppelte Staatsbürgerschaft, eine humanitäre europäische Asylpolitik sowie eine strikte Abgrenzung gegen AfD-Narrative und den Unionskurs unter Friedrich Merz (la […]).",
+  "note": "Repräsentiert das charakteristische sozialliberale Profil von Volt: gesellschafts-, migrations- und europapolitisch stark progressiv (la […]), wirtschaftspolitisch eine Mischung aus öffentlichen Transformationsinvestitionen und digital-unternehmerischer Modernisierung (ki […]).",
+  "verified": [
+   "1992 geborene deutsch-iranische Juristin/Politikerin; seit 2023 hauptamtliche Stadträtin und Dezernentin für Smart City, Europa und Ordnung in Wiesbaden",
+   "Bundesweite Spitzenkandidatin der paneuropäischen Partei Volt Deutschland für die Bundestagswahl 2025",
+   "Gast bei Jung & Naiv #752 (Februar 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Plädiert für den Ausbau der Europäischen Union zu einer föderalen politischen Demokratie ohne nationale Vetoblockaden und für die Übertragung europäischer Best-Practice-Modelle auf Deutschland.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://voltdeutschland.org/neuigkeiten/maral-koohestanian-fuehrt-volt-in-die-bundestagswahl-2025"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Wendet sich scharf gegen die Übernahme rechtspopulistischer Migrationsrhetorik durch die Union unter Friedrich Merz, bekennt sich zu Deutschland als vielfältigem Einwanderungsland und fordert eine humanitäre, geordnete europäische Asylpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://volteuropa.org/volt-in-the-press"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Reform der Schuldenbremse sowie Anpassungen bei Vermögens- und Erbschaftssteuern und den Abbau klimaschädlicher Subventionen, um öffentliche Investitionen in Infrastruktur, Bildung und Klimaneutralität zu finanzieren.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://voltdeutschland.org/maral-koohestanian"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Setzt auf klimaintelligentes Wachstum, Bürokratieabbau, Start-up-Förderung und eine konsequente Digitalisierung der öffentlichen Verwaltung nach estnischem Vorbild.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://voltdeutschland.org/neuigkeiten/maral-koohestanian-fuehrt-volt-in-die-bundestagswahl-2025"
+   }
+  ]
+ },
+ {
+  "person": "quinn_slobodian",
+  "name": "Quinn Slobodian",
+  "identity": "Kanadischer Zeithistoriker und Politikwissenschaftler; Professor für Internationale Geschichte (Boston University); Autor zu Neoliberalismus und rechter Politökonomie",
+  "affiliation": "Boston University (Professor of International History, seit 2024; zuvor Wellesley College/Harvard u. a.)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […] / la […]: Slobodian kritisiert in „Globalists“, „Crack-Up Capitalism“ und „Hayek's Bastards“ (2025) die neoliberale Abschirmung von Eigentum und Märkten gegen demokratische Umverteilung (ki […]) sowie die Allianz von Marktradikalen und Rechtslibertären mit Ethnonationalismus, Rassenlehren und Autoritarismus (la […]). Als parteiloser Historiker ohne nationale Parteibindung bleibt lr analog zu Isabella Weber und Miriam Rehm auf null.",
+  "note": "Audit-Korrektur: lr mangels Parteibindung auf null harmonisiert; defekten e-ir.info-Link durch Zone-Books/Jacobin-Quelle ersetzt.",
+  "verified": [
+   "Kanadischer Historiker, Professor an der Boston University",
+   "Autor von Globalists (2018), Crack-Up Capitalism (2023), Hayek's Bastards (2025)",
+   "Forschungsschwerpunkte: Neoliberalismus, Globalismus, rechte/libertäre Politökonomie"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt demokratische Selbstbestimmung und kritisiert rechte/libertäre Projekte, die demokratische Rechte und Schutzmechanismen zugunsten von Kapitalmacht abbauen wollen.",
+    "quote": null,
+    "date": "2023-2025",
+    "source": "https://www.thenation.com/article/culture/quinn-slobodian-crack-capitalism-interview/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert Neoliberalismus und Marktradikalismus als politisches Projekt zur Entdemokratisierung und zur Abschirmung von Märkten gegen kollektive Gestaltung.",
+    "quote": "What angers me about neoliberalism... is its investment in distancing people from a sense that they can transform the conditions of their own lives.",
+    "date": "2023-05-17",
+    "source": "https://www.zonebooks.org/reviews-slobodian-hayeks-bastards-jacobin"
+   }
+  ]
+ },
+ {
+  "person": "andreas_roedder",
+  "name": "Andreas Rödder",
+  "identity": "Historiker (Universität Mainz), Gründer der Denkfabrik R21, ehemaliger Vorsitzender der CDU-Grundwertekommission",
+  "affiliation": "CDU-Mitglied; Vorsitz Fachkommission/Grundwertekommission der CDU 2022 – Rücktritt 26.09.2023; Gründer Denkfabrik R21",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Mitglied und bis 2023 Leiter der CDU-Grundwertekommission; konservativer Vordenker ('Konservativ 21.0'). la […]: kritisiert die Brandmauer zur AfD als 'eisernen Käfig' und zeigte Offenheit für von AfD tolerierte CDU-Minderheitsregierung (ZDF/Schwäbische 2023). ki […]: kritisierte 2025 die Union-SPD/Grünen-Einigung beim Schuldenpaket als Verhinderung eines Politikwechsels (Apollo News 2025).",
+  "note": "Rücktritt 2023 nach Kritik an Minderheitsregierungs-Vorschlag; deutete 2025 laut JF CDU-Austritt an. ki-Beleg schwächer (ein Medium), daher Gesamtvertrauen mittel. R1 übernommen.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt (ZDF/Wikipedia-Kontext)",
+   "R1-lr[…]/ki[…]/la[…] durch Brandmauer-Kritik und Schuldenpaket-Kritik gestützt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert die starre Brandmauer zur AfD und ist offen für taktische parlamentarische Kooperation/Minderheitsregierung",
+    "quote": null,
+    "date": "2023-07",
+    "source": "https://www.zdfheute.de/politik/deutschland/interview-roedder-cdu-brandmauer-afd-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert das Schuldenpaket von Union/SPD/Grünen als Abkehr von fiskalischem Politikwechsel",
+    "quote": null,
+    "date": "2025-03",
+    "source": "https://apollo-news.net/historiker-andreas-roedder-ueber-die-cdu-die-einigung-der-union-mit-spd-und-gruenen-pulverisiert-einen-politikwechsel/"
+   }
+  ]
+ },
+ {
+  "person": "marc_friedrich",
+  "name": "Marc Friedrich",
+  "identity": "Deutscher Finanz- und Wirtschaftspublizist, Sachbuchautor, YouTuber und Kolumnist (u. a. Focus Online)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Friedrich vertritt seit Jahren eine dezidiert wirtschaftslibertäre und systemkritische Linie: Er kritisiert das Fiat-Geldsystem und die EZB-Politik fundamental, bewirbt Bitcoin und Sachwerte als Schutz vor staatlicher Enteignung und fordert über 250 Mrd. Euro Staatsausgabenkürzungen (u. a. bei Bürgergeld, Klimasubventionen, Entwicklungshilfe, EU-Zahlungen), massiven Bürokratieabbau sowie eine schrittweise sinkende Flat Tax. Politisch greift er etablierte Parteien pauschal an und bewegt sich im rechtslibertären Diskurs, weist aber eine Nähe zur AfD öffentlich von sich. Gesellschaftspolitisch mischt er Kritik an Corona-Maßnahmen und „Cancel Culture“ mit ökonomisch begründeter Kritik an Zuwanderung in die Sozialsysteme.",
+  "note": "la bleibt null, da Grundrechtskritik an Corona-Maßnahmen (eher freiheitlich) und Kritik an Zuwanderung in den Sozialstaat kein eindeutiges Gesamtbild auf der Liberal-Autoritär-Achse ergeben.",
+  "verified": [
+   "Kein Parteiamt; weist AfD-Nähe öffentlich zurück (SWP)",
+   "Fordert Flat Tax, über 250 Mrd. € Einsparungen und massiven Staatsabbau (Wikipedia, Focus)",
+   "Scharfe Kritik an EZB, Fiat-Geld, Corona-Maßnahmen und etablierten Parteien"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Fordert deutliche Kürzungen bei Bürgergeld, Subventionen, Entwicklungshilfe und Staatsapparat.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Marc_Friedrich"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine im Grundgesetz verankerte, schrittweise sinkende Flat Tax sowie Einsparungen von über 250 Mrd. Euro im Staatshaushalt.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Marc_Friedrich"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Lehnt das Fiat-Geldsystem und die EZB-Geldpolitik ab; plädiert für Deregulierung, Staatsabbau und dezentrales Geld (Bitcoin/Sachwerte).",
+    "quote": null,
+    "date": null,
+    "source": "https://www.btc-echo.de/news/marc-friedrich-bitcoin-liebe-politik-betrug-217748/"
+   }
+  ]
+ },
+ {
+  "person": "noam_petri",
+  "name": "Noam Petri",
+  "identity": "Medizinstudent (Charité Berlin), Publizist und Aktivist; ehem. Vizepräsident der Jüdischen Studierendenunion Deutschland (JSUD, bis Anfang 2025); Co-Autor (mit Franziska Sittig) von 'Die intellektuelle Selbstzerstörung' (ibidem, Juli 2025)",
+  "affiliation": "Mitglied der Jungen Liberalen (JuLis, FDP-Jugendorganisation; belegt über Apollo News 2023 und WELT Aug. 2025); ehem. Vizepräsident der JSUD (bis Anfang 2025)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Mitglied der Jungen Liberalen (FDP-Jugendorganisation, neben Apollo News 2023 nun auch durch WELT Aug. 2025 als Zweitquelle bestätigt); positioniert sich publizistisch klar im bürgerlich-liberalen Lager, kritisiert eine Anpassung von Union und FDP an eine 'linke kulturelle Hegemonie' (WELT, Aug. 2025) und ruft im Cicero-Podcast zum Bruch jüdischer Menschen mit der politischen Linken auf. Zu Wirtschafts- und Sozialpolitik (ki) sowie allgemeiner Gesellschafts- und Sicherheitspolitik jenseits des Hochschul- und Antisemitismuskontexts (la) keine belastbaren eigenständigen Positionen.",
+  "note": "Korrektur R1: JuLis-Mitgliedschaft war in R1 nur über Apollo News 2023 belegt ('nicht anderweitig bestätigt') und ist nun durch WELT (Aug. 2025) bestätigt (keine gesonderte FDP-Parteimitgliedschaft belegt); JSUD-Vizepräsidentschaft endete Anfang 2025; Buch 'Die intellektuelle Selbstzerstörung' erschien im Juli 2025 im ibidem-Verlag. Konfidenz von 'niedrig' auf 'mittel' angehoben (bei weiter nur einer vergebenen Achse lr).",
+  "verified": [
+   "R1-Angabe JuLis-Mitgliedschaft durch Zweitquelle bestätigt (WELT, Aug. 2025)",
+   "R1-Identität als Medizinstudent (Charité), ehem. JSUD-Vizepräsident (bis Anfang 2025) und Buch-Co-Autor (Juli 2025) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert eine Anpassung bürgerlicher Parteien an eine 'linke kulturelle Hegemonie' und warnt vor einer 'woke-islamistischen Allianz' an westlichen Universitäten",
+    "quote": "Union und die FDP fürchten Shitstorm, haben sich an linke kulturelle Hegemonie angepasst.",
+    "date": "2025-08",
+    "source": "https://www.welt.de/politik/deutschland/plus688b4598eba40421e07df874/islamistisch-linke-allianz-union-und-die-fdp-fuerchten-shitstorm-haben-sich-an-linke-kulturelle-hegemonie-angepasst.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Prangert Antisemitismus und Israelhass an deutschen Hochschulen seit dem 7. Oktober 2023 an und fordert konsequenteres Durchgreifen von Universitätsleitungen und Politik gegen Terrorverherrlichung auf dem Campus",
+    "quote": null,
+    "date": null,
+    "source": "https://www.nzz.ch/feuilleton/antisemitismus-an-deutschen-unis-nicht-einmal-mehr-ein-hauch-von-gegenwehr-ld.1841273"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert aus politischer Korrektheit motiviertes Wegschauen bei Antisemitismus aus islamistischen und Teilen migrantischer Milieus sowie verfehlte Integrationsdiskurse",
+    "quote": null,
+    "date": null,
+    "source": "https://www.cicero.de/innenpolitik/muslimischer-antisemitismus-hitler-hat-euch-vergessen-zu-vergasen-rief-mir-mein-gegenspieler-zu"
+   }
+  ]
+ }
+]

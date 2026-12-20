@@ -1,0 +1,466 @@
+[
+ {
+  "person": "nadia_zaboura",
+  "name": "Nadia Zaboura",
+  "identity": "Deutsch-palästinensische Kommunikations- und Politikwissenschaftlerin, Medienkritikerin, Publizistin und Politik-/Kommunikationsberaterin",
+  "affiliation": "Selbstständig (Beratung/Moderation/Wissenschaft); Co-Autorin \"Medien zwischen Macht und Ohnmacht\" (2025)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Zaboura vertritt in publizistischen und wissenschaftlichen Beiträgen eine klar menschenrechts- und völkerrechtszentrierte, macht- und diskriminierungskritische Position (u. a. zur deutschen Nahost-Berichterstattung), fordert Gleichheitsstandards, Schutz von Pressefreiheit/Minderheitenperspektiven und kritisiert Doppelstandards/entmenschlichende Rahmungen; dies belegt ein deutlich bürgerrechtlich-liberales/egalitäres Gesellschaftsverständnis. lr/ki: keine belastbare parteipolitische oder wirtschafts-/sozialpolitische Eigenverortung gefunden (Fokus Medienethik, Nahost, Antirassismus, Journalismus).",
+  "note": "Teilweise Einordnung nur auf la; keine Parteizugehörigkeit belegt. Stances zu Israel/Palästina sind primär medien- und völkerrechtsbezogen.",
+  "verified": [
+   "Kommunikationswissenschaftlerin/Medienkritikerin/Publizistin (eigene Website/Profil)",
+   "Co-Autorin von \"Medien zwischen Macht und Ohnmacht. Wie Journalismus Vertrauen zurückgewinnen kann\" (2025)",
+   "Öffentliche medienkritische Positionen zur deutschen Berichterstattung über Israel/Palästina (u. a. taz, re:publica, KNA-Mediendienst, Interviews)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Betont Pressefreiheit, journalistische Integrität und den Schutz gleicher Menschenwürde als Grundlage demokratischer Öffentlichkeit.",
+    "quote": "Der ideale Journalismus ... ist fest verankert im Völkerrecht, Menschenrecht und der Menschenwürde als zivilisatorische Errungenschaften.",
+    "date": "2025-10-20",
+    "source": "https://taz.de/Autorin-zu-Vertrauensverlust-in-Medien/!6117949/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert eine einseitige, völkerrechtlich inkonsistente deutsche Medien- und Politikdebatte zu Israel/Palästina und fordert eine menschenrechts- und völkerrechtsbasierte, kontextualisierte Berichterstattung ohne Doppelstandards.",
+    "quote": "Es ist ein Dienst der Kontrolle von Macht – egal wer sie ausübt und ohne Doppelstandards.",
+    "date": "2025-10-20",
+    "source": "https://taz.de/Autorin-zu-Vertrauensverlust-in-Medien/!6117949/"
+   }
+  ]
+ },
+ {
+  "person": "armin_petschner_multari",
+  "name": "Armin Petschner-Multari",
+  "identity": "Politikberater, Kampagnenstratege und Publizist (geb. 1989); Gründer der konservativen Denkfabrik und Kampagnenplattform \"The Republic\" (Ende 2021) sowie der Berlin Campaign Conference",
+  "affiliation": "Langjähriges CSU-Mitglied (WELT-Porträt Nov. 2026, Zitat: \"Ich bin CSU pur. CSU bis zum Umfallen.\"); früher Social-Media-Leiter der CSU-Landesgruppe im Bundestag (#CSYOU) und laut Wikipedia Berater der CDU-Führung unter Merz/Linnemann; früher Münchner Sicherheitskonferenz; Autor/Gast u. a. bei WELT und Nius",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: CSU-Verwurzelung, frühere Arbeit für die CSU-Landesgruppe im Bundestag, Beratung der CDU-Führung sowie publizistische Positionierung am konservativen Flügel der Union. la […]: tritt offensiv für eine deutsche Leitkultur statt multikultureller Parallelgesellschaften und eine härtere Gangart bei Migration und innerer Sicherheit ein, positioniert 'The Republic' gegen einen als 'links-woke' kritisierten Zeitgeist und kritisiert eine starre Handhabung der 'Brandmauer' ohne inhaltliche Auseinandersetzung (plädiert teils für bürgerlichen bzw. 'ordentlichen Rechtspopulismus').",
+  "note": "Korrektur R1: CSU-Zugehörigkeit/-Mitgliedschaft durch WELT-Berichterstattung ('CSU bis zum Umfallen') belegt; R1 hatte eine formelle Parteimitgliedschaft als nicht belegt geführt. Wirtschaftspolitisch weiterhin überwiegend Fremdeinschätzung (liberal-konservativ/wirtschaftsliberaler Unionsflügel), daher ki weiter null. Vernetzung von The Republic mit US-Republikanern und Orientierung an US-Kampagnenstrategien von Kritikern (u. a. DLF, Tagesspiegel, Lobbycontrol) hervorgehoben.",
+  "verified": [
+   "Gründung von 'The Republic' (Ende 2021) und frühere Social-Media-Tätigkeit für die CSU-Landesgruppe (#CSYOU) bestätigt",
+   "CSU-Mitgliedschaft ('Ich bin CSU pur. CSU bis zum Umfallen.') über WELT sowie Forderung nach 'ordentlichem Rechtspopulismus' (based.-Podcast Nov. 2023) bestätigt (Korrektur zu R1)",
+   "Forderungen nach Leitkultur, härterer Migrations-/Sicherheitspolitik sowie Kritik an starrer Brandmauer über WELT, DLF und Tagesspiegel bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert eine starre Handhabung der 'Brandmauer' zur AfD ohne inhaltliche Auseinandersetzung und plädiert dafür, Themen wie Migration und innere Sicherheit offensiv durch die Union zu besetzen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/videos/video68f0e162eb3cf3eedf197c67/armin-petschner-multari-die-brandmauer-ist-als-politisches-konzept-jetzt-an-ihre-grenzen-gestossen.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Plädiert für die Stärkung einer deutschen Leitkultur statt multikultureller Parallelgesellschaften und versteht 'The Republic' als bürgerlich-konservatives Gegengewicht gegen einen als 'links-woke' kritisierten Zeitgeist.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.welt.de/debatte/kommentare/plus249153768/CDU-Haertere-Migrationspolitik-Das-Ziel-heisst-nicht-Multikulti-sondern-Leitkultur.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert eine deutlich härtere Gangart der Union in der Migrations- und inneren Sicherheitspolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/debatte/kommentare/plus249153768/CDU-Haertere-Migrationspolitik-Das-Ziel-heisst-nicht-Multikulti-sondern-Leitkultur.html"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Pflegt enge Netzwerke im republikanischen Spektrum der USA und nutzt US-inspirierte Kampagnenstrategien für 'The Republic', kritisiert jedoch laut R1 Trumps Vernachlässigung der transatlantischen Beziehungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/unionsnahe-agentur-the-republic-konservative-kampagnen-im-100.html"
+   }
+  ]
+ },
+ {
+  "person": "aladin_el_mafaalani",
+  "name": "Aladin El-Mafaalani",
+  "identity": "Soziologe; seit April 2024 Professor für Migrations- und Bildungssoziologie an der TU Dortmund (zuvor ab 2019 Universität Osnabrück); Autor u. a. von „Das Integrationsparadox“ (2018), „Mythos Bildung“ (2020), „Wozu Rassismus?“ (2021), „Kinder – Minderheit ohne Schutz“ (2025) und „Misstrauensgemeinschaften“ (11/2025)",
+  "affiliation": "Abteilungsleiter Integration im NRW-Integrationsministerium 2018–2019 (unter FDP-Minister Joachim Stamp); Mitglied im Rat für Migration; Mitgründer von PEN Berlin; keine Parteimitgliedschaft bekannt",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […]: Über rein soziologische Analyse hinaus vertritt er klare finanz- und sozialpolitische Forderungen – er fordert ein „Sondervermögen Bildung“ sowie massive staatliche Investitionen in Kitas, Schulen, sozialen Wohnungsbau und Infrastruktur und kritisiert die strikte Schuldenbremse scharf als „Sparfetisch“ („Sparen für Dumme“). la […]: Vertritt klar das Leitbild einer pluralistischen, „superdiversen“ Einwanderungsgesellschaft, warnt vor politischer „Migrationspanik“ und kritisiert symbolische Abschottung („Mauern bauen“) und dauerhafte Grenzkontrollen als ungeeignet. lr null: Keine Parteimitgliedschaft, Tätigkeit 2018–2019 unter einem FDP-Minister in NRW und ausdrückliche Ablehnung von parteipolitischem Lagerdenken (sowohl „Multikulti-Romantik“ als auch pauschale Abschottung).",
+  "note": "Korrektur R1: Nach der in R[…] ausgebliebenen Vertiefungsrecherche zu Finanz-, Sozial- und Migrationspositionen werden ki ([…]) und la ([…]) mit Konfidenz „mittel“ vergeben (R1: n.e.); lr bleibt null wegen Parteilosigkeit, überparteilicher Beratungstätigkeit und Ablehnung von Lagerdenken. Publikationen 2025 („Kinder – Minderheit ohne Schutz“, „Misstrauensgemeinschaften“) ergänzt.",
+  "verified": [
+   "Korrektur R1: Normative Positionen zu Bildungsinvestitionen/Schuldenbremse (ki […]) und pluralistischer Einwanderungsgesellschaft/Abschottungskritik (la […]) mehrfach belegt",
+   "Professur an der TU Dortmund seit 04/2024 sowie Abteilungsleitung im NRW-Integrationsministerium 2018–2019 (unter FDP-Minister Joachim Stamp) bestätigt",
+   "Buch „Misstrauensgemeinschaften“ (11/2025) und Mitautorenschaft an „Kinder – Minderheit ohne Schutz“ (2025) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt davor zu glauben, man könne die AfD durch Regierungsbeteiligung „entzaubern“, und sieht Vertrauensverlust in staatliche Leistungsfähigkeit als zentralen Treiber von Populismus und „Misstrauensgemeinschaften“.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.mafaalani.de/misstrauensgemeinschaften"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Betont, Deutschland sei dauerhaft ein „superdiverses“ Einwanderungsland, warnt vor politischer „Migrationspanik“ und hält rein symbolische Abschottung („Mauern bauen“) für wirkungslos, solange die innere Integrationsinfrastruktur unterfinanziert bleibt.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.blaetter.de/ausgabe/2026/dezember/migration-als-krise-und-chance"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Fordert ein „Sondervermögen Bildung“ sowie massive staatliche Investitionen in Kitas, Schulen und soziale Infrastruktur, um Chancenungleichheit und Verteilungsprobleme im Sozialstaat zu beheben.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.ksta.de/politik/aladin-el-mafaalani-warum-wir-ein-sondervermoegen-bildung-brauchen-679226"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die strikte Handhabung der Schuldenbremse als „skurrilen Sparfetisch“ und bezeichnet das Aufschieben von Investitionen in Bildung und Infrastruktur als „Sparen für Dumme“.",
+    "quote": "Sparen für Dumme",
+    "date": "2023-03",
+    "source": "https://www.spiegel.de/panorama/bildung/bildungskrise-soziologe-aladin-el-mafaalani-zum-zustand-der-jugend-a-20e05f66-1f7a-4a69-93bb-71bf4a088f66"
+   }
+  ]
+ },
+ {
+  "person": "stephan_lessenich",
+  "name": "Stephan Lessenich",
+  "identity": "Deutscher Soziologe; Direktor des Instituts für Sozialforschung (Frankfurt) und Professor für Gesellschaftstheorie und Sozialforschung",
+  "affiliation": "Institut für Sozialforschung / Goethe-Universität Frankfurt (Direktor/Professor seit 2021); zuvor LMU München, Uni Jena",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […] / la […]: Lessenich, Direktor des Instituts für Sozialforschung, kritisiert in „Neben uns die Sintflut“ Externalisierung, Ungleichheit und fordert Umverteilung; emanzipatorische Demokratieperspektive. Ohne Parteibindung oder Selbstetikett bleibt lr null.",
+  "note": "Audit 2: lr ([…]) ohne Parteibezug auf null; Konfidenz hoch → mittel (drei Quellen, davon eine Wikipedia).",
+  "verified": [
+   "Soziologe, Direktor des Instituts für Sozialforschung (Frankfurt) seit 2021",
+   "Ehemaliger Vorsitzender der Deutschen Gesellschaft für Soziologie (2013–2017)",
+   "Autor von 'Neben uns die Sintflut' und 'Grenzen der Demokratie'"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert den globalen Kapitalismus als Externalisierungsgesellschaft, in der Wohlstand im globalen Norden auf Ausbeutung und Kostenverlagerung beruht.",
+    "quote": null,
+    "date": "2016-2022",
+    "source": "https://de.wikipedia.org/wiki/Stephan_Lessenich"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Plädiert für stärkere Umverteilung, soziale Rechte und demokratische Begrenzung ökonomischer Ungleichheit.",
+    "quote": null,
+    "date": "2019",
+    "source": "https://de.wikipedia.org/wiki/Stephan_Lessenich"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt eine emanzipatorische, solidarische Demokratieperspektive mit Kritik an Ausgrenzung und ungleichen Teilhabechancen.",
+    "quote": null,
+    "date": "2019-2022",
+    "source": "https://www.sueddeutsche.de/kultur/soziologe-stephan-lessenich-im-gespraech-wer-fuer-unseren-konsum-zahlt-1.3215858"
+   }
+  ]
+ },
+ {
+  "person": "robert_habeck",
+  "name": "Robert Habeck",
+  "identity": "Politiker (Bündnis 90/Die Grünen), ehemaliger Vizekanzler und Bundesminister für Wirtschaft und Klimaschutz (2021–2025); seit Herbst 2025 akademische Tätigkeiten im Ausland (u. a. DIIS Kopenhagen und UC Berkeley)",
+  "affiliation": "Bündnis 90/Die Grünen seit 2002; Landesvorsitzender Schleswig-Holstein 2004–2009, Landesminister/Vizeministerpräsident S-H 2012–2018, Bundesvorsitzender 2018–2022, MdB 2021–31.08.2025, Kanzlerkandidat 2025",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: langjähriger Spitzenpolitiker, Bundesvorsitzender (2018–2022), Vizekanzler (2021–2025) und Kanzlerkandidat (2025) von Bündnis 90/Die Grünen. ki […]: fordert wiederholt eine Reform der Schuldenbremse für höhere staatliche Investitionen in Klimaschutz, Infrastruktur und Wirtschaftstransformation (DLF, Welt) und verantwortete als Minister das staatlich regulierende Gebäudeenergiegesetz (65 % Erneuerbare). la […]: vertritt insgesamt ein gesellschaftsliberales Profil (u. a. Forderung nach rascher Aufnahme von Geflüchteten/Kindern aus griechischen Lagern 2019/2020, Ablehnung eines ethnischen Volksbegriffs 2018), kombiniert mit pragmatisch-sicherheitspolitischen Akzenten (11-Punkte-Plan gegen islamistische Gefährder 2020; 10-Punkte-Sicherheitsoffensive im Wahlkampf 2025).",
+  "note": "Alle zentralen R1-Angaben über mehrere seriöse Medien verifiziert und bis 12/2026 aktualisiert: Mandatsverzicht zum 31.08.2025 bestätigt; anschließende Gastdozenturen/Forschung u. a. am DIIS in Kopenhagen und an der UC Berkeley. Im zweiteiligen Ronzheimer-Podcast (12/2026) blickte er kritisch auf Regierungs- und Geheimdienstabläufe vor dem russischen Großangriff auf die Ukraine sowie auf eine China-Reise zurück.",
+  "verified": [
+   "Mandatsverzicht zum 31.08.2025 sowie anschließende akademische Tätigkeiten im Ausland (DIIS Kopenhagen, UC Berkeley, Auftritt SIAF Zürich) über ZDF heute, Spiegel, Focus und SIAF bestätigt",
+   "Forderungen nach Schuldenbremsen-Reform, Verantwortung für das Gebäudeenergiegesetz (GEG) sowie Aufnahme-Appell für griechische Flüchtlingslager über DLF, Welt und Spiegel bestätigt",
+   "11-Punkte-Plan gegen islamistische Gefährder (11/2020) sowie ergänzende 10-Punkte-Sicherheitsoffensive im Wahlkampf 2025 über ZDF heute, Tagesspiegel und Welt bestätigt",
+   "Zweiteiliges Interview im Podcast 'RONZHEIMER.' (12/2026) zu Ukraine-Vorgeschichte, Geheimdiensten und China-Reise über Welt, Spiegel und Bild bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Legte 2020 einen 11-Punkte-Plan gegen islamistische Gefährder und im Wahlkampf 2025 eine 10-Punkte-Sicherheitsoffensive vor (u. a. konsequentere Vollstreckung offener Haftbefehle und beschleunigte Asylverfahren).",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.zdfheute.de/politik/deutschland/bundestagswahl-habeck-gruene-zehn-punkte-plan-sicherheit-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Trieb als Bundeswirtschafts- und Klimaschutzminister das regulierende Gebäudeenergiegesetz (GEG) zur Umstellung neuer Heizungen auf erneuerbare Energien voran, räumte später aber Fehler in der Umsetzung ein.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.zfk.de/politik/deutschland/habeck-heizungsgesetz-abgeschafft-was-sich-aendern-soll-union-spd"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Forderte 2019/2020 wiederholt die rasche Aufnahme insbesondere unbegleiteter Kinder und Familien aus den überfüllten Flüchtlingslagern auf den griechischen Inseln nach Deutschland und Europa.",
+    "quote": "Holt als Erstes die Kinder raus",
+    "date": "2019-12",
+    "source": "https://www.welt.de/politik/deutschland/article205633641/Migranten-auf-Lesbos-Nachts-sind-kriminelle-Banden-unterwegs.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Plädiert wiederholt für eine Reform bzw. Flexibilisierung der Schuldenbremse, um massive staatliche Investitionen in Klimaschutz, Infrastruktur und den Umbau der Wirtschaft zu ermöglichen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschlandfunk.de/gruenen-chef-robert-habeck-zu-schnell-zu-einer-sparpolitik-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Kritisierte im Ronzheimer-Podcast rückblickend Regierungs- und Geheimdienstabläufe sowie Fehleinschätzungen in Berlin vor dem russischen Großangriff auf die Ukraine und berichtete von Einschüchterungsversuchen bei einer China-Reise.",
+    "quote": null,
+    "date": "2026-12",
+    "source": "https://www.welt.de/politik/deutschland/article6b143000957a99ce123edfdb/ronzheimer-im-grunde-lassen-die-chinesen-russland-doch-ausbluten-diagnostiziert-robert-habeck.html"
+   }
+  ]
+ },
+ {
+  "person": "tom_krebs",
+  "name": "Tom Krebs",
+  "identity": "Deutscher Makroökonom; Professor für Makroökonomik und Wirtschaftspolitik an der Universität Mannheim, Mitglied der Mindestlohnkommission",
+  "affiliation": "Universität Mannheim (Professor für Makroökonomik); Mindestlohnkommission (wissenschaftliches Mitglied)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Krebs fordert in Studien (u. a. Hans-Böckler-Stiftung) höhere Mindestlöhne, eine Investitionsregel statt strikter Schuldenbremse und aktive Wirtschaftspolitik. lr und la bleiben null: keine belegte Parteibindung (SPD-Beirat nicht verifiziert).",
+  "note": "Audit 2: Behauptete SPD-Beiratsmitgliedschaft war nicht verifizierbar und entfernt; lr ([…]) auf null.",
+  "verified": [
+   "Professor für Makroökonomik und Wirtschaftspolitik, Universität Mannheim",
+   "Sachverständiges Mitglied der Mindestlohnkommission",
+   "Forschung zu Arbeitsmarkt, Unsicherheit und Wirtschaftspolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Befürwortet höheren Mindestlohn und stärkere soziale Absicherung gegen Arbeitsmarktunsicherheit und Ungleichheit.",
+    "quote": null,
+    "date": "2023-2026",
+    "source": "https://de.wikipedia.org/wiki/Tom_Krebs"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für aktive staatliche Wirtschaftspolitik und Investitionen statt rein marktliberaler Anpassung.",
+    "quote": null,
+    "date": "2023-2026",
+    "source": "https://www.vwl.uni-mannheim.de/krebs/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Reform der Schuldenbremse zugunsten einer Investitionsregel, um öffentliche Zukunftsinvestitionen in Infrastruktur und Klimatransformation kreditfinanziert zu ermöglichen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.boeckler.de/fpdf/HBS-009059/p_fofoe_WP_363_2025.pdf"
+   }
+  ]
+ },
+ {
+  "person": "dorothea_schupelius",
+  "name": "Dorothea Schupelius",
+  "identity": "Journalistin, Moderatorin und klassische Geigerin; seit Juni 2026 stellvertretende Politikchefin bei WELT TV; Tochter des ehemaligen B.Z.-Chefkolumnisten und heutigen Nius-Autors Gunnar Schupelius",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (niedrig): Keine Parteimitgliedschaft, profiliert sich 2026 jedoch in regelmäßigen Meinungskommentaren und Debatten (u. a. WELT TV 'Meine Welt, meine Meinung', Essay in der Jüdischen Allgemeinen Sept. 2026, 'Draußenpolitik'-Debatte Herbst 2026) konsistent bürgerlich-konservativ mit scharfer Kritik an der Linken (Gleichsetzung evangelikaler Christen mit Dschihadisten; Ablehnung von Wohnungskonzern-Enteignungen und Mietendeckel) sowie an linkem und zuwanderungsbedingtem Antisemitismus. Für ki/la keine eigenständige, umfassende Gesamtpositionierung belegt.",
+  "note": "Korrektur R1: Gegenüber R1 (n.e. aufgrund nur eines gefundenen Kommentars) belegen weitere 2026 erschienene Meinungsbeiträge und Debatten (u. a. Essay in der Jüdischen Allgemeinen im Sept. 2026, WELT TV, 'Draußenpolitik'-Disput mit Maurice Höfgen im Herbst 2026) ein konsistent bürgerlich-konservatives Kommentarprofil (lr […], Konfidenz niedrig). Zudem präzisiert: stellv. Politikchefin bei WELT TV seit Juni 2026; Vater Gunnar Schupelius ist inzwischen für Nius statt der B.Z. tätig.",
+  "verified": [
+   "Stellvertretende Politikchefin bei WELT TV seit Juni 2026 bestätigt",
+   "Verwandtschaft zu Gunnar Schupelius bestätigt (ehemals B.Z., inzwischen Nius); eigene Positionen sauber von Kolumnen des Vaters abgegrenzt",
+   "Kritik an Linke Sachsen-Anhalt (Evangelikale vs. Dschihadisten), Essay in Jüdischer Allgemeine (Sept. 2026) und Kritik an Enteignungen/Mietendeckel (Draußenpolitik, Herbst 2026) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert die Gleichsetzung von christlich-evangelikalem und dschihadistischem Fundamentalismus im Wahlprogramm der Linken Sachsen-Anhalt und verweist auf die DDR-Repression gegen Christen.",
+    "quote": "falsch und sehr gefährlich",
+    "date": "2026-09",
+    "source": "https://www.pro-medienmagazin.de/welt-journalistin-kritisiert-linke-wegen-evangelikalen-passage/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Warnt in einem Essay für die Jüdische Allgemeine vor wachsendem Antisemitismus aus dem linken und durch Zuwanderung aus dem Nahen Osten mitgeprägten Milieu sowie vor einer unheiligen Allianz zwischen Teilen der Linken und radikalen Muslimen.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.juedische-allgemeine.de/meinung/als-nichtjuedische-deutsche-schaeme-ich-mich-fuer-mein-land/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert im Herbst 2026 (u. a. im Disput mit Maurice Höfgen in Louis Klamroths 'Draußenpolitik') linke Forderungen nach Vergesellschaftung/Enteignung von Wohnungsunternehmen und Mietendeckel als ökonomisch verfehlt.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://wirrepublic.substack.com/p/wo-war-vergesellschaftung-denn-erfolgreich"
+   }
+  ]
+ },
+ {
+  "person": "petr_pavel",
+  "name": "Petr Pavel",
+  "identity": "Staatspräsident der Tschechischen Republik seit März 2023; ehem. Generalstabschef der tschechischen Streitkräfte (2012–2015) und Vorsitzender des NATO-Militärausschusses (2015–2018)",
+  "affiliation": "Parteilos (Staatspräsident seit März 2023); Mitglied der Kommunistischen Partei der Tschechoslowakei (KSČ) 1985–1989 (selbst als Fehler bezeichnet)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: parteiloser Staatspräsident, beschreibt sich selbst als 'rechts der Mitte mit starker sozialer Komponente' und verbindet pro-europäische Mitte-Positionen mit gesellschaftspolitischem Liberalismus. ki […] (Korrektur R[…]): plädierte 2019 zwar für höhere Steuern für Reiche und stärkere Umverteilung nach skandinavischem Vorbild, unterzeichnete als Präsident 2023/2024 jedoch auch das Haushaltskonsolidierungspaket sowie die Rentenreform der Mitte-rechts-Regierung Fiala (u. a. höheres Rentenalter, gedämpfte Rentenindexierung) – insgesamt wirtschafts- und sozialpolitisch gemischte Mitte. la […]: befürwortet Ehe und Adoptionsrecht für gleichgeschlechtliche Paare, die Ratifizierung der Istanbul-Konvention sowie aktive Sterbehilfe und lehnt die Todesstrafe strikt ab; unterzeichnete zugleich im Feb. 2025 die 'Lex Ukraine' mit restriktiven Einbürgerungsregeln für russische Staatsbürger (daher […], nicht stärker linksliberal).",
+  "note": "Korrektur R1: ki von […] auf […] angepasst, da den 2019er-Aussagen zu höheren Steuern für Reiche seine Selbstverortung ('rechts der Mitte mit starker sozialer Komponente') sowie seine Zustimmung zu Fialas Konsolidierungspaket und Rentenreform (2023/2024) gegenüberstehen. KSČ-Mitgliedschaft (1985–1989), Euro-Befürwortung (Neujahrsansprache 2024), Lex Ukraine (Feb. 2025) sowie scharfe Russland-Warnungen und Kritik an Trumps Umgang mit Putin (u. a. Ronzheimer-Interview Okt. 2026) bestätigt.",
+  "verified": [
+   "KSČ-Mitgliedschaft (1985–1989) und parteilose Präsidentschaft seit 03/2023 bestätigt",
+   "Gesellschaftspolitisch liberale Positionen (Ehe für alle, Adoption, Istanbul-Konvention, Sterbehilfe, Ablehnung Todesstrafe) über radio.cz, lui.cz und Wikipedia bestätigt",
+   "Korrektur R1 (ki […] -> […]): Neben 2019er-Aussagen zum skandinavischen Modell unterzeichnete Pavel 2023/2024 Fialas Haushaltskonsolidierungspaket und Rentenreform (expats.cz, brnodaily.com)",
+   "Unterzeichnung der 'Lex Ukraine' (02/2025, Einbürgerungssperre für russische Staatsbürger während des Krieges) und Euro-Appell (Neujahrsansprache 2024) bestätigt",
+   "Ronzheimer-Interview in Prag (10/2026) mit Warnungen vor russischer Bedrohung und Diskussion über Trumps Außenpolitik bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Starker Befürworter der EU-Integration; rief in seiner Neujahrsansprache 2024 zu konkreten Schritten für die Einführung des Euro in Tschechien auf",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.deutschlandfunk.de/tschechiens-praesident-pavel-fordert-konkrete-schritte-hin-zur-euro-einfuehrung-104.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Befürwortet die gleichgeschlechtliche Ehe, das Adoptionsrecht für gleichgeschlechtliche Paare sowie die Ratifizierung der Istanbul-Konvention und lehnt die Todesstrafe strikt ab",
+    "quote": null,
+    "date": "2023",
+    "source": "https://english.radio.cz/why-czechia-reluctant-ratify-istanbul-convention-8784080"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Fordert als ehem. NATO-General stärkere europäische Verteidigungsfähigkeit und Entschlossenheit der NATO gegenüber russischen Provokationen sowie mehr strategische Eigenständigkeit Europas unter Trump",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.theguardian.com/world/2026/may/22/czech-president-petr-pavel-nato-show-teeth-russia-provocations"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Plädierte 2019 für höhere Steuern für Reiche nach skandinavischem Vorbild, unterzeichnete als Präsident 2023/2024 aber auch Fialas Haushaltskonsolidierungspaket und Rentenreform (u. a. höheres Rentenalter, gedämpfte Rentenindexierung)",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.expats.cz/czech-news/article/why-is-the-czech-president-hesitant-to-sign-the-pension-reform-into-law"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Unterstützt die Ukraine entschieden gegen Russland und unterzeichnete im Feb. 2025 die 'Lex Ukraine' (Verlängerung des Schutzes für ukrainische Geflüchtete, Einbürgerungsblockade für russische Staatsbürger bis Kriegsende)",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://united24media.com/latest-news/czech-president-signs-law-limiting-russian-nationals-from-gaining-citizenship-5678"
+   }
+  ]
+ },
+ {
+  "person": "eva_von_redecker",
+  "name": "Eva von Redecker",
+  "identity": "Deutsche Philosophin, Autorin und Kritische Theoretikerin („Revolution für das Leben“, „Bleibefreiheit“, „Dieser Drang nach Härte“)",
+  "affiliation": "Freie Philosophin und Publizistin (Kritische Theorie)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Von Redecker vertritt als prominente Stimme der Kritischen Theorie ein explizit linkes, herrschafts- und kapitalismuskritisches Gesamtprofil (lr […]). In ihren Büchern kritisiert sie das moderne kapitalistische Privateigentum fundamental als lebensfeindliche „Sachherrschaft“ und „Phantombesitz“ und plädiert für Vergemeinschaftung, Teilen und eine regenerativ-solidarische Care-Ökonomie (ki […]). Gesellschaftspolitisch kämpft sie mit feministischen, antirassistischen und ökologischen Bewegungen sowie ihrem Buch „Dieser Drang nach Härte“ (2026) entschieden gegen Autoritarismus und neuen Faschismus für eine „reparative Demokratie“ (la […]).",
+  "note": "Parteipolitisch ungebunden, aber durch zahlreiche Monografien und Essays programmatisch klar in der antikapitalistischen, ökofeministischen Linken verortet.",
+  "verified": [
+   "Philosophin und Kritische Theoretikerin (geb. 1982), ehemals Wissenschaftliche Mitarbeiterin an der Humboldt-Universität zu Berlin",
+   "Autorin von „Revolution für das Leben“ (2020) und „Bleibefreiheit“ (2023)",
+   "Veröffentlichte 2026 „Dieser Drang nach Härte. Über den neuen Faschismus“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Analysiert den neuen Faschismus als aggressive Verteidigung von „Phantombesitz“ und stellt ihm eine solidarische, antifaschistische und „reparative Demokratie“ entgegen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.deutschland.de/de/topic/wissen/eva-von-redecker-was-hilft-gegen-faschismus"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Deutet die Klimakrise als direktes Resultat kapitalistischer Verwertungslogik und unterstützt Bewegungen wie Fridays for Future als „Revolution für das Leben“.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.deutschlandfunkkultur.de/eva-von-redecker-revolution-fuer-das-leben-gegen-die-logik-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert den Kapitalismus und das unbeschränkte Privateigentum („Sachherrschaft“) als Wurzel sozialer und ökologischer Zerstörung und fordert einen Wandel zu gemeinwohlorientiertem Teilen und Care-Arbeit.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.fischerverlage.de/buch/eva-von-redecker-revolution-fuer-das-leben-9783596708048"
+   }
+  ]
+ },
+ {
+  "person": "diba_mirzaei",
+  "name": "Diba Mirzaei",
+  "identity": "Deutsch-iranische Politikwissenschaftlerin und Historikerin am GIGA-Institut für Nahost-Studien in Hamburg",
+  "affiliation": "GIGA-Institut für Nahost-Studien, Hamburg",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Mirzaei arbeitet primär wissenschaftlich-analytisch zur iranischen Geschichte und Sicherheitspolitik, bezieht jedoch in Policy-Papieren (u. a. GIGA Focus zu Feministischer Außenpolitik) und Interviews klar normativ Stellung für universelle Frauen- und Menschenrechte, die Unterstützung der iranischen Zivilgesellschaft („Jin, Jiyan, Azadî“), besseren asylrechtlichen Schutz für bedrohte Menschenrechtsverteidigerinnen sowie die Einhaltung des Völkerrechts gegen militärische Interventionen (la […]). Belastbare Eigenpositionierungen zur deutschen Parteipolitik (lr) oder Wirtschafts- und Fiskalpolitik (ki) liegen nicht vor.",
+  "note": "Überwiegend Regional- und Konfliktforscherin; la-Einordnung stützt sich auf ihre expliziten menschenrechtlichen, feministisch-außenpolitischen und asylrechtlichen Empfehlungen.",
+  "verified": [
+   "Politikwissenschaftlerin und Historikerin (Associate) am GIGA-Institut für Nahost-Studien in Hamburg",
+   "Forschungsschwerpunkte: moderne iranische Geschichte, Golfstaaten (Iran–Saudi-Arabien), Sicherheitsapparat/IRGC und Feministische Außenpolitik",
+   "Co-Autorin von „Iran's Uprisings: A Feminist Foreign Policy Approach“ (GIGA Focus Nahost 6/2022)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert im Rahmen einer kohärenten Feministischen Außenpolitik konsequenten Einsatz für Frauen- und Menschenrechte sowie asylrechtlichen Schutz für verfolgte iranische Aktivistinnen.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://budrich-journals.de/index.php/peripherie/article/download/42600/36476/44829"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Warnt vor militärischen Interventionen und erzwungenen „Regime-Change“-Versuchen von außen im Iran, da diese völkerrechtswidrig seien, die Zivilbevölkerung träfen und den Sicherheitsapparat der Revolutionsgarden stärkten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.rosalux.de/mediathek/media/element/2816"
+   }
+  ]
+ }
+]

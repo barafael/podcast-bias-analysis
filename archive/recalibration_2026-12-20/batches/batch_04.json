@@ -1,0 +1,504 @@
+[
+ {
+  "person": "alastair_campbell",
+  "name": "Alastair Campbell",
+  "identity": "Britischer Publizist, Autor und Politikberater; Kommunikationsdirektor und Pressesprecher von Premierminister Tony Blair (1997–2003); Co-Host des Podcasts „The Rest Is Politics“ (seit 2022)",
+  "affiliation": "Labour-Mitglied bis zum Ausschluss im Mai 2019 (wegen öffentlicher Wahl der Liberal Democrats bei der Europawahl); verzichtete im Juli 2019 unter Jeremy Corbyn auf Wiederaufnahme; seither formell parteilos, aber weiterhin bekennender Labour-Wähler",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Über Jahrzehnte führender New-Labour-Stratege (Kommunikationsdirektor Tony Blairs 1997–2003, Wahlkampfleiter 2005, Berater für Brown und Miliband), versteht sich selbst als Progressiver und demokratischer Sozialist in der sozialdemokratischen Mitte-links-Tradition (unterstützte Keir Starmer, lehnte Jeremy Corbyn ab). la […]: Dezidierter Pro-Europäer und Anti-Nationalist (führender Kopf der „People's Vote“-Anti-Brexit-Kampagne), gesellschaftsliberal bei Gleichberechtigung und Menschenrechten, internationalistische Haltung zu gesteuerter Einwanderung und scharfer Kritiker von Rechtspopulismus (Trump, Farage, AfD). ki null: Unterstützt im New-Labour-Sinne eine regulierte Marktwirtschaft mit starken öffentlichen Investitionen (NHS, Bildung) und fairer Besteuerung bei Ablehnung von Staatssozialismus – bewegt sich damit zwischen Mitte und Mitte-links ohne eigenständiges wirtschaftspolitisches Profil.",
+  "note": "Korrektur R1: Achse la ([…]) gegenüber R[…] ergänzt (Pro-EU-Internationalismus/‚People's Vote‘, Anti-Nationalismus, gesellschaftsliberales und einwanderungsoffenes Profil); Einschränkungen: historisch mitverantwortlich für New Labours ‚Tough-on-Crime‘-Sicherheitskurs sowie anhaltende Verteidigung des Irakkriegs (2003, Außenpolitik), daher Konfidenz ‚mittel‘. Parteiausschluss (05/2019) und anhaltende formelle Parteilosigkeit bestätigt. Im Podcast „RONZHEIMER.“ verglich er den Aufstieg der AfD mit Brexit, Nigel Farage und Donald Trump.",
+  "verified": [
+   "Labour-Ausschluss (05/2019), Verzicht auf Wiederaufnahme (07/2019) und anhaltende formelle Parteilosigkeit über The Guardian, PoliticsHome und Wikipedia bestätigt",
+   "Wirtschafts- und gesellschaftspolitische Positionen (New-Labour-Pragmatismus, Pro-EU/Anti-Brexit, Einwanderung, Kritik an Starmer-Zurückhaltung beim Brexit) über alastaircampbell.org, The Guardian, PoliticsHome und The New World verifiziert",
+   "RONZHEIMER.-Auftritt zum Vergleich AfD/Brexit/Farage/Trump verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Zieht im Podcast „RONZHEIMER.“ Parallelen zwischen dem Aufstieg der AfD, Nigel Farage, dem Brexit und Donald Trump und warnt vor politischer Selbsttäuschung, dem Zerfall gemeinsamer Fakten und der Übernahme populistischer Narrative.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.tapesearch.com/episode/jetzt-schaut-die-ganze-welt-auf-deutschland-mit-alastair-campbell/jfVtBFZRnEmSr8CKYJQXPR"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Bekämpfte den Brexit als führender Akteur der „People's Vote“-Kampagne, wertet ihn als historisch schädlichen Fehler des Rechtsnationalismus und kritisiert auch die Labour-Führung unter Keir Starmer für zu große Zurückhaltung bei der Wiederannäherung an die EU.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.politicshome.com/news/article/excl-alastair-campbell-i-would-find-it-very-difficult-to-vote-labour-if-it-doesnt-try-to-stop-brexit"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Räumt rückblickend ein, dass New Labour öffentliche Sorgen bei Migration unterschätzt habe, vertritt jedoch eine internationalistische Haltung: Einwanderung sei strukturell notwendig für Wirtschaft und öffentliche Dienste und müsse transparent gesteuert statt fremdenfeindlich instrumentalisiert werden.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.theguardian.com/politics/2016/oct/01/alastair-campbell-new-labour-tony-blair-immigration-brexit"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Versteht sich in der New-Labour-Tradition als demokratischer Sozialist und Pragmatiker: unterstützt eine regulierte Marktwirtschaft mit starken öffentlichen Investitionen (NHS, Bildung) und fairer Besteuerung, lehnt aber ungezügelten Kapitalismus ebenso wie Corbyn-Staatssozialismus ab.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://alastaircampbell.org/2018/05/time-to-get-real-on-the-world-on-brexit-and-on-labour-who-are-not-passing-the-tests-needed-to-win/"
+   }
+  ]
+ },
+ {
+  "person": "linda_breitlauch",
+  "name": "Linda Breitlauch",
+  "identity": "Deutsche Medienwissenschaftlerin, Professorin für Game Design an der Hochschule Trier und Kommunalpolitikerin (Bündnis 90/Die Grünen)",
+  "affiliation": "Bündnis 90/Die Grünen (Mitglied und stellv. Fraktionsvorsitzende im Stadtrat Trier, seit 2025); Hochschule Trier (Professorin für Game Design / Intermedia Games); zuvor GAME Bundesverband (stellv. Vorstandsvorsitzende)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Linda Breitlauch ist als Stadträtin und stellvertretende Fraktionsvorsitzende von Bündnis 90/Die Grünen in Trier klar im bündnisgrünen Spektrum verortet (lr […]). Wirtschafts- und kulturpolitisch verbindet sie Forderungen nach verlässlicher öffentlicher Kultur-, Bildungs- und Games-Förderung sowie Kritik an ausbeuterischen Arbeitsbedingungen in der Spielebranche mit einer gründer- und kreativwirtschaftsfreundlichen Standortpolitik für Indie-Studios und Start-ups (ki […]). Gesellschaftspolitisch setzt sie sich für Feminismus, Diversität und den Abbau von Sexismus in der Gaming-Kultur sowie für eine gemeinwohlorientierte Digitalisierung und demokratische Partizipation ein (la […]).",
+  "note": "Neben ihrer Pionierrolle als Europas erste Game-Design-Professorin (seit 2007) auch parteipolitisch mit Kommunalmandat für Bündnis 90/Die Grünen in Trier aktiv.",
+  "verified": [
+   "Seit 2007 erste Professorin für Game Design in Europa; lehrt Intermedia Games an der Hochschule Trier",
+   "Ehemalige stellvertretende Vorstandsvorsitzende des GAME Bundesverbandes und Akteurin im Deutschen Kulturrat",
+   "Mitglied und stellvertretende Fraktionsvorsitzende von Bündnis 90/Die Grünen im Stadtrat Trier sowie Gast bei Jung & Naiv #777 (August 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Setzt sich kommunal- und hochschulpolitisch für eine am Menschen und Gemeinwohl orientierte Digitalisierung sowie die Stärkung demokratischer Systemkompetenz durch Bildungsmedien ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://uns-gruener-trier.de/stadtratsfraktion/mitglieder"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert Sexismus und strukturelle Ungleichheiten in Computerspielen und Entwicklungsstudios und engagiert sich für Diversität, Geschlechtergerechtigkeit und die Anerkennung von Games als Kulturgut.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.kulturrat.de/presse/pressemitteilung/kulturgut-computerspiele-2/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert eine stärkere öffentliche Kultur-, Bildungs- und Wirtschaftsförderung für unabhängige Spielestudios und Kreativwirtschaft sowie faire Arbeitsbedingungen gegen „Crunch“-Ausbeutung in der Games-Branche.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=oi_ftyCciUk"
+   }
+  ]
+ },
+ {
+  "person": "christoph_heuermann",
+  "name": "Christoph Heuermann",
+  "identity": "Deutscher Unternehmer, Buchautor („Staatenlos“, „Die Ära Milei“) und Dauerreisender („Perpetual Traveler“), Gründer der Plattform Staatenlos.ch / Denationalize.me",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Christoph Heuermann ist einer der bekanntesten deutschsprachigen Vertreter des Anarchokapitalismus und Libertarismus. Er lehnt den modernen Nationalstaat ab, propagiert Privateigentum, freie Märkte, Freie Privatstädte, die Flaggentheorie zur legalen Steuervermeidung und begrüßt den radikal-libertären Reformkurs von Javier Milei in Argentinien. Gleichzeitig kritisiert er staatliche Überwachung, Corona-Lockdowns und Einschränkungen der Freizügigkeit scharf, lehnt aber auch Wokeness und staatlich geförderte Identitätspolitik ab.",
+  "note": "Dezidiert rechtslibertär-anarchokapitalistisch: maximal individualistisch-marktradikal (ki […]) und anti-etatistisch-freiheitsorientiert (la […]), ohne völkisch-nationalistische Ausrichtung. Blind-Audit-Abgleich: la von […] auf […] verstärkt (radikal antistaatlicher Anarchokapitalismus gegen Überwachung/Zwangssysteme bei gleichzeitiger Anti-Woke-Kritik).",
+  "verified": [
+   "Gründer von Staatenlos.ch / Denationalize.me",
+   "Autor von „Staatenlos“ und „Die Ära Milei“",
+   "Bekennender Vertreter von Libertarismus, Anarchokapitalismus und Freien Privatstädten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Überwachung, Corona-Lockdowns und Reisebeschränkungen als übergriffige Einschränkung individueller Freiheit",
+    "quote": null,
+    "date": null,
+    "source": "https://staatenlos.ch/staatenlos/aha-moment/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Setzt auf Flaggentheorie und Auswanderung, um sich der Besteuerung in Hochsteuerstaaten legal vollständig zu entziehen",
+    "quote": null,
+    "date": null,
+    "source": "https://www.lehmanns.de/shop/sachbuch-ratgeber/94466179-9783690662871-staatenlos"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Propagiert Anarchokapitalismus, Freie Privatstädte, Privateigentum, freiwillige Verträge und den radikalen Staatsabbau nach Vorbild Javier Mileis",
+    "quote": null,
+    "date": "2024",
+    "source": "https://staatenlos.ch/christoph-heuermann/"
+   }
+  ]
+ },
+ {
+  "person": "philipp_burger",
+  "name": "Philipp Burger",
+  "identity": "Südtiroler Musiker, Frontmann der Deutschrock-Band „Frei.Wild“ und Autor („Freiheit mit Narben“)",
+  "affiliation": "Ehemals Die Freiheitlichen (Südtirol, Austritt 2008)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Burger war in den 1990ern in der neonazistischen Skinhead-Szene aktiv (Band „Kaiserjäger“) und bis Oktober 2008 kommunalpolitisch Mitglied der rechtspopulistischen Südtiroler Partei „Die Freiheitlichen“. Von seiner rechtsextremen Jugend distanzierte er sich wiederholt und ausführlich (u. a. in seiner Autobiografie „Freiheit mit Narben“ 2023 sowie bei Lesungen 2024/2025). Mit Frei.Wild betont er Parteiunabhängigkeit und lehnt Extremismus von links und rechts ab, bleibt in Texten und Selbstverständnis aber deutlich im konservativ-patriotischen, heimat- und traditionsbetonten Spektrum verankert.",
+  "note": "Historische Parteimitgliedschaft (Die Freiheitlichen bis 2008) und klare Abkehr vom Neonazismus dokumentiert; heute konservativ-patriotisch ohne Parteibindung. Wirtschaftspolitische Positionen nicht belegt (ki: null).",
+  "verified": [
+   "Frontmann von Frei.Wild",
+   "ehem. Sänger der Rechtsrock-Band Kaiserjäger (bis 2001)",
+   "Mitglied Die Freiheitlichen Südtirol bis Oktober 2008",
+   "Autobiografie Freiheit mit Narben (2023) und öffentliche Distanzierung vom Neonazismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Betont Heimatverbundenheit, Tradition, Familie und Südtiroler Kultur bei gleichzeitiger Ablehnung von Rechts- und Linksextremismus.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.fluter.de/ein-kapitaler-bock"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "War bis 2008 Mitglied der rechtspopulistischen Südtiroler Freiheitlichen; distanziert sich heute ausdrücklich von seiner neonazistischen Jugend, bleibt aber konservativ-patriotisch geprägt.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://laut.de/News/Frei.Wild-Nazi-Vorwuerfe-gegen-Charts-Stuermer-27-10-2010-7752"
+   }
+  ]
+ },
+ {
+  "person": "roderich_kiesewetter",
+  "name": "Roderich Kiesewetter",
+  "identity": "CDU-Bundestagsabgeordneter (Wahlkreis Aalen–Heidenheim, seit 2009), Obmann der CDU/CSU-Fraktion im Auswärtigen Ausschuss, Oberst a. D. der Bundeswehr, Außen- und Sicherheitspolitiker",
+  "affiliation": "CDU (seit 1981); MdB seit 2009 (Direktmandat Aalen–Heidenheim, wiedergewählt 2025); Obmann im Auswärtigen Ausschuss; Vorsitzender/stellv. Vorsitzender Parlamentarisches Kontrollgremium (PKGr) 2020–2025; Präsident Reservistenverband 2011–2016",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger, moderat mitte-rechts positionierter CDU-Bundestagsabgeordneter (seit 2009, Mitglied seit 1981) und Obmann im Auswärtigen Ausschuss. la […]: Gesellschafts- und innenpolitisch nahezu ausgewogenes Profil – migrationspolitisch für Unionsverhältnisse moderat-liberal (UN-Migrationspakt, bewusste Nichtteilnahme am Zustrombegrenzungsgesetz Jan. 2025, Integrationsfokus), zugleich deutlich ordnungs- und sicherheitsorientiert (allgemeine Dienst-/Wehrpflicht auch für Frauen, Stärkung der Nachrichtendienste).",
+  "note": "Korrektur R1: Beim Zustrombegrenzungsgesetz (Ende Jan. 2025) enthielt sich Kiesewetter nicht formell, sondern nahm laut Abgeordnetenwatch und Medienberichten bewusst nicht an der Abstimmung teil ('in die Falle der AfD getappt'). PKGr-Mitgliedschaft (2020–2025) turnusgemäß ausgelaufen; Direktmandat 2025 erneut gewonnen. Außenpolitisch profilierter Hardliner (Ukraine-Unterstützung, Taurus, Warnung vor 'China-Schock' und hybrider russischer Einflussnahme); lehnt jede Aufweichung der Brandmauer zur AfD strikt ab. Blind-Audit-Abgleich: la leicht von […] auf […] justiert (Sicherheits-/Dienstpflicht-Akzent leicht übergewichtet, migrationspolitische Mäßigung bleibt klar berücksichtigt).",
+  "verified": [
+   "R1-Angabe CDU-MdB (Direktmandat Aalen–Heidenheim, wiedergewählt 2025) und Obmann Auswärtiger Ausschuss bestätigt (Bundestag, CDU/CSU)",
+   "R1-Angabe PKGr-Rolle (2020–2025) als ausgelaufen bestätigt",
+   "Korrektur R1: Beim Zustrombegrenzungsgesetz (Jan. 2025) bewusste Nichtteilnahme statt formeller Enthaltung (Abgeordnetenwatch, ZDFheute, Spiegel)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt jede Kooperation oder faktische Mehrheitsbildung mit der AfD strikt ab und bezeichnete das Inkaufnehmen von AfD-Stimmen beim Zustrombegrenzungsgesetz als schweren historischen und strategischen Fehler",
+    "quote": "in die Falle der AfD getappt",
+    "date": "2025-01",
+    "source": "https://www.abgeordnetenwatch.de/profile/roderich-kiesewetter/fragen-antworten/sehr-geehrter-herr-kiesewetter-was-hat-sie-heute-von-der-teilnahme-an-der-abstimmung-zum"
+   },
+   {
+    "index": 1,
+    "topic": "china",
+    "position": "Warnt vor einseitigen wirtschaftlichen Abhängigkeiten von China ('China-Schock') und fordert besseren Schutz kritischer Infrastruktur sowie geoökonomische Resilienz Europas",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.bundestag.de/resource/blob/1161662/NL-2026-04.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Betont Integration statt reinem Abschiebungsfokus und nahm Ende Jan. 2025 bewusst nicht an der Abstimmung zum Zustrombegrenzungsgesetz teil; pocht zugleich auf staatliche Steuerung und warnt vor hybrider Instrumentalisierung irregulärer Migration",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-abschiebungen-migration-integration-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "nato_bundeswehr",
+    "position": "Hält rein freiwillige Wehrdienstmodelle für unzureichend und fordert einen allgemeinen Pflichtdienst (Wehr- bzw. Gesellschaftsdienst, auch für Frauen) zur Stärkung der Abschreckungs- und Verteidigungsfähigkeit",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/kritik-reisst-nicht-ab-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Tritt vehement für umfassende militärische Unterstützung der Ukraine (u. a. Taurus-Marschflugkörper) sowie deutlich höhere Verteidigungsfinanzierung bzw. Aufstockung des Sondervermögens ein",
+    "quote": null,
+    "date": null,
+    "source": "https://www.spiegel.de/politik/deutschland/bundeswehr-roderich-kiesewetter-offen-fuer-erhoehung-des-sondervermoegens-a-576eb8a9-9786-41b4-9837-7b539d7a43ba"
+   }
+  ]
+ },
+ {
+  "person": "kayvan_soufi_siavash",
+  "name": "Kayvan Soufi-Siavash",
+  "identity": "Deutscher Publizist, ehemaliger rbb-Radiomoderator (früher bekannt als Ken Jebsen) und Betreiber alternativer Medienformate (ehem. KenFM, später apolut / Soufisticated)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Kayvan Soufi-Siavash (ehem. Ken Jebsen) wandelte sich vom rbb-Moderator zu einer zentralen Figur der verschwörungsideologischen und staatsdelegitimierenden Szene (u. a. Deutschlandfunk, Spiegel, taz, bpb). Sein Portal KenFM wurde 2021 vom Berliner Verfassungsschutz als Verdachtsfall eingestuft. Ab 2024 rief er offen zur Wahl der AfD auf („blaues Wunder“), trat im Umfeld des rechtsextremen Compact-Magazins sowie bei AfD-nahen Veranstaltungen auf und vertritt kremlnahe Narrative gegen Ukraine-Waffenlieferungen.",
+  "note": "Klarer Schulterschluss mit dem Rechtsaußen-/AfD-Spektrum und staatsdelegitimierender Verfassungsschutz-Relevanz; wirtschaftspolitisch (ki) aufgrund historisch querfrontartiger Positionen nicht konsistent verortbar.",
+  "verified": [
+   "Ehemaliger rbb-Moderator (Ken Jebsen), Gründer von KenFM, später apolut/Soufisticated",
+   "KenFM 2021 vom Berliner Verfassungsschutz als Verdachtsfall eingestuft",
+   "Offener AfD-Wahlaufruf ab 2024 sowie Auftritte im Umfeld des rechtsextremen Compact-Magazins",
+   "Pro-russische Positionierung gegen deutsche Ukraine-Hilfen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Rief ab 2024 offen zur Wahl der AfD auf, lehnt Brandmauern ab und trat gemeinsam mit Akteuren aus dem Umfeld des rechtsextremen Compact-Magazins auf.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Rechtsextremer-Treffpunkt-auf-dem-Dorf/!6074616/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Verbreitet über KenFM/apolut systematisch Verschwörungserzählungen und staatsdelegitimierende Narrative gegen demokratische Institutionen (Verfassungsschutz-Beobachtung).",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.deutschlandfunk.de/ken-jebsen-vom-jugendidol-zum-verschwoerungsmystiker-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Vertritt kremlnahe Narrative, lehnt deutsche Waffenlieferungen an die Ukraine ab und fordert eine Annäherung an Russland.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw09-de-ukraine-1140376"
+   }
+  ]
+ },
+ {
+  "person": "norbert_roettgen",
+  "name": "Norbert Röttgen",
+  "identity": "CDU-Politiker, MdB seit 1994, stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion (seit Mai 2025, u.a. für Auswärtiges und Verteidigung), ehem. Bundesumweltminister (2009–2012)",
+  "affiliation": "CDU seit 1982; MdB seit 1994 (Direktmandat Rhein-Sieg-Kreis II, 2025 erneut direkt gewählt); Bundesumweltminister 2009–2012; CDU-Landesvorsitzender NRW 2010–2012; Vorsitzender Auswärtiger Ausschuss 2014–2021; Kandidat für CDU-Vorsitz 2021 und 2022; stv. Unionsfraktionsvorsitzender seit Mai 2025",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Spitzenpolitiker und Bundestagsabgeordneter seit 1994, stv. Unionsfraktionsvorsitzender seit Mai 2025. ki […]: CDU-Linie bei Finanz- und Steuerpolitik; forderte im 6-Punkte-Plan 2020 'spürbare Steuerentlastung für Normalverdiener' sowie Bürokratieabbau. la […]: Stimmte bei der namentlichen Bundestagsabstimmung am 30.06.2017 gegen die 'Ehe für alle' und forderte 2020 eine Ordnung und Steuerung der Migration. ip […] (Konfidenz hoch): Er rechtfertigte den US-israelischen Angriff auf Iran 2026 als kleineres Übel und sieht Teheran als Urheber des 7. Oktober. Demgegenüber verteidigte er 2025 den Teilstopp der Rüstungsexporte, drohte mit der Aussetzung europäisch-israelischer Abkommen und forderte 2026 EU-Sanktionen gegen Minister Ben-Gvir. Grundsätzliche Solidarität und harte Iran-Linie überwiegen leicht, bei klarer Kritik an der israelischen Regierungspolitik. ip […] (Konfidenz mittel): Röttgen verteidigte die israelischen und US-Angriffe auf Iran (2025 und 2026) offensiv, auch gegen völkerrechtliche Einwände, als 'kleineres Übel'. Zugleich unterstützte er im August 2025 den teilweisen Stopp deutscher Rüstungsexporte nach Israel und mahnte Israels Verantwortung als Besatzungsmacht für die humanitäre Versorgung an. Insgesamt klar israel- und sicherheitspolitisch ausgerichtet, aber mit deutlicher Kritik am Gaza-Vorgehen der Regierung Netanjahu.",
+  "note": "Gilt in medialen Fremdeinschätzungen innerhalb der CDU als vergleichsweise moderat/modernisierungsorientiert (u.a. frühe Offenheit für Schwarz-Grün, Umsetzung des Atomausstiegs 2011) und grenzt sich strikt von der AfD ab; befürwortete Ende 2021/Anfang 2022 zudem eine allgemeine Corona-Impfpflicht (parteiübergreifende Pandemie-Position, daher als Stance ohne Achsenwert). Konfidenz 'mittel' (statt 'hoch'), da sein aktuelles Profil 2025/2026 fast ausschließlich außen- und sicherheitspolitisch geprägt ist und ki […] vor allem auf Fraktionslinie und dem Programm 2020 ruht. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: In Richtung Minus: Exportstopp, Drohung mit der Aussetzung von Abkommen, Sanktionen gegen Ben-Gvir sowie ältere Kritik an Israels Regierung und an Trumps Nahostplan (2016/2020, https://juedischerundschau.de/article.2020-03.das-eher-zweifelhafte-verhaeltnis-des-cdu-politikers-norbert-roettgen-zu-israel.html). Für einen höheren Wert spricht vor allem die Iran-Linie. Blind-Audit Israel/Palästina, 18.12.2026: bisher +0.4. Einschränkend: Unterstützung des Rüstungsexportstopps im August 2025 und Kritik an mangelnder humanitärer Versorgung in Gaza durch Israel als Besatzungsmacht (laut Suchergebnis-Zusammenfassung, Rheinische Post).",
+  "verified": [
+   "Amt als stv. Vorsitzender der CDU/CSU-Bundestagsfraktion seit Mai 2025 (Auswärtiges, Verteidigung, GASP/GSVP, Europarat/Menschenrechte) sowie Direktmandat 2025 bestätigt",
+   "Nein-Stimme bei namentlicher Abstimmung zur 'Ehe für alle' (30.06.2017) über abgeordnetenwatch.de und queer.de verifiziert",
+   "Positionen zu allgemeiner Corona-Impfpflicht (2021/2022) und 6-Punkte-Plan 2020 ('Migration ordnen', 'Steuerentlastung für Normalverdiener') verifiziert",
+   "Außenpolitische Positionen 2025/2026 zu Ukraine, Donald Trump und Iran-Krieg (u.a. Ronzheimer-Podcast 03/2026) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Befürwortete Ende 2021 und Anfang 2022 eine allgemeine Corona-Impfpflicht und hielt diese für verfassungsrechtlich gerechtfertigt.",
+    "quote": null,
+    "date": "2021-12",
+    "source": "https://www.berliner-zeitung.de/article/roettgen-impfverweigerer-spalten-gesellschaft-mehr-als-impfpflicht-198792"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Stimmte bei der namentlichen Bundestagsabstimmung am 30. Juni 2017 gegen die Einführung der gleichgeschlechtlichen Ehe ('Ehe für alle').",
+    "quote": null,
+    "date": "2017-06",
+    "source": "https://www.abgeordnetenwatch.de/bundestag/18/abstimmungen/ehe-fuer-alle/tabelle?fraction=All&vote%5Bno%5D=no&constituency=All&cancel=&order=short_name&sort=asc&page=3"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Warnte im Ronzheimer-Podcast (03/2026) vor einem vorschnellen Ende des Iran-Kriegs, falls das Mullah-Regime überlebe und unberechenbarer werde; lehnte im Sommer 2026 zugleich eine deutsche oder europäische Militärbeteiligung ab.",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.t-online.de/nachrichten/deutschland/aussenpolitik/id_101175542/uneinigkeit-ueber-iran-in-der-cdu-roettgen-sieht-regime-am-ende.html"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Forderte im 6-Punkte-Plan 2020 eine langfristige, strategische Ordnung und europäische Steuerung von Migration sowie die Bekämpfung von Fluchtursachen.",
+    "quote": null,
+    "date": "2020-02",
+    "source": "https://www.welt.de/politik/deutschland/plus206185591/Roettgen-Merkel-und-ich-koennen-dem-nur-gemeinsam-gerecht-werden.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Fordert eine massive, eigenständige europäische und deutsche Unterstützung der Ukraine (u.a. mithilfe eingefrorener russischer Vermögen) und lehnt territoriale Zugeständnisse an Russland ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article692425c718b978b3b9f56ebb/cdu-aussenpolitiker-roettgen-europas-reaktion-auf-trump-plan-jetzt-wird-ein-datum-absolut-entscheidend.html"
+   },
+   {
+    "index": 5,
+    "topic": "usa_trump",
+    "position": "Übt scharfe Kritik an der Ukraine- und Nahost-Strategie von US-Präsident Donald Trump und wirft ihm eine 'fundamentale Fehleinschätzung' Wladimir Putins vor.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article6b159f9974f0c32b51819d99/beguenstigung-russlands-moralisches-kapital-der-usa-verspielt-roettgen-wirft-trump-fundamentale-fehleinschaetzung-vor.html"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Er nennt den Angriff auf Iran das kleinere Übel; für Israel stelle sich die Präventivfrage nach jahrzehntelanger Bedrohung völlig anders dar.",
+    "quote": null,
+    "date": "2026-03-04",
+    "source": "https://www.zdfheute.de/politik/ausland/illner-iran-angriff-voelkerrecht-roettgen-hodges-scheller-100.html"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Im Bundestag sagt er: 'Ohne Teheran, ohne dieses Regime hätte es den 7. Oktober nicht gegeben.'",
+    "quote": null,
+    "date": "2026-03-04",
+    "source": "https://www.cducsu.de/aktuelles/krieg-gegen-die-mullahs-chance-auf-frieden-und-selbstbestimmung-fuer-iran"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Er verteidigt den deutschen Teilstopp der Rüstungsexporte als rechtlich wie politisch richtig, ohne darin einen Widerspruch zur Verlässlichkeit gegenüber Israel zu sehen.",
+    "quote": null,
+    "date": "2025-08-10",
+    "source": "https://newstime.joyn.de/themen/politik/merz-verteidigt-waffen-lieferstopp-kein-wechsel-in-israel-politik-12565"
+   },
+   {
+    "index": 9,
+    "topic": "israel_nahost",
+    "position": "Er hält EU-Sanktionen gegen Ben-Gvir für überfällig, nennt ihn einen 'menschenverachtenden Extremisten' und fordert eine differenziertere Israelpolitik.",
+    "quote": null,
+    "date": "2026-08-18",
+    "source": "https://radioosnabrueck.de/roettgen-fordert-eu-sanktionen-gegen-ben-gvir/"
+   },
+   {
+    "index": 10,
+    "topic": "israel_nahost",
+    "position": "Bei 'maybrit illner' nannte Röttgen den Angriff auf Iran das kleinere Übel; ihn wegen fehlender völkerrechtlicher Deckung zu unterlassen, wäre eine Existenzgarantie für das iranische Regime.",
+    "quote": null,
+    "date": "2026-03-04",
+    "source": "https://www.zdfheute.de/politik/ausland/illner-iran-angriff-voelkerrecht-roettgen-hodges-scheller-100.html"
+   },
+   {
+    "index": 11,
+    "topic": "israel_nahost",
+    "position": "Röttgen unterstützte den teilweisen Stopp von Rüstungsexporten nach Israel: 'Diese Reaktion ist richtig und durch die jüngsten Entscheidungen der israelischen Regierung leider unausweichlich geworden.'",
+    "quote": null,
+    "date": "2025-08-09",
+    "source": "https://www.nordkurier.de/politik/heftiger-krach-bei-der-union-nach-stopp-der-waffenlieferungen-nach-israel-3826581"
+   }
+  ]
+ },
+ {
+  "person": "rosa_burc",
+  "name": "Rosa Burç",
+  "identity": "Politische Soziologin und Kurdistan-Forscherin (DeZIM/NaDiRa); Expertin für soziale Bewegungen, politische Gewalt und kurdische transformative Politik",
+  "affiliation": "Deutsches Zentrum für Integrations- und Migrationsforschung (DeZIM), Researcher NaDiRa/Migration (laufend)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Burç forscht und publiziert aus einer klar emanzipatorischen, linken Perspektive zur kurdischen Freiheitsbewegung, demokratischem Konföderalismus, Feminismus und Antiautoritarismus. Sie unterstützt demokratische Selbstverwaltung, Minderheitenrechte und feministische/anti-koloniale Politik und kritisiert autoritäre Staatsgewalt, Nationalismus und Militarismus. ki nicht als Parteiprogramm, sondern als antikapitalistisch/egalitär-basisdemokratische Orientierung im Kontext der von ihr analysierten Bewegung; daher moderat hoch negativ.",
+  "note": "Wissenschaftlerin/Aktivistin-nahe Expertin; Einordnung folgt ihrem konsistenten politischen Forschungs- und Öffentlichkeitsprofil (nicht deutsche Parteipolitik).",
+  "verified": [
+   "Soziologin/Researcherin bei DeZIM (NaDiRa)",
+   "Promotion an Scuola Normale Superiore (Center on Social Movement Studies)",
+   "Forschung zu Kurdistan, sozialer Bewegung, demokratischer Autonomie, Feminismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Unterstützt demokratische Selbstverwaltung, Minderheitenrechte, Feminismus und basisdemokratische Teilhabe gegen autoritäre, nationalistische Staatsmodelle.",
+    "quote": "Rojava ist nicht nur ein Territorium, sondern steht für die politische Idee der gleichberechtigten Teilhabe.",
+    "date": "2026-02-17",
+    "source": "https://www.akweb.de/ausgaben/723/rojava-ist-mehr-als-ein-territorium-syrien-kurdistan-kobane-selbstverwaltung-rosa-burc-im-gespraech/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Plädiert für multiethnische, feministische und antinationalistische Gesellschaftsmodelle statt ethnisch-homogener Staatsordnung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.die-linke-schwabach-roth.de/international/feminismus-und-freiheit-in-kurdistan/"
+   }
+  ]
+ },
+ {
+  "person": "bjoern_hoecke",
+  "name": "Björn Höcke",
+  "identity": "AfD-Politiker, Landes- und Fraktionsvorsitzender der AfD Thüringen",
+  "affiliation": "AfD (Landes- und Fraktionsvorsitzender Thüringen)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Björn Höcke ist Landes- und Fraktionsvorsitzender der vom Verfassungsschutz als gesichert rechtsextremistisch eingestuften AfD Thüringen und wurde im November 2026 mit knapp 88 Prozent als Landeschef wiedergewählt. Im September 2025 wurden seine strafrechtlichen Verurteilungen wegen der Verwendung der SA-Losung „Alles für Deutschland“ rechtskräftig. Ideologisch vertritt er einen völkischen Nationalismus mit offensiven „Remigrations“-Forderungen sowie einen protektionistisch-sozialchauvinistischen „solidarischen Patriotismus“, der antikapitalistische Rhetorik gegen eine „globale Geldmachtelite“ mit ethnisch-exklusiver Sozialpolitik verbindet.",
+  "note": "Wirtschafts-/Sozialachse (ki) spiegelt Höckes protektionistischen, sozialchauvinistischen „solidarischen Patriotismus“ wider, der sich vom wirtschaftsliberalen AfD-Flügel absetzt. Blind-Audit-Abgleich: ki von […] auf […] korrigiert (Gegenläufigkeit von sozialchauvinistischem Protektionismus/Anti-Globalismus und AfD-Steuersenkungs-/Bürgerarbeit-Kurs).",
+  "verified": [
+   "Landes- und Fraktionsvorsitzender AfD Thüringen (Wiederwahl Nov. 2026 mit knapp 88 %)",
+   "AfD Thüringen vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft",
+   "Rechtskräftige Verurteilung wegen NS-Parole „Alles für Deutschland“ (Sept. 2025)",
+   "Zentraler Vertreter von „Remigration“ und „solidarischem Patriotismus“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Attackiert den Verfassungsschutz und die etablierte Ordnung als Fundamentalopposition; rechtskräftig verurteilt wegen Verwendung der SA-Parole „Alles für Deutschland“.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.endstation-rechts.de/news/bjoern-hoecke-zwei-faellen-rechtskraeftig-verurteilt"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertritt ein völkisch-nationalistisches „Remigrations“-Konzept zur Rückabwicklung der Multikulturalisierung und ethnischen Homogenisierung.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://de.wikipedia.org/wiki/Bj%C3%B6rn_H%C3%B6cke"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Propagiert einen „solidarischen Patriotismus“ mit Kritik am Neoliberalismus und staatlicher Fürsorge, die jedoch exklusiv an ethnisch-nationale Zugehörigkeit geknüpft ist.",
+    "quote": null,
+    "date": null,
+    "source": "https://diss-duisburg.de/2024/06/sozialstaat-von-rechts/"
+   }
+  ]
+ },
+ {
+  "person": "michal_halev",
+  "name": "Michal Halev",
+  "identity": "Israelisch-US-amerikanische Friedensaktivistin (Parents Circle – Families Forum), deren 20-jähriger Sohn Laor Abramov am 7. Oktober 2023 beim Nova-Festival ermordet wurde",
+  "affiliation": "Parents Circle – Families Forum (Mitglied und Sprecherin seit 2024)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Halev hat keine dokumentierte partei- oder wirtschaftspolitische Verortung (lr: null, ki: null). Im Unterschied zu reinen Zeitzeugen tritt sie jedoch seit 2024 international als organisierte Friedensaktivistin (Parents Circle – Families Forum, Gastbeitrag in der Washington Post, Universitäts- und Podiumsauftritte) mit einem explizit pazifistischen, antimilitaristischen und universalistisch-menschenrechtlichen Appell gegen militärische Vergeltung, Entmenschlichung und das Töten von Zivilisten auf beiden Seiten auf (la: […]).",
+  "note": "Ein-Themen-Profil aus der israelisch-palästinensischen Friedens- und Versöhnungsbewegung nach persönlichem Verlust am 7. Oktober 2023; daher niedrige Konfidenz und null auf lr und ki.",
+  "verified": [
+   "Mutter des am 7. Oktober 2023 beim Nova-Musikfestival ermordeten 20-jährigen israelisch-amerikanischen DJs Laor Abramov",
+   "Autorin des Gastbeitrags 'My son was murdered in Israel. I finally found a reason to live' in der Washington Post (27. Dezember 2024) und Aktivistin im Parents Circle – Families Forum",
+   "Gast im ersten Teil der Jung-&-Naiv-Veranstaltung 'Palastrevolution 2025' im Berliner Admiralspalast (veröffentlicht am 22. Juni 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Lehnt militärische Vergeltung im Namen ihres ermordeten Sohnes entschieden ab, fordert ein sofortiges Ende des Krieges und engagiert sich im Parents Circle für israelisch-palästinensische Versöhnung.",
+    "quote": null,
+    "date": "2024-12-27",
+    "source": "https://www.almendron.com/tribuna/my-son-was-murdered-in-israel-i-finally-found-a-reason-to-live/"
+   }
+  ]
+ }
+]

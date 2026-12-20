@@ -1,0 +1,434 @@
+[
+ {
+  "person": "gilda_sahebi",
+  "name": "Gilda Sahebi",
+  "identity": "Journalistin, Ärztin, Politikwissenschaftlerin und Buchautorin (u. a. 'Wie wir uns Rassismus beibringen', 2024; 'Verbinden statt spalten', 2025), Podcast 'Gilda con Arne'; Vorstand ProQuote Medien",
+  "affiliation": "SPD-Mitglied ab 2009 für etwa fünf Jahre, danach ausgetreten; heute parteilos (laut Wikipedia)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "la […]: Analysiert in ihren Büchern ('Wie wir uns Rassismus beibringen', 2024; 'Verbinden statt spalten', 2025) und Talkshow-Auftritten Rassismus als strukturelles Problem sowie zugespitzte Migrations- und 'Stadtbild'-Debatten (u. a. von CDU/Friedrich Merz) als spaltende Polarisierungspolitik; warf der Union vor der Bundestagswahl 2025 bei 'Hart aber fair' vor, mit Migrationsrhetorik die AfD zu stärken. lr […]: Durchgängig linksliberales bzw. progressives publizistisches Profil (in Medienberichten wie BILD als linke/progressive Publizistin eingeordnet) sowie frühere SPD-Mitgliedschaft (ca. 2009–2014). Zu Wirtschaftspolitik (ki) keine belastbaren eigenen Positionen belegt.",
+  "note": "Iran-Expertin (Frauenrechte, Repression). Kritisierte Paul Ronzheimer öffentlich für dessen Berichterstattung bzw. Podcast-Folge mit Fred Pleitgen. Frühere SPD-Mitgliedschaft (Eintritt nach Bundestagswahl 2009 für ca. fünf Jahre) weiterhin primär über Wikipedia belegt; heute parteilos und unabhängig. ProQuote kritisierte 2025 einen BILD-Bericht über sie.",
+  "verified": [
+   "Buchveröffentlichungen ('Wie wir uns Rassismus beibringen', 2024; 'Verbinden statt spalten', 2025) und Positionierung gegen Polarisierung, Rassismus und zugespitzte Migrationsdebatten bestätigt (FAZ, taz, Deutschlandfunk Kultur)",
+   "Frühere SPD-Mitgliedschaft (ab 2009 für ca. fünf Jahre, heute parteilos) laut Wikipedia bestätigt; keine unabhängige Primärquelle gefunden",
+   "Öffentliche Kritik an Ronzheimer sowie Vorstandstätigkeit bei ProQuote Medien bestätigt (Deutschlandfunk, Wikipedia, R1-Quellen)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Sieht in der Übernahme abwertender und polarisierender Diskurse (etwa zu Migration und 'Stadtbild') durch demokratische Parteien eine Stärkung autoritärer und rechter Kräfte statt einer Eindämmung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Migrationsdebatten/!6126157/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Analysiert in 'Wie wir uns Rassismus beibringen' (2024) und 'Verbinden statt spalten' (2025) Rassismus als strukturelles Problem und kritisiert politisch erzeugte Polarisierungsnarrative als Herrschaftsinstrument.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.faz.net/aktuell/feuilleton/debatten/friedrich-merz-und-das-stadtbild-eine-ueberraschend-erfreuliche-wende-accg-110764612.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert zugespitzte Migrations- und 'Stadtbild'-Debatten (u. a. von Friedrich Merz/CDU) als ausgrenzend und spaltend; warf der Union 2025 bei 'Hart aber fair' vor, mit ihrer Migrationsrhetorik die AfD zu stärken.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.echo24.de/welt/bellt-er-quatsch-amthor-beim-thema-migration-ploetzlich-ungewohnt-aggressiv-im-tv-zr-93592393.html"
+   }
+  ]
+ },
+ {
+  "person": "isabella_weber",
+  "name": "Isabella Weber",
+  "identity": "Deutsche Ökonomin und Professorin für Volkswirtschaftslehre an der University of Massachusetts Amherst, Mitinitiatorin der Gaspreisbremse",
+  "affiliation": "University of Massachusetts Amherst (Professorin für Volkswirtschaftslehre)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Weber fordert in ihren Studien und ihrem Buch „Antifaschistische Wirtschaftspolitik“ (2026) eine Abkehr von neoliberaler Marktunterordnung zugunsten strategischer Preiskontrollen für essenzielle Güter, der Gaspreisbremse, einer Übergewinnsteuer, scharfer Kartellregulierung und starker öffentlicher Daseinsvorsorge (ki […]). Gesellschaftspolitisch begründet sie diese Eingriffe explizit mit dem Schutz der liberalen Demokratie und Menschenwürde gegen rechtsextreme und autoritäre Bewegungen wie Trump oder die AfD sowie gegen die Sündenbock-Politik gegenüber Migranten (la […]). Da sie parteipolitisch ungebunden agiert und über Parteigrenzen hinweg berät, bleibt lr null.",
+  "note": "Analoge Achsenlogik zu parteilosen Sozial- und Wirtschaftswissenschaftlern im Korpus (wie Aladin El-Mafaalani): klar belegte linkskeynesianisch-interventionistische Wirtschaftsposition (ki) und antifaschistisch-demokratische Grundhaltung (la) ohne Parteibindung (lr null).",
+  "verified": [
+   "Professorin für Volkswirtschaftslehre an der University of Massachusetts Amherst",
+   "Mitglied der Unabhängigen Kommission Erdgas und Wärme der Bundesregierung (2022) und Mitkonzipientin der deutschen Gaspreisbremse",
+   "Autorin von „Antifaschistische Wirtschaftspolitik“ / „Anti-Fascist Economics“ (Suhrkamp, 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Versteht die Absicherung bezahlbarer Lebenshaltungskosten als zentrale demokratische Verteidigungslinie gegen autoritären Rechtspopulismus und Faschismus.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://wien.arbeiterkammer.at/interessenvertretung/eu/infobrief/IB_26_04_F_RezensionAntifaschistischeWirtschaftspolitik.html"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert die Abschöpfung krisenbedingter Konzerngewinne durch eine Übergewinnsteuer zur fairen Lastenverteilung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.surplusmagazin.de/isabella-weber-fordert-ubergewinnsteuer-und-energiepreisbremse/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für strategische staatliche Preiskontrollen bei essenziellen Gütern wie Energie, Wohnen und Nahrung sowie gegen eine neoliberale Unterordnung der Demokratie unter den Markt.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.suhrkamp.de/buch/isabella-m-weber-antifaschistische-wirtschaftspolitik-t-9783518047460"
+   }
+  ]
+ },
+ {
+  "person": "werner_graf",
+  "name": "Werner Graf",
+  "identity": "Deutscher Politiker (Bündnis 90/Die Grünen); Co-Landesvorsitzender in Berlin und Grünen-Spitzenkandidat für die Abgeordnetenhauswahl 2026",
+  "affiliation": "Bündnis 90/Die Grünen Berlin (Landesvorsitzender/Spitzenkandidat; ehem. Fraktionsvorsitzender im Abgeordnetenhaus)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Graf gehört dem linken Flügel von Bündnis 90/Die Grünen an und zog als Berliner Spitzenkandidat 2026 mit einer dezidiert linksökologischen Agenda in den Wahlkampf: Er befürwortet offensiv die Umsetzung des Volksentscheids „Deutsche Wohnen & Co. enteignen“ zur Vergesellschaftung großer Wohnungskonzerne, schärferen Mieterschutz und den Ausbau öffentlicher Infrastruktur/Verkehrswende (ki […]) sowie eine progressive, antirassistische und bürgerrechtsliberale Stadtpolitik (la […]).",
+  "note": "Audit-Korrektur: Von unterkalibrierten […] / […] / […] auf […] / […] / […] korrigiert (linker Berliner Grünen-Flügel, Pro-Vergesellschaftung; vgl. Felix Banaszak […] / […] / […]).",
+  "verified": [
+   "Co-Landesvorsitzender der Grünen Berlin",
+   "Spitzenkandidat der Berliner Grünen für die Abgeordnetenhauswahl 2026",
+   "Fraktionsvorsitzender der Grünen im Berliner Abgeordnetenhaus (2018–2023)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt eine linksliberale, vielfältige und antidiskriminierende Gesellschafts- und Innenpolitik für Berlin.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://gruene.berlin/berlin-waehlt/unser-spitzenduo-fuer-berlin"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Fordert als Berliner Grünen-Spitzenkandidat eine sozial-ökologische Verkehrswende mit Vorrang für ÖPNV und Radverkehr zulasten des motorisierten Individualverkehrs.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://gruene.berlin/berlin-waehlt/unser-spitzenduo-fuer-berlin"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Stellt sich hinter die Initiative „Deutsche Wohnen & Co. enteignen“ und fordert ein wirksames Gesetz zur Vergesellschaftung großer privater Wohnungskonzerne sowie strikten Mieterschutz.",
+    "quote": null,
+    "date": "2025-2026",
+    "source": "https://www.welt.de/regionales/berlin/article6889c392eba40421e07de129/Gruenen-Fraktionschef-ist-fuer-Vergesellschaftungsinitiative.html"
+   }
+  ]
+ },
+ {
+  "person": "marco_scheel",
+  "name": "Marco Scheel",
+  "identity": "Deutscher Wirtschaftsingenieur und Gründer des Textilunternehmens „Nordwolle“ auf Rügen (Mecklenburg-Vorpommern)",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Scheel ist parteiloser Mittelstandsunternehmer und wurde 2021 durch seine virale Kritik an deutscher Planungs-, Bau- und Umweltbürokratie (NDR-Reportage „Wolle for future“) bekannt. In Medien und Talkshows (u. a. Focus, Welt, SPIEGEL-Spitzengespräch) fordert er drastischen Bürokratieabbau, praxisnähere Rahmenbedingungen für produzierende Unternehmen und Eigenverantwortung, verbindet dies aber mit einem nachhaltigen, naturschutznahen Geschäftsmodell. Politisch mahnt er die demokratischen Parteien der Mitte (CDU, SPD, Grüne, FDP) zu konstruktiver Zusammenarbeit, um nicht Rändern wie AfD oder BSW in die Hände zu spielen.",
+  "note": "Ein-Themen-Schwerpunkt Bürokratieabbau und Mittelstandsförderung (ki […], niedrige Konfidenz); lr und la bleiben null, da er sich ausdrücklich überparteilich in der demokratischen Mitte verortet und Nachhaltigkeit mit Unternehmerkritik verbindet.",
+  "verified": [
+   "Gründer und Geschäftsführer von Nordwolle auf Rügen, parteilos",
+   "Prominenter Kritiker von Überregulierung und Bürokratie (Focus, Welt, SPIEGEL-Spitzengespräch)",
+   "Mahnt demokratische Parteien der Mitte zu Zusammenarbeit gegen politische Ränder"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Mahnt die demokratischen Parteien der Mitte (CDU, SPD, Grüne, FDP), nicht durch gegenseitigen Streit politischen Rändern wie AfD oder BSW in die Hände zu spielen.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=WLdUJ86KxKk"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert massiven Bürokratieabbau, schlankere Genehmigungsverfahren und wirtschaftsfreundlichere Reformen für den produzierenden Mittelstand.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.focus.de/finanzen/news/anti-buerokratie-tirade-machte-ihn-zum-youtube-star-doch-amt-laesst-nicht-locker_2c60630a-cba2-4d9e-9269-359d803a84c7.html"
+   }
+  ]
+ },
+ {
+  "person": "john_leake",
+  "name": "John Leake",
+  "identity": "US-amerikanischer True-Crime- und Sachbuchautor, Vizepräsident der McCullough Foundation und Co-Autor von Dr. Peter McCullough",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Leake betreibt mit dem Kardiologen Peter McCullough den Substack „Courageous Discourse“ und veröffentlichte mit ihm Bücher zur Pandemie- und Impfpolitik (u. a. „Vaccines: Mythology, Ideology, and Reality“, 2025). Er vertritt eine dezidierte „Medical Freedom“- und Anti-Mandate-Haltung gegen staatliche Lockdowns, Impfpflichten, Zensur und Gesundheitsbehörden (CDC, FDA, WHO).",
+  "note": "Ein-Themen-Positionierung im US-amerikanischen Pandemie- und „Medical Freedom“-Kontext (daher niedrige Konfidenz; lr und ki nicht im nationalen Parteienspektrum belegbar).",
+  "verified": [
+   "US-Autor und Vizepräsident der McCullough Foundation",
+   "Co-Autor von Peter McCullough bei Courageous Discourse und Vaccines: Mythology, Ideology, and Reality (2025)",
+   "Gegner von Lockdowns, Impfpflichten und staatlichen Gesundheitsbehörden"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Positioniert sich im Rahmen der US-amerikanischen Medical-Freedom-Bewegung gegen Lockdowns, Impfpflichten, Zensur und staatliche Gesundheitsvorgaben.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spectator.com.au/2023/04/catastrophic-an-interview-with-peter-mccullough-and-john-leake-on-the-politics-of-covid/"
+   }
+  ]
+ },
+ {
+  "person": "marcel_fratzscher",
+  "name": "Marcel Fratzscher",
+  "identity": "Ökonom, Präsident des Deutschen Instituts für Wirtschaftsforschung (DIW Berlin), Professor an der Humboldt-Universität zu Berlin",
+  "affiliation": "DIW-Präsident seit 2013; keine Parteimitgliedschaft gefunden",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […]: fordert stärkere Besteuerung großer Vermögen/Reform der Erbschaftsteuer ('Tax the rich', DIW-Wochenbericht 35/2026) und schlug 2025 einen 'Boomer-Soli' als Umverteilung von reich zu arm unter Rentnern sowie ein soziales Pflichtjahr für Rentner vor (DIW 2025). la […]: bezeichnet Zuwanderung als Erfolgsgeschichte/Grundlage des Wohlstands und fordert jährlich ca. 400.000 Migranten sowie bessere Fachkräftezuwanderung (DIW 2023/2024).",
+  "note": "Nicht durchgehend linear: hält nationale Vermögensteuer teils für ineffizient und plädierte zeitweise für ehrliche Erbschaftsteuer statt neuer Vermögensteuer. Keine Parteizuordnung belegbar, daher lr null.",
+  "verified": [
+   "R1-Identität/Rolle bestätigt",
+   "R1-ki[…] und R[…]-la[…] durch DIW-Positionen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Fordert deutlich mehr Zuwanderung (ca. 400.000 pro Jahr) und bewertet Migration als Grundlage des Wohlstands",
+    "quote": null,
+    "date": "2024-09",
+    "source": "https://www.diw.de/de/diw_01.c.936260.de/nachrichten/deutschland_braucht_400.000_migranten_____pro_jahr.html"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Befürwortet stärkere Besteuerung großer Vermögen und Reform der Erbschaftsteuer",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://www.diw.de/de/diw_01.c.1017601.de/publikationen/wochenberichte/2026_35_3/tax_the_rich_____warum_grosse_vermoegen_staerker_besteuert_werden_sollten__kommentar.html"
+   }
+  ]
+ },
+ {
+  "person": "alexander_schweitzer",
+  "name": "Alexander Schweitzer",
+  "identity": "Deutscher Politiker (SPD), 2024–2026 Ministerpräsident von Rheinland-Pfalz und seit Oktober 2026 Bundesminister für Arbeit und Soziales",
+  "affiliation": "SPD; Bundesminister für Arbeit und Soziales (seit 10/2026), Ministerpräsident von Rheinland-Pfalz (2024–2026)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Alexander Schweitzer steht als langjähriger SPD-Arbeitsminister, rheinland-pfälzischer Ministerpräsident (2024–2026) und Bundesarbeitsminister (ab 10/2026) für die pragmatische Sozialdemokratie der Parteimitte (lr […], analog zu Lars Klingbeil). Er verteidigt den Sozialstaat gegen Leistungskürzungen und stärkt Tarifbindung sowie Mitbestimmung, kombiniert dies aber mit industriefreundlicher Standortpolitik und strengeren Arbeitsanreizen beim Bürgergeld (ki […]). Auf la ([…]) balanciert er eine klare Abgrenzung gegen die AfD mit einem ordnungspolitisch gesteuerten Migrationskurs inklusive Abschiebungen schwerer Straftäter.",
+  "note": "Zum Zeitpunkt seines Jung-&-Naiv-Auftritts im Juli 2025 amtierender Ministerpräsident von Rheinland-Pfalz; nach der Landtagswahlniederlage im März 2026 wechselte er im Oktober 2026 als Bundesarbeitsminister ins Kabinett.",
+  "verified": [
+   "Folgte im Juli 2024 auf Malu Dreyer als Ministerpräsident von Rheinland-Pfalz",
+   "Unterlag bei der Landtagswahl in Rheinland-Pfalz am 22. März 2026 der CDU unter Gordon Schnieder",
+   "Seit Oktober 2026 Bundesminister für Arbeit und Soziales"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt jede Zusammenarbeit mit der AfD ab und bezeichnet sie als Partei mit rechtsradikalem Kern, die Demokratie und Wohlstand gefährdet.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article69b159b6234864f234f05063/ministerpraesident-schweitzer-afd-ist-partei-mit-rechtsradikalem-kern-die-wohlstand-und-zusammenleben-angreift.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertritt einen Kurs aus Humanität und Ordnung mit stärkerer Steuerung und Begrenzung der Migration sowie konsequenten Abschiebungen schwerer Straftäter.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.rlp.de/service/pressemitteilungen/detail/ministerpraesident-alexander-schweitzer-humanitaet-und-ordnung-in-der-asyldebatte"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Wendet sich gegen Leistungskürzungen im Sozialstaat („Kürzungsfetischismus“), fordert aber Bürokratieabbau sowie stärkere Arbeitsvermittlung beim Bürgergeld.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.vorwaerts.de/inland/sozialstaat-mpk-chef-schweitzer-kritisiert-kuerzungsfetischismus"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Setzt auf industriefreundliche Standortpolitik in enger Sozialpartnerschaft mit Gewerkschaften, Betriebsräten und starker Tarifbindung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spd-rlp.de/aus-liebe-zum-land/"
+   }
+  ]
+ },
+ {
+  "person": "maja_goepel",
+  "name": "Maja Göpel",
+  "identity": "Politökonomin, Nachhaltigkeits- und Transformationsforscherin; Honorarprofessorin für Nachhaltigkeitstransformation an der Leuphana Universität Lüneburg; ehem. Generalsekretärin des WBGU (2017–2020)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; Mitglied im Club of Rome und im World Future Council; ehem. Mitglied im Bioökonomierat der Bundesregierung; Fellow beim Progressiven Zentrum; Mitinitiatorin von Scientists for Future (2019)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "ki […]: Fordert strukturelle Reformen im Steuersystem (CO₂-Bepreisung gekoppelt an sozial ausgleichendes Pro-Kopf-Klimageld, Abbau von Steuerprivilegien für Finanzkapital und hohe Vermögen/Einkommen), kritisiert Vermögenskonzentration sowie Wirtschaftswachstum als Selbstzweck und plädiert für eine sozial-ökologische Transformation ('Unsere Welt neu denken', 2020; Podcast 'NEU DENKEN'). lr […]: Gesamtprofil (sozial-ökologische Transformation, Umverteilungs- und Klimaschutzforderungen, Mitinitiatorin Scientists for Future, Kritik an Rechtspopulismus) entspricht klar dem Spektrum SPD/Grüne – aus Positionen abgeleitet, nicht aus Parteimitgliedschaft. la bleibt null mangels belegter Positionierungen zu innerer Sicherheit, Migration oder Bürgerrechten.",
+  "note": "Korrektur R1: Mitgliedschaft im Bioökonomierat der Bundesregierung als ehemalig präzisiert. Klärung der R1-Notiz zu den 'Vorwürfen' in der Folgenbeschreibung: In der Ronzheimer-Folge (Nov. 2026, 'AfD, Klima, Krise: Liegen wir komplett falsch?') widerspricht Göpel Thesen von Kritikern (u. a. Hans-Werner Sinn), wonach deutsche/europäische Klimapolitik (Verbrenner, Heizungsgesetz, Atomausstieg) Hauptursache der Wirtschaftskrise sei, und verweist stattdessen auf verschleppte Investitionen und fossile Abhängigkeiten.",
+  "verified": [
+   "Honorarprofessur an der Leuphana Universität Lüneburg (auch 2025/2026 aktiv), Mitgliedschaft im Club of Rome und ehem. Mitgliedschaft im Bioökonomierat über spiegel.de, zoe-institut.de und pm-summit.de bestätigt",
+   "Korrektur R1: Bioökonomierat-Mitgliedschaft als ehemalig präzisiert",
+   "Lücke R1 geklärt: 'Vorwürfe' in der Ronzheimer-Folge (Nov. 2026) betreffen Klimapolitik-Kritik als angebliche Ursache der Wirtschaftskrise (u. a. Hans-Werner Sinn), verifiziert über apple.com und happyscribe.com",
+   "Positionen zu CO₂-Bepreisung mit Pro-Kopf-Klimageld, Vermögensungleichheit und Kritik an Rechtspopulismus/AfD über tagesspiegel.de, taz.de und mein-grundeinkommen.de bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor einer Gefährdung der freiheitlich-demokratischen Grundordnung durch Rechtspopulismus und die AfD und plädiert für klare demokratische Abgrenzungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Kolumne-von-Maja-Goepel/!vn6037473/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Widerspricht dem Vorwurf, deutsche und europäische Klimapolitik sei Hauptursache der Wirtschaftskrise; führt wirtschaftliche Probleme stattdessen auf verschleppte Investitionen, verpasste Modernisierung und fossile Abhängigkeiten zurück.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://podcasts.happyscribe.com/de/ronzheimer/afd-klima-krise-liegen-wir-komplett-falsch-mit-maja-gopel"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert strukturelle Steuerreformen mit CO₂-Bepreisung gekoppelt an ein sozial ausgleichendes Pro-Kopf-Klimageld sowie den Abbau von Steuerprivilegien für Finanzkapital und hohe Vermögen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.tagesspiegel.de/politik/jedes-biologische-system-hat-irgendwann-sein-maximum-erreicht-5703727.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert Wirtschaftswachstum als Selbstzweck sowie wachsende Vermögenskonzentration und fordert politische Rahmenbedingungen für eine sozial-ökologische Transformation der Wirtschaft.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://sustainable-economy-summit.org/blog/interview-maja-goepel/"
+   }
+  ]
+ },
+ {
+  "person": "julia_ruhs",
+  "name": "Julia Ruhs",
+  "identity": "Journalistin, Moderatorin (BR, ehem. NDR-Ausgaben von „Klar“ bis Sept. 2025), Kolumnistin (u. a. Bild ab 2026) und Autorin („Links-grüne Meinungsmacht“, 2025)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Positioniert sich in Reportagen (ARD-Format „Klar“), Buch („Links-grüne Meinungsmacht – Die Spaltung unseres Landes“, August 2025) und Kolumnen (u. a. Bild ab 2026) klar als bürgerlich-konservative Stimme (Wikipedia, Deutschlandfunk, Welt, Übermedien). Fordert eine restriktivere Asyl- und Migrationspolitik sowie schärfere EU-Außengrenzkontrollen, kritisiert „woke“ Identitätspolitik und Gendersprache und bemängelt hohe Steuer- und Abgabenlasten sowie Fehlanreize im Sozialstaat.",
+  "note": "Publizistisches Profil ohne Parteiamt; wurde im September 2025 nach internen Kontroversen aus den NDR-Ausgaben von „Klar“ abgezogen, blieb aber für BR-Ausgaben bzw. andere Medien publizistisch aktiv.",
+  "verified": [
+   "Autorin von Links-grüne Meinungsmacht (August 2025)",
+   "Moderatorin der Auftaktfolge von Klar (April 2025), Trennung beim NDR im September 2025",
+   "Kolumnistin bei Bild ab 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert eine aus ihrer Sicht links-grüne Meinungshegemonie in Medien und Kultur sowie Identitätspolitik und Gendersprache.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://www.deutschlandfunk.de/kommentar-causa-julia-ruhs-ndr-klar-102.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert unkontrollierte irreguläre Migration, Überlastung der Kommunen und importierte Kriminalität und fordert schärfere EU-Außengrenzkontrollen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/ausland/video6a71975fdf3bf7ee077972b6/migrationsdebatte-muessen-dafuer-sorgen-dass-es-hier-keinen-spass-macht.html"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Warnt vor zu hoher Steuer- und Abgabenlast, einer Überlastung von Leistungsträgern und Fehlanreizen im Sozialstaat.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://de.wikipedia.org/wiki/Julia_Ruhs"
+   }
+  ]
+ },
+ {
+  "person": "luisa_neubauer",
+  "name": "Luisa Neubauer",
+  "identity": "Klimaaktivistin und Publizistin, bekanntestes Gesicht von Fridays for Future Deutschland",
+  "affiliation": "Mitglied von Bündnis 90/Die Grünen seit 2017 (nach eigener Aussage nicht parteiaktiv; schloss im November 2026 einen späteren Wechsel in die aktive Parteipolitik nicht mehr kategorisch aus, ohne sich fest an die Grünen zu binden)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Mitglied von Bündnis 90/Die Grünen seit 2017 (wenn auch parteikritisch und nicht parteiaktiv), prägende Stimme der Klimabewegung und Mitorganisatorin zivilgesellschaftlicher 'Brandmauer'-Proteste gegen die AfD. ki […]: fordert sozial gerechte Klimapolitik, staatliche Lenkungsinstrumente gegen fossile Konzerne, ein Ende fossiler Subventionen sowie sozialen Ausgleich bei CO2-Bepreisung und Energieabgaben. la bewusst null: gemischt – einerseits Unterstützung der strikten Zero-Covid-Initiative (2021), andererseits zivilgesellschaftlicher Protest (u. a. Lützerath 2023) und Engagement gegen Rechtsextremismus.",
+  "note": "Korrektur R1: Die R1-Angabe ('Ende 2025: deutsche FFF sei zu zurückhaltend gegenüber palästinensischem Leid gewesen') ließ sich in den geprüften Quellen nicht direkt verifizieren; belegt ist hingegen ihre klare Verurteilung des Hamas-Terrors und Distanzierung von Greta Thunberg bei gleichzeitiger Kritik an deutschen Waffenexporten nach Israel und Betonung des Leids der Zivilbevölkerung in Gaza. Nach der COP31 in Antalya (11/2026) sprach sie im Ronzheimer-Podcast von einem 'historischen Versagen' der Klimapolitik.",
+  "verified": [
+   "Grünen-Mitgliedschaft (seit 2017) sowie offene Haltung zu einem möglichen späteren Wechsel in die aktive Parteipolitik im Ronzheimer-Podcast (11/2026, Tagesspiegel) bestätigt",
+   "Teilnahme an der Weltklimakonferenz COP31 in Antalya (11/2026) und Kritik am 'historischen Versagen' beim Ausstieg aus fossilen Energien (Welt, taz, Berliner Zeitung) bestätigt",
+   "Lützerath-Protest (2023), Zero-Covid-Unterstützung (2021) und Brandmauer-Proteste gegen die AfD über Spiegel, DLF und Welt bestätigt",
+   "Korrektur R1: Spezifische R[…]-Angabe zu einer angeblichen Selbstkritik an FFF Deutschland Ende 2025 bezüglich palästinensischen Leids in geprüften Quellen unbestätigt; belegt ist klare Abgrenzung von Hamas und Greta Thunberg neben Kritik an Waffenexporten nach Israel"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Engagiert sich bei zivilgesellschaftlichen Großprotesten für eine stabile Brandmauer gegen die AfD und kritisiert demokratische Parteien wie die Union bei deren rhetorischer oder praktischer Aufweichung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Luisa_Neubauer"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Verurteilt den Hamas-Terror unmissverständlich, bekennt sich zum Existenzrecht Israels und grenzt sich von israelfeindlichen Positionen im internationalen FFF-Netzwerk (u. a. Greta Thunberg) ab; kritisiert zugleich deutsche Waffenexporte nach Israel und betont das Leid der Zivilbevölkerung in Gaza.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://www.berliner-zeitung.de/article/kontakte-zu-terrorunterstuetzern-luisa-neubauer-weicht-frage-nach-greta-thunbergs-politischen-verbuendeten-aus-10630147"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Kritisiert den Ausgang der Weltklimakonferenz COP31 in Antalya als historisches Versagen beim Ausstieg aus fossilen Energien und fordert ein Ende fossiler Subventionen sowie strengere Regulierung von Öl- und Gaskonzernen.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://www.welt.de/politik/ausland/video6b03cb1f5842ff528b9e473b/klimaschutz-weltklimakonferenz-hat-historisch-versagt-beklagt-neubauer-fatales-ergebnis-urteilt-droege.html"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Schließt im Ronzheimer-Podcast einen späteren Wechsel in die aktive Parteipolitik nicht mehr kategorisch aus, will sich aber trotz Grünen-Mitgliedschaft nicht zwingend auf eine Partei festlegen.",
+    "quote": "Parteizugehörigkeit ist keine Ehe",
+    "date": "2026-11",
+    "source": "https://www.tagesspiegel.de/politik/alles-andere-fande-ich-unehrlich-klimaaktivistin-neubauer-schliesst-wechsel-in-die-politik-nicht-aus-16318883.html"
+   },
+   {
+    "index": 4,
+    "topic": "sozialstaat",
+    "position": "Fordert, dass Klimaschutz nicht zulasten ärmerer Bevölkerungsschichten gehen darf und CO2-Bepreisung bzw. Energieabgaben mit starker Sozialpolitik und gerechten Lenkungsinstrumenten flankiert werden müssen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.der-paritaetische.de/magazin/ausgabe-01-2023-energie-krise/interview-mit-luisa-neubauer/"
+   }
+  ]
+ }
+]

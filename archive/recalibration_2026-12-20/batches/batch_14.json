@@ -1,0 +1,524 @@
+[
+ {
+  "person": "annika_joeres",
+  "name": "Annika Joeres",
+  "identity": "Deutsche Investigativjournalistin (Correctiv, DIE ZEIT) und Sachbuchautorin zu Klima-, Energie- und Agrarlobbyismus",
+  "affiliation": "Correctiv (Senior Reporterin); freie Autorin (u. a. DIE ZEIT)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Annika Joeres vertritt in ihren Sachbüchern (u. a. Die Klimaschmutzlobby mit Susanne Götze) und Gastbeiträgen eine klare Kritik an marktradikalen Deregulierungsnetzwerken, fossilen Subventionen und Konzernprivilegien und fordert verbindliche staatliche Klimaregulierung sowie sozialen Ausgleich in der Klimapolitik (ki […]). Zudem pocht sie auf strikte Lobbytransparenz, demokratische Kontrolle wirtschaftlicher Macht und Klimagerechtigkeit gegenüber rechtspopulistischen Anti-Klima-Netzwerken (la […]); parteipolitisch ist sie nicht gebunden (lr null).",
+  "note": "Als Investigativjournalistin ohne Parteibindung (lr null), durch ihre pointierten Sachbücher und öffentlichen Stellungnahmen gegen neoliberale Lobbynetzwerke und für staatliche Ordnungs- und Klimapolitik aber belastbar auf ki und la einzuordnen.",
+  "verified": [
+   "Investigativjournalistin bei Correctiv und freie Autorin u. a. für DIE ZEIT",
+   "Mitautorin des Bestsellers Die Klimaschmutzlobby (Piper Verlag, 2020, mit Susanne Götze)",
+   "Gast in Jung & Naiv Folge #764 am 27. Mai 2025 über die Macht der Öl- und Gaslobby"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert strikte Transparenzregeln gegen verdeckten Lobbyismus und warnt vor Allianzen zwischen fossilen Lobbygruppen und rechtspopulistischen Parteien wie der AfD.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.lobbycontrol.de/lobbyismus-und-klima/die-klimaschmutzlobby-die-buchautorin-im-interview-83661/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Kritisiert den Einfluss fossiler Konzerne und marktradikaler Thinktanks scharf und fordert den Abbau fossiler Subventionen sowie verbindliche staatliche Klimaregulierung.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.piper.de/buecher/die-klimaschmutzlobby-isbn-978-3-492-31502-9"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Wendet sich gegen neoliberale Deregulierungsnarrative, die unter dem Vorwand wirtschaftlicher Freiheit privilegierte und ressourcenintensive Geschäftsmodelle schützen.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.buergerfonds.eu/aktuelles/interview-umwelt-annika-joeres"
+   }
+  ]
+ },
+ {
+  "person": "julia_kloeckner",
+  "name": "Julia Klöckner",
+  "identity": "CDU-Politikerin, Präsidentin des Deutschen Bundestages (seit März 2025), ehem. Bundeslandwirtschaftsministerin (2018–2021) und ehem. wirtschaftspolitische Sprecherin der Unionsfraktion",
+  "affiliation": "CDU",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Langjährige Spitzenpolitikerin der CDU (Bundesschatzmeisterin, wirtschaftspolitische Sprecherin, seit 25. März 2025 Bundestagspräsidentin). Wirtschaftspolitisch klar marktorientiert: verteidigt die Schuldenbremse, kritisiert das Bürgergeld scharf und fordert strengere Sanktionen, Bürokratieabbau sowie Entlastungen für den Mittelstand. Gesellschafts- und ordnungspolitisch konservativ: fordert strikte Begrenzung irregulärer Migration und Ausweitung der Abschiebehaft, stimmte 2017 gegen die „Ehe für alle“; wahrt strikte Abgrenzung zur AfD, äußerte sich aber skeptisch zu einem AfD-Verbotsverfahren.",
+  "note": "Klassisches CDU-Profil; übt seit März 2025 das überparteiliche Amt der Bundestagspräsidentin aus.",
+  "verified": [
+   "Präsidentin des Deutschen Bundestages seit 25. März 2025",
+   "CDU-Bundesschatzmeisterin und ehem. wirtschaftspolitische Sprecherin der Unionsfraktion",
+   "Befürworterin von Schuldenbremse, Bürgergeld-Abschaffung und strikter Migrationsbegrenzung",
+   "klare Abgrenzung zur AfD, skeptisch gegenüber AfD-Verbotsverfahren"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Vertritt strikte Abgrenzung zur AfD ohne Koalitionen, warnt jedoch vor einem überstürzten AfD-Verbotsverfahren wegen hoher rechtlicher Hürden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.juedische-allgemeine.de/politik/julia-kloeckner-afd-verbotsverfahren-nicht-aus-dem-bauch-heraus-starten/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für eine spürbare Begrenzung irregulärer Migration und strengere Regeln u. a. bei der Abschiebehaft für vollziehbar Ausreisepflichtige.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://julia-kloeckner.de/haltung/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das Bürgergeld als Fehlkonstruktion mit falschen Arbeitsanreizen und unterstützt strengere Sanktionen im Rahmen einer neuen Grundsicherung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.stuttgarter-zeitung.de/politik/politik-kloeckner-sieht-buergergeld-als-hindernis-fuer-wirtschaft-79136584.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Verteidigt die Schuldenbremse als unverzichtbar für eine nachhaltige, generationengerechte Finanzpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/julia-kloeckner/fragen-antworten/wuerde-eine-veraenderung-der-schuldenbremse-dahingehend-dass-schulden-in-hoehe-der-investionen-erlaubt-sind"
+   }
+  ]
+ },
+ {
+  "person": "clara_mattei",
+  "name": "Clara Mattei",
+  "identity": "Italienische Ökonomin (Politische Ökonomie), Professorin an der University of Tulsa und Direktorin des Center for Heterodox Economics",
+  "affiliation": "University of Tulsa (Professor of Economics & Director, Center for Heterodox Economics, ab 2025; zuvor The New School for Social Research)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Mattei vertritt eine explizit marxistisch-heterodoxe, antikapitalistische und antifaschistische politische Ökonomie (lr […]). In ihren Büchern 'The Capital Order' (2022) und 'Escape from Capitalism' (2026) analysiert sie Austeritätspolitik als politisches Klasseninstrument zur Disziplinierung von Lohnabhängigen und plädiert für die demokratische Überwindung kapitalistischer Eigentums- und Lohnarbeitsverhältnisse (ki […]) sowie gegen technokratisch-autoritäre Entpolitisierung, die historisch dem Faschismus den Weg ebnete (la […]).",
+  "note": "Ohne Parteiamt, aber durch ihr programmatisches Werk und die Gründung des Forum for Real Economic Emancipation (FREE) eindeutig im antikapitalistisch-sozialistischen Spektrum verortet.",
+  "verified": [
+   "Geboren 1988 in Italien; lehrte als Associate Professor an der New School for Social Research in New York",
+   "Seit 2025 Professorin und Direktorin des Center for Heterodox Economics an der University of Tulsa sowie Präsidentin von FREE",
+   "Autorin von 'The Capital Order' (2022) und 'Escape from Capitalism' (2026); zu Gast in Jung & Naiv #822 (April 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Warnt vor der technokratischen Entpolitisierung der Wirtschaft, die demokratische Mitbestimmung aushebelt und historisch autoritär-faschistische Herrschaft begünstigte.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://en.wikipedia.org/wiki/The_Capital_Order"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert fiskalische, monetäre und lohnpolitische Austerität als gezieltes Klassenprojekt zum Schutz der Kapitalordnung auf Kosten der arbeitenden Mehrheit.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.claramattei.com/books/the-capital-order"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert in 'Escape from Capitalism' die Überwindung kapitalistischer Marktabhängigkeit zugunsten demokratisch-kollektiver Wirtschaftsstrukturen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.simonandschuster.com/authors/Clara-E-Mattei/228403155"
+   }
+  ]
+ },
+ {
+  "person": "michael_lueders",
+  "name": "Michael Lüders",
+  "identity": "Deutscher Politik- und Islamwissenschaftler, Publizist, Nahost-Experte und BSW-Politiker (stellvertretender Bundesvorsitzender)",
+  "affiliation": "BSW",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Lüders ist Gründungsmitglied (2024), stellvertretender Bundesvorsitzender sowie Spitzenkandidat des BSW (u. a. Bundestagswahl 2025 in Sachsen-Anhalt und Berliner Abgeordnetenhauswahl 2026). Sozial- und wirtschaftspolitisch fordert er eine Stärkung des Sozialstaates, bezahlbaren Wohnraum und lehnt Sozialkürzungen zugunsten von Aufrüstung ab, kombiniert mit Kritik an Russland-Sanktionen und Forderungen nach günstiger Energie. Migrationspolitisch vertritt er die restriktivere, kapazitätsorientierte BSW-Linie; die AfD lehnt er als politischen Gegner und Koalitionspartner ab, kritisiert aber eine starre \"Brandmauer\"-Dogmatik. Außenpolitisch ist er scharfer Kritiker der US-, NATO- und israelischen Politik sowie von Waffenlieferungen an die Ukraine. ip […] (Konfidenz hoch): Lüders bezeichnet das israelische Vorgehen in Gaza als Genozid und hält die Vergeltung nach dem 7. Oktober nicht mehr für legitime Selbstverteidigung. Er kritisiert die deutschen Waffenlieferungen, die Nähe Berlins zur »rechtsextremen« Regierung Netanjahu, die IHRA-Definition und das Konzept der Staatsräson. Militärische Schritte gegen Iran lehnt er entschieden ab. Das ist eine konsistent maximal israelkritische Position.",
+  "note": "Klare Verortung durch Spitzenämter und Kandidaturen im BSW: sozialstaatlich links ([…]), gesellschafts-/migrationspolitisch ordnungsorientiert ([…]), insgesamt heterodox mitte-links ([…]). Blind-Audit Israel/Palästina, 18.12.2026: bisher -1.0.",
+  "verified": [
+   "BSW-Gründungsmitglied und stellvertretender Bundesvorsitzender",
+   "BSW-Spitzenkandidat (Bundestagswahl 2025, Berlin-Wahl 2026)",
+   "Ehemaliger Präsident der Deutsch-Arabischen Gesellschaft (2015–2022)",
+   "Ablehnung von Aufrüstung, Russland-Sanktionen und Waffenlieferungen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Bezeichnet die AfD ausdrücklich als politischen Gegner und lehnt Koalitionen sowie völkisches Denken ab, kritisiert aber eine starre Brandmauer-Rhetorik bei Sachfragen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article6a887729c3692834ff6d8b19/bsw-die-afd-ist-fuer-mich-ein-politischer-gegner-parteivize-lueders-stellt-position-klar.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert die israelische und westliche Nahostpolitik scharf; das Tragen eines Wassermelonen-Ansteckers im Berliner Wahlkampf 2026 löste Kontroversen aus.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.juedische-allgemeine.de/meinung/ich-esse-gerne-wassermelonen/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt skeptische, kapazitäts- und ordnungsorientierte Positionen gegenüber ungesteuerter Zuwanderung wegen Überlastung von Sozialsystemen und Infrastruktur.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://forum.jungundnaiv.de/index.php?thread/929-847-michael-l%C3%BCders-spitzenkandidat-des-bsw-berlin-wahl-2026/"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Fordert Stärkung des Sozialstaates, bezahlbaren Wohnraum und gerechte Löhne; lehnt es ab, Wirtschaft und Soziales der Hochrüstung zu opfern.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article68f8a73e017aa2400fa9a084/partei-bsw-nahost-publizist-lueders-soll-wagenknecht-vize-werden.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Lehnt Waffenlieferungen an die Ukraine und Russland-Sanktionen ab, plädiert für sofortige diplomatische Verhandlungen und wirtschaftlichen Pragmatismus (inkl. Pipeline-Energie).",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/berlin-wahl-bsw-setzt-auf-den-nahost-experten-lueders-a-cd8f5a63-235f-48f5-8766-11fddfa92236"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Gastbeitrag: Israels Vergeltung sei keine legitime Selbstverteidigung mehr; er kritisiert die Verzehnfachung der deutschen Rüstungsexporte, den Druck auf den IStGH und die IHRA-Definition und fragt, welches Israel die Staatsräson meine.",
+    "quote": null,
+    "date": "2024-09-18",
+    "source": "https://www.freitag.de/autoren/michael-lueders/deutsche-staatsraeson-welches-israel-ist-gemeint"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Laut einem kritischen JA-Artikel sagte er, der Gazastreifen solle von Palästinensern »gesäubert« werden, das BSW habe als einzige Partei den »Genozid im Gazastreifen« benannt; er warne vor militärischem Vorgehen gegen Iran als »Zivilisationsbruch« und wolle Hamas und Hisbollah in einen Friedensprozess einbeziehen.",
+    "quote": null,
+    "date": "2025-01-19",
+    "source": "https://www.juedische-allgemeine.de/politik/lueders%ca%bc-maerchen/"
+   }
+  ]
+ },
+ {
+  "person": "jens_christian_wagner",
+  "name": "Jens-Christian Wagner",
+  "identity": "Deutscher Historiker (geb. 1966); seit 2020 Direktor der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora und Professor für Geschichte in Medien und Öffentlichkeit an der Friedrich-Schiller-Universität Jena.",
+  "affiliation": "Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora (Direktor seit 2020); Friedrich-Schiller-Universität Jena (Professor seit 2020); Stiftung niedersächsische Gedenkstätten (Geschäftsführer 2014–2020); keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Jens-Christian Wagner engagiert sich weit über die akademische Fachgeschichtsschreibung hinaus öffentlich für die freiheitlich-demokratische Grundordnung, Minderheitenschutz, Presse-, Kunst- und Wissenschaftsfreiheit sowie gegen Rechtsextremismus, völkischen Nationalismus und NS-Geschichtsrevisionismus (la […]). Er rief vor Landtagswahlen offensiv zur Wahl demokratischer Parteien gegen die AfD auf und befürwortet die ernsthafte Prüfung eines AfD-Parteiverbots nach Art. 21 GG als Ultima Ratio der wehrhaften Demokratie. Da er überparteilich agiert und keine wirtschafts- oder sozialpolitischen Positionierungen vorliegen, bleiben lr und ki null.",
+  "note": "Überparteiliches demokratisch-bürgerrechtliches Profil als Historiker und Gedenkstättenleiter; lr und ki mangels partei- bzw. wirtschaftspolitischer Eigenpositionierungen bewusst offen gelassen.",
+  "verified": [
+   "2014–2020 Geschäftsführer der Stiftung niedersächsische Gedenkstätten, seit 2020 Direktor der Stiftung Gedenkstätten Buchenwald und Mittelbau-Dora",
+   "Professor für Geschichte in Medien und Öffentlichkeit an der Universität Jena",
+   "Öffentliche Warnungen vor völkischer Sprache und Geschichtsrevisionismus der AfD sowie Befürwortung einer Prüfung eines AfD-Verbotsverfahrens"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Stuft die AfD aufgrund völkischer Ideologie und NS-Geschichtsrevisionismus als Gefahr für die freiheitlich-demokratische Grundordnung ein und spricht sich für die Prüfung eines Parteiverbots nach Art. 21 GG aus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.sonntagsblatt.de/artikel/epd/sachsen-anhalt-gedenkstaettenleiter-fordert-pruefung-eines-afd-verbots"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Warnt vor einer Einschränkung der Presse-, Kunst- und Wissenschaftsfreiheit sowie der Zivilgesellschaft bei einer Regierungsbeteiligung rechtsextremer Kräfte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zeit.de/politik/deutschland/2026-12/jens-christian-wagner-afd-sachsen-anhalt-erinnerungspolitik-gxe"
+   }
+  ]
+ },
+ {
+  "person": "frank_urbaniok",
+  "name": "Frank Urbaniok",
+  "identity": "Deutsch-schweizerischer forensischer Psychiater (geb. 1962); 1997–2018 Chefarzt des Psychiatrisch-Psychologischen Dienstes des Kantons Zürich; Honorarprofessor in Konstanz; Buchautor („Schattenseiten der Migration“, 2025)",
+  "affiliation": "Keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Gilt in der Öffentlichkeit als kriminalpolitischer „Hardliner“ (Fremdeinschätzung laut Wikipedia), tritt für einen gesetzlichen Präventionsgrundsatz im Strafrecht ein und kritisiert zu hohe Hürden des Schweizer Bundesgerichts für die lebenslängliche Verwahrung gefährlicher Straftäter. In seinem Buch „Schattenseiten der Migration“ (2025) führt er eine Überrepräsentation bestimmter Herkunftsgruppen bei Gewalt- und Sexualdelikten wesentlich auf kulturelle Prägungen zurück und fordert eine restriktive Migrations- und Ausweisungspolitik nach dänischem Vorbild.",
+  "note": "R1-Einordnung (la […], mittel) bestätigt. Kriminologen, Deutschlandfunk und Correctiv (Dez. 2025) werfen ihm methodische Mängel und Vernachlässigung sozioökonomischer Kontrollvariablen vor. Er tritt auch in konservativen Foren auf und kritisiert laut NZZ eine pauschale Ausgrenzung der AfD, distanziert sich aber von pauschalen Radikalpositionen; mangels Parteibindung oder wirtschaftspolitischer Positionierung bleiben lr und ki null.",
+  "verified": [
+   "Bestätigt: Buch „Schattenseiten der Migration“ (Frühjahr 2025, Voima Verlag), These kultureller Prägungen und Verweis auf das dänische Modell (srf.ch, welt.de, deutschlandfunk.de)",
+   "Bestätigt: Methodische Kritik durch Kriminologen, Deutschlandfunk und Correctiv (correctiv.org, deutschlandfunk.de)",
+   "Bestätigt: Kritik an hohen Hürden für lebenslängliche Verwahrung in der Schweiz (nau.ch)",
+   "Präzisiert: Laut NZZ teils Distanzierung von Radikalpositionen bei gleichzeitiger Kritik an pauschaler AfD-Ausgrenzung (nzz.ch)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Distanziert sich von pauschalen Radikalpositionen, kritisiert laut NZZ jedoch zugleich eine pauschale Ausgrenzung der AfD in politischen Debatten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.nzz.ch/schweiz/der-bekannteste-psychiater-der-schweiz-mischt-sich-mit-radikalen-forderungen-in-die-asylpolitik-ein-was-ist-seine-mission-ld.1885733"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Plädiert für einen gesetzlichen Präventionsgrundsatz im Strafrecht und kritisiert die hohen rechtlichen Hürden des Schweizer Bundesgerichts für die lebenslängliche Verwahrung extrem gefährlicher Straftäter.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.nau.ch/news/schweiz/tater-verwahrung-psychiater-volkswille-wird-missachtet-66814015"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Sieht delinquenzfördernde kulturelle Prägungen als wesentlichen Faktor für Kriminalitätsunterschiede nach Herkunftsländern und fordert eine restriktivere Asyl-, Integrations- und Ausweisungspolitik nach dänischem Vorbild.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.srf.ch/kultur/gesellschaft-religion/streitgespraech-zur-migration-kommen-die-falschen-oder-die-richtigen"
+   }
+  ]
+ },
+ {
+  "person": "nico_lange",
+  "name": "Nico Lange",
+  "identity": "Sicherheits- und Militärexperte; Gründer und Direktor des Instituts für Risikoanalyse und Internationale Sicherheit (IRIS), Nonresident Senior Fellow bei CEPA; 2022–2026 Senior Fellow der Münchner Sicherheitskonferenz (MSC); 2019–2022 Leiter des Leitungsstabs im BMVg unter Kramp-Karrenbauer",
+  "affiliation": "Ehemaliger CDU-Spitzenfunktionär (2018–2019 stv. Bundesgeschäftsführer und Leiter Politische Planung der CDU), zuvor Büroleiter der CDU-nahen Konrad-Adenauer-Stiftung (Ukraine 2006–2012, USA 2017–2018); formelle CDU-Mitgliedschaft (R1 aus Wikipedia-Kategorie) nicht separat über Primärquelle bestätigt, kein Austritt dokumentiert",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (mittel): Langjährige Spitzenfunktionen in CDU und Unionsumfeld (stv. CDU-Bundesgeschäftsführer 2018–2019, Büroleiter der Konrad-Adenauer-Stiftung, Leiter des Leitungsstabs im BMVg unter CDU-Ministerin Kramp-Karrenbauer 2019–2022). Aktuelle formelle CDU-Mitgliedschaft (R1 aus Wikipedia-Kategorie) nicht separat außerhalb Wikipedias verifiziert, aber kein Parteiaustritt bekannt. Keine eigenen wirtschafts- oder gesellschaftspolitischen Positionen dokumentiert (ki/la null). ip […] (Konfidenz mittel): Er hält deutsche Waffenlieferungen an Israel laut DW für richtig und kritisierte laut WELT den Teilstopp von Merz 2025. Das iranische Regime sieht er als Hauptursache der regionalen Probleme. Zugleich nennt er Kritik an Israels Kriegsführung legitim und den Iran-Krieg 2026 völkerrechtlich nicht legitimiert, was den Wert deutlich unter klar proisraelisch hält. ur […] (Konfidenz hoch): Lange fordert seit Jahren konsequent mehr und weitreichendere Waffen für die Ukraine. Den Taurus nennt er eine „militärische Notwendigkeit“, Reichweitenbeschränkungen hält er für unnötig, und Russland müsse mit Stärke begegnet werden. Nach seiner Einschätzung beenden nicht Vermittler den Krieg, sondern militärische Unterstützung, die Putin zum Aufhören zwingt. Er sieht Russland als Bedrohung für Europa („Putin hat uns längst den Krieg erklärt“).",
+  "note": "Korrektur R1: Neben CEPA (Nonresident Senior Fellow) und der MSC-Tätigkeit (2022–2026) ist Lange Gründer und Direktor des Beratungsinstituts IRIS. Tritt 2025/2026 öffentlich vor allem als unabhängiger Sicherheitsexperte zu Ukraine, NATO, USA/Trump und Nahost/Iran auf (nicht achsenrelevant). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Er bezeichnet den Iran-Krieg als völkerrechtlich nicht legitimiert, hält Kritik an Israels Kriegsführung für legitim und nannte laut Suchtreffer zu einem X-Post (November 2023) humanitäres Völkerrecht und Völkerstrafrecht als Maßstab. Viele seiner Auftritte sind rein militäranalytisch. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +1.0.",
+  "verified": [
+   "CDU-Spitzenfunktion 2018–2019, KAS-Büroleitungen und BMVg-Leitungsstab 2019–2022 über unabhängige Quellen (nicolange.eu, bvai.de) bestätigt",
+   "Formelle CDU-Mitgliedschaft (R1 nur Wikipedia-Kategorie) nicht separat außerhalb Wikipedias bestätigt, kein Austritt bekannt",
+   "Korrektur R1: Gründung und Leitung von IRIS ergänzt; MSC-Senior-Fellowship auf 2022–2026 präzisiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Ordnete Trumps Iran- und Nahost-Politik im Frühjahr 2026 als Chaos-Kurs ein und bewertete den iranischen 10-Punkte-Plan nach der Waffenruhe im April 2026 als für die US-Ziele völlig unzureichend.",
+    "quote": null,
+    "date": "2026-04",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/sicherheitsexperte-zu-iran-plan-lehnt-alles-ab-was-trump-eigentlich-wollte-69d5f884463e9a2d40d1610f"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Fordert angesichts der unberechenbaren US-Politik einen massiven Ausbau der europäischen Verteidigungsfähigkeit, geschlossenes europäisches Auftreten und einen raschen Hochlauf der Verteidigungsindustrie.",
+    "quote": "Make Europe’s Defenses Great Again",
+    "date": "2026-04",
+    "source": "https://cepa.org/article/make-europes-defenses-great-again/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Plädiert bei Verhandlungen mit Moskau für realistische, niedrige Erwartungen, da Russland weiterhin auf Unterwerfung der Ukraine ausgerichtet sei und ein umfassender Frieden durch bloßen US-Druck nicht erzwingbar sei.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.zdfheute.de/politik/ausland/ukraine-russland-usa-sicherheitsexperte-abu-dhabi-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Kritisiert Donald Trumps Verhandlungsansätze zur Ukraine scharf und wirft ihm vor, vor allem wirtschaftliche und politische Eigeninteressen statt einer nachhaltigen europäischen Friedensordnung zu verfolgen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.t-online.de/nachrichten/ukraine/id_101519692/sicherheitsexperte-wirft-trump-eigeninteressen-bei-ukraine-deal-vor.html"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Laut DW-Titel findet er deutsche Waffenlieferungen an Israel richtig; laut Beschreibung nennt er Kritik an der israelischen Kriegsführung zugleich legitim (nur Titel und Beschreibung gelesen, Video nicht angesehen).",
+    "quote": null,
+    "date": "2024-10-25",
+    "source": "https://www.youtube.com/watch?v=DWNUSRVA1NY"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er kritisiert laut WELT-Titel Merz' Waffenstopp für Israel und verweist auf Deutschlands Abhängigkeit von israelischen Systemen wie Arrow 3 (nur Titel und Beschreibung gelesen).",
+    "quote": null,
+    "date": "2025-08-09",
+    "source": "https://www.youtube.com/watch?v=t_MY-0_Co6U"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Israel müsse seine Bevölkerung schützen; militärische Ziele in Iran ins Visier zu nehmen könne bei weiteren iranischen Drohungen eine sinnvolle Überlegung sein.",
+    "quote": null,
+    "date": "2024-04-19",
+    "source": "https://www.t-online.de/nachrichten/ausland/krisen/id_100389530/iran-israel-konflikt-eskalation-warme-worte-reichen-nicht-.html"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Er nennt den Iran-Krieg völkerrechtlich nicht legitimiert, sieht aber ein berechtigtes Interesse an der Eindämmung des Regimes und befürwortet einen deutschen Beitrag in der Straße von Hormus.",
+    "quote": null,
+    "date": "2026-03-18",
+    "source": "https://www.zdfheute.de/politik/iran-krieg-interessen-hormus-experte-lange-100.html"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Die Hauptursache der regionalen Probleme sei das Mullah-Regime des Irans.",
+    "quote": null,
+    "date": "2026-05-01",
+    "source": "https://www.watson.ch/international/iran/712803800-trump-und-die-waffenruhe-im-iran-einordnung-vom-experten-nico-lange"
+   },
+   {
+    "index": 9,
+    "topic": "ukraine_russland",
+    "position": "Er nennt die Aufhebung der Reichweitenbeschränkung „gut und richtig“ und Taurus-Lieferungen eine „militärische Notwendigkeit“.",
+    "quote": null,
+    "date": "2025-05-28",
+    "source": "https://www.zdfheute.de/politik/ausland/lange-ukraine-krieg-russland-100.html"
+   }
+  ]
+ },
+ {
+  "person": "klaus_doerre",
+  "name": "Klaus Dörre",
+  "identity": "Deutscher Arbeits-, Industrie- und Wirtschaftssoziologe, emeritierter Professor an der Friedrich-Schiller-Universität Jena (2005–2025)",
+  "affiliation": "Friedrich-Schiller-Universität Jena (Professor für Arbeits-, Industrie- und Wirtschaftssoziologie 2005–2025); Institut Solidarische Moderne (Gründungsmitglied); Rosa-Luxemburg-Stiftung / Zeitschrift LuXemburg",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Klaus Dörre bezeichnet sich selbst ausdrücklich als „parteiloser Sozialist“, ist Gründungsmitglied des Instituts Solidarische Moderne und eng in die strategischen Debatten der Rosa-Luxemburg-Stiftung, der Gewerkschaftslinken und der Partei Die Linke eingebunden (lr […]). Mit seiner an Rosa Luxemburg angelehnten Theorie der kapitalistischen „Landnahme“ kritisiert er Neoliberalismus, Prekarisierung und Wachstumszwang fundamental und fordert starke Gewerkschaften, Wirtschaftsdemokratie, Umverteilung und einen „ökologischen Sozialstaat“ (ki […]). Zugleich bekämpft er Rechtspopulismus und die AfD und plädiert für demokratische Teilhabe sowie solidarische statt ethnisch-ausgrenzender Konfliktbearbeitung (la […]).",
+  "note": "Kein formelles Parteibuch, aber jahrzehntelang explizit im demokratisch-sozialistischen Spektrum selbstverortet und programmatisch aktiv.",
+  "verified": [
+   "Von 2005 bis zur Emeritierung 2025 Professor für Arbeits-, Industrie- und Wirtschaftssoziologie an der Universität Jena",
+   "Prägte das Kapitalismuskonzept der „Landnahme“ sowie Analysen zur „demobilisierten Klassengesellschaft“ und zum Rechtspopulismus",
+   "Gründungsmitglied des Instituts Solidarische Moderne und Gast bei Jung & Naiv #793 (November 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Analysiert den Aufstieg der AfD als Folge neoliberaler Abstiegs- und Ohnmachtserfahrungen und fordert eine offensive demokratisch-solidarische Gegenmobilisierung statt Übernahme rechter Ausgrenzungsdiskurse.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/panorama/gesellschaft/soziologe-klaus-doerre-ueber-afd-erfolg-empoerung-nuetzt-nichts-a-1d888620-c412-41fb-9575-ee20e4c094aa"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert einen „ökologischen Sozialstaat“ und eine verbindende Klassenpolitik, damit die Kosten der sozial-ökologischen Transformation nicht auf Lohnabhängige und prekär Beschäftigte abgewälzt werden.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.rosalux.de/profil/es_detail/N3HHX6YGQI/klaus-doerre?cHash=766d038d8eb191e27593039281c810d4"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert die kapitalistische „Landnahme“ öffentlicher Güter, sozialer Sicherung und natürlicher Ressourcen und fordert Wirtschaftsdemokratie, starke Gewerkschaften sowie eine Überwindung kapitalistischer Wachstumszwänge.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.transcript-verlag.de/author/doerre-klaus-6575/"
+   }
+  ]
+ },
+ {
+  "person": "holger_schaefer",
+  "name": "Holger Schäfer",
+  "identity": "Arbeitsmarktökonom, Senior Economist für Arbeitsmarktökonomik und Tarifpolitik am Institut der deutschen Wirtschaft (IW Köln), dort seit 2000",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: dokumentiert über Jahre (2022–2026) konsistent eine markt-, leistungs- und anreizorientierte Arbeitsmarkt- und Sozialpolitik – unabhängig von der bloßen IW-Anstellung. Er kritisiert das Bürgergeld scharf („grundfalsches Signal“, zu geringer Lohnabstand, weiche Sanktionen), warnt vor politisch getriebenen Mindestlohnerhöhungen (14–15 Euro), lehnt generelle Arbeitszeitverkürzungen (Vier-Tage-Woche) ab und fordert ein höheres Renteneintrittsalter sowie steuerliche Leistungsanreize für Mehrarbeit. Nicht im radikal-wirtschaftsliberalen Bereich ([…] bis […]), da er Tarifautonomie und Grundsicherung im Grundsatz nicht infrage stellt. Keine Belastbarkeit für lr oder la.",
+  "note": "Korrektur R1: In R1 als n.e. (ki: null) eingestuft, da keine eigenen politischen Positionen belegt waren. Die R2-Recherche belegt jedoch über mehrere unabhängige Quellen (IW/iwd, Bild, taz, Deutschlandfunk, Podcast) eine klare, wiederkehrende wirtschafts- und sozialpolitische Programmatik auf ki ([…]); lr und la bleiben wegen fehlender Parteibindung und gesellschaftspolitischer Positionierung null.",
+  "verified": [
+   "Korrektur R1: ki von null auf […] gesetzt (confidence: mittel) aufgrund langjährig dokumentierter eigener Forderungen zu Bürgergeld, Mindestlohn, Rente und Arbeitszeit",
+   "Position als Senior Economist für Arbeitsmarktökonomik und Tarifpolitik am IW Köln bestätigt",
+   "Bürgergeld-Kritik („grundfalsches Signal“ (2022)), Mindestlohn-Skepsis, Forderung nach höherem Rentenalter und Kritik an Vier-Tage-Woche über IW, iwd, Bild und taz verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Kritisierte die Einführung des Bürgergelds (Herbst 2022) sowie dessen Sanktionslockerungen und Vertrauenszeit scharf als 'grundfalsches Signal' zulasten von Arbeitsanreizen und forderte auch danach strukturelle Reformen zur stärkeren Aktivierung.",
+    "quote": "grundfalsches Signal",
+    "date": "2022-10",
+    "source": "https://www.welt.de/wirtschaft/plus241573031/Buergergeld-Das-Signal-lasst-euch-erstmal-Zeit-ist-grundfalsch.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert angesichts des demografischen Wandels wiederholt eine Anhebung des gesetzlichen Renteneintrittsalters sowie den Abbau politischer Fehlanreize zur Frühverrentung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.iwkoeln.de/presse/interviews/holger-schaefer-anreize-fuer-attraktiveres-arbeiten-schaffen.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert den Trend zu Arbeitszeitverkürzungen (etwa eine generelle Vier-Tage-Woche) wegen drohender Wohlstandsverluste und plädiert für längere Arbeitszeiten durch steuerliche Leistungsanreize.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.iwkoeln.de/presse/interviews/holger-schaefer-laengere-arbeitszeiten-statt-eine-vier-tage-woche.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Steht politisch motivierten, starken Mindestlohnerhöhungen (z. B. Richtung 14–15 Euro) kritisch gegenüber, warnt vor Beschäftigungsrisiken für Geringqualifizierte und plädiert für Tarifautonomie bzw. die unabhängige Mindestlohnkommission.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Wirtschaftswissenschaftler-ueber-Hartz-IV/!5791918/"
+   }
+  ]
+ },
+ {
+  "person": "bernd_siggelkow",
+  "name": "Bernd Siggelkow",
+  "identity": "Pastor, Sozialarbeiter, Gründer des Kinder- und Jugendwerks „Die Arche“ und CDU-Politiker",
+  "affiliation": "CDU (seit November 2024)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Bernd Siggelkow, Gründer des Kinderhilfswerks „Die Arche“, trat im November 2024 in die CDU ein und kandidierte im September 2026 als CDU-Direktkandidat in Marzahn-Mitte für das Berliner Abgeordnetenhaus (ohne Einzug). Sozialpolitisch prangert er seit Jahrzehnten Kinderarmut an und forderte u. a. Preisbremsen für Grundnahrungsmittel, betont aber zugleich das Leistungsprinzip und eine starke Wirtschaft als Fundament sozialer Sicherheit. In der Migrationspolitik vertritt er einen strikt ordnungsorientierten Kurs: Er kritisiert unkontrollierte Zuwanderung als Überlastung von Sozialstaat, Schulen und Wohnungsmarkt und fordert konsequentere Abschiebungen.",
+  "note": "Verbindet christlich-soziales Engagement gegen Kinderarmut mit konservativ-ordnungsorientierter Migrationskritik; nach Wahlniederlage 2026 Kritik am Kurs der Bundes-CDU unter Merz.",
+  "verified": [
+   "Gründer von „Die Arche“ (1995)",
+   "CDU-Mitglied seit November 2024",
+   "CDU-Direktkandidat bei der Berliner Abgeordnetenhauswahl im September 2026 (Marzahn-Mitte)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Fordert Kurswechsel in der Migrationspolitik, begrenzte Zuwanderung wegen Überlastung der Infrastruktur und konsequentere Abschiebungen abgelehnter Asylbewerber.",
+    "quote": null,
+    "date": "2024-11",
+    "source": "https://www.welt.de/politik/deutschland/article68e383fac9fcb483178b902a/arche-gruender-haben-ganz-viele-gruppen-die-ueber-schleuser-gekommen-sind-die-den-sozialstaat-auslutschen.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Prangert Kinderarmut an und fordert gezielte Entlastung armer Familien (teils inkl. Preisbremsen), betont zugleich Leistungsprinzip und starke Wirtschaft als Basis.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.bernd-siggelkow.de/"
+   }
+  ]
+ }
+]

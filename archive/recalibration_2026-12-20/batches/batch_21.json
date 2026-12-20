@@ -1,0 +1,475 @@
+[
+ {
+  "person": "irina_scherbakowa",
+  "name": "Irina Scherbakowa",
+  "identity": "Russisch-deutsche Historikerin und Germanistin, Mitgründerin von Memorial (1989), seit 2022 im Exil in Deutschland, Vorsitzende von Zukunft MEMORIAL",
+  "affiliation": "Mitgründerin Memorial (1989); Zukunft MEMORIAL (seit 2022)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: jahrzehntelanges zivilgesellschaftliches Engagement für Menschenrechte und Aufarbeitung staatlicher Repression in Russland (Memorial, 2022 in Russland aufgelöst); bezeichnete die Auflösung von Memorial als Akt gegen die ganze Zivilgesellschaft (bpb-Interview 2021).",
+  "note": "Einordnung bezieht sich auf russischen Kontext (Bürgerrechte vs. autoritärer Staat), keine deutsche Parteiposition. Scharfe Putin-Kritikerin; außenpolitische Haltung nicht in Achsen übersetzt.",
+  "verified": [
+   "R1-Identität/Rollen bestätigt (Wikipedia, bpb, Boell)",
+   "R1-la[…] als niedrig belastbar bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt Menschenrechte, Erinnerungskultur und zivilgesellschaftliche Freiheit gegen staatliche Repression in Russland",
+    "quote": null,
+    "date": "2021-12",
+    "source": "https://www.bpb.de/themen/europa/russland-analysen/nr-411/345168/interview-die-aufloesung-von-memorial-waere-ein-symbolischer-akt-gegen-die-ganze-zivilgesellschaft-in-russland/"
+   }
+  ]
+ },
+ {
+  "person": "mathias_doepfner",
+  "name": "Mathias Döpfner",
+  "identity": "Deutscher Manager und Verleger; seit 2002 Vorstandsvorsitzender der Axel Springer SE (Arbeitgeber des Podcasts), Host des Podcasts MD MEETS; 2016–2022 Präsident des BDZV",
+  "affiliation": "Keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: forderte 2021 intern publizistische FDP-Stärkung, rief 2020 per Mail zum „Beten“ für Trumps Wiederwahl auf (später als ironisch bezeichnet) und lobte 2025 J. D. Vances Münchner Rede. ki […]: positioniert sich wiederholt für freie Marktwirtschaft, Entbürokratisierung und Steuersenkungen (Nuance: staatliches Leistungsschutzrecht). la […]: verbindet konservative Kritik an der Flüchtlingspolitik (2019) und „Woke-Ideologie“ (2026) mit einem stark libertären Freiheits- und Meinungsfreiheitsbegriff – daher moderat +0.4.",
+  "note": "Korrektur R1: Achse ki von null auf […] ergänzt, da marktliberale, regulierungs- und sozialstaatskritische Eigenpositionen (WELT-Beiträge, interne FDP-Förderung 2021) direkt belegt sind (nicht +2 wegen Befürwortung staatlicher Plattformregulierung beim Urheberrecht; Einstufungen als 'libertär' in Wirtschaftsmedien bleiben Fremdeinschätzungen). Sein Buch 'Der Freiheitshandel' (2024) betrifft hingegen Außenhandelspolitik (Absage an 'Wandel durch Handel' mit Diktaturen wie China/Russland, Plädoyer für eine Werte-Handelsallianz der Demokratien) und fließt nicht in ki ein. Im November 2026 lösten geleakte Unterlagen eine breite Debatte über seine legale Nutzung der Verschonungsbedarfsprüfung bei der steuerfreien Übertragung eines Axel-Springer-Aktienpakets von Friede Springer (2020) aus. Interessenkonflikt: Er ist Vorstandschef des Podcast-Arbeitgebers Axel Springer. Geleakte Chats (ZEIT 2023) enthielten u. a. Kritik an Angela Merkel ('Sargnagel der Demokratie'). Bezeichnet sich als 'nichtjüdischer Zionist' (Leo-Baeck-Preis 2019). Blind-Audit-Abgleich: la von […] auf […] kalibriert, um den libertären Freiheits-/Meinungsfreiheits-Akzent neben seiner Anti-Woke-/Migrationskritik angemessen zu gewichten.",
+  "verified": [
+   "Interne FDP-Förderungs-Nachrichten (2021) und Merkel-Zitate ('Sargnagel der Demokratie', ZEIT-Leaks April 2023) über SPIEGEL und Tagesspiegel bestätigt",
+   "Trump-Mail 2020 ('beten' für Wiederwahl, Washington Post 2022) über SPIEGEL, KStA und PRO bestätigt",
+   "Lob für J. D. Vances Münchner Rede 2025 ('inspirierend') über Tagesspiegel bestätigt",
+   "Flüchtlingspolitik-Gastbeitrag Okt. 2019 ('rechtsstaatlich sehr zweifelhafte Flüchtlingspolitik') über Presserat und WELT bestätigt",
+   "WELT-Beitrag und WJC-Rede Mai 2026 ('Woke-Ideologie' als 'trojanisches Pferd') über WELT, Jüdische Allgemeine und newsroom.de bestätigt",
+   "Korrektur R1: ki […] über marktliberale, steuer- und regulierungskritische Eigenpositionen (WELT) sowie FDP-Unterstützung begründet (Buch 'Der Freiheitshandel' 2024 als außen-/handelspolitische Stance ohne Achsenwert eingeordnet); Nov.-2026-Debatte um Verschonungsbedarfsprüfung über FAZ/Spiegel/DLF verifiziert; lr […] und la […] (mittel) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Forderte im Mai 2026 in der WELT und beim World Jewish Congress, die 'Woke-Ideologie' als 'trojanisches Pferd' für Antisemitismus und Islamismus zu entlarven",
+    "quote": "Wir müssen die Woke-Ideologie als trojanisches Pferd entlarven",
+    "date": "2026-05",
+    "source": "https://www.welt.de/debatte/plus6a019186cd4a28c470023623/antisemitismus-wir-muessen-die-woke-ideologie-als-trojanisches-pferd-entlarven.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Bezeichnet sich selbst als 'nichtjüdischen Zionisten' und vertritt eine dezidiert solidarische Haltung gegenüber dem Staat Israel und gegen Antisemitismus",
+    "quote": null,
+    "date": "2019",
+    "source": "https://www.zentralratderjuden.de/presseerklaerungen/dr-mathias-doepfner-erhaelt-leo-baeck-preis-2019/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisierte die deutsche Flüchtlingspolitik im Oktober 2019 in einem WELT-Gastbeitrag als 'rechtsstaatlich sehr zweifelhaft'",
+    "quote": "rechtsstaatlich sehr zweifelhafte Flüchtlingspolitik",
+    "date": "2019-10",
+    "source": "https://www.presserat.de/index.php/entscheidungen-finden.html?caseFileId=18882"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Drängte 2021 in geleakten internen Nachrichten an BILD-Chefredakteur Julian Reichelt darauf, die FDP vor der Bundestagswahl publizistisch zu stärken",
+    "quote": "Die sollten 16 Prozent mindestens kriegen",
+    "date": "2021",
+    "source": "https://de.wikipedia.org/wiki/Mathias_D%C3%B6pfner"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Rief in einer geleakten E-Mail 2020 dazu auf, für Donald Trumps Wiederwahl zu 'beten' (später als ironisch/provokativ bezeichnet), und lobte 2025 die Münchner Rede von US-Vizepräsident J. D. Vance als 'inspirierend'",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.pro-medienmagazin.de/hat-springer-chef-doepfner-zum-gebet-fuer-trump-aufgerufen/"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert in WELT-Beiträgen für freie Marktwirtschaft, Entbürokratisierung, den Abbau staatlicher Überregulierung und Steuersenkungen statt eines ausufernden Sozialstaats; fordert bei Urheber- und Leistungsschutzrechten gegen Tech-Plattformen jedoch staatliche Regeln",
+    "quote": null,
+    "date": null,
+    "source": "https://www.welt.de/politik/article5809155/Mathias-Doepfner-Springer-Chef-fuer-nachhaltige-Steuersenkungen.html"
+   }
+  ]
+ },
+ {
+  "person": "vince_ebert",
+  "name": "Vince Ebert",
+  "identity": "Deutscher Diplom-Physiker, Kabarettist, Bestsellerautor (u. a. Lichtblick statt Blackout, Wot Se Fack, Deutschland?) und ehemaliger Moderator von Wissen vor Acht.",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Laut Welt, Denkfabrik R21, t-online und den Jungfreisinnigen Zürich verortet sich Ebert im 'wertkonservativen, liberalen Bürgertum' und erhielt 2022 den 'Liberal Award' sowie 2025 die Hayek-Medaille. Er kritisiert scharf hohe Staatsquoten, Bürokratie und die deutsche Energiewende (mit Sympathie für marktwirtschaftliche Reformen wie jene Javier Mileis), wendet sich gegen Identitätspolitik ('Wokeness') und eine aus seiner Sicht 'aus dem Ruder gelaufene' Migrationspolitik und lehnt reflexartige Ausgrenzung von Sachargumenten der AfD ab, bei gleichzeitiger inhaltlicher Abgrenzung.",
+  "note": "Dezidiert wirtschaftsliberales und wertkonservativ-aufklärerisches Profil ohne Parteiamt, umfassend in Büchern und Interviews belegt. Blind-Audit-Abgleich: la von […] auf […] und Konfidenz von hoch auf mittel kalibriert (parteiloser Publizist/Kabarettist ohne autoritäre Ordnungsagenda).",
+  "verified": [
+   "Träger der Hayek-Medaille (2025)",
+   "Träger des Liberal Award der Jungfreisinnigen Zürich (2022)",
+   "Autor von Wot Se Fack, Deutschland? (2025) und Lichtblick statt Blackout"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Wendet sich gegen Identitätspolitik ('Wokeness') und Cancel Culture und ruft das 'wertkonservative, liberale Bürgertum' zur Verteidigung von Aufklärung und Meinungsfreiheit auf.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://denkfabrik-r21.de/r21-podcast-vince-ebert-sieht-die-aufklaerung-bedroht/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Hält die deutsche Energiewende allein über Wind und Solar für physikalisch und ökonomisch kurzsichtig; warnt vor Deindustrialisierung und fordert Technologieoffenheit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/plus6899d443a557b470b23bde4c/Vince-Ebert-ueber-Wokeness-Wir-sollten-mehr-Milei-wagen.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert eine 'aus dem Ruder gelaufene' und ideologisch geprägte Migrationspolitik sowie die Überlastung von Kommunen und Sozialsystemen.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://www.welt.de/politik/deutschland/article689af84c6fbe021a85130284/vince-ebert-ueber-deutschland-staatsquote-von-50-prozent-eine-menge-leute-die-von-diesem-dysfunktionalen-system-profitieren.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert ausufernde Staatsquote, Bürokratie und Überregulierung; fordert mehr unternehmerische Freiheit und marktwirtschaftliche Reformen (u. a. mit Sympathie für Javier Mileis Staatsverschlankung).",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/plus6899d443a557b470b23bde4c/Vince-Ebert-ueber-Wokeness-Wir-sollten-mehr-Milei-wagen.html"
+   }
+  ]
+ },
+ {
+  "person": "mariam_lau",
+  "name": "Mariam Lau",
+  "identity": "Deutsch-iranische Journalistin und Publizistin (geb. 1962 in Teheran); seit 2010 politische Korrespondentin im Hauptstadtbüro der Wochenzeitung „Die Zeit“ (Schwerpunkte CDU, Konservatismus, Migration, AfD), zuvor u. a. „taz“ (Kultur) und „Die Welt“; Autorin von Büchern über Angela Merkel (2009) und Friedrich Merz („Merz. Auf der Suche nach der verlorenen Mitte“, Mai 2025)",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Vertritt in eigenen Meinungsbeiträgen und Interviews über Jahre konsistent eine ordnungsorientierte, restriktivere Migrationsposition – u. a. im kontroversen ZEIT-Contra-Beitrag gegen private Seenotrettung im Mittelmeer (07/2018; Argumente Pull-Faktor, Grenzsicherung, Abschreckung) sowie in Kommentaren 2023–2025 für stärkere Steuerung, Begrenzung und konsequente Rückführungen zur Sicherung staatlicher Handlungsfähigkeit und zum Schutz der liberalen Demokratie. Keine belastbare eigene Positionierung für lr oder ki.",
+  "note": "Korrektur R1: Von n.e. auf Einzelachse la […] (Konfidenz „niedrig“) präzisiert, da Lau neben ihrer Korrespondententätigkeit wiederholt dezidierte eigene Meinungsbeiträge zur Begrenzung und Abschreckung irregulärer Migration veröffentlicht hat (Ein-Themen-Positionierung ohne Parteibindung). Fremdeinschätzungen (u. a. Spiegel, Welt) verorten sie innerhalb der ZEIT-Redaktion als konservativ-bürgerliche Stimme; lr und ki bleiben mangels breiterer eigener Programmatik null.",
+  "verified": [
+   "Biografie, ZEIT-Korrespondententätigkeit und Buch „Merz. Auf der Suche nach der verlorenen Mitte“ (05/2025) über zeit.de und perlentaucher.de bestätigt",
+   "Korrektur R1: Dokumentierte eigene Meinungspositionen zur Migrations- und Abschreckungspolitik (ZEIT-Seenotrettungsdebatte 07/2018 sowie Kommentare 2023–2025) über taz.de, welt.de und deutschlandfunkkultur.de belegt -> la […] (niedrig)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Argumentierte in einem Pro-&-Contra-Beitrag der ZEIT gegen private Seenotrettung im Mittelmeer (Pull-Faktor/Geschäftsmodell von Schleppern) und warnte, ohne Grenzsicherung und Abschreckung verliere das Asylrecht die demokratische Akzeptanz.",
+    "quote": null,
+    "date": "2018-07",
+    "source": "https://taz.de/Umstrittenes-Pro-und-Contra-in-Die-Zeit/!5584760/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert wiederholt für eine restriktivere Handhabung des Asylsystems, stärkere Begrenzung und Abschreckung irregulärer Migration sowie konsequente Rückführungen, um staatliche Handlungsfähigkeit zu bewahren und Populisten den Boden zu entziehen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschlandfunkkultur.de/mariam-lau-ueber-illegale-migration-es-gibt-keinen-anderen-100.html"
+   }
+  ]
+ },
+ {
+  "person": "eugen_drewermann",
+  "name": "Eugen Drewermann",
+  "identity": "Deutscher Theologe, Tiefenpsychologe, Kirchenkritiker, Autor und Friedensaktivist (ehemaliger katholischer Priester).",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Seit Jahrzehnten im links-alternativen, radikal-pazifistischen und kapitalismuskritischen Spektrum verortet; unterstützte früher mehrfach Die Linke durch Wahlaufrufe, kritisiert Profitlogik, Sozialabbau und Ökonomisierung scharf und lehnt staatliche wie kirchliche Autorität sowie militärische Gewalt ab. In der Ukraine-Politik gibt er primär USA und NATO die Schuld und lehnt Waffenlieferungen ab (Überschneidungen mit dem BSW); zudem Kritik an Corona-Maßnahmen und Feindbildern.",
+  "note": "Langjähriges links-pazifistisches und kapitalismuskritisches Profil; seine jüngeren Aussagen zu Corona und dem Ukraine-Krieg brachten ihm Kritik ehemaliger Weggefährten und den Vorwurf antiwestlicher bzw. verschwörungsnaher Narrative ein.",
+  "verified": [
+   "Katholischer Theologe und Psychoanalytiker; Lehr- und Priesterbefugnis von der katholischen Kirche entzogen",
+   "Jahrzehntelanger Aktivist der Friedensbewegung; unterstützte in der Vergangenheit Die Linke",
+   "Fundamentaler Kapitalismuskritiker; lehnt Waffenlieferungen an die Ukraine ab und gibt NATO/USA eine Hauptschuld"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Corona-Maßnahmen, gesellschaftliche Ausgrenzung und institutionelle Autorität unter Betonung des individuellen Gewissens.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.evangelisch.de/inhalte/171183/10-06-2020/drewermann-wir-erwarten-von-den-aerzten-dass-sie-gott-ersetzen"
+   },
+   {
+    "index": 1,
+    "topic": "ukraine_russland",
+    "position": "Lehnt Waffenlieferungen an die Ukraine strikt ab, fordert sofortige Verhandlungen und sieht eine Hauptschuld bei NATO und USA.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.thepioneer.de/originals/thepioneer-expert/articles/ukraine-krieg-wege-zum-frieden-mit-sackgassen-und-irrwegen"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Übt fundamentale Kapitalismus- und Wachstumskritik und lehnt die Ökonomisierung von Gesundheit, Pflege und Bildung ab.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://de.wikipedia.org/wiki/Eugen_Drewermann"
+   }
+  ]
+ },
+ {
+  "person": "elif_eralp",
+  "name": "Elif Eralp",
+  "identity": "Deutsche Juristin und Politikerin (Die Linke), Mitglied des Abgeordnetenhauses von Berlin und Spitzenkandidatin ihrer Partei zur Berlin-Wahl 2026",
+  "affiliation": "Die Linke, MdA Berlin (seit 2021), Spitzenkandidatin Berlin-Wahl 2026",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als Berliner Spitzenkandidatin (2026) und Abgeordnete der Partei Die Linke steht Eralp klar im demokratisch-sozialistischen Spektrum (lr […]). Wirtschaftlich und sozialpolitisch macht sie die Vergesellschaftung großer privater Wohnungskonzerne ab 10.000 Wohnungen (mit Entschädigung unter Verkehrswert), einen Mietendeckel, scharfe Mietwucherkontrollen und öffentliche Daseinsvorsorge zu ihrem zentralen Programm (ki […]). Gesellschaftspolitisch vertritt sie einen ausgeprägt antirassistischen, inklusiven und migrationsfreundlichen Kurs für gleiche soziale und bürgerliche Teilhaberechte (la […]).",
+  "note": "Tochter aus der Türkei geflohener sozialistischer Gewerkschafter; vor ihrem Mandat u. a. als Juristin beim DGB tätig.",
+  "verified": [
+   "Mitglied des Abgeordnetenhauses von Berlin für Die Linke (seit 2021)",
+   "Spitzenkandidatin der Berliner Linken bei der Abgeordnetenhauswahl im September 2026",
+   "Verhandelte 2026 maßgeblich über ein Berliner Landesgesetz zur Vergesellschaftung großer Immobilienkonzerne"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Setzt sich für Antirassismus, Bleiberecht und volle soziale sowie politische Teilhabe von Menschen mit Migrationsgeschichte gegen rechte Ausgrenzungspolitik ein.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://dielinke.berlin/landesparteitag/10/1-tagung-des-10-landesparteitags/elif-eralp/"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert die Vergesellschaftung privater Wohnungskonzerne ab 10.000 Wohnungen unter Verkehrswert sowie Mietendeckel und Mietenaufsicht, um Wohnraum der Marktlogik zu entziehen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.deutschlandfunk.de/vergesellschaftung-enteignung-wohnungen-berlin-linke-elif-eralp-100.html"
+   }
+  ]
+ },
+ {
+  "person": "daniel_stelter",
+  "name": "Daniel Stelter",
+  "identity": "Makroökonom, Ex-BCG-Partner, Publizist, Kolumnist (u. a. Cicero, WirtschaftsWoche/Handelsblatt) und Podcaster ('beyond the obvious'; seit 2024 'Make Economy Great Again' mit Ulf Poschardt); Autor von 'Absturz: So retten wir Deutschland' (April 2026)",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (mittel): Klar und langjährig dokumentiertes stark angebotsorientiert-wirtschaftsliberales Profil (u. a. Buch 'Absturz: So retten wir Deutschland' April 2026, gemeinsamer Podcast mit Ulf Poschardt): fordert drastischen Staats- und Bürokratieabbau, Subventionskürzungen (>130 Mrd. €), Abschaffung der Rente mit 63, harte Reformen bei Bürgergeld/Sozialstaat ('zerdrückt das Fundament'), ein Kirchhof-orientiertes Steuersystem sowie die strikte Ablehnung von Steuererhöhungen und schuldenfinanzierten Sondervermögen. Keine Parteimitgliedschaft; Migrationskritik vorwiegend fiskalisch-ökonomisch begründet, daher lr und la null.",
+  "note": "Korrektur R1: Die R1-Begründung für ki […] statt […] (frühes 2024er Börse-Online-Interview, in dem auch höhere Steuern thematisiert wurden) ist durch aktuelle 2025/2026-Positionen überholt – im Feb. 2026 (WELT TV) und in seinem Buch 'Absturz' (April 2026) lehnt Stelter jede Steuererhöhung explizit als 'Gift' für die Wirtschaft ab und sieht ein reines Ausgabenproblem. Mit seinem 2026er Reformprogramm (schlanker Staat, Entlastung, Sozialstaatskürzungen) liegt er klar im dezidiert wirtschaftsliberalen Bereich (ki […]) (Konfidenz mittel wegen fehlender Parteibindung und Ein-Achsen-Schwerpunkt).",
+  "verified": [
+   "Buch 'Absturz: So retten wir Deutschland' (April 2026, Langen Müller) und Podcast 'Make Economy Great Again' mit Ulf Poschardt bestätigt",
+   "Korrektur R1: Frühes 2024er Börse-Online-Interview durch 2025/2026-Linie überholt – lehnt Steuererhöhungen im Feb. 2026 (WELT TV) explizit als 'Gift' ab und fordert Ausgabensenkungen/Subventionsabbau",
+   "Forderungen zu Rente mit 63, Bürgergeld, Schuldenbremse/Sondervermögen, Energiepolitik und fiskalischer Bewertung von Migration verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Sieht hohe Energiepreise und die Regulierung der Energiewende als wesentliche Ursache für Wettbewerbsverlust und schleichende Deindustrialisierung Deutschlands.",
+    "quote": null,
+    "date": "2026-04",
+    "source": "https://www.welt.de/wirtschaft/plus69e1f1a57711c440ff1da2b7/oekonom-daniel-stelter-die-wirtschaft-macht-sich-immer-noch-zum-komplizen-der-fatalen-energiepolitik.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Unterscheidet scharf zwischen humanitärer Zuwanderung und qualifizierter Erwerbsmigration und kritisiert, dass ungesteuerte Zuwanderung seit 2015 bei mangelnder Arbeitsmarktintegration den Sozialstaat und das Bildungssystem überlaste.",
+    "quote": null,
+    "date": "2026-04",
+    "source": "https://www.welt.de/wirtschaft/plus69e1f1a57711c440ff1da2b7/oekonom-daniel-stelter-die-wirtschaft-macht-sich-immer-noch-zum-komplizen-der-fatalen-energiepolitik.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Fordert tiefgreifende Kürzungen und Strukturreformen im Sozialstaat (Abschaffung der Rente mit 63, schärfere Anreize beim Bürgergeld, längeres Arbeiten), da der aktuelle Sozialstaat das wirtschaftliche Fundament zerdrücke.",
+    "quote": null,
+    "date": "2026-04",
+    "source": "https://www.deutsche-versicherungsboerse.de/finanzen/Wie-der-Sozialstaat-sein-eigenes-Fundament-untergr%C3%A4bt-mp_1328.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die Aufweichung der Schuldenbremse und neue Sondervermögen als konsumtive Symptombekämpfung ('Wachstum nicht mit Schulden erkaufen') und warnt vor hohen impliziten Staatsschulden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.thepioneer.de/originals/others/articles/jetzt-oder-nie-fuenf-reformen-fuer-deutschlands-kurswechsel"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt Steuererhöhungen (u. a. Mehrwert-, Vermögen- oder Erbschaftsteuer) strikt als 'Gift für die Wirtschaft' ab; sieht ein Ausgabenproblem und fordert über 130 Mrd. € Subventionsabbau sowie ein investitionsfreundlicheres Steuersystem (Kirchhof-Modell).",
+    "quote": "Der Staat hat die Taschen voll, die Bürger haben die Taschen leer",
+    "date": "2026",
+    "source": "https://www.welt.de/videos/video69c23c02af187d606b810df3/oekonom-daniel-stelter-der-staat-hat-die-taschen-voll-die-buerger-haben-die-taschen-leer.html"
+   }
+  ]
+ },
+ {
+  "person": "michael_schmidt_salomon",
+  "name": "Michael Schmidt-Salomon",
+  "identity": "Deutscher Philosoph, Publizist sowie Mitbegründer und Vorstandssprecher der Giordano-Bruno-Stiftung (gbs)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Schmidt-Salomon vertritt als Sprecher der Giordano-Bruno-Stiftung den \"Evolutionären Humanismus\" und wird breit im aufklärerisch-linksliberalen Spektrum verortet, bezeichnet sich selbst jedoch als \"politisch non-binär\" zur Ablehnung dogmatischen Lagerdenkens. Gesellschaftspolitisch steht er klar für Säkularismus, strikte Trennung von Staat und Religion, individuelle Selbstbestimmung (u. a. Sterbehilfe), Bürgerrechte und eine offene Gesellschaft; er wendet sich gleichermaßen gegen religiösen Fundamentalismus (inkl. Islamismus) wie gegen Nationalismus und AfD-Ideologie, kritisiert aber eine starre \"Brandmauer\"-Rhetorik als kontraproduktiv für die Debattenkultur.",
+  "note": "Langjährig dokumentiertes Profil als säkular-aufklärerischer Linksliberaler (lr […], la […]); ki bleibt null, da wirtschaftspolitische Detailpositionen nicht im Zentrum seines öffentlichen Wirkens stehen.",
+  "verified": [
+   "Vorstandssprecher der Giordano-Bruno-Stiftung (gbs)",
+   "Vertreter des Evolutionären Humanismus, strikter Säkularismus und Selbstbestimmung am Lebensende",
+   "Klare Ablehnung von Nationalismus/AfD sowie religiösem Fundamentalismus",
+   "Kritik an starrer Brandmauer-Debatte als polarisierend"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die AfD inhaltlich klar ab, kritisiert aber eine dogmatische Handhabung der Brandmauer als polarisierend und kontraproduktiv für die demokratische Streitkultur.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://podcasts.apple.com/lu/podcast/355-die-brandmauer-hat-unser-miteinander-zerst%C3%B6rt-philosoph/id1623077169?i=1000803260544"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Plädiert für strikte Trennung von Staat und Religion, weltanschauliche Neutralität, individuelle Selbstbestimmung (inkl. Sterbehilfe) und eine offene, menschenrechtsbasierte Gesellschaft.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.giordano-bruno-stiftung.de/meldung/der-weltanschaulich-neutrale-staat"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Lehnt Fremdenfeindlichkeit strikt ab, fordert aber wehrhaften Säkularismus, Rechtsstaatlichkeit und konsequente Integration ohne religiöse Sonderrechte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.giordano-bruno-stiftung.de/leitbild/pluralitaet"
+   }
+  ]
+ },
+ {
+  "person": "isabel_cademartori",
+  "name": "Isabel Cademartori",
+  "identity": "Deutsche Politikerin (SPD), seit 2021 Bundestagsabgeordnete für Mannheim, verkehrspolitische Sprecherin der SPD-Fraktion und seit 2026 Co-Landesvorsitzende der SPD Baden-Württemberg",
+  "affiliation": "SPD (MdB seit 2021; verkehrspolitische Sprecherin der SPD-Bundestagsfraktion seit 09/2023; Co-Landesvorsitzende SPD Baden-Württemberg seit 2026; Seeheimer Kreis)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Cademartori gehört dem pragmatisch-realpolitischen Seeheimer Kreis der SPD an und grenzt sich bewusst vom linken Parteiflügel ab, womit sie knapp rechts vom SPD-Kalibrierungsanker Lars Klingbeil ([…]) liegt (lr […]). Ökonomisch verbindet sie das Bekenntnis zu einem fürsorgenden Sozialstaat und massiven öffentlichen Bahn-/Infrastrukturinvestitionen mit einer standortfreundlichen Industriepolitik für die Automobilwirtschaft (ki […]). Gesellschafts- und außenpolitisch betont sie die strukturelle Notwendigkeit von Zuwanderung sowie das Völkerrecht inklusive eines geforderten Waffenexportstopps nach Israel bei ansonsten pragmatischer Regierungslinie (la […]). ip […] (Konfidenz hoch): Cademartori gehört zu den frühesten und konsequentesten Israel-Kritikerinnen in der SPD-Fraktion: Sie forderte ab Januar 2024 einen Waffenstillstand, 2025 den Stopp offensiver Rüstungsexporte, die sofortige Anerkennung Palästinas, die Prüfung des EU-Assoziierungsabkommens und die Vollstreckung des IStGH-Haftbefehls gegen Netanjahu; Israels Vorgehen in Gaza nennt sie völkerrechtswidrig. Gleichzeitig erkennt sie Israels Selbstverteidigungsrecht an, will defensive Lieferungen (Iron Dome) fortsetzen, fordert die Freilassung der Geiseln und vermeidet den Genozid-Begriff. Zu Iran fand ich keine eigene Positionierung.",
+  "note": "Enkelin des unter Salvador Allende amtierenden chilenischen Wirtschaftsministers José Cademartori; ihr eigenes politisches Profil in der deutschen SPD ist jedoch klar dem pragmatischen Seeheimer Flügel zuzuordnen. Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.8. Einschränkend: Sie bejaht Israels Selbstverteidigungsrecht, will defensive Rüstungshilfe (Iron Dome) fortsetzen, fordert die Freilassung der Hamas-Geiseln und spricht von Völkerrechtsbruch, nicht von Genozid; daher nicht am Skalenende.",
+  "verified": [
+   "Seit 2021 Mitglied des Deutschen Bundestages (2021 Direktmandat Mannheim, 2025 Wiedereinzug über die Landesliste Baden-Württemberg)",
+   "Seit September 2023 verkehrspolitische Sprecherin der SPD-Bundestagsfraktion und Mitglied des Seeheimer Kreises",
+   "Seit Frühjahr 2026 Co-Landesvorsitzende der SPD Baden-Württemberg"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Forderte 2024/2025 einen Waffenstillstand im Gazastreifen sowie ein Ende deutscher Waffenexporte nach Israel wegen drohender Mitschuld an Völkerrechtsverstößen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zdfheute.de/politik/ausland/spd-politiker-stopp-waffenexporte-israel-nahost-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Betont, dass die Belastung der Sozialkassen primär demografisch bedingt ist und Deutschland strukturell auf Zuwanderung und Integration angewiesen bleibt.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/videos/video69fc7519122b28e67b1ded49/einwanderung-ins-sozialsystem-die-belastung-ergibt-sich-aus-dem-demografischen-wandel-wir-brauchen-zuwanderung.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für einen fürsorgenden Staat und hohe öffentliche Investitionen in Bahn und Verkehrsinfrastruktur bei gleichzeitigem Schutz der Wettbewerbsfähigkeit der Automobilindustrie.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/spd-isabel-cademartori-ist-die-anti-gruene-bei-den-jusos-a-44b59827-cdbe-43f0-a87e-cc8bcb5340d1"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Auf abgeordnetenwatch erklärt sie, Israel habe ein Selbstverteidigungsrecht mit völkerrechtlichen Grenzen, werde seinen Pflichten zu Verhältnismäßigkeit und Zivilschutz aber nicht gerecht; sie fordert Waffenstillstand, Freilassung der Geiseln, Anerkennung Palästinas und eingeschränkte Waffenlieferungen.",
+    "quote": null,
+    "date": "2024-11-26",
+    "source": "https://www.abgeordnetenwatch.de/profile/isabel-cademartori/fragen-antworten/sehr-geehrte-frau-cademartori-was-tun-sie-um-das-blutvergiessen-in-gaza-und-in-israel-durch-hamas-und-0"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Im Vorwärts-Interview nennt sie Israels militärisches Vorgehen in Gaza völkerrechtswidrig, fordert den Stopp offensiver Rüstungsexporte bei Fortsetzung defensiver Systeme, die Anerkennung Palästinas und die Vollstreckung des Haftbefehls gegen Netanjahu.",
+    "quote": null,
+    "date": "2025-05-28",
+    "source": "https://vorwaerts.de/international/waffen-fuer-israel-die-linie-der-spd-war-lange-zeit-viel-zu-unkritisch"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Im Bundestag sagt sie, deutsche Waffen dürften nicht für Kriegsverbrechen eingesetzt werden, kritisiert den Siedlungsausbau und fordert die Anerkennung Palästinas \"nicht irgendwann, sondern jetzt\".",
+    "quote": null,
+    "date": "2025-06-06",
+    "source": "https://www.zdfheute.de/politik/israel-gaza-bundestag-debatte-spd-union-100.html"
+   }
+  ]
+ },
+ {
+  "person": "ferdinand_von_schirach",
+  "name": "Ferdinand von Schirach",
+  "identity": "Schriftsteller, Jurist und ehemaliger Strafverteidiger (Berlin)",
+  "affiliation": "Initiator der Initiative/Stiftung „Jeder Mensch“ (2021); keine Parteimitgliedschaft",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […] (mittel): Setzt sich langjährig für Freiheits-, Selbstbestimmungs- und Grundrechte ein – u. a. mit der Initiative „Jeder Mensch“ (2021) für sechs neue EU-Grundrechte (digitale Selbstbestimmung, Grundrechtsklage, Wahrheitspflicht für Amtsträger), der Betonung von Selbstbestimmung im Kontext des Sterbehilfe-Urteils („Gott“, 2020) und der Grundrechtsdebatte im Corona-Shutdown („Trotzdem“, 2020). Im Parteienspektrum (lr) und wirtschaftspolitisch (ki) nicht verortbar.",
+  "note": "Spannungsfeld bei Institutionenreformen: Am 16.11.2025 sprach er sich bei „Caren Miosga“ ausdrücklich gegen ein AfD-Verbot aus („etwas zutiefst Undemokratisches“, „Offenbarungseid“/„Pleiteerklärung“) und schlug neben einer siebenjährigen, nicht wiederwählbaren Kanzleramtszeit und gebündelten Landtagswahlen auch bis zu drei BVerfG-geprüfte „Kanzlergesetze“ ohne Parlament vor; dieser exekutivstärkende Reformvorschlag relativiert das ansonsten klar grundrechtsliberale Profil (daher la […], nicht weiter links-liberal).",
+  "verified": [
+   "Auftritt bei „Caren Miosga“ am 16.11.2025 (Ablehnung AfD-Verbot; 7-Jahres-Kanzleramt, gebündelte Landtagswahlen, drei BVerfG-geprüfte „Kanzlergesetze“) über WELT und Tagesspiegel verifiziert",
+   "Ronzheimer-Podcast-Auftritt (Nov. 2025, „Woran Deutschland wirklich krankt“) bestätigt",
+   "EU-Grundrechte-Initiative „Jeder Mensch“ (2021), Theaterstück „Gott“ zum BVerfG-Sterbehilfeurteil (2020) und „Trotzdem“ (2020) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt ein AfD-Parteiverbot ausdrücklich ab und bezeichnet es als zutiefst undemokratisch sowie als Offenbarungseid bzw. Pleiteerklärung der etablierten Parteien.",
+    "quote": "etwas zutiefst Undemokratisches",
+    "date": "2025-11",
+    "source": "https://www.welt.de/politik/deutschland/article691ac4bd58d2cfb625f5e5c8/caren-miosga-jetzt-wird-so-getan-als-waere-es-etwas-ganz-tolles-ein-afd-verbot-zu-haben-sagt-von-schirach.html"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Initiierte 2021 mit „Jeder Mensch“ den Vorschlag für sechs neue EU-Grundrechte (u. a. digitale Selbstbestimmung, Wahrheitspflicht für Amtsträger, Grundrechtsklage vor dem EuGH).",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.lto.de/recht/hintergruende/h/eu-grundrechte-charta-projekt-jeder-mensch-schirach-klinger-karpenstein-eugh-umweltschutz-digitalisierung-grundrechtsklage"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Schlug zur Überwindung politischen Reformstaus eine Grundgesetzreform mit siebenjähriger, nicht wiederwählbarer Kanzleramtszeit, gebündelten Landtagswahlen und bis zu drei BVerfG-geprüften „Kanzlergesetzen“ ohne Parlament vor.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.tagesspiegel.de/politik/reform-des-politischen-systems-sollte-der-kanzler-nur-alle-sieben-jahre-gewahlt-werden-14882048.html"
+   }
+  ]
+ }
+]

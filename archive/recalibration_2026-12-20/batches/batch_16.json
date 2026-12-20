@@ -1,0 +1,511 @@
+[
+ {
+  "person": "erik_ahrens",
+  "name": "Erik Ahrens",
+  "identity": "Deutscher politischer Aktivist, Publizist und ehemaliger Digitalstratege im AfD-Umfeld (u. a. TikTok-Kampagne für Maximilian Krah); seit September 2025 selbstbezeichneter Aussteiger aus der rechtsextremen Szene.",
+  "affiliation": "Ehemaliges AfD-Umfeld / Neue Rechte (bis Sept. 2025)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Langjährig dokumentierter rechtsextremer Aktivist und Strippenzieher (GegenUni, Teilnahme am Potsdamer 'Remigrations'-Treffen 2023, internationale rassistische Netzwerke laut SPIEGEL, TikTok-Stratege für AfD-Politiker Maximilian Krah bis 2024/2025). Erklärte im September 2025 überraschend seinen Ausstieg, bestätigte eidesstattlich die Potsdamer 'Remigrations'-Pläne (SPIEGEL) und trat im Podcast 'Zeitsturz' des Zentrums für Politische Schönheit sowie bei NDR ZAPP (Nov. 2025) auf, wobei die Glaubwürdigkeit seines Wandels medial stark umstritten ist.",
+  "note": "Die Werte bilden das bis Herbst 2025 (und zum Zeitpunkt des {ungeskriptet}-Auftritts im Juni 2025) dokumentierte rechtsextreme Profil ab; der im September 2025 erklärte Ausstieg und die anschließenden Auftritte mit dem ZPS werden medial kontrovers bewertet.",
+  "verified": [
+   "TikTok-Stratege der AfD bzw. von Maximilian Krah (2023–2024)",
+   "Teilnehmer des Potsdamer Geheimtreffens 2023; bestätigte laut SPIEGEL im Sept. 2025 eidesstattlich dortige 'Remigrations'-Pläne",
+   "Erklärte im September 2025 seinen Ausstieg aus der rechtsextremen Szene und trat im ZPS-Podcast 'Zeitsturz' sowie bei NDR ZAPP auf"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Steuerte 2023/2024 maßgeblich die rechtsextreme TikTok-Kampagne der AfD und Maximilian Krahs; brach im September 2025 mit der Partei und enthüllte interne Manipulationsstrategien.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.youtube.com/watch?v=JE6_ZdIqY_Y"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertrat bis 2025 völkisch-nationalistische 'Remigrations'-Konzepte und nahm am Potsdamer Geheimtreffen 2023 teil; bestätigte dies nach seinem Ausstieg im Sept. 2025 eidesstattlich.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-erik-ahrens-bestaetigt-remigrations-plan-bei-potsdam-treffen-ende-2023-a-a3339408-ffe3-4808-b484-51fd88f27231"
+   }
+  ]
+ },
+ {
+  "person": "tilo_wesche",
+  "name": "Tilo Wesche",
+  "identity": "Deutscher Philosoph; Professor für Praktische Philosophie an der Universität Oldenburg, arbeitet zu Eigentum, Naturrechten und Kritischer Theorie",
+  "affiliation": "Carl von Ossietzky Universität Oldenburg (Professor für Praktische Philosophie); SFB 294 Strukturwandel des Eigentums (assoziiert)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (niedrig): Wesche argumentiert in „Die Rechte der Natur“ (2023) für eine ökologische Umwidmung des Eigentums und gegen unbeschränkte private Verfügungsgewalt über Natur. Für lr und la liegt keine eigene politische Positionierung vor.",
+  "note": "Audit 2: lr ([…]) und la ([…]) waren pauschal aus Kritischer Theorie abgeleitet; auf null.",
+  "verified": [
+   "Professor für Praktische Philosophie, Universität Oldenburg",
+   "Autor von 'Die Rechte der Natur. Vom nachhaltigen Eigentum'",
+   "Beteiligung am SFB 294 Strukturwandel des Eigentums"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Plädiert für Eigentumsrechte der Natur und nachhaltige Eigentumsordnungen, um ökologische Zerstörung durch unbegrenzte privatwirtschaftliche Nutzung zu begrenzen.",
+    "quote": null,
+    "date": "2023-2026",
+    "source": "https://www.suhrkamp.de/buch/tilo-wesche-die-rechte-der-natur-t-9783518300145"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert traditionelle Eigentumsformen, die Ausbeutung von Natur und Menschen ermöglichen, und fordert ihre demokratisch-rechtliche Transformation.",
+    "quote": null,
+    "date": "2023-2026",
+    "source": "https://de.wikipedia.org/wiki/Tilo_Wesche"
+   }
+  ]
+ },
+ {
+  "person": "robin_celikates",
+  "name": "Robin Celikates",
+  "identity": "Deutscher Sozialphilosoph; Professor für Praktische Philosophie/Sozialphilosophie an der Freien Universität Berlin",
+  "affiliation": "Freie Universität Berlin (Professor, Institut für Philosophie; Direktor Center for Humanities and Social Change)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Celikates steht in der Tradition kritischer Sozialphilosophie/Frankfurter Schule, analysiert Faschisierung, Rassismus, Klassen-/Kapitalismuskrisen und autoritäre Tendenzen, verteidigt Protest- und Minderheitenrechte. Er kritisiert scharf AfD sowie autoritäre Verschiebungen in der politischen Mitte und staatliche Repression (z. B. Palästina-Solidarität), und verbindet Antifaschismus mit Kapitalismuskritik und demokratischer Gegenmacht. Keine Parteimitgliedschaft, aber klar linkes, emanzipatorisch-liberales Profil.",
+  "note": "Werte aus wissenschaftlich-publizistischem Gesamtprofil (kritische Theorie, Antifaschismus, Migrations-/Protestforschung). Keine Parteifunktion.",
+  "verified": [
+   "Professor für Sozialphilosophie/Praktische Philosophie an der FU Berlin",
+   "Forschung zu kritischer Theorie, Demokratie, zivilem Ungehorsam, Migration/Rassismus",
+   "Öffentliche Analysen zu Faschisierung, AfD, autoritären Tendenzen und Staatsräson-Debatte"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor Faschisierung und rechter Radikalisierung (AfD wie auch Verschiebungen in der Mitte) und fordert breite demokratische, antifaschistische Gegenwehr.",
+    "quote": "...der Prozess der Faschisierung... und es braucht eben einen politischen Gegenentwurf.",
+    "date": "2026-10-06",
+    "source": "https://jung-naiv.podigee.io/1182-855-philosoph-robin-celikates-uber-afd-faschismus-kampf-gegen-links-die-krise-des-systems"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Verteidigt Protest-, Versammlungs- und Minderheitenrechte und kritisiert autoritäre Repression sowie rassifizierte staatliche Sicherheitslogiken.",
+    "quote": null,
+    "date": "2025-2026",
+    "source": "https://revdem.ceu.edu/2025/11/26/an-authoritarian-turn-in-contemporary-germany-in-conversation-with-robin-celikates/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Versteht Faschisierung auch als Reaktion auf Krisen kapitalistischer Gesellschaften und argumentiert für strukturelle, emanzipatorische Antworten statt Sündenbockpolitik.",
+    "quote": "Man kann den Faschismus... nicht verstehen, wenn man diese Krisendynamik der kapitalistischen Gesellschaft nicht versteht...",
+    "date": "2026-10-06",
+    "source": "https://jung-naiv.podigee.io/1182-855-philosoph-robin-celikates-uber-afd-faschismus-kampf-gegen-links-die-krise-des-systems"
+   }
+  ]
+ },
+ {
+  "person": "georg_diez",
+  "name": "Georg Diez",
+  "identity": "Deutscher Journalist, Kolumnist und Buchautor („Power to the People“, „Kipppunkte“), Mitgründer von DiEM25",
+  "affiliation": "Mitgründer DiEM25 (2016); freier Autor und Publizist (zuvor u. a. Spiegel Online, The New Institute)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als Mitgründer der paneuropäischen linken Bewegung DiEM25 (mit Yanis Varoufakis) und langjähriger linksprogressiver Kolumnist und Autor vertritt Diez ein klar linkes Gesamtprofil (lr […]). In Büchern wie „Kipppunkte“ (2025) und „Power to the People“ (2021) kritisiert er den Neoliberalismus der 1990er-Jahre, Austeritätspolitik, soziale Ungleichheit und Überwachungskapitalismus zugunsten einer gemeinwohlorientierten, sozial-ökologischen Wirtschaftstransformation (ki […]). Gesellschaftspolitisch plädiert er für eine radikale Demokratisierung der EU, partizipative Bürgerrechte, Klimagerechtigkeit und Kosmopolitismus gegen Nationalismus und Autoritarismus (la […]).",
+  "note": "War bis 2019 Kolumnist bei Spiegel Online und später u. a. Chefredakteur am Hamburger Transformationsinstitut „The New Institute“.",
+  "verified": [
+   "Langjähriger Journalist und Kolumnist u. a. für Die Zeit, Süddeutsche Zeitung und Spiegel Online",
+   "2016 Mitgründer der paneuropäischen Bewegung Democracy in Europe Movement 2025 (DiEM25)",
+   "Veröffentlichte 2025 das Buch „Kipppunkte: Die Neunziger als Schlüsseljahrzehnt unserer Gegenwart und Zukunft“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Plädiert für die demokratische Regulierung von Digitalkonzernen und den Einsatz digitaler Technologien für Bürgerbeteiligung statt Überwachungskapitalismus.",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.hanser-literaturverlage.de/buch/power-to-the-people-9783446266889-t-3194"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Setzt sich als Mitgründer von DiEM25 für eine tiefgreifende Demokratisierung der Europäischen Union gegen Nationalismus und Technokratie ein.",
+    "quote": null,
+    "date": "2016",
+    "source": "https://www.authorsforpeace.com/international-congress-for-democracy-and-freedom-2017.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Macht den unregulierten Neoliberalismus und die Sparpolitik seit den 1990er-Jahren für heutige Ungleichheit und Demokratiekrisen verantwortlich und fordert eine sozial-ökologische Systemwende.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.aufbau-verlage.de/aufbau/kipppunkte/978-3-351-04242-4"
+   }
+  ]
+ },
+ {
+  "person": "philippa_sigl_gloeckner",
+  "name": "Philippa Sigl-Glöckner",
+  "identity": "Ökonomin, Gründerin und Direktorin des Thinktanks „Dezernat Zukunft – Institut für Makrofinanzen“; SPD-Politikerin",
+  "affiliation": "SPD (seit 2017); Bundestags-Direktkandidatin 2025 (Wahlkreis München-Nord, 19,8 %, nicht eingezogen) und bayerische Landesliste; Mitglied/Ko-Vorsitzende im Wirtschaftspolitischen Beirat der SPD; BMF 2018–2020 (u. a. Referentin/Büroleiterin von StS Wolfgang Schmidt)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: SPD-Mitglied seit 2017, SPD-Bundestags-Direktkandidatin 2025 in München-Nord, führende Rolle im Wirtschaftspolitischen Beirat der SPD. ki […]: langjährig dokumentierte keynesianisch-investitionsorientierte Fiskalpolitik (Buch „Gutes Geld“ 2024, Wahlkampf 2025, Bundestagsanhörungen 2026): fordert grundlegende Reform der Schuldenbremse zugunsten öffentlicher Zukunftsinvestitionen, Vollbeschäftigung als fiskalisches Ziel, aktive Industriepolitik sowie eine Reform der Erbschaftsteuer („eine der größten Subventionen, die wir haben“). Gesellschaftspolitik (la) nicht eigenständig hinreichend belegt.",
+  "note": "R1-Angaben über Mehrfachquellen verifiziert und aktualisiert: Bei der Bundestagswahl im Februar 2025 erreichte sie im WK 216 (München-Nord) 19,8 % der Erststimmen und zog nicht in den Bundestag ein; nach vorübergehender Wahlkampf-Beurlaubung bei Dezernat Zukunft (interimistisch Max Krahé/Janek Steitz) kehrte sie in die wirtschaftspolitische Debatte und Arbeit rund um den Thinktank zurück. Finanzierung von Dezernat Zukunft u. a. über Open Philanthropy (Dustin Moskovitz) und frühere Tätigkeit für Wolfgang Schmidt bestätigt.",
+  "verified": [
+   "SPD-Mitgliedschaft seit 2017 und Rolle im Wirtschaftspolitischen Beirat der SPD bestätigt",
+   "Bundestagskandidatur Feb. 2025 (WK München-Nord, 19,8 % Erststimmen, kein Mandat) über wahlen-muenchen.de verifiziert",
+   "BMF-Tätigkeit 2018–2020 (Büro Wolfgang Schmidt) und Open-Philanthropy-Finanzierung von Dezernat Zukunft (Welt, Dezernat Zukunft) bestätigt",
+   "Positionen zu Schuldenbremse und Erbschaftsteuer über taz, Abendzeitung München, SPD München und Dezernat Zukunft bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Betont die volkswirtschaftliche Notwendigkeit von Zuwanderung zur Fachkräftesicherung angesichts des demografischen Wandels, fordert dafür aber zugleich massive Investitionen in öffentliche Infrastruktur, Bildung und Integration.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://materialist.media/in-fruehkindliche-bildung-zu-investieren-hat-die-rendite-eines-hedgefonds/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine grundlegende Reform der Schuldenbremse für eine investitionsorientierte Fiskalpolitik, um öffentliche Infrastruktur und Transformation kreditfinanziert zu stärken.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Philippa-Sigl-Gloeckner/!6070761/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert Ausnahmen und Verschonungsregeln der Erbschaftsteuer für große Betriebsvermögen scharf und fordert eine gerechtere Besteuerung großer Vermögen gegen Vermögenskonzentration.",
+    "quote": "eine der größten Subventionen, die wir haben",
+    "date": "2025",
+    "source": "https://www.abendzeitung-muenchen.de/politik/buendnis-fordert-mehr-konsequenz-bei-der-erbschaftssteuer-art-911332"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für aktive staatliche Investitions- und Industriepolitik sowie eine auf Vollbeschäftigung ausgerichtete Makrofinanzpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://spd-muenchen.de/parlamente/bundestag/team-muenchen-fuer-berlin-unsere-kandidierenden-fuer-die-bundestagswahl-2025/"
+   }
+  ]
+ },
+ {
+  "person": "ahmad_mansour",
+  "name": "Ahmad Mansour",
+  "identity": "Deutsch-israelischer Psychologe arabischer Herkunft (geb. 1976), Extremismus- und Antisemitismusexperte sowie Autor; Mitgründer von MIND Prevention (2017) und PEN Berlin (2022)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; 2021 im Praktikerteam von CDU-Spitzenkandidat Christian Baldauf (RLP); Co-Leiter CDU-'Netzwerk Integration und Chancen'; 2023 Wahlkampfunterstützung für FDP-Spitzenkandidat Sebastian Czaja (Berlin); Mitinitiator/Autor der liberal-konservativen Denkfabrik Republik21",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: wiederholte Beratung und Wahlkampfunterstützung im bürgerlich-konservativen und liberalen Spektrum (CDU-Praktikerteam Baldauf 2021, CDU-Netzwerk Integration, Berliner FDP unter Czaja 2023, Mitinitiator der liberal-konservativen Denkfabrik Republik21). la […]: plädiert für klare Integrationserwartungen, konsequentes staatliches Vorgehen gegen den politischen Islam und unterstützt Kopftuchverbote für Kinder sowie im Staatsdienst/für Lehrerinnen (Begründung: Gleichberechtigung, staatliche Neutralität, Schutz Minderjähriger). Keine belastbaren wirtschaftspolitischen Positionen (ki null). ip […] (Konfidenz hoch): Mansour fordert starke Solidarität mit Israel, weist den Apartheid-Vorwurf zurück, sieht pro-palästinensische Bewegungen im Westen als Friedenshindernis und lehnt eine Anerkennung Palästinas derzeit ab. Zugleich kritisiert er die Kriegführung in Gaza, Netanjahu und rechtsextreme Minister deutlich und hält eine Zweistaatenlösung langfristig für unausweichlich. Daher klar pro-israelisch, aber nicht am Skalenende.",
+  "note": "R1-Angaben in R2 gegenprüfbar bestätigt: Correctiv-Berichte (Herbst 2025) zur Bundesförderung des MIND-Projekts 'Dis-Ident' (MIND weist Unregelmäßigkeiten zurück) sowie Medienberichte (SZ/taz) zu Berliner Fördermittelkontroversen. Kritiker (u. a. Volksverpetzer, Campact) werfen Republik21 eine Aufweichung der AfD-Brandmauer vor; Mansour weist dies für sich zurück und bezeichnet die AfD als politischen Gegner. Kritisierte im März 2026 scharf den Berliner Empfang des syrischen Übergangspräsidenten Ahmed al-Sharaa. Lebt unter Polizeischutz. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Deutliche Kritik an Netanjahu, an Ministern im Kabinett und am planlosen Gaza-Krieg. Laut einer Blog-Zusammenfassung (hanniel.ch, 26.11.2026) fordert er zudem, Siedlergewalt ebenso entschieden zu bekämpfen wie palästinensischen Terror. Zur Rechtmäßigkeit der Angriffe auf Iran wurde keine Aussage gefunden.",
+  "verified": [
+   "R1-Identität und Nähe zu CDU/FDP/Republik21 über Wikipedia, WELT und R21 bestätigt",
+   "Correctiv-Berichterstattung (Herbst 2025) zur Bundesförderung ('Dis-Ident') sowie SZ-/taz-Berichte zu Berliner Förderkontroversen bestätigt",
+   "Kritik an Republik21/Brandmauer sowie Mansours eigene Abgrenzung von der AfD über Volksverpetzer und FOCUS verifiziert",
+   "R1-Achsen lr […] und la […] (Konfidenz mittel) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Weist Vorwürfe gegen Republik21 hinsichtlich einer Aufweichung der Brandmauer für seine Person zurück und bezeichnet die AfD als politischen Gegner, nicht als Partner",
+    "quote": null,
+    "date": null,
+    "source": "https://www.focus.de/perspektiven/gastbeitrag-von-ahmad-mansour-islam-experte-mansour-warum-ich-mit-jedem-diskutiere-nur-nicht-mit-der-afd_id_195142901.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Unterstützt Kopftuchverbote für Kinder sowie für Lehrerinnen und im staatlichen Dienst mit Verweis auf staatliche Neutralität, Gleichberechtigung und Schutz vor politischem Islam",
+    "quote": null,
+    "date": null,
+    "source": "https://www.tagesspiegel.de/politik/das-kopftuch-ist-nicht-neutral-4247668.html"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Kritisierte den offiziellen Empfang des syrischen Übergangspräsidenten Ahmed al-Sharaa (ehem. HTS-Anführer) durch Steinmeier und Merz in Berlin scharf",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/experte-warnt-die-allahu-akbar-rufe-der-syrer-sind-ein-problem-69cb8f6c54f8bff84c532cf4"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Er bezeichnet den Apartheid-Vorwurf von Amnesty gegen Israel als historisch wie faktisch falsch.",
+    "quote": null,
+    "date": "2022-02-17",
+    "source": "https://www.juedische-allgemeine.de/israel/ahmad-mansour-kritisiert-amnesty-bericht/"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Er sieht pro-palästinensische Bewegungen im Westen als Hindernis für Frieden und kritisiert die palästinensische Führung scharf.",
+    "quote": null,
+    "date": "2024-12-19",
+    "source": "https://www.juedische-allgemeine.de/politik/frieden-zwischen-palaestinensern-und-israelis-ist-moeglich"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er fordert starke Solidarität mit Israel als Land, das sich gegen Feinde wehrt, und nennt Iran die stärkste Bedrohung jüdischen Lebens.",
+    "quote": null,
+    "date": "2025-06-29",
+    "source": "https://www.juedische-allgemeine.de/politik/ahmad-mansour-prangert-deutsche-debattenkultur-ueber-israel-an/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Er nennt die Kritik am Gaza-Krieg nicht antisemitisch, sondern absolut berechtigt, und bemängelt fehlende Perspektiven für die Menschen in Gaza.",
+    "quote": null,
+    "date": "2025-07-08",
+    "source": "https://www.juedische-allgemeine.de/politik/ahmad-mansour-kritik-an-israels-gaza-krieg-ist-absolut-berechtigt/"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Eine Anerkennung Palästinas würde aus seiner Sicht derzeit die Hamas belohnen; zugleich wirft er Israel Planlosigkeit vor (Sekundärwiedergabe eines Presse-Interviews).",
+    "quote": null,
+    "date": "2025-08-13",
+    "source": "https://fokusisrael.ch/news/die-presse-interview-mit-ahmad-mansour-israel-agiert-gerade-voellig-ohne-plan/"
+   }
+  ]
+ },
+ {
+  "person": "hueseyin_dogru",
+  "name": "Hüseyin Doğru",
+  "identity": "Deutscher Journalist und Dokumentarfilmer türkisch-kurdischer Herkunft in Berlin, Gründer der linken Medienplattform Red Media (2023–2025)",
+  "affiliation": "Red Media / AFA Medya A.Ş. (Gründer, 2023–2025); zuvor Redfish",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Doğru verortet sich und seine Medienarbeit explizit als sozialistisch, antikapitalistisch, antiimperialistisch und antifaschistisch im radikal linken Spektrum (lr […]). Ökonomisch kritisiert er den Neoliberalismus und westliche Aufrüstung zulasten sozialer Sicherung aus antikapitalistischer Perspektive (ki […]). Auf der Gesellschafts- und Bürgerrechtsachse wendet er sich scharf gegen Polizeirepression bei Palästina-Protesten, Einschränkungen der Presse- und Versammlungsfreiheit sowie extrajudizielle EU-Sanktionen ohne Gerichtsverfahren (la […]).",
+  "note": "Im Mai 2025 wurde Doğru im 17. EU-Sanktionspaket gegen russische Desinformation (unter Verweis auf frühere Redfish/Ruptly-Bezüge und Eskalationsvorwürfe bei Berliner Protesten) mit Kontosperrungen und Reise-/Berufsverbot belegt; Doğru und Bürgerrechtsjuristen kritisieren dies als rechtsstaatswidrige Zensur wegen seiner pro-palästinensischen Berichterstattung.",
+  "verified": [
+   "Gründete 2023 die linke englischsprachige Medienplattform Red Media (betrieben über AFA Medya A.Ş.), nachdem er zuvor für Redfish gearbeitet hatte",
+   "Wurde am 20. Mai 2025 vom Rat der Europäischen Union im Rahmen des Russland-Sanktionsregimes persönlich sanktioniert, woraufhin Red Media den Betrieb einstellte",
+   "Bezeichnet seine journalistische Haltung öffentlich als sozialistisch, antiimperialistisch und antifaschistisch"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert die gegen ihn verhängten EU-Sanktionen ohne Gerichtsverfahren sowie das Vorgehen gegen pro-palästinensische Proteste als Angriff auf Presse-, Meinungs- und Versammlungsfreiheit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.counterfire.org/article/the-not-so-mysterious-disappearing-of-huseyin-dogru/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Wirft Israel im Gazakrieg Völkermord vor und verurteilt die politische wie militärische Unterstützung Israels durch Deutschland und die EU.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.faz.net/aktuell/feuilleton/debatten/kampf-gegen-desinformation-der-fall-des-journalisten-hueseyin-doru-accg-200901212.html"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt aus antiimperialistischer Perspektive die NATO und die deutsche Aufrüstungspolitik scharf ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://theleftberlin.com/red-media-hueseyin-dogru/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt eine explizit sozialistische und antikapitalistische Kritik am neoliberalen Wirtschaftssystem der EU.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://theleftberlin.com/red-media-hueseyin-dogru/"
+   }
+  ]
+ },
+ {
+  "person": "philipp_ruch",
+  "name": "Philipp Ruch",
+  "identity": "Aktionskünstler, Philosoph, Gründer und künstlerischer Leiter des Zentrums für Politische Schönheit (ZPS), Mitgründer von PEN Berlin",
+  "affiliation": "Keine Parteimitgliedschaft bekannt; ZPS seit 2008, Mitgründer PEN Berlin (2022)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: dezidiert antifaschistischer, humanitär-linksliberaler Aktionskünstler ohne Parteibindung; zentrale Kampagnen gegen die AfD (Höcke-Mahnmal 2017, Buch „Es ist 5 vor 1933“ 2024, Plattform afd-verbot.de, Störung des ARD-Sommerinterviews mit Alice Weidel im Juli 2025 mit dem Aktionsfahrzeug „Adenauer SRP+“). la […]: ZPS-Aktionen gegen europäische Abschottung und für Seenotrettung/Aufnahme von Geflüchteten („Die Brücke“ und „Die Toten kommen“ 2015, „Flüchtlinge fressen“ 2016) sowie offensives Pochen auf Kunstfreiheit; nicht im extrem anti-repressiven Bereich ([…] bis […]), da er zugleich staatliche Verbotsmaßnahmen gegen die AfD offensiv einfordert und politische Konfrontation als Mittel einsetzt. Keine belastbaren wirtschaftspolitischen Positionen gefunden.",
+  "note": "R1-Fakten bestätigt und um Entwicklungen 2025/2026 ergänzt: Grimme Online Award (Publikumspreis 2025) für afd-verbot.de; Störung des Weidel-Sommerinterviews im Juli 2025 (Anlass der Ronzheimer-Folge); im Januar 2026 Freispruch vor einem Berliner Amtsgericht vom Vorwurf der Urkundenfälschung wegen überwiegender Kunstfreiheit. Stand auf Feindesliste von Franco A.; §-129-StGB-Ermittlungen der Staatsanwaltschaft Gera wurden im April 2019 eingestellt.",
+  "verified": [
+   "ZPS-Gründung (2008) und PEN-Berlin-Mitgründung (2022) bestätigt",
+   "Flüchtlingsaktionen 2015/2016 (Die Brücke, Die Toten kommen, Flüchtlinge fressen) bestätigt",
+   "Einstellung der §-129-StGB-Ermittlungen der Staatsanwaltschaft Gera im April 2019 und Eintrag auf Franco-A.-Feindesliste bestätigt",
+   "Störung des ARD-Sommerinterviews mit Alice Weidel (Juli 2025, Adenauer SRP+) und Grimme Online Award 2025 für afd-verbot.de bestätigt",
+   "Freispruch wegen Kunstfreiheit im Januar 2026 (Amtsgericht Berlin) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Fordert offensiv ein Parteiverbotsverfahren gegen die AfD, sammelt über die Plattform afd-verbot.de Beweismaterial (über 3.300 Einträge; Grimme-Online-Publikumspreis 2025) und lehnt ein „Mit Rechten reden“ ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.berliner-zeitung.de/article/zentrum-fuer-politische-schoenheit-beweise-fuer-afd-verbot-jetzt-einsehbar-2333906"
+   },
+   {
+    "index": 1,
+    "topic": "afd_brandmauer",
+    "position": "Störte im Juli 2025 mit dem ZPS-Aktionsfahrzeug „Adenauer SRP+“ das ARD-Sommerinterview mit AfD-Chefin Alice Weidel akustisch und verteidigte die Aktion als notwendigen Schritt gegen Rechtsextremismus.",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://www.welt.de/kultur/plus687e02d3232ed33c4173a473/stoeraktion-gegen-alice-weidel-die-afd-hat-keinerlei-anrecht-auf-ein-sommerinterview.html"
+   },
+   {
+    "index": 2,
+    "topic": "buergerrechte",
+    "position": "Beruft sich offensiv auf weitreichende Kunstfreiheit im politischen Aktivismus; ein Berliner Amtsgericht sprach ihn im Januar 2026 im Verfahren um satirische AfD-Verbotsbriefe aus Gründen der Kunstfreiheit frei.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.monopol-magazin.de/gefaelschte-afd-briefe-verschickt-freispruch-fuer-kuenstler-philipp-ruch"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Protestierte mit ZPS-Aktionen („Die Brücke“, „Die Toten kommen“ 2015; „Flüchtlinge fressen“ 2016) offensiv gegen europäische Abschottungspolitik und für Seenotrettung sowie Aufnahme von Geflüchteten.",
+    "quote": null,
+    "date": "2015",
+    "source": "https://www.spiegel.de/kultur/philipp-ruch-sandra-maischberger-organisiert-den-absturz-des-humanismus-a-00000000-0002-0001-0000-000165579753"
+   }
+  ]
+ },
+ {
+  "person": "uwe_boll",
+  "name": "Uwe Boll",
+  "identity": "Deutscher Filmregisseur, Produzent und promovierter Literaturwissenschaftler; Regisseur u. a. des 2026 erschienenen Films Citizen Vigilante.",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Laut Berichten von Welt, Tagesspiegel, NZZ, Tichys Einblick und einer Bundestagsanhörung positioniert sich Boll als scharfer Kritiker der deutschen Migrationspolitik, der staatlichen Filmförderung ('durchkorrumpiert') und des öffentlich-rechtlichen Rundfunks, dessen Reform bis hin zur Privatisierung er fordert. Rund um seinen Film Citizen Vigilante (2026) warf er der FSK 'Gesinnungszensur' vor und thematisierte Asylmissbrauch sowie Migrantenkriminalität; AfD-Politiker griffen den Fall unterstützend auf, während Boll Extremismusvorwürfe zurückweist.",
+  "note": "Parteiloser Filmemacher mit klar dokumentiertem, provokantem Rechts- bzw. Anti-Establishment-Profil in Migrations-, Medien- und Subventionsfragen.",
+  "verified": [
+   "Regisseur von Citizen Vigilante (2026)",
+   "Sachverständigen-/Anhörungskritik an deutscher Filmförderung im Bundestag",
+   "Scharfe Kritik an Migrationspolitik und öffentlich-rechtlichem Rundfunk"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Kritisiert die deutsche und europäische Migrationspolitik massiv, spricht von Ausnutzung des Asylsystems und thematisiert Kriminalität durch Migranten.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.tagesspiegel.de/kultur/provo-regisseur-uwe-boll-und-elon-musk-eine-unschone-alternative-gegen-deutschland-15764008.html"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Bezeichnet die staatliche Filmförderung als 'durchkorrumpiert' und bürokratisch und fordert drastische Reformen bis zur Privatisierung des öffentlich-rechtlichen Rundfunks.",
+    "quote": "durchkorrumpiert",
+    "date": "2025",
+    "source": "https://www.bundestag.de/resource/blob/1224134/Stellungnahme-Dr-Uwe-Boll.pdf"
+   }
+  ]
+ },
+ {
+  "person": "michel_abdollahi",
+  "name": "Michel Abdollahi",
+  "identity": "Deutsch-iranischer TV-Moderator (u.a. NDR 'Käpt'ns Dinner'), Journalist, Poetry-Slammer, Autor ('Es ist unser Land', 2025) und Medienpersönlichkeit (u.a. 'stern-Stimmen', Nannen-Preis-Moderator)",
+  "affiliation": "Während des Studiums in den 2000er-Jahren Praktikant in der Hamburger Senatskanzlei (unter Ole von Beust) und Mitglied im CDU-Landesausschuss für Integration (angebotene Parteikarriere nicht weiterverfolgt, spätere Abkehr von der CDU; keine formelle Parteimitgliedschaft belegt)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Langjähriges, klar dokumentiertes Engagement gegen Rassismus und Rechtsextremismus sowie für gesellschaftliche Vielfalt (u.a. Botschafter 'Gesicht Zeigen!', 'Schule ohne Rassismus', NDR-Doku 'Im Nazidorf' 2015, Buch 'Es ist unser Land. Wir dürfen Deutschland nicht den Rechten überlassen' 09/2025 und taz-Interview 09/2025). Wirtschaftspolitische Positionen nicht belegt; lr wegen früherer Tätigkeit im CDU-Landesausschuss für Integration (2000er-Jahre) bei heutiger Parteiunabhängigkeit nicht vergeben. ip […] (Konfidenz mittel): Im Oktober 2023 äußerte er sich in einem Instagram-Video deutlich israelkritisch (Kritik an der 'unbändigen Treue zu Israel', am israelischen Botschafter, an als tendenziös empfundener Berichterstattung). Zum US-israelischen Angriff auf Iran 2026 äußerte er sich dagegen überwiegend zustimmend: Krieg sei das letzte Mittel, und man sei dort angekommen. Dies begründet er mit der Befreiung der Iraner, nicht mit Israels Sicherheit, weshalb es den negativen Ausgangswert nur abschwächt. ip […] (Konfidenz mittel): In einem Instagram-Video im Oktober 2023 kritisierte Abdollahi die deutsche Israel-Berichterstattung als 'unfassbar tendenziös', warf israelischen Politikern vor, den Menschen in Gaza alles 'bis zum letzten Blutstropfen' nehmen zu wollen, und stimmte dem UNRWA-Chef zu, Israel habe seine Menschlichkeit verloren. Die Belege stammen nur aus Apollo News, einem Israel-freundlich-rechten, ihm gegenüber feindseligen Portal. Zu Iran (Angriffe 2025) wurde nichts gefunden.",
+  "note": "Korrektur R1: Der in R1 genannte Zeitraum '2007–2017' für die Tätigkeit in der Hamburger Senatskanzlei unter Ole von Beust (Bürgermeister nur bis 2010) ist nicht belegt – laut Interviews/Biografien (Hinz&Kunzt, journalist.de) war er während des Studiums in den 2000er-Jahren als Praktikant dort tätig und Mitglied im CDU-Landesausschuss für Integration; eine angebotene Parteikarriere verfolgte er nicht weiter und wandte sich später von der CDU ab (formelle Parteimitgliedschaft nicht belegt). Zudem ist er kein regulärer 'stern-Kolumnist', sondern Teil der 'stern-Stimmen' und Moderator/Gastgeber von stern-Formaten. Scharfe Kritik am iranischen Mullah-Regime und an Bundespräsident Steinmeier im März 2026 (außenpolitisch, nicht in Achsen). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Weitgehende Zustimmung zum Krieg gegen das iranische Regime 2026. Das Originalvideo von 2023 wurde nicht gesehen; die Zitate stammen aus einem gegnerischen Medium, ein Zitat bestätigt ein Suchtreffer zu einem X-Post von Jan Fleischhauer. Spätere eigene Aussagen zu Gaza wurden nicht gefunden. Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.8. Einschränkend: Keine Gegenbelege gefunden; einzige Quelle ist ein parteiisches Portal, Video selbst nicht gesehen. Haltung zu Iran-Angriffen nicht geprüft (Such- und Abrufbudget erschöpft).",
+  "verified": [
+   "Korrektur R1: Praktikum in der Hamburger Senatskanzlei unter Ole von Beust in den 2000er-Jahren (nicht 2007–2017), Mitgliedschaft im CDU-Landesausschuss für Integration und spätere Abkehr (ohne belegte formelle Parteimitgliedschaft) über Hinz&Kunzt, journalist.de und Wikipedia verifiziert",
+   "Korrektur R1: Rolle beim stern als 'stern-Stimmen' und Moderator (kein regulärer Kolumnist) präzisiert",
+   "Buch 'Es ist unser Land' (09/2025) und taz-Interview (09/2025) verifiziert",
+   "Instagram-Kritik an Bundespräsident Steinmeier zur Iran-Debatte im März 2026 über tag24.de verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Ruft im Buch 'Es ist unser Land' (09/2025) und im taz-Interview zu klarer Haltung gegen den Rechtsruck und die AfD auf; kritisiert demokratische Parteien für Profilverlust und Medien für die Normalisierung rechtspopulistischer Diskurse.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://taz.de/Michel-Abdollahi-ueber-den-Rechtsruck/!6107838/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich langjährig gegen Rassismus und Rechtsextremismus sowie für gesellschaftliche Vielfalt und die freiheitlich-demokratische Grundordnung ein.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://de.wikipedia.org/wiki/Michel_Abdollahi"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Kritisierte im Frühjahr 2026 auf Instagram Bundespräsident Steinmeier scharf für dessen Kritik an Angriffen auf den Iran: Bei Völkerrechtsdebatten dürften Folter, Hinrichtungen und Verbrechen des Mullah-Regimes nicht ausgeblendet werden.",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.tag24.de/thema/aus-aller-welt/iran/tv-moderator-schiesst-gegen-bundespraesident-frank-walter-steinmeier-3484175"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Er kritisiert in einem Instagram-Video Deutschlands 'unbändige Treue zu Israel', spricht von einer 'Lobby in der westlichen Welt' und wirft israelischen Politikern vor, den Menschen in Gaza alles wegnehmen zu wollen (Wiedergabe durch ein kritisches Medium).",
+    "quote": null,
+    "date": "2023-10-22",
+    "source": "https://apollo-news.net/ard-journalist-schockiert-mit-anti-israelischem-video/"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Zum Angriff der USA und Israels auf Iran sagt er, die Machthaber müssten weg und Krieg sei das letzte Mittel, an dem man nun angekommen sei; aus Nächstenliebe handelten USA und Israel nicht.",
+    "quote": null,
+    "date": "2026-03-01",
+    "source": "https://hamburg.t-online.de/region/hamburg/id_101149914/iran-krieg-tv-moderator-aus-hamburg-spricht-von-voelligem-chaos-.html"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Der eigentliche Krieg sei der des iranischen Regimes gegen die eigene Bevölkerung; Israel kommt in dem Interview nicht vor.",
+    "quote": null,
+    "date": "2026-06-20",
+    "source": "https://web.de/magazine/politik/nahostkonflikt/usa-iran-abkommen-kriegsende-existiert-westen-42407020"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Er nannte die deutsche Israel-Berichterstattung 'unfassbar tendenziös', kritisierte die 'unbändige Treue zu Israel' in Deutschland und stimmte Lazzarinis Aussage zu, Israel habe seine Menschlichkeit verloren (nur über Apollo News belegt).",
+    "quote": null,
+    "date": "2023-10-22",
+    "source": "https://apollo-news.net/ard-journalist-schockiert-mit-anti-israelischem-video/"
+   }
+  ]
+ }
+]

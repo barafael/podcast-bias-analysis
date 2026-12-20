@@ -1,0 +1,504 @@
+[
+ {
+  "person": "alexander_stubb",
+  "name": "Alexander Stubb",
+  "identity": "Präsident der Republik Finnland (seit 1. März 2024); zuvor u. a. Ministerpräsident (2014–2015), Finanzminister (2015–2016) und Außenminister (2008–2011)",
+  "affiliation": "Nationale Sammlungspartei (Kokoomus, Mitte-rechts) bis zum Amtsantritt als Präsident am 01.03.2024, seither traditionell parteilos; MdEP 2004–2008; Außenminister 2008–2011; Parteivorsitzender 2014–2016; Ministerpräsident 2014–2015; Finanzminister 2015–2016",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger Spitzenpolitiker, Parteivorsitzender und Ministerpräsident der finnischen Mitte-rechts-Partei Kokoomus (EVP-Familie). ki […]: Vertritt eine marktwirtschaftliche, unternehmensfreundliche, freihändlerische Wirtschaftspolitik mit Fokus auf Strukturreformen, solide Staatsfinanzen und Ablehnung von Eurobonds (im nordischen Wohlfahrtsstaatskontext mit pragmatischer Offenheit wie dem Grundeinkommensexperiment). la […]: Gesellschaftsliberaler Flügel – Schirmherr von Helsinki Pride (mit Ehefrau Suzanne Innes-Stubb), unterstützt LGBTQ+-Rechte, qualifizierte Arbeitsmigration, Multilateralismus, EU-Vertiefung und Rechtsstaatlichkeit gegen nationalistischen Populismus.",
+  "note": "Alle drei Achsen aus R1 durch mehrere offizielle und journalistische Quellen (presidentti.fi, pride.fi, Britannica, Verkkouutiset, BILD, AA) bestätigt. Außen- und sicherheitspolitische Kernpositionen (Zurückweisung deutscher 2029-NATO-Warnungen im Ronzheimer-Interview 2026; Unterstützung harter Sanktionen und Sekundärsanktionen gegen Russland 2025) als Stances ohne Achsenwert dokumentiert.",
+  "verified": [
+   "Präsidentschaft seit 01.03.2024 und traditionelle Überparteilichkeit nach Kokoomus-Austritt bestätigt",
+   "Wirtschaftsliberales Profil, EU-Kurs („EU-Nerd“), Arbeitsmigrations-Position und Helsinki-Pride-Schirmherrschaft über presidentti.fi, pride.fi, Britannica und verkkouutiset.fi verifiziert",
+   "Ronzheimer-/BILD-Interview (Spätsommer 2026, Ablehnung der 2029-Warnungen vor russischem NATO-Angriff) sowie Unterstützung für Sekundärsanktionen gegen Russland (2025) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Vertritt als selbstbezeichneter „EU-Nerd“ und Multilateralist eine geopolitisch stärkere EU, flexible Integration und die EU-Erweiterung (u. a. Ukraine, Moldau) und tritt nationalistischem Populismus entgegen.",
+    "quote": "EU-Nerd",
+    "date": "2025",
+    "source": "https://www.presidentti.fi/en/keynote-speech-by-president-of-the-republic-of-finland-alexander-stubb-at-the-eu-enlargement-forum-in-brussels-on-16-november-2026/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich öffentlich für die Rechte sexueller und geschlechtlicher Minderheiten ein und übernahm gemeinsam mit seiner Ehefrau Suzanne Innes-Stubb die Schirmherrschaft für Helsinki Pride.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.presidentti.fi/en/statement-by-president-of-the-republic-of-finland-alexander-stubb-and-his-spouse-suzanne-innes-stubb-on-the-international-day-against-homophobia-biphobia-and-transphobia/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Sieht qualifizierte Arbeitsmigration als wirtschaftliche Notwendigkeit für alternde Gesellschaften, warnt vor populistischer Instrumentalisierung und fordert geordnete, humane europäische Migrationsregelungen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.verkkouutiset.fi/a/alexander-stubb-mtvlle-suomi-tarvitsee-tyoperaista-maahanmuuttoa-30502/"
+   },
+   {
+    "index": 3,
+    "topic": "nato_bundeswehr",
+    "position": "Wies im Ronzheimer-/BILD-Interview deutsche Warnungen vor einem russischen Angriff auf die NATO bis 2029 mangels Belegen und Fakten zurück; hält einen Angriff Putins angesichts der konventionellen und nuklearen NATO-Abschreckung für ausgeschlossen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/finnen-praesident-stubb-widerspricht-deutschland-putin-wird-nato-nicht-angreifen-6a92ee10518a586e1855c84e"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Befürwortet maximalen wirtschaftlichen Druck auf Russland inklusive harter EU-Sanktionen und Sekundärsanktionen gegen Drittstaaten, um Moskau aus einer Position der Stärke zu Verhandlungen zu zwingen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.aa.com.tr/en/europe/finnish-president-calls-for-maximum-pressure-on-russia-before-ukraine-peace-talks/3483715"
+   }
+  ]
+ },
+ {
+  "person": "tugay_sarac",
+  "name": "Tugay Saraç",
+  "identity": "Deutscher Bildungsreferent, Aktivist und Autor; Ex-Salafist (Ausstieg 2017), offen schwuler Muslim; Leiter der Anlaufstelle ‚Islam & Diversity‘ (AID) und Queer-Koordinator an der liberalen Ibn-Rushd-Goethe-Moschee Berlin; Präventionsarbeiter und Berater u. a. an Schulen; Mitherausgeber ‚Liebe ist halal‘ (2025); Träger des Versöhnungspreises 2026 der Klaus-Jensen-Stiftung",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Klar und mehrfach belegtes gesellschaftlich-liberales Engagement für LGBTIQ*-Rechte, Gleichberechtigung, Pluralismus und Reformislam (Ibn-Rushd-Goethe-Moschee, „Liebe ist halal“ 2025) bei scharfer Kritik an Islamismus, AfD und linker Tabuisierung. Keine Parteimitgliedschaft und keine wirtschaftspolitischen Positionen; Konfidenz niedrig wegen thematischer Fokussierung.",
+  "note": "Korrektur R1: la in R[…] auf […] (Konfidenz ‚niedrig‘) ergänzt statt n.e., da Saraçs konsistentes gesellschaftlich-liberales Profil (queere Rechte, Pluralismus, Verteidigung der liberalen Demokratie gegen Islamismus und AfD) über zahlreiche seriöse Quellen dokumentiert ist; Konfidenz bleibt ‚niedrig‘ wegen des thematischen Fokus auf Religion, Queer-Rechte und Extremismusprävention. Versöhnungspreis 2026 (Klaus-Jensen-Stiftung) und Buch ‚Liebe ist halal‘ (2025) bestätigt. Blind-Audit-Abgleich: la von […] auf […] leicht Richtung Mitte kalibriert wegen enger Themenfokussierung und Kritik auch an linker Tabuisierung.",
+  "verified": [
+   "Leitung von 'Islam & Diversity' an der liberalen Ibn-Rushd-Goethe-Moschee Berlin, Salafismus-Ausstieg 2017 und Sammelband 'Liebe ist halal' (2025) über Tagesspiegel, taz, NZZ und evangelisch.de bestätigt",
+   "Versöhnungspreis 2026 der Klaus-Jensen-Stiftung (10.000 Euro) über klaus-jensen-stiftung.de, ak-polis.de und wochenblatt-reporter.de bestätigt",
+   "Forderung nach 'Brandmauer zum Islamismus' neben der gegen die AfD nach dem Berliner CSD-Anschlag (2026) über Berliner Zeitung, ZDFheute und hpd.de bestätigt",
+   "Korrektur R1: la auf […] (Konfidenz 'niedrig') gesetzt wegen klar belegter gesellschaftlich-liberaler Positionierung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Befürwortet ausdrücklich eine klare Brandmauer gegen Rechtsextremismus und die AfD und verlangt, diese ebenso konsequent gegenüber dem politischen Islam zu ziehen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://hpd.de/artikel/kein-csd-bleibt-ungestoert-24297"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Betont, dass queere Sichtbarkeit, Meinungsfreiheit und Minderheitenschutz untrennbar an den Erhalt der liberalen Demokratie geknüpft sind, und fordert stärkere Einbindung liberaler Muslime in die Integrations- und Sicherheitsdebatte.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.berliner-zeitung.de/article/berliner-csd-mord-islamist-10236662"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich als Leiter von ‚Islam & Diversity‘ an der liberalen Ibn-Rushd-Goethe-Moschee und Mitherausgeber von ‚Liebe ist halal‘ für die Vereinbarkeit von islamischem Glauben und queerer Identität sowie gegen Queerfeindlichkeit und Antisemitismus ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.nzz.ch/deutschland/politik/tugay-sarac-war-frueher-salafist-heute-ist-er-deutschlands-erster-und-einziger-diversity-koordinator-einer-moschee-ld.10018654"
+   },
+   {
+    "index": 3,
+    "topic": "innere_sicherheit",
+    "position": "Fordert nach dem islamistischen Anschlag auf den Berliner CSD eine konsequente ‚Brandmauer zum Islamismus‘, intensivere Radikalisierungsprävention (u. a. an Schulen und auf TikTok) und kritisiert Kontakte demokratischer Politiker zu vom Verfassungsschutz beobachteten islamistischen Verbänden.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.berliner-zeitung.de/article/berliner-csd-mord-islamist-10236662"
+   }
+  ]
+ },
+ {
+  "person": "joerg_baberowski",
+  "name": "Jörg Baberowski",
+  "identity": "Deutscher Historiker und Gewaltforscher (geb. 1961); seit 2002 Professor für Geschichte Osteuropas an der Humboldt-Universität zu Berlin, Autor u. a. von „Verbrannte Erde“ (2012) und „Am Volk vorbei“ (2026).",
+  "affiliation": "Humboldt-Universität zu Berlin (Professor für Geschichte Osteuropas seit 2002); keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Jörg Baberowski vertritt seit Jahren in Leitmedien (u. a. FAZ, WELT, NZZ) sowie in seinem Buch „Am Volk vorbei. Zur Krise der liberalen Demokratie“ (2026) ein pointiert rechtskonservatives, elitenskeptisches Gesamtprofil (lr […]). Auf la ([…]) plädiert er für eine restriktive Migrationspolitik gegen die Grenzöffnung der Ära Merkel, betont nationalstaatliche Ordnung gegenüber supranationaler EU-Integration und kritisiert eine kosmopolitische Identitätspolitik der Eliten, deutet Populismus dabei als Korrektiv einer erstarrten liberalen Demokratie. Auf ki erfolgt keine Vergabe (null), da er zwar den Neoliberalismus nach 1989 kritisiert und den nationalen Sozialstaat gegen offene Grenzen ins Feld führt, aber kein eigenständiges wirtschafts- oder steuerpolitisches Programm vertritt.",
+  "note": "Heftige hochschulpolitische und juristische Kontroversen (u. a. mit dem AStA Bremen) um seine migrationspolitischen Aussagen; ki bewusst null, da seine Sozialstaatsargumentation primär migrations- und nationalstaatsbezogen ist.",
+  "verified": [
+   "Seit 2002 Professor für Geschichte Osteuropas an der Humboldt-Universität zu Berlin",
+   "Veröffentlichung des Buches „Am Volk vorbei. Zur Krise der liberalen Demokratie“ (2026)",
+   "Langjährige öffentliche Kritik an der Flüchtlingspolitik Angela Merkels sowie skeptische Haltung zu offenen Grenzen und supranationaler EU-Integration"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Äußert sich skeptisch gegenüber supranationaler europäischer Integration und bezweifelt ein einheitliches europäisches Gesamtinteresse jenseits nationaler Demokratien.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.spiegel.de/geschichte/historiker-joerg-baberowski-ueber-populismus-und-liberale-demokratie-a-e43e10d3-5b11-448e-8669-3e73af3d8bf3"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Wirft kosmopolitischen politischen Eliten in „Am Volk vorbei“ (2026) Identitätspolitik und Entfremdung von der Bevölkerung vor und deutet Populismus als Symptom und mögliches Mittel zur Wiederbelebung einer erstarrten liberalen Demokratie.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://bilder.deutschlandfunk.de/0d/16/66/c2/0d1666c2-d471-4994-8202-b7e465eb6410/joerg-baberowski-am-volk-vorbei-zur-krise-der-liberalen-demokratie-100.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert die Grenzöffnung von 2015 unter Angela Merkel scharf und argumentiert, dass ein funktionierender Sozialstaat und offene Grenzen bzw. unkontrollierte Zuwanderung auf Dauer unvereinbar seien.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.nzz.ch/feuilleton/buecher/nicht-der-populismus-fuehre-zur-krise-der-demokratie-sondern-die-krise-der-demokratie-zum-populismus-sagt-der-historiker-joerg-baberowski-ld.1930001"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Beschreibt Wladimir Putin als von einer neoimperialen Idee getrieben, schätzt die militärischen Aussichten eines vollständigen ukrainischen Sieges ohne massiven Druck jedoch realpolitisch skeptisch ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/literarischewelt/plus255467640/Ukraine-Krieg-Ich-finde-Trumps-Initiative-vernuenftig.html"
+   }
+  ]
+ },
+ {
+  "person": "raphael_bonelli",
+  "name": "Raphael Bonelli",
+  "identity": "Österreichischer Psychiater, Neurowissenschaftler, Psychotherapeut, Sachbuchautor und YouTuber.",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Laut Wikipedia, Medienberichten (Kontrast.at, 1bis19) und eigenen Publikationen vertritt Raphael Bonelli dezidiert christlich-konservative und traditionelle Gesellschaftspositionen (klassische Familie und Rollenbilder, Abtreibungskritik, scharfe Kritik an 'Wokeness', Identitätspolitik, Gendern und Säkularisierung) sowie eine kulturkonservative Migrationskritik. Während der Corona-Pandemie kritisierte er staatliche Maßnahmen und deren psychische Folgen. Wirtschaftspolitische Positionen sind nicht eigenständig belegt.",
+  "note": "Wertekonservatives, katholisch geprägtes gesellschaftspolitisches Profil ohne Parteiamt (ehemaliges Opus-Dei-Mitglied laut Wikipedia); Wirtschaftsachse mangels belastbarer Belege nicht vergeben.",
+  "verified": [
+   "Österreichischer Psychiater, Psychotherapeut und Sachbuchautor",
+   "Keine Parteimitgliedschaft",
+   "Früheres Mitglied (Numerarier) des Opus Dei laut Wikipedia"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisierte während der COVID-19-Pandemie staatliche Lockdowns, Maßnahmenkommunikation und den Umgang mit Kritikern aus psychologischer und freiheitlicher Perspektive.",
+    "quote": null,
+    "date": null,
+    "source": "https://bicsa.org/tag/bds/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt traditionelle Familien- und Rollenbilder, kritisiert liberale Abtreibungsregelungen sowie 'Wokeness', Gendern und Identitätspolitik als ideologische Verengung und 'moralischen Narzissmus'.",
+    "quote": null,
+    "date": null,
+    "source": "https://kontrast.at/oevp-lgbtq-verhuetung-scheidung/"
+   }
+  ]
+ },
+ {
+  "person": "christian_angermayer",
+  "name": "Christian Angermayer",
+  "identity": "Deutscher Unternehmer, Investor und Filmproduzent (Gründer des Family Office Apeiron Investment Group, Mitgründer von atai Life Sciences und der Enhanced Games; Wohnsitz seit 2024 in der Schweiz)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; laut Correctiv-Recherche (07/2025) knapp 300.000 Euro Spenden an die CDU (privat und über Firmen), eng vernetzt mit Unions-Fraktionschef Jens Spahn sowie dem Umfeld von Donald Trump und Peter Thiel",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Spender von knapp 300.000 Euro an die CDU (Correctiv 07/2025), enge Vernetzung mit Jens Spahn, Selbstbeschreibung als „konservativer Libertärer“ sowie politische Nähe zum Lager Donald Trumps (Correctiv, manager magazin). ki […]: dezidierter Verfechter von Marktwirtschaft und Deregulierung, verließ Großbritannien nach der Reform des Non-Dom-Steuerstatus Richtung Schweiz (Bilanz), kritisiert staatliche Überregulierung als Innovationsbremse; gilt laut Correctiv/Wikipedia als dem rechtslibertären Netzwerk Peter Thiels nahestehend (Fremdeinschätzung). la bewusst null: ambivalent und zu dünn belegt – einer einzelnen Sekundärzuschreibung bei Correctiv (07/2025, europäische Einwanderungspolitik als „Selbstmord für Europa“) und der Nähe zum Trump-Lager stehen seine Selbstverortung als „konservativer Libertärer“ sowie sein prominentes Engagement für Psychedelika-Legalisierung/-Medikalisierung (atai Life Sciences) und deregulierte körperliche Selbstbestimmung (Enhanced Games) gegenüber.",
+  "note": "Korrektur R1: la von […] auf null korrigiert, da la […] allein auf einem Sekundärbeleg (Correctiv 07/2025) und US-Lager-Nähe beruhte, während sein libertäres Profil (u. a. Psychedelika-Engagement, Enhanced Games) gesellschaftspolitisch ambivalent ist. Konfidenz für die verbleibenden Achsen lr […] und ki […] gegenüber R[…] von 'niedrig' auf 'mittel' angehoben nach Gegenprüfung über Correctiv (07/2025), Bilanz, manager magazin und Ronzheimer-Podcast (Spätherbst 2026). Correctiv präzisiert die CDU-Spenden auf knapp 300.000 Euro und beleuchtete Verbindungen zu Jens Spahn im Kontext eines Corona-Antikörper-Deals (2021). Im Ronzheimer-Podcast verteidigte er Elon Musk (u. a. Starlink/Ukraine) und warnte vor KI- und Finanzsystemrisiken.",
+  "verified": [
+   "Correctiv-Recherche (07/2025) bestätigt: knapp 300.000 Euro CDU-Spenden, Vernetzung mit Jens Spahn sowie Darstellung seiner Migrationshaltung ('Selbstmord für Europa')",
+   "Umzug von London in die Schweiz (Tessin) nach Reform des britischen Non-Dom-Steuerstatus über Bilanz bestätigt",
+   "Enge Kontakte zu Donald Trump, Elon Musk und Peter Thiel sowie Auftritt im Ronzheimer-Podcast (Spätherbst 2026) über manager magazin, Bild und Apple Podcasts bestätigt",
+   "Korrektur R1: la von […] auf null entfernt, da Migrationszitat nur einfach sekundär belegt ist und im Kontrast zum libertären Psychedelika-/Enhanced-Games-Profil steht",
+   "Korrektur R1: la von […] auf null zurückgestuft (einzelnes Sekundärzitat zur Migration vs. libertäres Profil zu Psychedelika/Enhanced Games)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Bezeichnete laut Correctiv-Recherche die europäische Einwanderungspolitik als 'Selbstmord für Europa' (Sekundärzitat).",
+    "quote": "Selbstmord für Europa",
+    "date": "2025-07",
+    "source": "https://correctiv.org/thema/unkategorisiert/parteispenden/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisierte die Abschaffung bzw. Einschränkung des britischen Non-Dom-Steuerstatus scharf und verlegte nach 15 Jahren in London seinen Wohnsitz aus steuerlichen Gründen in die Schweiz (Tessin).",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bilanz.ch/archiv/wegen-neuer-steuerregeln-reiche-non-doms-fluechten-aus-grossbritannien-auch-in-die/2j913r3"
+   },
+   {
+    "index": 2,
+    "topic": "usa_trump",
+    "position": "Pflegt enge Verbindungen zum Umfeld von Donald Trump, Elon Musk und Peter Thiel und verteidigte im Ronzheimer-Podcast Elon Musk gegen Kritik an dessen Rolle im Ukraine-Krieg (Starlink).",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://podcasts.apple.com/de/podcast/inside-trump-ein-deutscher-milliard%C3%A4r-packt-aus-mit/id1700432142?i=1000804302016"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Positioniert sich als Verfechter eines innovationsgetriebenen Kapitalismus und warnt vor wirtschaftlicher Stagnation in Deutschland und Europa durch überbordende Bürokratie und Regulierung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.manager-magazin.de/unternehmen/tech/donald-trump-und-christian-angermayer-so-eng-ist-der-investor-mit-der-trump-familie-a-dbe1598e-9ccc-4b66-9a0c-d0981928887a"
+   }
+  ]
+ },
+ {
+  "person": "peter_neumann",
+  "name": "Peter Neumann",
+  "identity": "Peter R. Neumann (geb. 1974), deutscher Politikwissenschaftler sowie Terrorismus- und Sicherheitsforscher; Professor für Security Studies am King's College London (Gründer/ehem. Leiter des ICSR); Buchautor u. a. von „Die Rückkehr des Terrors“ (2024) und „Das Sterben der Demokratie“ (mit Richard C. Schneider, 2025)",
+  "affiliation": "2021 Mitglied im „Zukunftsteam“ von CDU-Kanzlerkandidat Armin Laschet (Innere und äußere Sicherheit); 2017 Mitglied der von Wolfgang Bosbach geleiteten Sicherheitskommission für Armin Laschet/CDU NRW; angebliche CDU-Parteimitgliedschaft nur in Wikipedia genannt, ohne unabhängigen Pressebeleg unbestätigt",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Trat 2021 öffentlich im achtköpfigen „Zukunftsteam“ von CDU-Kanzlerkandidat Armin Laschet auf und beriet Laschet bereits 2017 in einer NRW-Sicherheitskommission (klare Unions-Nähe, zugleich entschiedene Abgrenzung nach rechts außen/AfD). la […]: Fordert konsequent härtere Strafen für Terroristen, einen Nationalen Sicherheitsrat sowie eine Steuerung bzw. Reduzierung unkontrollierter Zuwanderung bei deutlich höheren Integrationsinvestitionen – klar ordnungsorientiert, zugleich entschieden rechtsstaatlich-demokratisch (warnt vor institutioneller Aushöhlung durch Rechtspopulisten). ur […] (Konfidenz mittel): Neumann warnt im Oktober 2026 vor einem russischen „psychologischen Krieg“ gegen Deutschland, der schnell gewaltsam werden könne. Der Hoffnung, der Konflikt lasse sich durch ein Ende der Ukraine-Hilfe beenden, widerspricht er ausdrücklich: „Diesen Gefallen sollte man ihm nicht tun.“ Laut einem Suchergebnis rät er den Europäern außerdem, ukrainefreundliche Kräfte in Washington zu stärken und die NATO ohne die USA handlungsfähig zu machen. Konkrete Forderungen zu einzelnen Waffensystemen fand ich nicht.",
+  "note": "Korrektur R1: Konfidenz angesichts breiter, aktueller Mehrfach-Quellenlage (insbesondere für la […] durch Bücher/Analysen 2024–2025 und belegte Unions-Beraterrollen 2017/2021 für lr […]) von „niedrig“ auf „mittel“ angehoben; Wikipedia-Angabe einer formellen CDU-Parteimitgliedschaft blieb im Presse-Gegencheck unbestätigt und ist entsprechend gekennzeichnet. Außenpolitische Positionen (US-Signal-Affäre 2025, hybrider Krieg Russlands) als Stances ohne Achsenwert dokumentiert. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +0.7. Einschränkend: Einen konventionellen russischen Angriff auf NATO-Staaten hält er für eher unwahrscheinlich; das ist eine Lageeinschätzung, keine Gegenposition.",
+  "verified": [
+   "Beraterrolle für Armin Laschet 2017 (NRW-Sicherheitskommission unter Wolfgang Bosbach) und 2021 (Zukunftsteam, Innere/äußere Sicherheit) über tagesspiegel.de, spiegel.de und taz.de bestätigt",
+   "CDU-Parteimitgliedschaft im Gegencheck nur in Wikipedia gefunden, kein unabhängiger Pressebeleg -> als unbestätigt gekennzeichnet",
+   "Aktuelle Publikationen („Die Rückkehr des Terrors“ 2024, „Das Sterben der Demokratie“ 2025) und Positionen zu Migration/Terrorismus, AfD, Signal-Affäre (03/2025) und russischer hybrider Kriegsführung bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt eindringlich vor der AfD und Rechtspopulisten in Europa und den USA, die liberale Demokratien schleichend von innen aushöhlen und demokratische Institutionen schleifen würden (u. a. im Buch „Das Sterben der Demokratie“, 2025).",
+    "quote": "würde demokratische Institutionen schleifen",
+    "date": "2023-12",
+    "source": "https://www.evangelisch.de/inhalte/224931/28-12-2023/terrorismus-experte-afd-wuerde-demokratische-institutionen-schleifen"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Hält die Strafen für Terroristen in Deutschland für zu milde und plädiert zudem für eine stärkere Verknüpfung von innerer und äußerer Sicherheit sowie die Einrichtung eines Nationalen Sicherheitsrats.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.stuttgarter-zeitung.de/politik/terrorexperte-peter-neumann-wir-haben-fuer-terroristen-zu-milde-strafen-in-deutschland-79335724.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert angesichts der Terror- und Radikalisierungsgefahr sowohl eine Steuerung bzw. Reduzierung unkontrollierter Zuwanderung als auch deutlich höhere Integrationsleistungen; weist zugleich differenziert auf den winzigen Anteil Radikalisierter unter allen Geflüchteten bei gleichzeitig hohem Anteil an dschihadistischen Anschlagsplanern seit 2016 hin.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://prneumann.substack.com/p/asyl-und-terror"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Warnt vor Russlands hybridem Krieg gegen westliche Staaten (Sabotage, Cyberangriffe, Desinformation und innere Destabilisierung) und fordert mehr staatliche Resilienz sowie besseren Schutz kritischer Infrastruktur.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.welt.de/politik/deutschland/plus6958c58ff6fc544dba9bae84/extremismusforscher-rechtspopulisten-sind-keine-neuen-nazis.html"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Bezeichnete den Signal-Chat-Skandal der Trump-Regierung als „dreifaches Sicherheitsversagen“ und mahnte, Europa müsse seine Abhängigkeit von US-Geheimdiensten dringend verringern.",
+    "quote": "dreifaches Sicherheitsversagen",
+    "date": "2025-03",
+    "source": "https://www.tagesspiegel.de/internationales/chatskandal-in-den-usa-was-heisst-das-fur-amerikas-gegner-herr-neumann-13457083.html"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Er hält es für eine Illusion, den Konflikt durch ein Ende der Ukraine-Unterstützung beenden zu können, und warnt: Gewinnt Russland, „beginnen erst die Probleme“.",
+    "quote": null,
+    "date": "2026-10-05",
+    "source": "https://www.zdfheute.de/politik/deutschland/russland-bedrohung-angriff-bnd-neumann-100.html"
+   }
+  ]
+ },
+ {
+  "person": "ralf_fuecks",
+  "name": "Ralf Fücks",
+  "identity": "Grünen-Politiker, Publizist sowie Gründer und geschäftsführender Gesellschafter des Thinktanks Zentrum Liberale Moderne (seit 11/2017, mit Marieluise Beck)",
+  "affiliation": "Bündnis 90/Die Grünen seit 1982 (weiterhin Mitglied); Bundesvorstandssprecher 1989–1990; MdBB Bremen (und Fraktionsvorsitzender) 1985–1989; Bremer Senator für Stadtentwicklung und Umweltschutz 1991–1995 sowie Bürgermeister 1993–1995; Vorstand Heinrich-Böll-Stiftung 1997–2017; in den 1970ern KBW (1977 ausgeschlossen)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): Seit 1982 Mitglied und prägender Realo-Vordenker von Bündnis 90/Die Grünen (ehem. Bundesvorstandssprecher, Senator, 20 Jahre Böll-Vorstand), positioniert sich innerhalb der Partei gegen einen „Linksruck“ in Richtung ökologisch-liberaler Mitte. ki ([…]): Vertritt langfristig und 2025/2026 zugespitzt das Konzept einer ökologischen Sozialen Marktwirtschaft („Intelligent wachsen“), setzt auf Innovation, Unternehmertum und Emissionshandel statt Degrowth oder Staatszentrierung, verbindet dies aber mit staatlicher Rahmensetzung und Infrastrukturinvestitionen. la ([…]): Langjährige Programmatik zur Verteidigung der offenen Gesellschaft und liberalen Demokratie („Freiheit verteidigen“ 2017, LibMod), scharfe Abgrenzung gegen die AfD und Befürwortung qualifizierter Zuwanderung bei gleichzeitiger Forderung nach rechtsstaatlicher Steuerung irregulärer Migration.",
+  "note": "Korrektur R1: Fortbestehende Mitgliedschaft bei Bündnis 90/Die Grünen (nicht ausgetreten) verifiziert sowie Biografie präzisiert (Bundesvorstandssprecher 1989–1990 statt nur 1989; Bremer Bürgermeister 1993–1995 ergänzt; KBW-Ausschluss 1977 bestätigt). Zudem wurde ki=[…] anhand seiner klar belegten Positionen für ökologische Soziale Marktwirtschaft und gegen Degrowth/„Linksruck“ (u. a. The Pioneer/LibMod 2025/2026) ergänzt; Konfidenz bleibt „mittel“ wegen der Realo-Mitte-Nuance zwischen lr=[…]/[…] und länger zurückliegenden Wahlämtern. Außenpolitisch profilierter pro-ukrainischer und transatlantischer Akteur (fließt nicht in die Achsen ein). Fremdeinschätzung aus R1: Tichys Einblick kritisiert staatliche Fördermittel für LibMod.",
+  "verified": [
+   "Korrektur R1: Weiterbestehende Mitgliedschaft bei Bündnis 90/Die Grünen (seit 1982, kein Austritt) bestätigt",
+   "Korrektur R1: Amtszeiten präzisiert (Bundesvorstandssprecher 1989–1990; Bremer Bürgermeister 1993–1995 zusätzlich zum Senatorenamt 1991–1995)",
+   "Korrektur R1: ki=[…] anhand belegter Positionen für ökologische Marktwirtschaft und gegen Degrowth/„Linksruck“ (2025/2026) ergänzt",
+   "KBW-Mitgliedschaft in den 1970ern und Ausschluss 1977 wegen Stalinismus-Kritik über Munzinger bestätigt",
+   "Heinrich-Böll-Stiftung (1997–2017) und LibMod-Gründung mit Marieluise Beck (11/2017) bestätigt",
+   "Stances zu ökologischer Marktwirtschaft, AfD-Abgrenzung, Migration, Ukraine-Unterstützung und europäischer Sicherheitsverantwortung (2025/2026) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Wertet das Erstarken der AfD als fundamentale Bedrohung für die liberale Demokratie und die offene Gesellschaft und tritt für klare rechtsstaatliche Abgrenzung ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://libmod.de/ueber-uns/ralf-fuecks/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Tritt programmatisch (u. a. Buch „Freiheit verteidigen“, 2017, sowie Thinktank Zentrum Liberale Moderne) für die Verteidigung der offenen Gesellschaft, des Pluralismus und individueller Freiheitsrechte gegen autoritäre Tendenzen ein.",
+    "quote": null,
+    "date": "2017",
+    "source": "https://de.wikipedia.org/wiki/Ralf_F%C3%BCcks"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt eine pragmatisch-liberale Migrationsposition: hält an qualifizierter Zuwanderung für den Arbeitsmarkt fest, fordert zugleich eine geordnete Steuerung und rechtsstaatliche Begrenzung irregulärer Migration zum Erhalt der Integrationsfähigkeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://libmod.de/ueber-uns/ralf-fuecks/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Gehört zu den engagiertesten Befürwortern massiver militärischer und ziviler Unterstützung der Ukraine, kritisiert Zaudern in der deutschen Sicherheitspolitik und warnt vor einem Scheinfrieden zu russischen Diktatbedingungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.tagesspiegel.de/politik/wachsende-enttauschung-uber-deutschland-5423008.html"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Mahnt Europa angesichts der US-Präsidentschaft Donald Trumps zu deutlich mehr Eigenverantwortung für die eigene Sicherheit und die Stabilität der NATO.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/themen/ralf-fuecks/"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für eine ökologische Soziale Marktwirtschaft und „intelligentes grünes Wachstum“ über Innovation, Unternehmertum und Emissionshandel statt Degrowth oder Staatszentrierung; warnte Ende 2026 innerhalb der Grünen vor einem „Linksruck“.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.thepioneer.de/originals/hauptstadt-das-briefing/briefings/gruenen-parteitag-ralf-fuecks-warnt-vor-geisterzug"
+   }
+  ]
+ },
+ {
+  "person": "aron_pielka",
+  "name": "Aron Pielka",
+  "identity": "Rechtsextremer Online-Aktivist, Podcaster („Honigwabe“) und YouTuber (Pseudonym „Shlomo Finkelstein“, ehem. „Die Vulgäre Analyse“)",
+  "affiliation": "Neue Rechte / rechtsextreme Online-Szene (parteilos)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Aron Pielka alias Shlomo Finkelstein ist ein langjährig aktiver Online-Akteur der Neuen Rechten und Betreiber der Formate „Die Vulgäre Analyse“ und „Honigwabe“. Das Landesamt für Verfassungsschutz NRW führt ihn als rechtsextremistischen Influencer; er verbreitete rassistische, islamfeindliche und antifeministische Inhalte, pflegt Berührungspunkte zur AfD (u. a. Interviews mit Björn Höcke) und veröffentlichte im neurechten Antaios-Verlag. Wegen Volksverhetzung, Verbreitens von Kennzeichen verfassungswidriger Organisationen und Beschimpfung von Religionsgemeinschaften (u. a. Koranverbrennungen) wurde er zu einem Jahr Freiheitsstrafe verurteilt, die er nach Bewährungswiderruf 2024–2025 verbüßte.",
+  "note": "Wirtschafts- und sozialpolitische Achse (ki) mangels belastbarer Belege auf null belassen.",
+  "verified": [
+   "Pseudonym Shlomo Finkelstein / Die Vulgäre Analyse / Honigwabe",
+   "Einstufung als rechtsextremistischer Influencer durch Verfassungsschutz NRW",
+   "Verurteilung wegen Volksverhetzung u. a. und Haftstrafe 2024–2025",
+   "Buchveröffentlichung im neurechten Antaios-Verlag"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Agiert im neurechten Vorfeld mit Berührungspunkten zur AfD (u. a. Interviews mit Björn Höcke) und Veröffentlichungen im Antaios-Verlag.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Shlomo_Finkelstein_(Online-Aktivist)"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Verbreitet rassistische, islamfeindliche und antifeministische Inhalte im rechtsextremen bzw. neurechten Online-Milieu.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Shlomo_Finkelstein_(Online-Aktivist)"
+   }
+  ]
+ },
+ {
+  "person": "veronika_grimm",
+  "name": "Veronika Grimm",
+  "identity": "Ökonomin; Mitglied des Sachverständigenrats zur Begutachtung der gesamtwirtschaftlichen Entwicklung ('Wirtschaftsweise', seit 2020, reguläre Amtszeit bis 28.02.2027); Professorin für Energiesysteme und Marktdesign an der TU Nürnberg; Aufsichtsrätin bei Siemens Energy (seit 02/2024)",
+  "affiliation": "Keine Parteimitgliedschaft; Mitglied im Wissenschaftlichen Beirat des Wirtschaftsrats der CDU",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "ki ([…]): Langjährig und konsistent dezidiert marktwirtschaftlich-ordoliberal; fordert Abschaffung der Rente mit 63, Verzicht auf Mütterrente III, spürbare Leistungskürzungen und mehr Privatvorsorge bei Rente, Gesundheit und Pflege, kritisiert in SVR-Sondervoten (2025/2026) die Aufweichung der Schuldenbremse und konsumtive Nutzung von Sondervermögen, lehnt Dauersubventionen in der Energiepolitik ab; Trägerin der Walter-Eucken-Medaille (2025) und Hayek-Medaille (05/2026). lr ([…]): Mitglied im Wissenschaftlichen Beirat des CDU-Wirtschaftsrats; wirtschafts- und sozialpolitisches Profil klar im Spektrum Union/FDP.",
+  "note": "la nicht vergeben (keine belastbare gesellschaftspolitische Positionierung). Aktualisierung R1: Reguläre Amtszeit im Sachverständigenrat läuft nach Wiederberufung 2022 bis 28.02.2027 (kein Rücktritt trotz Siemens-Energy-Streit 2024); am 04.09.2026 gab das VG Wiesbaden ihrer Klage gegen die Offenlegungspflichten (§ 2) des internen SVR-Compliance-Kodex teilweise statt. Konfidenz bleibt 'mittel' (sehr starke Mehrfachbelege auf ki, schmalere indirekte Grundlage auf lr mangels Parteimitgliedschaft).",
+  "verified": [
+   "Mitgliedschaft im Sachverständigenrat (berufen 2020, 2022 wiederberufen bis 28.02.2027) und Fortbestand trotz Siemens-Energy-Konflikt 2024 bestätigt",
+   "Urteil VG Wiesbaden (04.09.2026): Klage gegen internen SVR-Compliance-Kodex (§ 2 Offenlegungspflichten) teilweise erfolgreich",
+   "Mitgliedschaft im Wissenschaftlichen Beirat des Wirtschaftsrats der CDU sowie Walter-Eucken-Medaille (2025) und Hayek-Medaille (05/2026) verifiziert",
+   "Ronzheimer-Podcast-Episode (01/2026: 'Sind wir Deutsche wirklich zu faul?') und SVR-Sondervoten 2025/2026 zu Sozialausgaben und Sondervermögen verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Warnt vor Dauersubventionen beim Neubau flexibler Gaskraftwerke und plädiert in der Energiepolitik für stärkere marktwirtschaftliche Mechanismen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://background.tagesspiegel.de/energie-und-klima/briefing/grimm-kraftwerksfoerderung-darf-nicht-zur-dauersubvention-werden"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert die Abschaffung der abschlagsfreien Rente mit 63, den Verzicht auf Mütterrente III sowie tiefgreifende Einsparungen, Leistungskürzungen und mehr Privatvorsorge in Renten-, Kranken- und Pflegeversicherung gegen einen drohenden Generationenkonflikt.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://plus.rtl.de/ronzheimer-p_13409/audio/sind-wir-deutsche-wirklich-zu-faul-mit-veronika-grimm-c_1688199"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert in Sondervoten des Sachverständigenrats (2025/2026) die Verwendung von Sondervermögen zur Haushaltsentlastung und für konsumtive Ausgaben und warnt vor einer dauerhaften Aufweichung der Schuldenbremse.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/wirtschaft/article69148c4a0407e2fef73ca52c/sachverstaendigenrat-wirtschaftsweise-erwarten-2026-nur-0-9-prozent-wachstum-scharfe-kritik-an-sondervermoegen.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt als Mitglied im Wissenschaftlichen Beirat des CDU-Wirtschaftsrats sowie Trägerin der Walter-Eucken-Medaille (2025) und Hayek-Medaille (05/2026) eine klar marktwirtschaftliche, angebotsorientierte Politikberatung.",
+    "quote": null,
+    "date": "2026-05",
+    "source": "https://hayek.de/hayek-tage/"
+   }
+  ]
+ },
+ {
+  "person": "caroline_lodemann",
+  "name": "Caroline Lodemann",
+  "identity": "Deutsche Verbandsmanagerin und promovierte Literaturwissenschaftlerin; seit Februar 2024 Politische Bundesgeschäftsführerin des Allgemeinen Deutschen Fahrrad-Clubs (ADFC).",
+  "affiliation": "Allgemeiner Deutscher Fahrrad-Club (ADFC), Politische Bundesgeschäftsführerin (seit 02/2024)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (niedrig, Ein-Themen-Profil): Fordert als Politische Bundesgeschäftsführerin des ADFC höhere staatliche Infrastrukturinvestitionen in ein flächendeckendes Radwegenetz, eine Neuverteilung öffentlichen Verkehrsraums, Abbau steuerlicher Kfz-Privilegien sowie verkehrsrechtliche Regulierung im Sinne der „Vision Zero“. Keine Parteimitgliedschaft (lr null) und ausdrückliche Ablehnung gesellschaftspolitischer Kulturkämpfe („Rad gegen Auto“, la null).",
+  "note": "Zuvor im Wissenschafts- und Stiftungsmanagement tätig (DFG, Leibniz-Gemeinschaft, EBS Europäische Bildungsstiftung); die vergebene ki-Tendenz beruht ausschließlich auf ihren öffentlichen verkehrs- und infrastrukturpolitischen Forderungen seit 2024.",
+  "verified": [
+   "Seit Februar 2024 Politische Bundesgeschäftsführerin des ADFC",
+   "Zuvor leitende Stationen bei der Leibniz-Gemeinschaft, der DFG und der EBS Europäischen Bildungsstiftung",
+   "Gast bei Jung & Naiv #863 (November 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Fordert verlässliche staatliche Investitionen von Bund und Ländern in baulich getrennte Radinfrastruktur, eine kooperative Neuverteilung des öffentlichen Straßenraums und die Verankerung der „Vision Zero“ im Verkehrsrecht.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.adfc.de/artikel/caroline-lodemann-ist-neue-politische-geschaeftsfuehrerin-des-adfc"
+   }
+  ]
+ }
+]

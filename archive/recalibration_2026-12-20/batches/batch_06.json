@@ -1,0 +1,512 @@
+[
+ {
+  "person": "olaf_scholz",
+  "name": "Olaf Scholz",
+  "identity": "Deutscher Politiker (SPD), neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025)",
+  "affiliation": "SPD; Bundeskanzler (2021–2025), zuvor Bundesfinanzminister/Vizekanzler (2018–2021), Erster Bürgermeister Hamburg (2011–2018)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: SPD-Politiker im pragmatisch-zentristischen Flügel; sozialdemokratische Grundausrichtung, aber nicht linker Parteiflügel. ki […]: sozialstaatliche und industriepolitische Interventionen (Mindestlohn-Erhöhung, Entlastungspakete, staatliche Investitionen) bei gleichzeitiger fiskalpolitischer Vorsicht/Schuldenbremse-Pragmatismus. la […]: gemischt aus sozialliberalen Reformen (z. B. Staatsangehörigkeitsrecht, gesellschaftliche Liberalisierung in SPD-Regierung) und deutlich ordnungs-/sicherheitspolitischer Linie (harte Abschiebepolitik-Rhetorik, restriktivere Migrationssteuerung, als Innenminister Hamburg law-and-order).",
+  "note": "Nationale deutsche Einordnung. la bewusst nahe Mitte wegen Mischung aus sozialliberaler Koalitionspolitik und restriktiver Migrations-/Sicherheitslinie.",
+  "verified": [
+   "SPD-Politiker; Bundeskanzler der Bundesrepublik Deutschland 2021–2025",
+   "Zuvor Bundesfinanzminister und Vizekanzler (2018–2021)",
+   "Zuvor Erster Bürgermeister von Hamburg (2011–2018)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Vertrat als Kanzler eine auf Ordnung und Kontrolle ausgerichtete Migrationspolitik mit stärkerer Begrenzung irregulärer Migration und konsequenteren Rückführungen.",
+    "quote": "Wir müssen endlich im großen Stil abschieben.",
+    "date": "2023-10",
+    "source": "https://de.wikipedia.org/wiki/Olaf_Scholz"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Setzte sozialdemokratisch auf staatliche Absicherung und Entlastungen (u. a. Mindestlohnanhebung, Sozial- und Entlastungspolitik) innerhalb eines pragmatischen fiskalischen Rahmens.",
+    "quote": null,
+    "date": "2021-2025",
+    "source": "https://www.bundestag.de/abgeordnete/biografien/S/scholz_olaf-1047228"
+   }
+  ]
+ },
+ {
+  "person": "guener_balci",
+  "name": "Güner Balci",
+  "identity": "Journalistin, Autorin und Dokumentarfilmerin; seit August 2020 Integrationsbeauftragte des Berliner Bezirks Neukölln; seit 2026 Kolumnistin der Welt",
+  "affiliation": "Integrationsbeauftragte Bezirksamt Neukölln (seit 2020); Mitgründerin Muslimisches Forum Deutschland (2015); keine Parteimitgliedschaft gefunden",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: fordert ein härteres staatliches Vorgehen gegen Islamismus und Homophobie und bezeichnet die Muslimbruderschaft als ernstzunehmende extremistische Bewegung (Jüdische Allgemeine/Interview 2024). Warf 2025 Teilen der Berliner SPD vor, Islamismus zu verharmlosen bzw. von Islamisten unterwandert zu sein (Berliner Zeitung/Tagesspiegel 2025; SPD wies Vorwurf zurück).",
+  "note": "Kritik kommt erkennbar aus säkular-liberaler, frauenrechtlicher Perspektive (Dokus über Seyran Ateş, Zwangsehen; auch Doku über Neonazis 2023) – […] bezieht sich auf Forderung nach konsequenter Durchsetzung gegen Islamismus, nicht auf generell restriktive Haltung. Rechte Medien instrumentalisieren sie häufig; keine Parteibindung belegt.",
+  "verified": [
+   "R1-Identität/Rollen bestätigt (Wikipedia)",
+   "R1-la[…] durch Quellen zu Islamismus-Kritik und SPD-Unterwanderungsvorwurf gestützt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert Verharmlosung von Islamismus in Teilen der Berliner SPD und warnt vor Unterwanderung durch islamistische Akteure",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.berliner-zeitung.de/article/berliner-spd-lehnt-unterwanderungs-vorwuerfe-von-integrationsbeauftragter-ab-10005460"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Fordert härteres staatliches Vorgehen gegen Islamismus und islamistische Netzwerke, insbesondere Muslimbruderschaft",
+    "quote": null,
+    "date": "2024-10",
+    "source": "https://www.juedische-allgemeine.de/politik/neukoellns-integrationsbeauftragte-haerter-gegen-islamismus-vorgehen/"
+   }
+  ]
+ },
+ {
+  "person": "benjamin_duesberg",
+  "name": "Benjamin Düsberg",
+  "identity": "Deutscher Rechtsanwalt und Strafverteidiger in Berlin; Mitglied im Republikanischen Anwältinnen- und Anwälteverein (RAV) und im Lawyers Collective.",
+  "affiliation": "Republikanischer Anwältinnen- und Anwälteverein (RAV); Lawyers Collective",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Engagiert sich im linken, bürgerrechtlich-aktivistischen Anwaltsspektrum (RAV, Lawyers Collective), begleitet antimilitaristische und palästinasolidarische Proteste juristisch und erstattete Strafanzeigen gegen Bundesregierungsmitglieder wegen deutscher Rüstungsexporte nach Israel. la […]: Kritisiert in Fachbeiträgen (u. a. Verfassungsblog) und rund um den „Ulm 5“-Prozess (§ 129 StGB, Isolationshaft) scharf die Kriminalisierung politischen Protests, Versammlungsverbote und einen autoritären Ausbau des Sicherheits- und Strafrechts. ip […] (Konfidenz mittel): Düsberg verteidigt seit 2023 vor allem Aktivisten der Palästina-Solidaritätsbewegung (u.a. im Ulm-5-Prozess um den Einbruch bei Elbit Systems). In Interviews bezeichnet er Israels Vorgehen in Gaza in eigenem Namen als Genozid, wirft Deutschland Beihilfe zum Völkermord vor und nennt die Unterstützung Israels völkerrechtswidrig. Ein Teil davon wird in anwaltlicher Rolle geäußert, die Wertungen sind aber erkennbar eigene.",
+  "note": "Für ki liegen keine eigenständigen öffentlichen Positionierungen zu Steuer-, Fiskal- oder Sozialstaatspolitik vor (daher null). Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.4. Einschränkend: Keine Gegenbelege gefunden. Einschränkung: Viele Aussagen fallen in seine Rolle als Verteidiger; die Belege stammen aus linken bzw. Israel-kritischen Medien (etos.media, NachDenkSeiten).",
+  "verified": [
+   "Rechtsanwalt und Strafverteidiger in Berlin, Mitglied im RAV und im Lawyers Collective",
+   "Verteidiger im „Ulm 5“-Prozess vor dem OLG/LG Stuttgart (Aktion gegen Elbit Systems Deutschland)",
+   "Mitautor auf dem Verfassungsblog zur Meinungs- und Versammlungsfreiheit bei Nahost-Protesten; Gast bei Jung & Naiv #851 (September 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert die Verfolgung der „Ulm 5“-Aktivisten nach § 129 StGB und strenge Untersuchungshaftbedingungen als politische Repression gegen antimilitaristischen Protest sowie Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.grundrechtekomitee.de/details/rechtfertigender-notstand-prozessbeginn-gegen-die-ulm-5-in-stuttgart-stammheim-interview-mit-ra-duesberg"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Wendet sich gegen eine pauschale strafrechtliche Kriminalisierung pro-palästinensischer Parolen und ging juristisch gegen deutsche Waffenexporte nach Israel vor.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://verfassungsblog.de/gnd/4044381-4/"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Im etos.media-Interview spricht er von deutscher 'Politik der Genozid-Beihilfe' und davon, dass Deutschland Waffen liefern wolle, 'selbst wenn in Gaza gerade ein Genozid passiert'.",
+    "quote": null,
+    "date": "2024-12-20",
+    "source": "https://etosmedia.de/politik/die-staatsraeson-durchknueppeln/"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "In den NachDenkSeiten nennt er die deutsche Unterstützung Israels völkerrechtswidrig, sieht Beihilfe zum Genozid und schreibt, Elbit-Systeme hätten zum 'KI-gestützten Massenmord in Gaza' beigetragen.",
+    "quote": null,
+    "date": "2026-07-10",
+    "source": "https://www.nachdenkseiten.de/?p=153546"
+   }
+  ]
+ },
+ {
+  "person": "xavier_abu_eid",
+  "name": "Xavier Abu Eid",
+  "identity": "Palästinensischer Politikwissenschaftler und Diplomatie-Experte; ehemaliger Kommunikationsberater der PLO-Verhandlungsdelegation",
+  "affiliation": "PLO Negotiations Affairs Department (ehem. Kommunikationsberater/Spokesperson); palästinensischer politischer Analyst",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Abu Eid tritt als palästinensischer Politikwissenschaftler und früherer Sprecher der PLO-Verhandlungsabteilung für eine völkerrechts- und menschenrechtsbasierte Beendigung der Besatzung, diplomatische Konfliktlösung und gleiche Grundrechte ein. Für lr und ki liegen keine belastbaren innen- oder wirtschaftspolitischen Eigenpositionierungen vor (null). ip […] (Konfidenz hoch): Abu Eid war Kommunikationsberater der PLO-Verhandlungsdelegation unter Saeb Erekat und vertritt öffentlich und dauerhaft die palästinensische Nationalbewegung. In einem Gastbeitrag von 2026 spricht er vom „israelischen Genozid in Gaza“, von ethnischer Säuberung, Annexion und einer bis heute andauernden Nakba. Er ist eindeutig und scharf israelkritisch; die Wertung liegt knapp unter dem Maximum, weil er im Rahmen der PLO-Linie (Verhandlungen, eigener Staat) argumentiert und kein Beleg für eine Befürwortung bewaffneter Gewalt gefunden wurde.",
+  "note": "Audit-Korrektur: Schwach inferierte Werte auf lr ([…]) und ki ([…]) auf null gesetzt; 404-Link ersetzt. Blind-Audit Israel/Palästina, 18.12.2026: bisher -1.2. Einschränkend: Keine Gegenbelege gefunden. Über TRT World äußerte er sich zu einem künftigen palästinensischen Staat (Verhandlungslogik); den Inhalt konnte ich nicht prüfen. Ein Kritiker nannte seine Sicht 2015 „poliert, aber verzerrt“.",
+  "verified": [
+   "Palästinensischer Politikwissenschaftler aus Beit Jala",
+   "Ehemaliger Kommunikationsberater der PLO Negotiations Affairs Department",
+   "Kommentator zu israelisch-palästinensischen Verhandlungen und Besatzung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Fordert ein Ende der israelischen Besatzung und politische Lösungen auf Basis internationaler Rechte und palästinensischer Selbstbestimmung.",
+    "quote": null,
+    "date": "2014-2026",
+    "source": "https://www.middleeasteye.net/users/xavier-abu-eid"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert die israelische Siedlungs- und Annexionspolitik als Hindernis für eine verhandelte Friedenslösung.",
+    "quote": null,
+    "date": "2014-2026",
+    "source": "https://jung-naiv.podigee.io/1167-841-xavier-abu-eid-palastinensischer-politikwissenschaftler"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "In The New Arab ordnet er die Ausweisung des Priesters Louis Salman in breitere israelische Angriffe auf das palästinensische Volk ein, spricht vom „israelischen Genozid in Gaza“, von ethnischer Säuberung und Annexion und nennt die Vertreibung eine andauernde Nakba.",
+    "quote": null,
+    "date": "2026-07-07",
+    "source": "https://www.newarab.com/opinion/father-louis-salmans-expulsion-threatens-palestinian-christians"
+   }
+  ]
+ },
+ {
+  "person": "ulf_poschardt",
+  "name": "Ulf Poschardt",
+  "identity": "Journalist und Publizist; 2016–2024 Chefredakteur WeltN24/WELT, Jan. 2025–Mitte 2026 Herausgeber von WELT, Politico und Business Insider Deutschland; seither als „freiester Mitarbeiter“/Creator bei Axel Springer tätig; Autor „Shitbürgertum“ (Jan. 2025)",
+  "affiliation": "Keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "ki […]: „Shitbürgertum“ (Jan. 2025) als antistaatliche Kampfschrift gegen Staatsgläubigkeit; feiert Javier Mileis radikalen Deregulierungskurs wiederholt (2025, Spätjahr 2026) und lehnt staatliche Lenkung/Subventionen in der Energiewende scharf ab. lr […]: wiederholte scharfe Kritik an der CDU/CSU-„Brandmauer“ zur AfD (2025/2026) sowie anti-linksliberale Publizistik; gilt laut Fremdeinschätzung (Wikipedia, Albrecht von Lucke) als rechtslibertär mit rhetorischen Grenzverschiebungen nach rechts, ohne eigene Parteizugehörigkeit. ip […] (Konfidenz hoch): Poschardt hielt im Mai 2025 bei den Wiener Festwochen ein flammendes Plädoyer für Israel, seine Armee und seine Regierung, widmete die Rede der IDF und sagte, Netanjahu sei ihm näher als Milo Rau. Bereits 2023 warf er Medien wie dpa und BBC eine israelkritische Haltung bzw. Verharmlosung der Hamas vor. Es handelt sich um eine konsistente, maximal pro-israelische Positionierung.",
+  "note": "la bleibt bewusst offen: Spannungsfeld aus libertär-antistaatlicher Kritik an Regulierung/Bevormundung einerseits und Forderung nach einer „aufgeklärten republikanischen Remigrationsdebatte“ sowie Kritik am Spiegel-Cover zu AfD-Politiker Ulrich Siegmund (Aug. 2026) andererseits; Fremdeinschätzung Albrecht von Luckes ausdrücklich als Kritik markiert. Axel-Springer-Rollenwechsel Mitte 2026 (vom Herausgeber zum „freiesten Mitarbeiter“/Creator) bestätigt. Blind-Audit Israel/Palästina, 18.12.2026: bisher +1.5.",
+  "verified": [
+   "Rollenwechsel bei Axel Springer (Herausgeber Jan. 2025–Mitte 2026, danach „freiester Mitarbeiter“/Creator) bestätigt",
+   "Buch „Shitbürgertum“ (Jan. 2025) und wiederholtes Lob für Javier Mileis Deregulierungskurs (2025/2026) bestätigt",
+   "Wiederholte Kritik an der Unions-„Brandmauer“ (2025/2026) und am Spiegel-Cover zu Ulrich Siegmund (Aug. 2026) bestätigt",
+   "Forderung nach „aufgeklärter republikanischer Remigrationsdebatte“ sowie Kritik von Albrecht von Lucke (Fremdeinschätzung) bestätigt",
+   "Prononciert pro-israelische Positionierung (2025/2026) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert die strikte „Brandmauer“-Politik der Union gegenüber der AfD als Erstarrung des politischen Systems und Machtinstrument der etablierten Parteien.",
+    "quote": "Geschäftsmodell einer sogenannten Mitte",
+    "date": "2025",
+    "source": "https://www.welt.de/debatte/plus6ab2558da15a9fecb668b517/blindheit-des-buergertums-wir-alle-werden-bitter-dafuer-buessen.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Tritt prononciert pro-israelisch auf, widmete seine Rede bei den Wiener Festwochen den israelischen Streitkräften und attackierte Teile des westlichen Kulturbetriebs scharf.",
+    "quote": "nützliche Idioten der Hamas",
+    "date": "2025",
+    "source": "https://www.juedische-allgemeine.de/israel/die-nutzlichen-idioten-der-hamas/"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Lehnt staatliche Lenkungswirtschaft, Subventionen und Verbote in der deutschen Energiewende ab und fordert marktwirtschaftliche Ordnungspolitik nach Vorbild Mileis.",
+    "quote": "Eure lächerliche Energiewende geht nur mit einer Ordnungspolitik von Javier Milei",
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=1ONnhUqlSag"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Plädiert für eine „aufgeklärte republikanische Remigrationsdebatte“ im Rahmen einer strengeren Einwanderungs- und Abschiebepolitik (von Kritikern wie Albrecht von Lucke als Übernahme rechter Rhetorik bewertet).",
+    "quote": "aufgeklärten republikanischen Remigrationsdebatte",
+    "date": "2026",
+    "source": "https://de.wikipedia.org/wiki/Ulf_Poschardt"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Feiert Javier Mileis radikalen Deregulierungs- und Marktkurs als Vorbild für Freiheit und Kapitalismus und wendet sich scharf gegen Staatsgläubigkeit.",
+    "quote": "guten Tag für den Westen, für die Freiheit – und für den real existierenden Kapitalismus",
+    "date": "2025",
+    "source": "https://www.welt.de/politik/ausland/video68ff387d43484db51ab15c88/mileis-sieg-ein-guter-tag-fuer-den-westen-fuer-die-freiheit-und-fuer-den-real-existierenden-kapitalismus.html"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Bei den Wiener Festwochen widmete er seine Rede der IDF und sagte: »Benjamin Netanjahu ist mir näher als Milo Rau«; er warf Rau einseitige Israelkritik vor.",
+    "quote": null,
+    "date": "2025-05-31",
+    "source": "https://www.juedische-allgemeine.de/kultur/ulf-poschardt-benjamin-netanjahu-ist-mir-naeher-als-milo-rau/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Interview: Er kritisierte, dass dpa Hamas-Terroristen als »militante Palästinenser« bezeichne, nannte das eine israelkritische Haltung und sprach von einer beispiellosen Blamage der BBC seit dem 7. Oktober.",
+    "quote": null,
+    "date": "2023-12-13",
+    "source": "https://www.juedische-allgemeine.de/politik/beispiellose-blamage"
+   }
+  ]
+ },
+ {
+  "person": "yasmin_fahimi",
+  "name": "Yasmin Fahimi",
+  "identity": "Vorsitzende des Deutschen Gewerkschaftsbundes (DGB) seit 2022; ehemalige SPD-Generalsekretärin und Bundestagsabgeordnete",
+  "affiliation": "SPD; SPD-Generalsekretärin 2014–2015; Staatssekretärin BMAS 2016–2017; MdB 2017–2022; DGB-Vorsitzende seit 2022",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: SPD-Mitglied, frühere Generalsekretärin und MdB. ki […]: fordert als DGB-Chefin Wiedererhebung der Vermögensteuer, Reform der Erbschaftsteuer, einmalige/gestreckte Vermögensabgabe sowie höhere Spitzen- und Reichensteuersätze; verteidigt den Sozialstaat gegen Kürzungen (ZDF/web.de 2024/2025).",
+  "note": "Gesellschaftspolitische Achse nicht belegt. R1 übernommen.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt (Wikipedia)",
+   "R1-lr[…]/ki[…] durch Vermögensteuer-/Sozialstaatsforderungen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Verteidigt den Sozialstaat gegen Kürzungen und fordert stärkere Umverteilung",
+    "quote": null,
+    "date": "2024-11",
+    "source": "https://web.de/magazine/wirtschaft/yasmin-fahimi-endlich-vermoegenssteuer-41179330"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert Vermögensteuer, Reform der Erbschaftsteuer und höhere Besteuerung sehr hoher Einkommen/Vermögen",
+    "quote": null,
+    "date": "2024-11",
+    "source": "https://www.zdfheute.de/politik/deutschland/dgb-fahimi-vermoegensteuer-erbschaftsteuer-100.html"
+   }
+  ]
+ },
+ {
+  "person": "hendrik_wieduwilt",
+  "name": "Hendrik Wieduwilt",
+  "identity": "Promovierter Jurist/Rechtsanwalt, Kommunikationsberater, Kolumnist (wöchentliche ntv-Kolumne „Wieduwilts Woche“, auch The Pioneer) und Podcaster (u. a. „Gerechtigkeit & Loseblatt“, „Die Woche im Recht“); 2016–2020 FAZ-Korrespondent für Rechts- und Digitalpolitik",
+  "affiliation": "Früher Pressesprecher im Bundesjustizministerium unter Sabine Leutheusser-Schnarrenberger (FDP) – Beamten-/Sprecherrolle; keine Parteimitgliedschaft belegt (bewegt sich teils im rechtspolitisch-liberalen Umfeld, u. a. Moderationen für Friedrich-Naumann-Stiftung)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la ([…]): Vertritt in Kolumnen, Podcasts und Fachbeiträgen (u. a. Anwaltsblatt, beck-aktuell, FFH, Ronzheimer-Podcast) konsistent eine bürgerrechtlich-liberale rechtspolitische Linie: kritisiert § 188 StGB („Politikerbeleidigung“) als zu schwammiges, verfehltes Sonderstrafrecht zugunsten Mächtiger und warnt vor unverhältnismäßigen Hausdurchsuchungen wegen Online-Äußerungen sowie Einschüchterungseffekten („chilling effects“) zu Lasten der Meinungsfreiheit, differenziert dabei aber rechtsstaatlich. lr und ki bleiben null, da keine parteipolitische oder wirtschafts-/sozialpolitische Positionierung belegt ist.",
+  "note": "Korrektur R1: R1 hatte Wieduwilt mangels ausgewerteter Kolumnen (Websuch-Budget erschöpft) als n.e. geführt. R2 hat seine rechtspolitischen Positionen (Kritik an § 188 StGB, Verhältnismäßigkeit bei Hausdurchsuchungen, Schutz der Meinungsfreiheit als Abwehrrecht gegenüber dem Staat) über mehrere unabhängige Quellen belegt und la=[…] vergeben; Konfidenz bleibt „niedrig“ wegen klarer Ein-Themen-Positionierung (Rechts-/Bürgerrechtspolitik) ohne Parteimitgliedschaft.",
+  "verified": [
+   "Korrektur R1: Rechtspolitische Positionen aus Kolumnen/Podcasts nachrecherchiert und la=[…] (Konfidenz: niedrig) vergeben",
+   "Rolle als Kolumnist („Wieduwilts Woche“ bei ntv, auch The Pioneer), Podcaster („Gerechtigkeit & Loseblatt“, „Die Woche im Recht“) und früherer FAZ-Rechtspolitikkorrespondent (2016–2020) bestätigt",
+   "Frühere Tätigkeit als Pressesprecher im Bundesjustizministerium unter Sabine Leutheusser-Schnarrenberger (FDP) bestätigt; keine eigene Parteimitgliedschaft belegt",
+   "Wiederholte Kritik an § 188 StGB und unverhältnismäßigen Hausdurchsuchungen wegen Online-Äußerungen über mehrere Quellen (Anwaltsblatt, beck-aktuell, FFH, YouTube) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Mahnt in der Debatte um ein mögliches AfD-Verbotsverfahren zu strikter verfassungsrechtlicher Präzision und verweist auf die extrem hohen Hürden vor dem Bundesverfassungsgericht sowie erhebliche politische Risiken.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.beck-aktuell.de/thema/politikerbeleidigung"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Kritisiert § 188 StGB („Politikerbeleidigung“) als rechtlich zu schwammiges und rechtspolitisch verfehltes Sonderstrafrecht, das die Meinungsfreiheit unnötig unter Druck setze und der populistischen Erzählung von abgehobenen Eliten in die Hände spiele.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=vsVXWBrifuQ"
+   },
+   {
+    "index": 2,
+    "topic": "innere_sicherheit",
+    "position": "Kritisiert unverhältnismäßige Hausdurchsuchungen wegen verbaler Online-Entgleisungen sowie schlechte Justizkommunikation als Gefahr von Einschüchterungseffekten („chilling effects“), differenziert aber klar zwischen zulässigen Strafanträgen von Politikern und der Verantwortung von Staatsanwaltschaften und Gerichten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://anwaltsblatt.anwaltverein.de/de/themen/recht-gesetz/justiz-social-media"
+   }
+  ]
+ },
+ {
+  "person": "peter_altmaier",
+  "name": "Peter Altmaier",
+  "identity": "CDU-Politiker; Ex-Bundeswirtschaftsminister (2018–2021), Ex-Kanzleramtschef (2013–2018), Ex-Bundesumweltminister (2012–2013); heute Berater (u. a. Beiratsvorsitzender Wegweiser) und öffentlicher Kommentator",
+  "affiliation": "CDU; MdB 1994–2021; Parl. Staatssekretär BMI 2005–2009; enger Merkel-Vertrauter; seit 2021 ohne Mandat",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger, moderat mitte-rechts verorteter CDU-Spitzenpolitiker (27 Jahre MdB, drei Bundesministerämter, enger Merkel-Vertrauter). ki […]: Verbindet unionsintern eher interventionistische Industriepolitik ('Nationale Industriestrategie 2030', erwogene Staatsbeteiligungen) mit marktwirtschaftlichen Instrumenten (Emissionshandel), früheren Vorschlägen zur Soli-Abschaffung (2019/2020) sowie im Dez. 2026 erhobenen Forderungen nach schnelleren Senkungen von Unternehmens- und Einkommensteuern und dem Verzicht auf einen Feiertag (z. B. Pfingstmontag). la […]: Stimmte 2017 entgegen der Fraktionsmehrheit für die Ehe für alle; koordinierte ab 2015 Merkels Flüchtlingspolitik und verteidigte im Aug. 2025 die humanitären Entscheidungen von 2015 bei Anerkennung kommunaler Belastungen.",
+  "note": "Gegenüber R1 um zahlreiche aktuelle Positionen 2025/2026 ergänzt und Konfidenz angesichts breiter Mehrfach-Quellenlage plus jahrzehntelanger Regierungs-/Parlamentspraxis von mittel auf hoch angehoben. Warnte 2026 scharf vor einem Scheitern der schwarz-roten Merz-Regierung und einer Staatskrise, lehnte eine Unions-Minderheitsregierung ab und distanzierte sich im Okt. 2026 vom Begriff 'Brandmauer' bei Festhalten an der Abgrenzung zur AfD. Frühere Verteidigung von Nord Stream 2 bleibt Gegenstand öffentlicher Kritik.",
+  "verified": [
+   "Ministerämter (2012–2021) und MdB-Mandat (1994–2021) bestätigt",
+   "2026-Interviews zur Krise der schwarz-roten Merz-Regierung (Warnung vor Staatskrise, Mai 2026) und zu schnelleren Unternehmens-/Einkommensteuersenkungen (Kölner Stadt-Anzeiger, Dez. 2026) bestätigt",
+   "taz-Interview (Aug. 2025) zur Flüchtlingspolitik 2015 und Markus-Lanz-Auftritt (Okt. 2026) zum Begriff 'Brandmauer' verifiziert",
+   "Frühere Verteidigung von Nord Stream 2 sowie Soli-Abschaffungskonzept bis 2026 (2019/2020 als Wirtschaftsminister) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Befürwortet die politische Abgrenzung von der AfD, lehnt aber im Oktober 2026 den Begriff 'Brandmauer' als problematisch ab, da er die AfD dauerhaft zum zentralen Bezugspunkt der demokratischen Mitte mache.",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://www.infranken.de/unterhaltung/tv-streaming/video-markus-lanz-08-10-2026-art-6402011"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Verteidigt im August 2025 die humanitären Entscheidungen der Flüchtlingspolitik von 2015 unter Verweis auf breite Integrationserfolge, erkennt zugleich aber anhaltende strukturelle Belastungen der Kommunen an.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://taz.de/CDU-Mann-Altmaier-zum-Fluechtlingssommer/!6103392/"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Warnt 2026 vor 'Unprofessionalität' und einem Scheitern der schwarz-roten Bundesregierung unter Friedrich Merz, lehnt eine Unions-Minderheitsregierung strikt ab und warnt vor einer beispiellosen Staatskrise.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.ksta.de/politik/peter-altmaier-warnt-vor-staatskrise-durch-verlustaengste-1429804"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Fordert im Dezember 2026 (Kölner Stadt-Anzeiger) schnellere und stärkere Entlastungen bei Unternehmens- und Einkommensteuern zur Stärkung der Wettbewerbsfähigkeit sowie den Verzicht auf einen gesetzlichen Feiertag (z. B. Pfingstmontag).",
+    "quote": null,
+    "date": "2026-12",
+    "source": "https://www.wirtschaftsnetzwerk-deutschland.de/politik/altmaier-schlaegt-feiertagsstreichung-und-schnellere-steuersenkungen-vor/"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Verfolgte als Wirtschaftsminister mit der 'Nationalen Industriestrategie 2030' einen stärker industriepolitischen Ansatz (europäische Champions, erwogene Staatsbeteiligungen), kombiniert mit marktbasiertem Emissionshandel.",
+    "quote": null,
+    "date": "2019",
+    "source": "https://www.tagesspiegel.de/wirtschaft/amtszeit-von-peter-altmaier-endet-minister-ohne-plan-von-der-wirtschaft/27644886.html"
+   }
+  ]
+ },
+ {
+  "person": "moritz_schularick",
+  "name": "Moritz Schularick",
+  "identity": "Ökonom; seit 2023 Präsident des Kiel Instituts für Weltwirtschaft (IfW Kiel), Professor an der Universität Kiel; Leibniz-Preis 2022",
+  "affiliation": "Keine Parteimitgliedschaft belegt; gilt als parteipolitisch unabhängiger Wirtschaftswissenschaftler",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Vertritt ein gemischt-pragmatisches Profil: Positioniert sich 2024–2026 einerseits deutlich für angebots- und strukturpolitische Reformen (bezeichnet das Sozial-/Rentensystem als „morbid“, fordert höheres Renteneintrittsalter, lehnt Abgaben auf Kapitalerträge/Mieten ab, stellt Kündigungsschutz zur Debatte), gehörte andererseits zu den prominentesten Kritikern der starren Schuldenbremse und war Impulsgeber für das 500-Mrd.-€-Investitions- und Verteidigungspaket 2025. Zu Gesellschaftspolitik und Parteizugehörigkeit (lr, la) keine Zuordnung.",
+  "note": "Korrektur R1: Entgegen R1 („Zu Umverteilung, Steuern oder Gesellschaftspolitik keine Positionen gefunden“) vertritt Schularick 2024–2026 in Leitmedien zahlreiche klare wirtschafts-, renten-, abgaben- und arbeitsmarktpolitische Positionen, die ki […] (mittel) begründen. Gleichzeitig setzt er auf einen investitionsstarken Staat bei Verteidigung, Infrastruktur und Zukunftstechnologien und kritisierte 2026 Verteidigungsminister Pistorius' Beschaffungspolitik („Altmetallhandel“). Blind-Audit-Abgleich: ki von […] auf […] korrigiert, um die Gegenläufigkeit von kreditfinanzierter staatlicher Investitionspolitik (Schuldenbremsen-Reform/Sondervermögen) und angebotsorientierten Sozialreformen ausgewogen abzubilden.",
+  "verified": [
+   "Korrektur R1: Klare Positionierungen zu Sozialstaat, Rente, Abgaben und Arbeitsmarkt belegt (spiegel.de, tagesspiegel.de, focus.de, deutschlandfunk.de) -> ki […] statt n.e.",
+   "Bestätigt: Befürwortung einer Reform/Ausnahme der Schuldenbremse für Verteidigung und Infrastruktur 2025 bei gleichzeitiger Warnung vor intransparenten Schattenhaushalten (faz.net, thepioneer.de)",
+   "Bestätigt: Scharfe Kritik 2026 an Boris Pistorius' Beschaffungspolitik („Altmetallhandel“ statt KI/Drohnen; t-online.de, kielinstitut.de)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "nato_bundeswehr",
+    "position": "Kritisierte im Sommer 2026 Verteidigungsminister Boris Pistorius wegen zu starker Investitionen in konventionelle Rüstungsgüter („Altmetallhandel“) statt Zukunftstechnologien wie KI, Robotik und Drohnen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101381298/moritz-schularick-top-oekonom-greift-boris-pistorius-scharf-an.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Bezeichnet das deutsche Sozial- und Rentensystem als „morbid“, diagnostiziert ein Ausgaben- statt Einnahmenproblem im Sozialbereich und fordert radikale Rentenreformen samt Anhebung des Renteneintrittsalters zugunsten jüngerer Generationen und von Zukunftsinvestitionen.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.focus.de/finanzen/news/top-oekonom-will-kuendigungsschutz-aufheben_cde744d3-6a39-4db4-91ea-cd7c99bf0086.html"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Befürwortete 2025 eine Reform bzw. Ausnahmeregelung bei der Schuldenbremse zur Finanzierung dringender Verteidigungs- und Infrastrukturinvestitionen, warnte später aber vor intransparenten Schattenhaushalten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.faz.net/aktuell/wirtschaft/ifw-oekonom-schularick-ueber-die-krise-der-deutschen-wirtschaft-accg-110808861.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt Pläne ab, das Gesundheitssystem über zusätzliche Abgaben auf Kapitalerträge oder Mieteinkünfte zu finanzieren.",
+    "quote": "Nehmen Sie einen Eimer, der ein Loch hat. Man kann natürlich immer Wasser nachschütten, dann bleibt er voll",
+    "date": "2026-02",
+    "source": "https://www.tagesspiegel.de/wirtschaft/wirtschaftspolitik-okonom-schularick-uber-rente-china-und-kapitalmarktunion-15272435.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert tiefgreifende Arbeitsmarkt- und Strukturreformen für mehr unternehmerische Flexibilität und stellt u. a. den Kündigungsschutz (insbesondere im öffentlichen Sektor und für Gutverdiener) zur Debatte.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.deutschlandfunk.de/oekonom-schularick-china-laeuft-deutschland-den-rang-ab-plaedoyer-fuer-aktives-annehmen-des-struktur-102.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Regte im Herbst 2026 an, Standort- und Eigentumsfrage zu trennen und Teile kriselnder deutscher Autohersteller (wie VW) notfalls an chinesische Investoren zu verkaufen, sofern Produktion und Forschung in Europa bleiben.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://www.auto-motor-und-sport.de/verkehr/wirtschaftsexperte-schularick-vw-an-china-verkaufen-solange-man-noch-was-dafuer-bekommt/"
+   }
+  ]
+ },
+ {
+  "person": "gabor_steingart",
+  "name": "Gabor Steingart",
+  "identity": "Journalist, Autor und Medienunternehmer; Gründer und Herausgeber von Media Pioneer / „The Pioneer“ (2018; Axel Springer hält seit 2019 rund 36 %); früher Spiegel, 2010–2018 Handelsblatt-Chefredakteur/-Herausgeber",
+  "affiliation": "In den 1980er-Jahren während des Studiums Stadtverordneter für die Grünen (Grün-Alternative Liste) in Marburg; heute keine Parteimitgliedschaft oder -funktion bekannt",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (mittel): Vertritt in „Systemversagen“ (Nov. 2025) und Kolumnen (The Pioneer, Focus) dezidiert markt-, leistungs- und eigenverantwortungsorientierte Positionen: Er kritisiert einen ausufernden Sozialstaat und das Bürgergeld als leistungsfeindlich („gleichen Lohn für keine Arbeit“), warnt vor Überlastung des „produktiven Kerns“ durch Staatsausgaben und Rentenzuschüsse und fordert radikale Entbürokratisierung, Verschlankung der Verwaltung sowie Entfesselung der Marktwirtschaft. Fremdeinschätzungen (u. a. Surplus) bezeichnen das Programm als „neoliberal“. Auf lr (überparteilicher Kritiker, früheres Buch „Ansichten eines Nichtwählers“) und la nicht eindeutig verortbar. ip […] (Konfidenz mittel): Steingart warf Israel im Februar 2024 einen „Vernichtungsfeldzug gegen die Palästinenser“ vor und begrüßte 2025 einen härteren deutschen Umgang mit Israel. Die Wortwahl ist scharf, belegt sind aber nur diese beiden Anlässe. Beide sind nur über die Jüdische Allgemeine zitiert, die ihn deutlich kritisiert; die Originaltexte lagen nicht vor.",
+  "note": "Korrektur R1: Das frühe kommunale Mandat für die Grünen in Marburg (1980er-Jahre/Studienzeit) und die konstante Axel-Springer-Beteiligung von knapp 36 % an Media Pioneer (auch 2026 im Zuge der Expansion „Pioneer Three“) wurden verifiziert; ki […] stützt sich nun nicht mehr nur auf Fremdeinschätzung, sondern auf belegte eigene Forderungen aus „Systemversagen“ (Nov. 2025), sodass die Konfidenz von niedrig auf mittel angehoben wird. Seine Focus-Kolumne (Mai 2025) zu Merz' Kritik an Israels Gaza-Kriegführung löste scharfe Kritik u. a. in der Jüdischen Allgemeinen aus. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Die parteiische WSWS stellte ihn im Oktober 2023 als Unterstützer des israelischen Vorgehens in Gaza dar, ohne das mit einem Zitat zu belegen (https://www.wsws.org/de/articles/2023/10/19/pion-o19.html). Zum Iran-Krieg 2026 wurde nichts gefunden.",
+  "verified": [
+   "Korrektur R1: Eigene wirtschafts- und sozialpolitische Forderungen in „Systemversagen“ (Nov. 2025) über The Pioneer, Cicero und Focus verifiziert; Konfidenz für ki […] auf mittel angehoben",
+   "Kommunales Mandat als Stadtverordneter für die Grünen in Marburg in den 1980er-Jahren verifiziert",
+   "Axel-Springer-Beteiligung an Media Pioneer weiterhin rund 35,9–36 % (Stand 2026, Expansion „Pioneer Three“)",
+   "Focus-Kolumne Mai 2025 zu Merz/Israel/Gaza und Kritik der Jüdischen Allgemeinen verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Bewertete Friedrich Merz' Kritik an Israels Kriegführung in Gaza in einer Focus-Kolumne als Versuch, aus dem „langen Schatten der Geschichte“ herauszutreten, was scharfe Kritik (u. a. in der Jüdischen Allgemeinen) hervorrief.",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.juedische-allgemeine.de/meinung/der-schatten-des-gabor-steingart/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Kritisiert die deutsche Energiepolitik als „Schizophrenie“, da der Verzicht auf Kernenergie und heimische Quellen bei hohen Energiepreisen und fossilen Importabhängigkeiten die Industrie schwäche.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.focus.de/politik/deutschland/deutsche-energiepolitik-schizophrenie-ist-der-normalzustand_e8ddb0fc-524b-4aae-a5d9-0952e7a8195e.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das deutsche Sozialsystem und das Bürgergeld als leistungsfeindlich und warnt vor Überlastung des produktiven Kerns der Wirtschaft durch ausufernde Transfer- und Rentenzuschüsse.",
+    "quote": "gleichen Lohn für keine Arbeit",
+    "date": "2025-11",
+    "source": "https://www.thepioneer.de/originals/others/articles/systemversagen-aufstieg-und-fall-der-volksnation-gabor-steingart"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert in „Systemversagen“ eine radikale Entbürokratisierung, Verschlankung der Staatsverwaltung und stärkere Leistungs- und Marktanreize statt neuer Subventionen.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.cicero.de/kultur/das-politische-buch-harald-burkart-liest-systemversagen"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Er wirft Israel einen „Vernichtungsfeldzug gegen die Palästinenser“ vor und sieht Friedrich Merz wegen dessen Unterstützung „auf der falschen Seite der Gegenwartsgeschichte“.",
+    "quote": null,
+    "date": "2024-02-14",
+    "source": "https://www.juedische-allgemeine.de/politik/gabor-steingart-wirft-israel-vernichtungsfeldzug-vor"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er begrüßt, dass Israel „eine Behandlung ohne Samthandschuhe“ erfahre, und schreibt, Israel und Russland hätten „eigene Tätereliten hervorgebracht“ (zitiert in einem kritischen Meinungsbeitrag).",
+    "quote": null,
+    "date": "2025-05-29",
+    "source": "https://www.juedische-allgemeine.de/meinung/der-schatten-des-gabor-steingart/"
+   }
+  ]
+ }
+]

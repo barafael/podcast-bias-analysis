@@ -1,0 +1,423 @@
+[
+ {
+  "person": "maximilian_krah",
+  "name": "Maximilian Krah",
+  "identity": "Deutscher Rechtsanwalt und AfD-Politiker; seit 2025 Mitglied des Deutschen Bundestages, zuvor 2019–2025 MdEP und AfD-Spitzenkandidat zur Europawahl 2024",
+  "affiliation": "AfD",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Krah zog bei der Bundestagswahl 2025 direkt für die AfD in Sachsen in den Bundestag ein (im Dezember 2026 gab er seinen sächsischen Wahlkreis auf) und zählt zu den prägenden Akteuren der Neuen Rechten in der AfD. Das Bundesamt für Verfassungsschutz stuft seine Äußerungen als völkisch-nationalistisch, ethnopluralistisch und fremdenfeindlich ein. Wirtschaftspolitisch verbindet er marktorientierte, steuer- und sozialstaatskritische AfD-Positionen (einschließlich Kritik an Umverteilung zulasten der Jugend) mit neurechter Skepsis gegenüber globalisiertem Kapitalismus; außenpolitisch vertrat er EU-feindliche sowie china- und russlandfreundliche Positionen.",
+  "note": "Prominenter Rechtsaußen-Politiker der AfD; 2025/2026 innerparteilich teils isoliert nach taktischen Vorstößen zu moderaterer Rhetorik beim Thema Remigration.",
+  "verified": [
+   "AfD-Bundestagsabgeordneter seit 2025 (zuvor MdEP 2019–2025)",
+   "AfD-Spitzenkandidat Europawahl 2024",
+   "Einstufung seiner Positionen durch BfV als völkisch-nationalistisch/ethnopluralistisch",
+   "Autor von \"Politik von rechts: Ein Manifest\""
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "china",
+    "position": "Befürwortete in seiner Zeit im EU-Parlament eine stärkere wirtschaftliche Annäherung an China und Russland.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://en.wikipedia.org/wiki/Maximilian_Krah"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Lehnt die EU in ihrer supranationalen Form fundamental ab und fordert eine weitgehende Entmachtung der EU-Institutionen zugunsten der Nationalstaaten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://de.wikipedia.org/wiki/Maximilian_Krah"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt völkisch-nationalistische und ethnopluralistische Positionen; plädierte 2025/2026 innerparteilich zwar für taktisch moderatere Sprache bei \"Remigration\", hält aber an fundamental restriktiver Migrationspolitik fest.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Maximilian_Krah"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Verbindet marktorientierte, steuersenkende und generationenkritische Ansätze mit neurechter Skepsis gegenüber globalisiertem Kapitalismus zugunsten nationaler Wirtschaftsinteressen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/plus255836490/Strategie-fuer-die-AfD-Werden-Landstriche-in-Deutschland-ab-2030-aufgeben-muessen.html"
+   }
+  ]
+ },
+ {
+  "person": "bea_merscher",
+  "name": "Bea Merscher",
+  "identity": "Kinder- und Jugendärztin (Dr. med., MPH) und gesundheitspolitische Aktivistin („Von Wut zu Mut“ / „Mut-Ärztin“)",
+  "affiliation": "Initiative „Von Wut zu Mut“ / „Es ist Punkt 12“ (parteilos)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Dr. med. Maria Bea Merscher (MPH) wurde im Spätsommer 2026 durch ihren scharfen Protest gegen das GKV-Spargesetz und einen TV-Schlagabtausch mit Bundeskanzler Friedrich Merz (RTL) bundesweit bekannt. Sie organisierte Demonstrationen in Berlin („Es ist Punkt 12“, „Von Wut zu Mut“) gegen Einsparungen im Gesundheitswesen und legte eigene Reformvorschläge vor, darunter die Einführung einer solidarischen Bürgerversicherung gegen Zwei-Klassen-Medizin. Über die Gesundheitspolitik hinaus liegen keine belastbaren partei- oder gesellschaftspolitischen Positionierungen vor.",
+  "note": "Ein-Themen-Aktivistin (Gesundheitspolitik/GKV); daher nur ki vergeben, lr und la auf null.",
+  "verified": [
+   "Kinder- und Jugendärztin mit MPH",
+   "TV-Konfrontation mit Bundeskanzler Friedrich Merz im August 2026 zum GKV-Spargesetz",
+   "Initiatorin von Protesten („Von Wut zu Mut“) und Befürworterin einer Bürgerversicherung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Lehnt das GKV-Spargesetz strikt ab, warnt vor Unterversorgung von Kindern und Familien und fordert eine Bürgerversicherung gegen Zwei-Klassen-Medizin.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://www.aend.de/article/243064"
+   }
+  ]
+ },
+ {
+  "person": "serdar_somuncu",
+  "name": "Serdar Somuncu",
+  "identity": "Deutscher Kabarettist, Autor, Regisseur und politischer Satiriker mit türkischen Wurzeln",
+  "affiliation": "Parteilos (2017 Kanzlerkandidat für Die PARTEI)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Serdar Somuncu trat 2017 als satirischer Kanzlerkandidat der Satirepartei Die PARTEI an (7,2 % Erststimmen in Berlin-Friedrichshain-Kreuzberg) und profiliert sich seit Jahrzehnten als undogmatischer, linksliberal-provokanter Gesellschaftskritiker. Er grenzt sich scharf von AfD, Rechtsextremismus und Antisemitismus ab (u. a. durch seine historisch-kritischen Lesungen aus „Mein Kampf“), kritisiert aber ebenso vehement etablierte Parteien (insbesondere SPD und Grüne), „Woke“-Identitätspolitik und „Cancel Culture“ und verteidigt offensiv Meinungs- und Kunstfreiheit. Außenpolitisch äußert er sich skeptisch gegenüber Rüstungspolitik und westlicher Kriegsrhetorik (u. a. im Gespräch mit Sahra Wagenknecht). Eine konsistente wirtschafts- oder sozialpolitische Programmatik jenseits von Satire ist nicht belegt.",
+  "note": "Bewusst undogmatischer und provokanter Satiriker; Einordnung als moderat mitte-links (lr) und klar freiheitlich-bürgerrechtlich in Fragen von Meinungs- und Kunstfreiheit (la), ki bleibt n.e.",
+  "verified": [
+   "2017 Kanzlerkandidat der Satirepartei Die PARTEI (7,2 % Erststimmen in Friedrichshain-Kreuzberg)",
+   "Langjähriger Kritiker von Rechtsextremismus, Antisemitismus und AfD",
+   "Offensiver Verteidiger von Meinungs- und Kunstfreiheit gegen Cancel Culture sowie scharfer Kritiker von SPD und Grünen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die AfD als rechtspopulistisch bis rechtsextrem entschieden ab, kritisiert aber zugleich reflexhafte Verbotsforderungen und den Umgang etablierter Parteien mit ihr als ineffektiv.",
+    "quote": null,
+    "date": null,
+    "source": "https://somuncu.plus/de/blog/afd-verbot-warum-die-demokratie-klueger-handeln-muss"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Verteidigt Meinungs-, Kunst- und Satirefreiheit offensiv gegen Tabuisierung, politische Korrektheit und sogenannte „Cancel Culture“.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.zeit-verlagsgruppe.de/pressemitteilung/serdar-somuncu-dumme-leute-machen-inzwischen-politik-kluge-machen-kabarett/"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Positioniert sich scharf gegen Antisemitismus und Rassismus, kritisiert aber zugleich Identitätspolitik und „Woke“-Tendenzen als dogmatisch.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.zeit-verlagsgruppe.de/pressemitteilung/serdar-somuncu-dumme-leute-machen-inzwischen-politik-kluge-machen-kabarett/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Kritisiert deutsche Rüstungs- und Kriegsrhetorik sowie die Abkehr der Grünen vom Pazifismus und hinterfragt westliche Außenpolitik.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=_PDUHOwTlQg"
+   }
+  ]
+ },
+ {
+  "person": "thomas_biebricher",
+  "name": "Thomas Biebricher",
+  "identity": "Deutscher Politikwissenschaftler; Heisenberg-Professor für Politische Theorie/Ideengeschichte (Goethe-Universität Frankfurt)",
+  "affiliation": "Goethe-Universität Frankfurt am Main (Heisenberg-Professor für Politische Theorie, Ideengeschichte und Theorien der Ökonomie)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […] (niedrig): Biebricher fordert als Theoretiker des Konservatismus die klare Abgrenzung der Union von der AfD und warnt vor der Radikalisierung der rechten Mitte. Seine Neoliberalismus-Forschung ist analytisch, daher bleiben lr und ki null.",
+  "note": "Audit 2: lr ([…]) und ki ([…]) aus analytischer Forschung abgeleitet, nicht aus eigener Positionierung; auf null.",
+  "verified": [
+   "Politikwissenschaftler an der Goethe-Universität Frankfurt (Heisenberg-Professur)",
+   "Autor zu Neoliberalismus und Konservatismus ('Die politische Theorie des Neoliberalismus', 'Mitte/Rechts')",
+   "Forscht zu Krise der Parteien der rechten Mitte und Rechtsautoritarismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Fordert eine klare Abgrenzung demokratisch-konservativer Parteien von AfD und Rechtspopulismus und warnt vor autoritärer Radikalisierung der rechten Mitte.",
+    "quote": null,
+    "date": "2024-01-30",
+    "source": "https://normativeorders.net/press/in-sorge-um-die-rechte-mitte/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert den Neoliberalismus als politisches Projekt, das Demokratie und soziale Einbettung von Märkten unter Druck setzt.",
+    "quote": null,
+    "date": "2021-02-08",
+    "source": "https://www.sueddeutsche.de/kultur/neoliberalismus-politische-theorie-thomas-biebricher-1.5199947"
+   }
+  ]
+ },
+ {
+  "person": "michael_kyrath",
+  "name": "Michael Kyrath",
+  "identity": "Deutscher Unternehmer (Zahntechnikbetrieb in Elmshorn), Vater der 2023 in Brokstedt ermordeten Ann-Marie und Gründer der Initiative \"Trauerwache Deutschland\"",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Nach der Ermordung seiner 17-jährigen Tochter durch einen mehrfach vorbestraften Asylbewerber im Januar 2023 in Brokstedt wurde Kyrath zu einer bundesweit bekannten Stimme für Opfer von Gewaltkriminalität. Er kritisiert die deutsche Asyl- und Migrationspolitik scharf als \"Staatsversagen\" und fordert konsequente Abschiebungen sowie besseren Schutz der Bevölkerung. Parteibeitritte lehnt er strikt ab und sucht nach eigenen Angaben Gespräche mit Politikern aller Parteien (CDU, SPD, Grüne, AfD).",
+  "note": "Ein-Themen-Positionierung als betroffener Opfervertreter: klare ordnungs- und migrationskritische Haltung auf la ([…]), jedoch mangels parteipolitischer oder breiterer programmatischer Ausrichtung keine Einstufung auf lr oder ki (Konfidenz niedrig).",
+  "verified": [
+   "Vater des Brokstedt-Opfers Ann-Marie (Januar 2023)",
+   "Gründer der Initiative \"Trauerwache Deutschland\"",
+   "Explizit parteiunabhängig; scharfe Kritik an Migrations- und Abschiebungspolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Wirft der Politik Untätigkeit und Floskeln nach Gewalttaten vor und fordert wirksameren staatlichen Schutz für Bürger und Kinder.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-brokstedt-kyrath-migration-geywitz-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert die deutsche und europäische Asyl- und Migrationspolitik als \"Staatsversagen\" und fordert die konsequente Abschiebung straffälliger Zuwanderer.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.faz.net/aktuell/gesellschaft/menschen/vater-von-brokstedt-opfer-ueber-migrationspoltik-accg-110823487.html"
+   }
+  ]
+ },
+ {
+  "person": "lars_klingbeil",
+  "name": "Lars Klingbeil",
+  "identity": "SPD-Vorsitzender (seit Dez. 2021; nach Rücktritt von Co-Chefin Bärbel Bas am 12.10.2026 Neuwahl der Parteispitze für den Parteitag Jan. 2027 angesetzt), Vizekanzler und Bundesfinanzminister (seit 06.05.2025)",
+  "affiliation": "SPD seit 1996; Generalsekretär 2017–2021; Parteivorsitzender seit Dez. 2021 (Wiederwahl Juni 2025 mit 64,9 %); MdB seit 2009; kurz Fraktionsvorsitzender 2025",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: SPD-Vorsitzender, Vizekanzler und langjähriger, pragmatisch mitte-links ausgerichteter Spitzenpolitiker der SPD. ki […]: Tritt als Bundesfinanzminister für eine Reform und moderate Erhöhung der Erbschaftsteuer bei Millionen- und Milliardenvermögen sowie höhere Beiträge starker Schultern ein (u. a. DGB-Kongress Mai 2026) und verteidigt den Sozialstaat, befürwortet zugleich aber schärfere Sanktionen gegen Totalverweigerer beim Bürgergeld bzw. der Neuen Grundsicherung. la bleibt null: gesellschaftspolitisch keine eindeutig einseitige Achsenverortung zwischen Bekenntnis zu Vielfalt/AfD-Verbotsprüfung und pragmatisch-restriktivem Koalitionskurs bei Grenzkontrollen und Ordnungsdurchsetzung. ur […] (Konfidenz hoch): Als Vizekanzler und Finanzminister trägt Klingbeil die Linie der Bundesregierung öffentlich mit. Dazu gehören rund 8,3 bis 8,5 Milliarden Euro Militärhilfe pro Jahr, Sicherheitsgarantien und die Absage an Verhandlungen über die Köpfe der Ukrainer hinweg. Die Verantwortung für das Ausbleiben des Friedens sieht er klar bei Putin. Gegen einen Höchstwert spricht seine frühere Verteidigung von Scholz' Nein zum Taurus und seine Zurückhaltung bei deutschen Truppen.",
+  "note": "Außen-/Sicherheitspolitik: als Finanzminister für stark steigenden Verteidigungsetat und bewaffnete Drohnen; räumte auf dem SPD-Parteitag Dez. 2023 Fehleinschätzungen der SPD zu Russland ein. Nach Bärbel Bas' Rücktritt (12.10.2026) kündigte Klingbeil eine komplette Neuwahl der SPD-Spitze beim Bundesparteitag am 16./17. Jan. 2027 in Bremen an; seine eigene erneute Kandidatur für den Parteivorsitz ließ er angesichts parteiinterner Forderungen nach Trennung von Minister- und Parteiamt zunächst offen, will aber Vizekanzler und Finanzminister bleiben. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +0.8. Einschränkend: Er verteidigte die Taurus-Ablehnung der Ampel und äußert sich zu deutschen Truppen in der Ukraine zurückhaltend.",
+  "verified": [
+   "Ämter als SPD-Chef, Vizekanzler und Bundesfinanzminister (seit Mai 2025) bestätigt",
+   "Wiederwahl beim SPD-Parteitag Juni 2025 (64,9 %) und Parteitagsankündigung nach Rücktritt von Bärbel Bas (Okt. 2026) ergänzt",
+   "Forderung nach Reform/moderater Erhöhung der Erbschaftsteuer (u. a. DGB-Kongress Mai 2026) bestätigt",
+   "Linie zu schärferen Bürgergeld-Sanktionen gegen Totalverweigerer bestätigt",
+   "Russland-Fehleranalyse (Dez. 2023) und Forderung nach Prüfung eines AfD-Verbotsverfahrens (2025/2026) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Hält uneingeschränkt an der Brandmauer zur AfD fest und fordert eine ernsthafte Prüfung eines AfD-Verbotsverfahrens als Verpflichtung für Demokraten.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.deutschlandfunk.de/klingbeil-bekraeftigt-bereitschaft-zu-afd-verbotsverfahren-kritik-an-bundestagspraesidentin-kloeckne-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Vertritt als Finanzminister stark steigende Verteidigungsausgaben als notwendige Investition in die Wehrfähigkeit der Bundeswehr und Bündnisverpflichtungen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.das-parlament.de/wirtschaft/haushalt/klingbeil-verteidigt-investitionshaushalt"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Verteidigt den Sozialstaat gegen pauschalen Abbau, unterstützt aber schärfere Sanktionen gegen Totalverweigerer im Bürgergeld bzw. der Neuen Grundsicherung sowie härtere Maßnahmen gegen Schwarzarbeit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.zdfheute.de/politik/spd-buergergeld-grundsicherung-kritik-mitgliederbegehren-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Reform und moderate Erhöhung der Erbschaftsteuer für große Millionen- und Milliardenvermögen bei gleichzeitiger Entlastung kleinerer und mittlerer Einkommen.",
+    "quote": "Starke Schultern müssen mehr tragen",
+    "date": "2026-05",
+    "source": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/klingbeil-will-spitzenverdiener-belasten/"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Räumte frühere sozialdemokratische Fehleinschätzungen gegenüber Russland ein und vollzog die Linie, europäische Sicherheit künftig vor Russland zu organisieren.",
+    "quote": "Es war ein Fehler, sich vom System Putins nicht früher zu distanzieren",
+    "date": "2023-12",
+    "source": "https://www.spiegel.de/politik/deutschland/spd-raeumt-auf-parteitag-fehler-bei-russlandpolitik-ein-a-de778867-c48e-4a05-8515-c21828aaa2ba"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Er sagt in Kiew: „Putin sollte sich keinerlei Illusionen machen, dass unsere Unterstützung für die Ukraine bröckeln könnte“; es dürfe keine Verhandlungen über die Köpfe der Ukrainer hinweg geben.",
+    "quote": null,
+    "date": "2025-08-25",
+    "source": "https://www.zdfheute.de/politik/ausland/klingbeil-kiew-sicherheitsgarantien-ukraine-krieg-russland-100.html"
+   }
+  ]
+ },
+ {
+  "person": "christian_huberts",
+  "name": "Christian Huberts",
+  "identity": "Deutscher Kultur- und Medienwissenschaftler sowie Publizist zu digitaler Spielekultur",
+  "affiliation": "Stiftung Digitale Spielekultur (Projektleiter, seit 2020)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Huberts engagiert sich publizistisch und in Bildungsprojekten konsequent gegen rechtsextreme Unterwanderung von Gaming-Plattformen, gegen misogyne und antiprogressive Kampagnen wie GamerGate sowie für Diversität, demokratische Teilhabe und kritische NS-Erinnerungskultur in digitalen Spielen (la […]). Belastbare parteipolitische (lr) oder wirtschafts- und sozialpolitische Forderungen (ki) liegen nicht vor.",
+  "note": "Seine medienwissenschaftliche Kritik an meritokratischen Spielmechaniken (z. B. in GTA oder Aufbauspielen) ist analytisch-kulturwissenschaftlicher Natur und begründet keinen fiskal- oder wirtschaftspolitischen ki-Wert.",
+  "verified": [
+   "Geboren 1982; Studium der Kulturwissenschaften und ästhetischen Praxis an der Universität Hildesheim (2003–2008)",
+   "Projektleiter bei der Stiftung Digitale Spielekultur ('Erinnern mit Games' 2020–2024; 'Schule mit Games gestalten NRW' ab 2025)",
+   "Zu Gast in Jung & Naiv #866 (November 2026) über GTA 6 und Ideologie in Computerspielen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor der gezielten Nutzung unmoderierter Gaming-Plattformen wie Steam durch Rechtsextreme zur Rekrutierung und Vernetzung und fordert stärkere Gegenstrategien.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunk.de/radikalisierung-durch-computerspiele-rechtsextreme-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich für Diversität, demokratische Bildung und eine reflektierte NS-Erinnerungskultur in digitalen Spielen ein und kritisiert misogyne Backlashes seit GamerGate.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://christianhuberts.de/"
+   }
+  ]
+ },
+ {
+  "person": "julia_friedrichs",
+  "name": "Julia Friedrichs",
+  "identity": "Journalistin, Autorin und Dokumentarfilmerin (Bücher „Wir Erben“ 2015, „Working Class“ 2021, „Crazy Rich“ 2024; ZDF-Dokus u. a. mit Jochen Breyer, darunter „Weil du mir gehörst“ Nov. 2025)",
+  "affiliation": "2022 Mitglied der 17. Bundesversammlung auf Vorschlag der SPD-Landtagsfraktion NRW (keine Parteimitgliedschaft bekannt)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (mittel): Vertritt in Interviews (u. a. Spiegel, Deutschlandfunk Kultur) und Büchern klare verteilungs- und steuerpolitische Forderungen: Sie plädiert nachdrücklich für ein Vermögensregister und Transparenz über effektive Steuersätze Vermögender, kritisiert die Verschonungsregeln bei der Erbschaftsteuer für große Betriebsvermögen als ungerecht gegenüber Arbeitnehmern, widerspricht dem Kapitalflucht-Argument gegen höhere Reichtumsbesteuerung und nennt die Zurückhaltung der Politik (auch der SPD) beim Thema Reichtumsbesteuerung „rätselhaft und feige“. Keine belastbare Gesamtverortung auf lr oder la.",
+  "note": "Korrektur R1: In R1 fehlten wegen erschöpften Suchbudgets Belege für eigene Forderungen; die Nachrecherche belegt nun klare steuer- und vermögenspolitische Positionierungen rund um „Crazy Rich“ (Aug. 2024), weshalb ki […] (mittel) vergeben wird. Ihre ZDF-Doku „Weil du mir gehörst! – Wenn Männer ihre Frauen töten“ (Nov. 2025, mit Jochen Breyer) untersucht 104 Femizid-Fälle von 2024 und ist journalistische Recherche ohne la-Einordnung.",
+  "verified": [
+   "Korrektur R1: Konkrete eigene Forderungen nach Vermögensregister, Reform der Erbschaftsteuer-Privilegien und stärkerer Besteuerung Superreicher über Spiegel, Deutschlandfunk Kultur und regionalheute (Aug. 2024) belegt",
+   "Mitgliedschaft in der 17. Bundesversammlung 2022 auf Vorschlag der SPD NRW über bundestag.de verifiziert",
+   "ZDF-Doku „Weil du mir gehörst!“ (Nov. 2025) über zdf.de verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Fordert ein Vermögensregister sowie Transparenz über den effektiven Steuersatz Vermögender und kritisiert die Zurückhaltung der Parteien (einschließlich der SPD) bei der Reichtumsbesteuerung.",
+    "quote": "rätselhaft und feige",
+    "date": "2024-08",
+    "source": "https://regionalheute.de/crazy-rich-autorin-fordert-vermoegensregister-fuer-superreiche-1724492762/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die bestehenden Erbschaftsteuer-Verschonungsregeln für große Betriebsvermögen als ungerecht zulasten von Arbeitnehmenden und weist das Kapitalflucht-Argument gegen stärkere Vermögensbesteuerung zurück.",
+    "quote": null,
+    "date": "2024-08",
+    "source": "https://www.spiegel.de/wirtschaft/soziales/erbschaft-und-vermoegensteuer-julia-friedrich-ueber-die-last-mit-dem-erbe-a-1023477.html"
+   }
+  ]
+ },
+ {
+  "person": "armin_laschet",
+  "name": "Armin Laschet",
+  "identity": "CDU-Politiker, MdB (Aachen I), Vorsitzender des Auswärtigen Ausschusses (seit Mai 2025), Präsident der Deutschen Parlamentarischen Gesellschaft (seit Sept. 2025); Ex-Ministerpräsident NRW (2017–2021), CDU-Vorsitzender 2021–2022, Kanzlerkandidat 2021",
+  "affiliation": "CDU; MdB seit 2021; Vorsitzender Auswärtiger Ausschuss seit Mai 2025; Präsident Deutsche Parlamentarische Gesellschaft seit September 2025; NRW-Integrationsminister 2005–2010",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger, moderat mitte-rechts profilierter CDU-Spitzenpolitiker (Ex-Parteivorsitzender, Ex-MP NRW, Kanzlerkandidat 2021, MdB, Vorsitzender Auswärtiger Ausschuss). ki […]: Bürgerlich-marktwirtschaftliches Wirtschaftsprofil (Wirtschaftsplan 2021 mit 25-%-Deckelung der Unternehmensbesteuerung und Bekenntnis zur Schuldenbremse; 2025 zugleich pragmatisch offen für Reformen der Länderschuldenbremse). la […]: Innerhalb der Union traditionell liberal-pragmatische Integrationspolitik ('Die Aufsteigerrepublik' 2009, 2013 gegen Arbeitsverbot für Asylbewerber, 2018 gegen Grenzkontrollen am Brenner; 2025/2026 für Begrenzung irregulärer Migration, warnt aber vor rein migrationsfixierter Debatte), zugleich ordnungspolitisch (u. a. Kopftuchverbot für Lehrerinnen).",
+  "note": "Alle zentralen R1-Angaben (Ämter 2025/2026, Ukraine-Erklärungsstreit Nov. 2025 nach familiärem Krankenhausnotfall mit anschließender Entschuldigung der Grünen) bestätigt. Außenpolitisch 2025/2026 pro europäische Ukraine-Unterstützung bei gleichzeitiger Betonung diplomatischer Friedensinitiativen.",
+  "verified": [
+   "Vorsitz im Auswärtigen Ausschuss des Bundestags seit Mai 2025 bestätigt",
+   "Präsidentschaft der Deutschen Parlamentarischen Gesellschaft seit September 2025 bestätigt",
+   "Streit im November 2025 um europäische Ukraine-Erklärung bestätigt (familiärer Notfall/Krankenhausaufenthalt; Laschet stand inhaltlich hinter der Erklärung)",
+   "Aktuelle Positionen 2025/2026 zu AfD-Brandmauer, Migration, Länderschuldenbremse, Ukraine und USA/Trump verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Hält am Unvereinbarkeitsbeschluss der Union gegenüber der AfD fest, bezeichnete 2026 jedoch die Strategie, die AfD vor allem durch formelles Ausgrenzen (etwa bei Ausschussposten) kleinzuhalten, als weitgehend gescheitert.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.bild.de/politik/politik-talkshows-im-tv-talk-kritik/armin-laschet-ueberrascht-mit-migrations-these-zur-afd-6a8b798d511d4fd3bc4e1830"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Unterstützt grundsätzlich Kontrollen und die Begrenzung irregulärer Migration, warnt 2025/2026 aber davor, Migration als Allheilmittel gegen die AfD darzustellen; die Krise der Mitte sei komplexer.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.diepresse.com/41231243/oekonomin-stagl-bei-biowuersteln-und-flugtickets-senden-preise-aktuell"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Vertritt bürgerlich-marktwirtschaftliche Haushalts- und Steuerpolitik, zeigte sich vor der Bundestagswahl 2025 aber pragmatisch offen für Erleichterungen bei der Länderschuldenbremse zugunsten von Investitionsspielräumen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/politik/deutschland/staatsfinanzen-laschet-offen-fuer-reform-der-laender-schuldenbremse_id_260406928.html"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Befürwortet starke europäische und militärische Unterstützung für die Ukraine, betont 2025/2026 aber zugleich diplomatische Initiativen und Friedensverhandlungen (begrüßte Ende 2025 neue Verhandlungsdynamiken; 2024 gegen Taurus-Lieferung).",
+    "quote": "So weit war man noch nie",
+    "date": "2025-12",
+    "source": "https://www.deutschlandfunk.de/laschet-cdu-so-weit-war-man-noch-nie-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Plädiert angesichts der US-Präsidentschaft Donald Trumps für eine realistische, souveränere und handlungsfähige europäische Außenpolitik bei Erhalt transatlantischer Bündnisse.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.phoenix.de/sendungen/gespraeche/phoenix-tagesgespraech/mit-armin-laschet-cdu-a-5236392.html"
+   }
+  ]
+ },
+ {
+  "person": "jan_josef_liefers",
+  "name": "Jan Josef Liefers",
+  "identity": "Schauspieler ('Tatort' Münster) und Musiker",
+  "affiliation": "Keine Parteimitgliedschaft gefunden",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: beteiligte sich 2021 an der Aktion #allesdichtmachen gegen die Corona-Politik, kritisiert seither Einschränkungen des Meinungsklimas und staatliche Meldeportale für 'antidemokratische' Äußerungen und warnt vor moralischer Bevormundung (Berliner Zeitung 2024).",
+  "note": "Sieht die AfD kritisch ('kratzt an der Menschenwürde', Berliner Kurier), hält einen AfD-Wahlsieg aber nicht für den Untergang der Demokratie (laut JF). Wird von rechten Medien gern zitiert; keine Parteinähe belegt. R1 übernommen.",
+  "verified": [
+   "R1-Identität bestätigt",
+   "R1-la[…] (Meinungs-/Corona-Kontext) als niedrig beibehalten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Eingriffe in Meinungsfreiheit und moralische Bevormundung, auch mit Verweis auf Corona-Politik",
+    "quote": null,
+    "date": "2024-04",
+    "source": "https://www.berliner-zeitung.de/kultur-vergnuegen/jan-josef-liefers-zu-allesdichtmachen-und-corona-politik-die-tun-alle-so-als-waere-nichts-gewesen-li.2209020"
+   }
+  ]
+ }
+]

@@ -1,0 +1,451 @@
+[
+ {
+  "person": "maurice_hoefgen",
+  "name": "Maurice Höfgen",
+  "identity": "Ökonom, Publizist und YouTuber (\"Geld für die Welt\"), geb. 1996; Kolumnist der Berliner Zeitung, seit 2025 Mitherausgeber/Betreiber des Wirtschaftsmagazins Surplus",
+  "affiliation": "Früher Mitglied der Partei Die Linke (laut R1/Wikipedia bis 2022); 2020 wissenschaftlicher Mitarbeiter von Fabio De Masi (damals Die Linke), ab 2021 von Christian Görke (Die Linke) im Bundestag; 2021 erfolglose Kandidatur für den erweiterten Parteivorstand der Linken; heute parteiunabhängiger Publizist",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: ehemaliges Linken-Mitglied und Bundestagsmitarbeiter von Linken-Abgeordneten, ordnet sich laut R1/Business Insider selbst \"zwischen Linke und SPD\" ein (Grenzfall -1/-2), begleitet Finanzpolitik linker Parteien heute unabhängig-publizistisch. ki […]: profilierter Vertreter der Modern Monetary Theory (MMT), einer der schärfsten Kritiker der Schuldenbremse und Sparpolitik (u. a. bei bpb, Surplus und Geld für die Welt), Befürworter einer staatlichen Jobgarantie sowie höherer Vermögensbesteuerung; verteidigt 2025/2026 das Bürgergeld als wirtschaftsstabilisierenden Sozialstaat gegen Kürzungsforderungen.",
+  "note": "Zu gesellschaftspolitischen Themen (la) weiterhin keine belastbaren Positionen ermittelt. 2022 erschien sein Buch zu westlichen Russland-Sanktionen (\"Der neue Wirtschaftskrieg\"). R1-Werte (lr […], ki […], la null, mittel) durch zusätzliche Primär- und Sekundärquellen 2025/2026 bestätigt.",
+  "verified": [
+   "Mitherausgeberschaft/Betrieb von Surplus und Kanal 'Geld für die Welt' bestätigt",
+   "Frühere Tätigkeit als wissenschaftlicher Mitarbeiter für Fabio De Masi und Christian Görke (Die Linke) bestätigt",
+   "MMT-Positionen, Schuldenbremsen-Kritik, Befürwortung von Jobgarantie/Vermögensbesteuerung und Bürgergeld-Verteidigung (2025/2026) über mehrere Quellen bestätigt",
+   "Buch 'Der neue Wirtschaftskrieg' (2022) zu Russland-Sanktionen bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Verteidigt das Bürgergeld 2025/2026 gegen Kürzungsforderungen als Stabilisator der Binnennachfrage und bezeichnet Angriffe auf das Bürgergeld als Phantomdebatten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.surplusmagazin.de/die-burgergeld-luge-68-millionen-statt-milliarden-an-einsparungen-video/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt die deutsche Schuldenbremse als Investitions- und Zukunftsbremse ab und argumentiert im Sinne der Modern Monetary Theory gegen Austerität und Sparpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bpb.de/shop/zeitschriften/apuz/infrastruktur-2025/559802/von-schuldenregeln-und-schuldenbremsen/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Analysiert in 'Der neue Wirtschaftskrieg' die ökonomische Wirkung und Grenzen westlicher Handels- und Finanzsanktionen gegen Russland.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://politischeoekonomie.com/maurice-hoefgen-der-neue-wirtschaftskrieg-schadet-russland-mehr-als-deutschland/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert eine staatliche Jobgarantie zur Bekämpfung von Arbeitslosigkeit sowie eine stärkere steuerliche Heranziehung von Vermögenden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://mauricehoefgen.com/"
+   }
+  ]
+ },
+ {
+  "person": "karol_nawrocki",
+  "name": "Karol Nawrocki",
+  "identity": "Präsident Polens seit 6. August 2025; Historiker, zuvor Präsident des Instituts für Nationales Gedenken (IPN, 2021–2025) und Direktor des Museums des Zweiten Weltkriegs in Danzig (2017–2021)",
+  "affiliation": "Formal parteiloser \"Bürgerkandidat\", 2025 von der nationalkonservativen Partei Recht und Gerechtigkeit (PiS) unterstützt und als deren Kandidat angetreten; Stichwahlsieg gegen Rafał Trzaskowski (Juni 2025)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: nationalkonservativer, PiS-gestützter Staatspräsident mit dezidiert souveränistischer und gesellschaftspolitisch ultrakonservativer Agenda (Grenzfall +1/+2). ki […]: gemischtes wirtschafts- und finanzpolitisches Profil – stützt PiS-typische Familien- und Sozialtransfers (u. a. 800+ für Polen) sowie wirtschaftsnationalen Protektionismus (u. a. Ablehnung des Euro, Zustimmung zu angepasster Übergewinnsteuer für Energiekonzerne), unterzeichnete jedoch im Mai 2025 Sławomir Mentzens Anti-Steuererhöhungs-Erklärung, brachte 'PIT Zero' für Familien ein und blockierte im November 2026 per Veto Steuererhöhungen der Regierung Tusk auf Großunternehmen (CIT 19%→22%) und Spitzenverdiener. la […]: strikter Abtreibungsgegner (Veto gegen Liberalisierung), lehnt den EU-Migrationspakt kategorisch ab, verfolgt 'Poland first, Poles first'-Wohlfahrtschauvinismus (Veto gegen 800+ für nicht arbeitende ukrainische Geflüchtete, Vorschlag Einbürgerungsfrist 3→10 Jahre) und strebt eine Verfassungsreform mit stärkerer Präsidialmacht bis 2030 an.",
+  "note": "Korrektur R1: ki von […] auf […] korrigiert und Konfidenz von hoch auf mittel herabgestuft, da Nawrockis Amts- und Wahlkampfpraxis 2025/2026 sozialstaatlich-protektionistische PiS-Elemente ausdrücklich mit einem strikten Anti-Steuererhöhungs- und unternehmensfreundlichen Veto-Kurs verbindet (Unterzeichnung von Sławomir Mentzens 8-Punkte-Erklärung im Mai 2025, Veto gegen die Anhebung der Körperschaftsteuer von 19% auf 22% und der Solidaritätsabgabe im Nov. 2026). Alle übrigen zentralen R1-Fakten 2025/2026 bestätigt, inklusive der Krise mit der Ukraine: Am 19. Juni 2026 entzog Nawrocki Wolodymyr Selenskyj nach dessen Dekret zur Benennung einer Spezialeinheit nach der UPA ('Heroes of the UPA') den Weißen-Adler-Orden, betont aber weiterhin Polens strategische Militärhilfe gegen Russland. Erneuerte zudem Reparationsforderungen an Deutschland (Außenpolitik, nicht in den Achsen).",
+  "verified": [
+   "Amtseinführung als Präsident Polens am 6. August 2025 nach Stichwahlsieg gegen Rafał Trzaskowski bestätigt",
+   "Veto gegen erweiterte Sozialleistungen (800+) für nicht arbeitende ukrainische Geflüchtete sowie Forderung nach 10-jähriger Einbürgerungsfrist bestätigt",
+   "Entzug des Weißen-Adler-Ordens für Wolodymyr Selenskyj am 19. Juni 2026 über AP News, PBS, Polskie Radio und Wikipedia bestätigt",
+   "Ablehnung des EU-Migrationspakts und des Euro, Veto gegen Abtreibungsliberalisierung, Reparationsforderungen an Deutschland sowie Verfassungsziel 2030 bestätigt",
+   "Korrektur R1: Wirtschaftspolitische Mischlage (Protektionismus/Familienleistungen vs. Unterzeichnung der Mentzen-Anti-Steuererhöhungs-Erklärung Mai 2025 und Veto gegen PIT/CIT-Steuerreform inkl. CIT 19%→22% Nov. 2026) über president.pl, zero.pl, Notes from Poland, WBJ, KPMG und Wikipedia bestätigt -> ki […] statt […], Konfidenz auf mittel kalibriert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Lehnt die Einführung des Euro ab, erneuerte formelle Reparationsforderungen an Deutschland und vertritt gegenüber Brüssel einen strikt national-souveränistischen Kurs (strebt zudem bis 2030 eine Verfassung mit stärkerer Präsidialmacht an).",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://www.theguardian.com/world/2025/aug/06/nationalist-karol-nawrocki-sworn-in-as-polish-president"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt strikt wertkonservative Positionen ('Pro-Life') und blockierte per präsidialem Veto Gesetzesinitiativen zur Liberalisierung des polnischen Abtreibungsrechts.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://notesfrompoland.com/2025/11/12/eu-includes-poland-among-countries-to-be-exempted-from-migrant-relocation/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Lehnt den EU-Migrations- und Asylpakt kategorisch ab, will dessen Umsetzung in Polen verhindern und weist verpflichtende Aufnahmen sowie Ausgleichszahlungen zurück.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://brusselssignal.eu/2025/10/polish-president-tells-ec-chief-his-country-will-not-accept-relocated-migrants/"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Legte sein Veto gegen erweiterte Sozialhilfen für ukrainische Geflüchtete ein, will Kindergeld (800+) auf arbeitende Ukrainer beschränken und die Einbürgerungsfrist von 3 auf 10 Jahre verlängern.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.president.pl/news/president-vetoed-the-amendment-of-the-act-on-assistance-to-ukrainian-citizens,105753"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Verbindet die Verteidigung PiS-typischer Familientransfers (800+) mit einem strikten Anti-Steuererhöhungs-Kurs: unterzeichnete im Mai 2025 Sławomir Mentzens Verpflichtung gegen neue Steuern und legte im November 2026 sein Veto gegen die Steuerreform der Regierung Tusk (inkl. Anhebung der Körperschaftsteuer von 19% auf 22% und höherer Solidaritätsabgabe) ein.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://wbj.pl/economy/polish-president-vetoes-tax-bill-introducing-a-new-pit-bracket-and-24-rate-1034368"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Entzog Wolodymyr Selenskyj am 19. Juni 2026 nach der Benennung einer ukrainischen Spezialeinheit nach der UPA den Weißen-Adler-Orden, hält aber grundsätzlich an militärischer Unterstützung der Ukraine gegen Russland fest.",
+    "quote": null,
+    "date": "2026-06",
+    "source": "https://apnews.com/article/poland-ukraine-zelenskyy-nawrocki-order-afeea9485528283fed2a714ae31650e2"
+   }
+  ]
+ },
+ {
+  "person": "manuel_ostermann",
+  "name": "Manuel Ostermann",
+  "identity": "Bundespolizist und Gewerkschafter; Erster stellv. Bundesvorsitzender (ab 2023), seit April 2026 Bundesvorsitzender der DPolG Bundespolizeigewerkschaft (Nachfolger von Heiko Teggatz); Buch „Deutschland ist nicht mehr sicher“ (Juni 2025)",
+  "affiliation": "CDU-Mitglied; Funktionen in der Jungen Union NRW und sicherheitspolitischen CDU-Gremien (u. a. Fachkommission Sicherheit, Berliner Polizeiarbeitskreis); CDA-NRW 2020–2024; 2019–Anfang 2020 Mitglied und Bundesvorstandsbeisitzer der Werteunion",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Mitglied mit Funktionen in der Jungen Union und CDU-Sicherheitsgremien, 2019–2020 im Bundesvorstand der Werteunion; unterstützte im Jan. 2025 öffentlich das CDU/CSU-Zustrombegrenzungsgesetz. la […]: fordert eine harte Asylwende mit lückenlosen Grenzkontrollen, Einreisesperren, Zurückweisungen und forcierten Abschiebungen (u. a. nach Syrien), beschreibt in seinem Buch (Juni 2025) eine durch Migration verschärfte Kriminalitätskrise und plädiert für deutlich härteres staatliches Durchgreifen.",
+  "note": "Korrektur R1: Die Podcast-Aussage vom Aug. 2025 (BR-Podcast „Kaffee, extra schwarz“) war keine buchstäbliche ideologische Selbstzuordnung als „rechtsradikal“, sondern eine trotzig-polemische Replik auf Kritiker („Dann bekommen sie das, dann bin ich gerne ein Rechtsextremist. Dann bin ich gerne rechtsradikal. Und meinetwegen bin ich auch ein Nazi.“), die scharfe Kritik der GdP wegen NS-Verharmlosung auslöste. Bestätigte Kontroversen: Dienstaufsichtsbeschwerde von Amnesty International (Dez. 2024), Zeit/Kontraste-Recherche zu verzerrten Statistiken in seinem Buch (Okt. 2025), Übermedien-Kritik. Zu Wirtschaft/Soziales (ki) nichts Belastbares belegt.",
+  "verified": [
+   "Korrektur R1: Podcast-Aussage vom Aug. 2025 (BR „Kaffee, extra schwarz“) im Kontext präzisiert (trotzig-polemische Replik auf Kritiker, keine wörtliche Selbstzuordnung)",
+   "Wahl zum Bundesvorsitzenden der DPolG Bundespolizei im April 2026 (Nachfolger von Heiko Teggatz) bestätigt",
+   "CDU-Mitgliedschaft, JU-/CDU-Sicherheitsengagement und frühere Werteunion-Mitgliedschaft (Austritt Anfang 2020) bestätigt",
+   "Buch „Deutschland ist nicht mehr sicher“ (Juni 2025), Zeit/Kontraste-Recherche (Okt. 2025), Amnesty-Dienstaufsichtsbeschwerde (Dez. 2024), GdP-Kritik (Jan./Aug. 2025) und Übermedien-Kritik bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Reagierte im August 2025 im BR-Podcast „Kaffee, extra schwarz“ trotzig-polemisch auf Kritik, die ihn politisch rechtsaußen verortet, was scharfe Kritik wegen Verharmlosung des Nationalsozialismus auslöste.",
+    "quote": "Dann bekommen sie das, dann bin ich gerne ein Rechtsextremist. Dann bin ich gerne rechtsradikal. Und meinetwegen bin ich auch ein Nazi.",
+    "date": "2025-08",
+    "source": "https://www.gdp.de/niedersachsen/de/stories/2025/08/2025-08-21_gdp-nds-zu-ostermann-aussage"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Kritisiert in seinem Buch „Deutschland ist nicht mehr sicher“ (Juni 2025) eine aus seiner Sicht eskalierende Kriminalitätskrise und fordert härtere Sicherheitspolitik sowie stärkere politische Rückendeckung für die Polizei.",
+    "quote": null,
+    "date": "2025-06",
+    "source": "https://www.deutscherwirtschaftsbuchverlag.com/products/deutschland-ist-nicht-mehr-sicher"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert konsequente Einreisesperren und Zurückweisungen an den deutschen Grenzen, um „Pull-Faktoren“ irregulärer Migration drastisch zu reduzieren, sowie eine restriktive Asyl- und Abschiebewende.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.dpolg-bundespolizei.de/aktuelles/news/wie-umgehen-mit-der-migrationskrise-dpolg-im-gespraech-mit-dem-generalsekretaer-der-cdu-deutschland-carsten-linnemann/"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Unterstützte im Januar 2025 das „Zustrombegrenzungsgesetz“ der CDU/CSU-Fraktion öffentlich mit scharfer Verknüpfung von Migration und Kriminalität (scharf kritisiert von der GdP Niedersachsen).",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://www.gdp.de/niedersachsen/de/stories/2025/01/2025-01-31-die-polizei-nicht-als-populistisches-sprachrohr-missbrauchen"
+   }
+  ]
+ },
+ {
+  "person": "charlotte_becker",
+  "name": "Charlotte Becker",
+  "identity": "Deutsche Politikwissenschaftlerin und Vorständin von Oxfam Deutschland e.V.",
+  "affiliation": "Oxfam Deutschland e.V. (Vorständin, seit 2025/2026)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Becker fordert öffentlich eine Vermögenssteuer für Superreiche, scharfe Maßnahmen gegen internationale Steuervermeidung von Konzernen, verbindliche Lieferkettengesetze sowie den Erhalt und Ausbau staatlicher Entwicklungs- und Sozialausgaben (ki […]). Zugleich vertritt sie menschenrechtliche, feministische und klimagerechte Positionen, warnt vor der Aushöhlung der Demokratie durch extreme Reichtumskonzentration und setzt sich für den Schutz Geflüchteter ein (la […]).",
+  "note": "Parteipolitische Bindung nicht belegt (lr: null); sie agiert als Vorständin der zivilgesellschaftlichen Entwicklungs- und Nothilfeorganisation Oxfam Deutschland.",
+  "verified": [
+   "Diplom-Politikwissenschaftlerin; über zehn Jahre bei Oxfam Deutschland und Oxfam International tätig",
+   "Seit Mai 2026 reguläre Vorständin von Oxfam Deutschland e.V. (zuvor Interim-Vorständin)",
+   "Zu Gast in Jung & Naiv #805 (Januar 2026) zum Thema globale Ungleichheit"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich für globale Geschlechtergerechtigkeit und die gezielte Stärkung marginalisierter Gruppen in der Armuts- und Krisenbekämpfung ein.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.oxfam.de/themen/frauenrechte-geschlechtergerechtigkeit"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert die Wiedereinführung einer Vermögenssteuer für Superreiche und ein konsequentes Vorgehen gegen internationale Steuervermeidung zur Bekämpfung extremer Ungleichheit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.oxfam.de/presse/pressemitteilungen/2026-01-19-so-schnell-nie-so-gross-nie-milliardaersvermoegen-erreichen"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für verbindliche gesetzliche Lieferkettenregeln zur Durchsetzung von Menschenrechts- und Umweltstandards sowie gegen Kürzungen bei der Entwicklungszusammenarbeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.oxfam.de/publikationen/entschlossen-gerechte-welt-jahresbericht-20252026"
+   }
+  ]
+ },
+ {
+  "person": "jens_spahn",
+  "name": "Jens Spahn",
+  "identity": "CDU-Politiker, MdB seit 2002, ehemaliger Bundesgesundheitsminister (2018–2021), Unionsfraktionsvorsitzender Mai 2025–Juli 2026",
+  "affiliation": "CDU; MdB seit 2002; Bundesgesundheitsminister 2018–2021; CDU-Präsidium 2014–2026; Vorsitzender CDU/CSU-Fraktion 05/2025–07/2026 (Rücktritt laut Wikipedia)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Spitzenpolitiker. la […]: kritisierte Merkels Flüchtlingspolitik ('Ins Offene', 2015), nannte Migration 2018 den 'weißen Elefanten im Raum' und forderte Steuerung ungeordneter Zuwanderung; beklagte 2018 mangelnde Durchsetzung staatlicher Ordnung in Problemvierteln (Wikipedia).",
+  "note": "Wirtschafts-/sozialpolitisch gemischt (Übergewinnsteuer 2022 befürwortet, Hartz IV als 'Antwort der Solidargemeinschaft auf Armut', gegen Eurobonds), daher ki null. Korrektur R[…]: Fraktionsvorsitz laut Wikipedia mit Rücktritt 18.07.2026 befristet; Rolle präzisiert.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt (Wikipedia)",
+   "R1-lr[…]/la[…] bestätigt",
+   "R1-Rolle Fraktionsvorsitz zeitlich präzisiert (bis 07/2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Forderte stärkere staatliche Durchsetzung von Recht und Ordnung, auch in sogenannten Problemvierteln",
+    "quote": null,
+    "date": "2018-06",
+    "source": "https://de.wikipedia.org/wiki/Jens_Spahn"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert unkontrollierte Migration seit 2015 und fordert stärkere Steuerung/Ordnung in der Migrationspolitik",
+    "quote": null,
+    "date": "2018-03",
+    "source": "https://de.wikipedia.org/wiki/Jens_Spahn"
+   }
+  ]
+ },
+ {
+  "person": "christian_neuhaeuser",
+  "name": "Christian Neuhäuser",
+  "identity": "Deutscher Philosoph und Professor für Praktische Philosophie an der TU Dortmund",
+  "affiliation": "Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen); TU Dortmund (Professor für Praktische Philosophie, seit 2014)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Neuhäuser ist Funktionsträger bei Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen, Grüne Akademie der Heinrich-Böll-Stiftung) und vertritt ein deutlich linksgrünes, kapitalismuskritisches Gesamtprofil (lr […]). In seinen Büchern und Interviews fordert er Vermögensobergrenzen ('Superreichtum verbieten'), drastische Vermögens- und Erbschaftssteuern bis nahe 100 Prozent ab hohen Schwellenwerten sowie postkapitalistische Wirtschaftsformen (ki […]) und begründet dies mit gleicher demokratischer Teilhabe, Menschenwürde und Klimagerechtigkeit (la […]).",
+  "note": "Alle drei Achsen sind durch Buchpublikationen ('Reichtum als moralisches Problem', 'Wie reich darf man sein?'), Interviews und Parteifunktionen konsistent belegt.",
+  "verified": [
+   "Geboren 1977; seit 2014 Professor für Praktische Philosophie an der TU Dortmund",
+   "Autor von 'Reichtum als moralisches Problem' (2018) und 'Wie reich darf man sein?' (2019)",
+   "Mitglied von Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen und Grüne Akademie der Heinrich-Böll-Stiftung)",
+   "Zu Gast in Jung & Naiv #776 (August 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Argumentiert, dass extreme Reichtumskonzentration die Menschenwürde Ärmerer verletzt und die gleiche demokratische politische Teilhabe untergräbt.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunkkultur.de/ungleiche-verteilung-von-vermoegen-superreichtum-verbieten-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert Vermögensobergrenzen zur Abschaffung von Superreichtum sowie radikal progressive Vermögens- und Erbschaftssteuern (im Extrembereich bis zu 100 Prozent).",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunkkultur.de/ungleiche-verteilung-von-vermoegen-superreichtum-verbieten-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert das kapitalistische Wachstumsdogma angesichts ökologischer Grenzen und plädiert für postkapitalistische Wirtschaftsformen mit breit gestreutem Kapital.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.srf.ch/kultur/gesellschaft-religion/gesellschaft-religion-ist-reichtum-ein-moralisches-problem"
+   }
+  ]
+ },
+ {
+  "person": "jack_nasher",
+  "name": "Jack Nasher",
+  "identity": "Wirtschaftspsychologe, Verhandlungsberater, Buchautor und ehemaliger Professor (Munich Business School)",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Kein Politiker und ohne Parteizugehörigkeit; tritt primär als Verhandlungsexperte und Autor auf. In Interviews und Podcasts befürwortet er jedoch klar Kapitalismus und Marktwirtschaft und kritisiert übermäßige staatliche Regulierung, Umverteilung sowie Leistungsanreize schwächende Sozialleistungen wie das Bürgergeld. Zudem äußert er sich kritisch gegenüber einer „Über-Politisierung“ des Alltags.",
+  "note": "Nur die wirtschafts- und sozialpolitische Achse (ki) ist mit niedriger Konfidenz aus vereinzelten Podcast- und Interview-Äußerungen ableitbar; für lr und la fehlt ein konsistentes politisches Profil.",
+  "verified": [
+   "Verhandlungsberater, Autor und ehemaliger Professor an der Munich Business School",
+   "Keine Parteimitgliedschaft; vereinzelt marktwirtschaftlich-kapitalismusfreundliche Äußerungen in Interviews"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "wirtschaft_markt",
+    "position": "Positioniert sich pro Kapitalismus und Marktwirtschaft und kritisiert staatliche Überregulierung sowie Leistungsanreize schwächende Umverteilung.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=CbDhy77e-eU"
+   }
+  ]
+ },
+ {
+  "person": "gerald_knaus",
+  "name": "Gerald Knaus",
+  "identity": "Österreichischer Soziologe und Migrationsforscher; Gründer und Vorsitzender der Denkfabrik European Stability Initiative (ESI); gilt als maßgeblicher Ideengeber des EU-Türkei-Abkommens von 2016",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Gut dokumentierte Mischposition in der Migrations- und Asylpolitik (2024–2026): Lehnt nationale Zurückweisungen an deutschen Binnengrenzen (seit Mai 2025) als europarechtswidrige ‚missglückte Symbolpolitik‘ und Gefahr für Schengen ab und besteht auf Genfer Flüchtlingskonvention sowie individuellem Schutzrecht; befürwortet zugleich konsequente Kontrolle irregulärer Migration durch sichere Drittstaaten-Modelle (EU-Türkei-Abkommen, geplante Ruanda-‚Return Hubs‘ 2026) zur Abschreckung irregulärer Überfahrten. Keine Parteibindung und keine wirtschaftspolitischen Positionen belegt.",
+  "note": "R1-Einordnung la […] bestätigt und um 2025/2026er Debatten zu Dobrindts Grenzzurückweisungen, EU-Migrationspakt (GEAS) und Ruanda-‚Return Hubs‘ erweitert. Konfidenz bleibt bewusst ‚niedrig‘ wegen der Ein-Themen-Positionierung (Migration/Asylpolitik) ohne breitere gesellschafts- oder innenpolitische Positionierung.",
+  "verified": [
+   "Kritik an deutschen Grenzzurückweisungen als europarechtswidrige 'missglückte Symbolpolitik' und 'Bumerang' (2025/2026) über Welt, evangelisch.de, KStA und Tagesspiegel bestätigt",
+   "Grundsätzliche Befürwortung von Ruanda-'Return Hubs' und Drittstaaten-Asylverfahren bei Kritik an unprofessioneller Regierungskommunikation (Herbst 2026) über Welt, Spiegel, evangelisch.de und Schwarzwälder Bote bestätigt",
+   "Ablehnung von AfD-'Remigrationsplänen' als verfassungs- und völkerrechtswidrig (2026) über Welt bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Wirft der AfD in der Migrationspolitik ein ‚Doppelspiel‘ vor, betont die Unvereinbarkeit pauschaler ‚Remigrationspläne‘ mit Grundgesetz und Genfer Flüchtlingskonvention und kritisiert, dass nationale Zurückweisungen frühere AfD-Forderungen aufgreifen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/plus6a8dfdcb6f07a6bb64648254/afd-migrationsforscher-warnt-die-afd-spielt-schon-seit-langem-auf-zwei-klavieren.html"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Plädiert für europäische Lösungen über den EU-Migrationspakt (GEAS) und den Erhalt offener Schengen-Binnengrenzen statt nationaler Alleingänge, ohne das individuelle Recht auf Schutz oder die Genfer Flüchtlingskonvention zu opfern.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/article69f9f23ae58bc39ac6b1219b/migrationsforscher-knaus-warnt-zurueckweisungen-an-der-grenze-koennten-zu-bumerang-werden.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Bewertet die 2026 geplanten ‚Return Hubs‘ in Ruanda und langfristige Asylverfahren in sicheren Drittstaaten grundsätzlich als Chance für eine Migrationswende zur präventiven Eindämmung irregulärer Überfahrten und weist pauschale moralische Einwände bei Wahrung völkerrechtlicher Standards zurück, kritisiert aber unprofessionelle Regierungskommunikation.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/ausland/article6afd3fd3a883f861e53300cf/migration-den-tausenden-die-jeden-monat-kommen-muss-die-ueberfahrt-sinnlos-erscheinen.html"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Lehnt die ab Mai 2025 verschärften deutschen Grenzzurückweisungen als europarechtswidrige, kaum wirksame Symbolpolitik ab und warnt vor einem politischen ‚Bumerang‘ bei gerichtlichen Stopps.",
+    "quote": "missglückte Symbolpolitik",
+    "date": "2026-05",
+    "source": "https://www.evangelisch.de/inhalte/255174/05-05-2026/migrationsforscher-knaus-zurueckweisungen-koennten-zum-bumerang-werden"
+   }
+  ]
+ },
+ {
+  "person": "roman_reher",
+  "name": "Roman Reher",
+  "identity": "Deutscher Bitcoin-Aufklärer, YouTuber und Gründer der Plattform 'Blocktrainer'.",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Roman Reher vertritt auf Blocktrainer, YouTube und bei Initiativen wie 'Bitcoin im Bundestag' (Coinfinity, Focus, Blocktrainer.de) konsequent wirtschaftslibertäre Positionen der Österreichischen Schule der Nationalökonomie: Trennung von Staat und Geld, Ablehnung von Fiat-Geldsystem, Zentralbanksteuerung und staatlichen Eingriffen sowie Warnungen vor CBDCs. Er sucht parteiübergreifend den Dialog (u. a. mit FDP- und ehemaligen AfD-Abgeordneten) und betont politische Neutralität von Bitcoin; für eine belastbare Verortung auf `lr` und `la` fehlen ausreichende breite gesellschaftspolitische Belege.",
+  "note": "Dezidiert geld- und wirtschaftslibertäres Profil (Österreichische Schule); `lr` und `la` bewusst nicht vergeben, da sein öffentliches Profil stark auf Geld-, Finanz- und Regulierungsthemen fokussiert ist.",
+  "verified": [
+   "Gründer von Blocktrainer",
+   "Referent bei 'Bitcoin im Bundestag'",
+   "Vertreter der Österreichischen Schule der Nationalökonomie"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Lehnt staatliches Digitalgeld (CBDCs / Digitaler Euro) strikt ab und warnt vor finanzieller Überwachung, Zensur und staatlicher Willkür.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=Foav3oqq4YU"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert im Sinne der Österreichischen Schule für freie Märkte ohne staatliche Geld- und Zinssteuerung sowie für die 'Trennung von Staat und Geld' durch Bitcoin.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.blocktrainer.de/blog/afd-mit-anfrage-an-die-bundesregierung-zu-bitcoin"
+   }
+  ]
+ },
+ {
+  "person": "elias_gudwis",
+  "name": "Elias Gudwis",
+  "identity": "Deutscher Philosoph (M.A.), Buchautor ('Eleuthokratie', 'Ungleich geboren') und Betreiber einer akademischen Ghostwriting-Agentur.",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Entwirft in seinem Buch 'Eleuthokratie' (Idea-Verlag) ein libertär-voluntaristisches und meritokratisches Gegenmodell zum bestehenden Parteiensystem. In seinem Buch 'Ungleich geboren' sowie in Videos und Interviews (u. a. bei Jasmin Kosubek) betont er genetische Ursachen menschlicher Ungleichheit, kritisiert das links-grüne Bildungsbürgertum und argumentiert migrationsskeptisch.",
+  "note": "Rechtslibertäres, meritokratisch-egalitarismuskritisches Profil; la bleibt null, da stark freiheitlich-voluntaristische Ansätze mit migrations- und demokratiekritischen Positionen gemischt sind.",
+  "verified": [
+   "Studierter Philosoph und Betreiber einer Ghostwriting-Agentur",
+   "Autor von 'Eleuthokratie' (Idea-Verlag) mit libertär-voluntaristischer und meritokratischer Programmatik",
+   "Autor von 'Ungleich geboren'; betont verhaltensgenetische Ungleichheit und kritisiert links-grüne Bildungspolitik sowie Migration"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert das links-grüne Bildungsbürgertum und egalitäre Chancengleichheits-Narrative unter Berufung auf Verhaltensgenetik.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=YbKwUEDmC48"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Analysiert sozioökonomische und kulturelle Folgen von Migration skeptisch und kritisiert eine vermeintliche Tabuisierung einschlägiger Befunde.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=wQ1g--kxPJ0"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt in 'Eleuthokratie' einen libertär-voluntaristischen Ansatz auf Basis individueller Selbstbestimmung und Meritokratie statt staatlicher Umverteilung und Parteienherrschaft.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.idea-verlag.de/titel/166-Eleuthokratie/"
+   }
+  ]
+ }
+]

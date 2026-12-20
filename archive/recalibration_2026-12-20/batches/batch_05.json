@@ -1,0 +1,476 @@
+[
+ {
+  "person": "frank_thelen",
+  "name": "Frank Thelen",
+  "identity": "Deutscher Tech-Investor, Unternehmer, Autor und ehemaliger Juror von „Die Höhle der Löwen“",
+  "affiliation": "FDP-nah (ehemals CDU bis April 2017; 2017 FDP-Delegierter in der Bundesversammlung; FDP-Großspender 2021)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Bis 2017 CDU-Mitglied, 2017 FDP-Vertreter in der Bundesversammlung, 2021 Großspende an die FDP zur Verhinderung von Rot-Rot-Grün, im Bundestagswahlkampf 2025 Unterstützung für CDU und FDP. Vertritt ausgeprägt wirtschaftsliberale Positionen (Bürokratieabbau, niedrigere Steuern, Aktienrente, Kernkraft/Technologieoffenheit statt Verbote). Fordert eine andere Einwanderungspolitik, kritisiert „woke Ideologien“ sowie 2025/2026 die strikte „Brandmauer“ als strategischen Fehler, lehnt aber eine AfD-Regierung und den rechtsextremen Nationalismus von Höcke und Chrupalla ab.",
+  "note": "Langjährig klar dokumentiertes bürgerlich-wirtschaftsliberales Profil im FDP/Unions-Spektrum mit wirtschafts- und gesellschaftskritischen Akzenten.",
+  "verified": [
+   "Ehemaliges CDU-Mitglied (bis 2017) und FDP-Unterstützer/Großspender",
+   "Leitete 2018–2021 den Innovation Council der Bundesregierung",
+   "Befürwortet Kernkraft, Deregulierung und Aktienrente",
+   "Kritisiert 2025/2026 die Brandmauer bei gleichzeitiger Ablehnung einer AfD-Regierung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt eine AfD-Regierung und rechtsextremen Nationalismus (Höcke, Chrupalla) ab, kritisiert 2025/2026 aber das starre Konzept der Brandmauer als strategischen Fehler.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.surplusmagazin.de/frank-thelen-dialog-afd-familienunternehmer/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Setzt auf Technologieoffenheit statt staatlicher Verbote und befürwortet einen Wiedereinstieg in die Kernkraft (u. a. SMRs) sowie Kernfusion.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.ingenieur.de/investor-frank-thelen-deutschland-muss-endlich-aufwachen-396dfcec-5ef2-4287-9f46-2cc8d2581bc6/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert eine deutlich andere Einwanderungspolitik und eine Abkehr von aus seiner Sicht „woken Ideologien“.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.businessinsider.de/gruenderszene/perspektive/frank-thelen-was-er-elon-musk-zur-afd-sagte-drp/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert massiven Bürokratieabbau, niedrigere Steuern, Deregulierung und Innovationsförderung gegen drohende Deindustrialisierung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article232219495/Frank-Thelen-spendet-fuer-FDP-will-verheerende-Folgen-von-Rot-Rot-Gruen-verhindern.html"
+   }
+  ]
+ },
+ {
+  "person": "constanze_janda",
+  "name": "Constanze Janda",
+  "identity": "Deutsche Rechtswissenschaftlerin, Rektorin der Deutschen Universität für Verwaltungswissenschaften Speyer und Co-Vorsitzende der Rentenkommission",
+  "affiliation": "Deutsche Universität für Verwaltungswissenschaften Speyer (Professorin und Rektorin); Rentenkommission der Bundesregierung (Co-Vorsitzende, 2025–2026); Sozialbeirat (Vorsitzende)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Janda plädiert für einen proaktiv zugänglichen Sozialstaat (Abbau bürokratischer Hürden bei Sozialleistungen), verlässliche regelgebundene Bundeszuschüsse zur Rente und wirkungsgleiche Einbeziehung der Beamtenversorgung, verbindet dies in der Rentenkommission 2026 aber mit pragmatischen Nachhaltigkeits- und Kapitalmarktelementen (ki […]). Im Migrationssozialrecht tritt sie Alarmismus über eine vermeintliche Zuwanderung in die Sozialsysteme entgegen und betont inklusive Teilhabe sowie Arbeitsmarktintegration (la […]).",
+  "note": "Sie wurde von der SPD für den Co-Vorsitz der Rentenkommission 2025/2026 benannt, agiert öffentlich jedoch als parteiunabhängige Sozialrechtswissenschaftlerin ohne dokumentiertes Parteiamt (lr: null).",
+  "verified": [
+   "Inhaberin des Lehrstuhls für Sozialrecht und Verwaltungswissenschaft sowie Rektorin der Universität Speyer",
+   "Vorsitzende des Sozialbeirats der Bundesregierung und 2025–2026 (mit Frank-Jürgen Weise) Co-Vorsitzende der Rentenkommission",
+   "Zu Gast in Jung & Naiv #865 (November 2026) über die Zukunft der Rente und die Rentenkommission"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Widerspricht Thesen eines Sozialstaatskollapses durch Migration und plädiert für rechtsstaatliche Teilhabe sowie gezielte Arbeitsmarktintegration Zugewanderter.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://nachrichten.idw-online.de/2022/11/29/5-speyerer-sozialrechtstage-2023-migration-und-sozialleistungsbezug"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert einen proaktiven Sozialstaat, der bürokratische Hürden abbaut, damit Anspruchsberechtigte ihnen zustehende Sozialleistungen tatsächlich erhalten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://difis.org/publikationen/publikation/98"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Vertritt als Co-Vorsitzende der Rentenkommission einen Reformkompromiss aus Stabilisierung der gesetzlichen Rente, ergänzenden Kapitalmarktelementen und Überprüfung kostspieliger Frühverrentungsregeln.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.spiegel.de/wirtschaft/rente-das-sagen-die-vorsitzenden-der-kommission-zur-reform-spiegel-gespraech-a-a3a97f43-0a0a-43f1-9817-d8311cd3e75f"
+   }
+  ]
+ },
+ {
+  "person": "thilo_mischke",
+  "name": "Thilo Mischke",
+  "identity": "Journalist, Autor und TV-Reporter (u. a. ProSieben „Uncovered“, Reportage „Spurlos verschwunden – Der Deutsche aus dem Folterknast“ Nov. 2025, Doku „Rechts. Deutsch. Radikal.“, ZDF „German Guilt“)",
+  "affiliation": "SPD-Mitglied (belegt für 2021 laut Tagesspiegel-Interview; kein Parteiamt oder Mandat; aktueller Mitgliedsstatus 2025/2026 nicht separat bestätigt)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (niedrig): Im Tagesspiegel-Interview vom 25.01.2021 ist seine eigene SPD-Mitgliedschaft belegt (zusätzlich zur SPD-Mitgliedschaft seines 1936 ins KZ Sachsenhausen deportierten Großvaters). Darüber hinaus keine belegten eigenen wirtschafts- oder gesellschaftspolitischen Positionierungen; seine TV-Reportagen (etwa zur rechten Szene 2020 oder zu syrischen Foltergefängnissen 2025) sind Reporterarbeit.",
+  "note": "Korrektur R1: Anders als in R1 vermutet beruht die SPD-Zugehörigkeit nicht nur auf einer unbelegten Wikipedia-Kategorie bzw. der Familiengeschichte, sondern ist durch ein Tagesspiegel-Interview (25.01.2021) belegt; mangels Amt, Mandat und eigener Sachpositionen bleibt die Konfidenz für lr […] niedrig, ki und la bleiben null. Kontroverse bestätigt: Nach Sexismus- und Rassismus-Kritik (Buch „In 80 Frauen um die Welt“, Podcast-Aussagen) zog die ARD Anfang Januar 2025 die Personalie als ttt-Moderator zurück; ab Ende 2025/2026 kehrte er u. a. mit ProSieben-Reportagen („Spurlos verschwunden – Der Deutsche aus dem Folterknast“, Nov. 2025) und ZDF-Projekten zurück.",
+  "verified": [
+   "Korrektur R1: Eigene SPD-Mitgliedschaft über Tagesspiegel-Interview (25.01.2021) bestätigt; Großvater ebenfalls SPD-Mitglied (1936 KZ Sachsenhausen)",
+   "ARD-Rückzug von ttt-Moderation Anfang Januar 2025 bestätigt",
+   "ProSieben-Reportage „Spurlos verschwunden – Der Deutsche aus dem Folterknast“ (Nov. 2025, Fall Martin Lautwein) bestätigt"
+  ],
+  "stances": []
+ },
+ {
+  "person": "hans_jessen",
+  "name": "Hans Jessen",
+  "identity": "Deutscher Politikjournalist und Publizist, langjähriger ARD-Hauptstadtkorrespondent (bis 2014), Analyst bei „Der Entscheidende Punkt“",
+  "affiliation": "Freier Journalist (zuvor ARD-Hauptstadtstudio bis 2014; in den 1970er-Jahren SPD/Jusos)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Jessen argumentiert in seinen Gesprächs- und Analyseformaten im Ruhestand (u. a. „Hans Jessen Show“, „Jung & Naiv“) dezidiert sozialstaatlich, kritisiert Vermögensungleichheit, Altersarmut, prekäre Arbeit sowie Pflegenotstände und betont wirtschaftliche Mitbestimmung als Teil von Demokratie (ki […]). Gesellschafts- und demokratiepolitisch vertritt er eine linksliberale, partizipative Grundhaltung, verteidigt Grundrechte und Klimaschutz und warnt scharf vor der AfD als rechtsextremer Gefahr sowie vor einer Aufweichung der Brandmauer (la […]). Da seine aktive SPD-/Juso-Mitgliedschaft in den 1970er-Jahren lag und er heute alle Parteien als unabhängiger Journalist kommentiert, bleibt lr null.",
+  "note": "In den 1970er-Jahren AStA-Vorsitzender an der Universität Hannover sowie Juso- und SPD-Mitglied; während seiner ARD-Karriere überparteilicher Korrespondent.",
+  "verified": [
+   "Langjähriger Fernsehjournalist und Korrespondent im ARD-Hauptstadtstudio bis zum Ruhestand 2014",
+   "In den 1970er-Jahren AStA-Vorsitzender in Hannover und Mitglied bei den Jusos/SPD",
+   "Moderierte 2020–2022 die „Hans Jessen Show“ und analysiert regelmäßig Bundespolitik in „Der Entscheidende Punkt“ bei Jung & Naiv"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Stuft die AfD als rechtsextreme Gefahr für die liberale Demokratie ein und warnt vor jeder Normalisierung oder Erosion der politischen Brandmauer.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://jung-naiv.podigee.io/1148-1-jahr-merz-regierung-der-entscheidende-punkt-mit-albrecht-von-lucke-ulrike-herrman-hans-jessen-tilo-jung"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert soziale Ungleichheit, Altersarmut und Defizite in Pflege und sozialer Sicherung und fordert stärkere wirtschaftliche Mitbestimmung sowie einen handlungsfähigen Sozialstaat.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://forum.jungundnaiv.de/index.php?thread/687-695-politikjournalist-hans-jessen/"
+   }
+  ]
+ },
+ {
+  "person": "steffen_kampeter",
+  "name": "Steffen Kampeter",
+  "identity": "Hauptgeschäftsführer der Bundesvereinigung der Deutschen Arbeitgeberverbände (BDA) seit Juli 2016; langjähriger CDU-Politiker",
+  "affiliation": "CDU (seit 1981); MdB 1990–2016; haushaltspolitischer Sprecher CDU/CSU 2005–2009; Parl. Staatssekretär im BMF 2009–2015; stv. CDU-Landesvorsitzender NRW 2012–2016",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Seit 1981 CDU-Mitglied, 26 Jahre CDU-Bundestagsabgeordneter, Parl. Staatssekretär im Bundesfinanzministerium und stv. CDU-Landesvorsitzender NRW. ki […]: Als ehemaliger Haushaltspolitiker und BDA-Hauptgeschäftsführer (auch 2025/2026) klares wirtschaftsliberales, standort- und konsolidierungsorientiertes Profil – fordert Schuldenbremse, Ausgabendisziplin, Abschaffung der abschlagsfreien Frührente („Rente mit 63“), Begrenzung der Sozialabgaben, Reform des Arbeitszeitgesetzes und Überprüfung des allgemeinen Rechtsanspruchs auf Teilzeit. la null: Kein klares gesellschaftspolitisches Gesamtprofil jenseits wirtschaftsbezogener Forderungen (arbeitsmarktorientierte Fachkräftezuwanderung; Ablehnung des Begriffs „Brandmauer“ in Betrieben aus Rolle als Wirtschaftsverband).",
+  "note": "Rolle als BDA-Hauptgeschäftsführer und CDU-Vita bis 2026 bestätigt. Im Podcast „RONZHEIMER.“ (08/2026) warnte er vor Deindustrialisierung und sorgte mit seiner Distanzierung vom Begriff „Brandmauer“ in Betrieben für mediales Echo. Für la weiterhin keine ausreichende gesellschaftspolitische Basis.",
+  "verified": [
+   "Funktion als BDA-Hauptgeschäftsführer (seit 07/2016) sowie aktive Rolle 2025/2026 über arbeitgeber.de, welt.de und t-online.de bestätigt",
+   "CDU-Mandate (MdB 1990–2016, Parl. Staatssekretär BMF 2009–2015) über Wikipedia, BDA-Vita und Abgeordnetenwatch bestätigt",
+   "Positionen 2025/2026 zu Rente mit 63, Arbeitszeit/Teilzeit, Haushaltsdisziplin und Brandmauer-Debatte im Podcast „RONZHEIMER.“ (08/2026) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Erklärt im Podcast „RONZHEIMER.“, die BDA könne mit dem Begriff „Brandmauer“ in Betrieben wenig anfangen; Arbeitgeberverbände seien Wirtschaftsvertretungen und keine „politische Volkshochschule“, die Beschäftigten Wahlentscheidungen vorschreibe.",
+    "quote": "politische Volkshochschule",
+    "date": "2026-08",
+    "source": "https://www.welt.de/debatte/plus6a79860b35268e5027024106/umgang-mit-der-afd-die-oekonomische-realitaet-ist-staerker-als-die-brandmauer.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Lehnt den Rentenkompromiss zur abschlagsfreien Frührente („Rente mit 63“) als zulasten der jüngeren Generation ab, fordert deren vollständige Abschaffung und warnt vor stark steigenden Rentenbeiträgen.",
+    "quote": "organisierte Reformverschleppung",
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/article6b110e76353db69bd541f123/arbeitgeberverbaende-die-juengeren-zahlen-die-zeche-bda-chef-rechnet-mit-faulem-renten-kompromiss-ab.html"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Plädiert für Haushaltsdisziplin und Schuldenbremse und kritisiert die Sanierung des Bundeshaushalts über Kürzungen von Bundeszuschüssen zulasten der Sozialversicherungs-Beitragszahler.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://arbeitgeber.de/der-bund-saniert-seinen-haushalt-auf-kosten-der-beitragszahler/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert unter dem Leitmotiv „Mehr Arbeit bedeutet mehr Wohlstand“ stärkere Leistungsanreize, eine Reform des Arbeitszeitgesetzes und die Überprüfung des allgemeinen Rechtsanspruchs auf Teilzeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://arbeitgeber.de/teilzeitanspruch-muss-auf-den-pruefstand-wir-muessen-ueber-korrekturen-sprechen/"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Warnt vor Deindustrialisierung und Strukturbruch durch hohe Energiepreise, Bürokratie, Bildungsdefizite und Konkurrenz aus China; wirft der Bundesregierung mangelnde strategische Vision vor.",
+    "quote": "Hier zerbröselt das Geschäftsmodell Deutschland.",
+    "date": "2026-08",
+    "source": "https://podcasts.apple.com/de/podcast/die-job-krise-rast-auf-deutschland-zu-mit-steffen-kampeter/id1700432142?i=1000781141746"
+   }
+  ]
+ },
+ {
+  "person": "hamed_abdel_samad",
+  "name": "Hamed Abdel-Samad",
+  "identity": "Deutsch-ägyptischer Politikwissenschaftler, Historiker, Publizist und Islamkritiker",
+  "affiliation": "Parteiunabhängig (Beirat der Giordano-Bruno-Stiftung seit 2011)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Profilierter Verteidiger von Aufklärung, Säkularismus und Meinungsfreiheit (Beirat der Giordano-Bruno-Stiftung) sowie scharfer Kritiker des politischen Islam und religiösen Fundamentalismus (u. a. Buch „With God on their Side“, 2026). Kritisiert ungesteuerte Migration aus islamisch geprägten Ländern, Parallelgesellschaften und linke Identitätspolitik, lehnt zugleich die AfD und pauschale Hetze gegen Migranten ab und warnt die demokratische Mitte davor, AfD-Rhetorik zu kopieren. Keine profilierte Positionierung auf der Wirtschafts-/Sozialachse. ip […] (Konfidenz hoch): Seit April 2025 nennt Abdel-Samad Israels Vorgehen in Gaza öffentlich Genozid und hält daran fest, präzisiert als \"kultureller Völkermord\" und ethnische Säuberung. Er befürwortet die Haftbefehle des IStGH, fordert ein Ende der Besatzung und einen palästinensischen Staat. Abgemildert wird das durch klare Gegnerschaft zur Hamas und anerkennende Worte über Israel als Land.",
+  "note": "Spannungsfeld zwischen stark säkular-freiheitlicher Aufklärungskritik und ordnungsorientierter Migrations-/Islamismuskritik bei klarer AfD-Abgrenzung; ki mangels Belegen null. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Er verurteilt die Hamas und nennt Israel ein kleines, innovatives, starkes und erfolgreiches Land; früher galt er im proisraelischen Lager als Verbündeter. Eine eigene Aussage zum Irankrieg wurde nicht gefunden.",
+  "verified": [
+   "Politikwissenschaftler, Publizist und Islamkritiker unter Polizeischutz",
+   "Beirat der Giordano-Bruno-Stiftung seit 2011",
+   "Scharfe Kritik an Islamismus, Parallelgesellschaften und linker Identitätspolitik",
+   "Klare Ablehnung der AfD und Warnung vor Nachahmung rechter Rhetorik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die AfD und pauschale Hetze gegen Migranten ab und warnt die demokratische Mitte davor, AfD-Rhetorik zu kopieren.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://hpd.de/artikel/ich-kritisiere-alles-freiheit-im-wege-steht-24484"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Verteidigt kompromisslos Säkularismus, Aufklärung und Meinungsfreiheit; kritisiert religiösen Fundamentalismus ebenso wie linke Identitätspolitik.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://hpd.de/artikel/ich-kritisiere-alles-freiheit-im-wege-steht-24484"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Differenziert im Nahostkonflikt scharf zwischen islamistischen Terrororganisationen wie der Hamas und realpolitischen Dynamiken in der Region.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.giordano-bruno-stiftung.de/meldung/symbolpolitik-allein-genuegt-nicht"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Kritisiert ungesteuerte Massenmigration aus islamisch geprägten Ländern und die Entstehung von Parallelgesellschaften; fordert konsequente Integration bei Einzelfallbetrachtung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.nzz.ch/feuilleton/droht-deutschland-der-ethnische-zerfall-davor-warnt-islamkritiker-abdel-samad-ld.10065190"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Für das Geschehen in Gaza gebe es nur ein Wort: \"Genozid\"; Schande über alle, die das unterstützten oder relativierten.",
+    "quote": null,
+    "date": "2025-04-04",
+    "source": "https://taz.de/Debatte-um-Publizisten/!6077528/"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er nimmt den Genozidbegriff nicht zurück, spricht von ethnischer Säuberung und will Netanjahu vor Gericht sehen.",
+    "quote": null,
+    "date": "2025-06-11",
+    "source": "https://www.juedische-allgemeine.de/israel/es-findet-ein-genozid-statt-israel-muss-sich-gegen-den-terror-der-hamas-wehren/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Er fordert das Ende der Besatzung und einen Plan für einen unabhängigen Palästinenserstaat.",
+    "quote": null,
+    "date": "2025-06-11",
+    "source": "https://www.juedische-allgemeine.de/israel/es-findet-ein-genozid-statt-israel-muss-sich-gegen-den-terror-der-hamas-wehren/"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Im Buch \"Was darf Israel?\" verlangt er laut Rezension, Israel solle aufhören, Nachbarländer anzugreifen, wendet sich aber auch gegen die Hamas.",
+    "quote": null,
+    "date": "2025-09-22",
+    "source": "https://www.perlentaucher.de/buch/hamed-abdel-samad-philipp-peyman-engel/was-darf-israel.html"
+   }
+  ]
+ },
+ {
+  "person": "yonatan_zeigen",
+  "name": "Yonatan Zeigen",
+  "identity": "Israelischer Friedensaktivist, Sozialarbeiter und Pädagoge; Sohn der am 7. Oktober 2023 ermordeten Friedensaktivistin Vivian Silver",
+  "affiliation": "Makom Lekulanu / „A Place For Us All“ (jüdisch-arabische Partei aus dem Umfeld von Standing Together, Kandidat); Parents Circle – Families Forum",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / la […] / ki […]: Zeigen kandidiert für „A Place For Us All“ (Makom Lekulanu, aus Standing Together hervorgegangen) für ein Ende der Besatzung und volle Gleichberechtigung; die soziale Plattform der Partei stützt ki nur schwach.",
+  "note": "Audit 2: ki von […] auf […] zurückgenommen (nur Parteiplattform, keine Eigenaussage).",
+  "verified": [
+   "Israelischer Sozialarbeiter, Mediator und Friedensaktivist; Sohn der am 7. Oktober 2023 in Be'eri ermordeten Friedensaktivistin Vivian Silver",
+   "Kandidat der neuen jüdisch-arabischen linken Partei „A Place For Us All“ (Makom Lekulanu, Umfeld Standing Together)",
+   "Aktiv im Parents Circle – Families Forum und im Umfeld der Konföderationsinitiative „A Land for All“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Kandidiert für die neue jüdisch-arabische Partei „A Place For Us All“ (Makom Lekulanu) für ein sofortiges Kriegsende, die Beendigung der Besatzung und israelisch-palästinensische Partnerschaft.",
+    "quote": null,
+    "date": "2026-06",
+    "source": "https://zenit.org/2026/06/23/jews-and-arabs-running-together-the-response-to-7-october/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Fordert volle rechtliche, nationale und politische Gleichberechtigung jüdischer und palästinensischer Bürger sowie den Schutz demokratischer Grundrechte gegen Israels Rechtsregierung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.nextcenturyfoundation.org/a-place-for-us-all/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Tritt mit der aus Standing Together entstandenen Plattform Makom Lekulanu für soziale Gerechtigkeit, öffentliche Daseinsvorsorge und soziale Gleichstellung statt Kriegs- und Siedlungsausgaben ein.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.nextcenturyfoundation.org/a-place-for-us-all/"
+   }
+  ]
+ },
+ {
+  "person": "leonid_wolkow",
+  "name": "Leonid Wolkow",
+  "identity": "Russischer Oppositionspolitiker im Exil (Litauen seit 2019), IT-Experte; langjähriger Vertrauter Alexej Nawalnys (Wahlkampfleiter 2013/2018), Stabschef von Julia Nawalnaja und politischer Direktor der Antikorruptionsstiftung FBK/ACF (bis 03/2023 FBK-Vorstandsvorsitzender)",
+  "affiliation": "2009 als Unabhängiger in den Stadtrat von Jekaterinburg gewählt; Antikorruptionsstiftung FBK / Team Nawalnaja; in Russland als „ausländischer Agent“ (2022) und „Extremist“ gelistet",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […] (im russischen Kontext, daher Konfidenz niedrig): Gründete Ende 2015/Anfang 2016 die Internet Protection Society (OZI) für digitale Bürgerrechte und gegen staatliche Internetzensur (u. a. Internet Freedom Index, Anti-Zensur-Tools), kämpft für freie Wahlen und gegen Putins autokratisches System und erhielt dafür 2023 den Theodor-Heuss-Preis. Eine Einordnung im deutschen Parteienspektrum (lr) oder zur Wirtschaftspolitik (ki) ist nicht belastbar belegbar.",
+  "note": "Korrektur R1: Die Internet Protection Society gründete Wolkow bereits im Dezember 2015 / Januar 2016 (nicht 2017). Der in R1 als nicht verifiziert vermerkte Fridman-Brief ist bestätigt: Im März 2023 trat er als FBK-Vorstandsvorsitzender zurück, nachdem sein unabgestimmter Brief (Ende 2022) an EU-Chefdiplomat Borrell für die Aufhebung von Sanktionen gegen Michail Fridman bekannt wurde. Verifiziert: Hammer- und Tränengas-Angriff in Vilnius am 12.03.2024 (FBK beschuldigte 09/2024 Leonid Newslin), Fall Kapustin Ende 12/2025 bzw. 01/2026 (ukrainisches Ermittlungsverfahren seit 13.01.2026; nach Prüfung durch den litauischen Geheimdienst VSD entschieden die litauischen Behörden am 29.01.2026, seine Aufenthaltserlaubnis nicht zu widerrufen, werteten den Vorgang aber als klare Warnung), Warnung vor Waffenstillstand 2022 und Ronzheimer-Podcast 12/2025.",
+  "verified": [
+   "Gründung der Internet Protection Society im Dezember 2015 / Januar 2016 verifiziert (Korrektur R1: nicht 2017)",
+   "Fridman-Brief (Ende 2022 an Josep Borrell) und Rücktritt als FBK-Vorstandsvorsitzender im März 2023 bestätigt (in R1 noch unverifiziert)",
+   "Hammer- und Tränengas-Angriff am 12.03.2024 in Vilnius und FBK-Vorwurf gegen Leonid Newslin (09/2024) bestätigt",
+   "Fall Kapustin (geleakte Nachrichten Ende 12/2025, ukrainisches Ermittlungsverfahren ab 13.01.2026; litauische Behörden entschieden am 29.01.2026 nach VSD-Prüfung, seine Aufenthaltserlaubnis nicht zu widerrufen) bestätigt",
+   "Theodor-Heuss-Preis 2023 (Verleihung 05/2023), Warnung gegen vorschnellen Waffenstillstand (07/09 2022) sowie Ronzheimer-Episode (12/2025) bestätigt",
+   "Rolle als Stabschef von Julia Nawalnaja und politischer Direktor der FBK bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Gründete Ende 2015/Anfang 2016 die Internet Protection Society (OZI) zum Schutz digitaler Rechte und gegen staatliche Zensur in Russland (u. a. Internet Freedom Index, VPN-Initiativen) und wurde 2023 mit dem Theodor-Heuss-Preis für seinen Einsatz für Demokratie und Meinungsfreiheit geehrt.",
+    "quote": null,
+    "date": "2023-05",
+    "source": "https://www.theodor-heuss-stiftung.de/theodor-heuss-preis-2023/"
+   },
+   {
+    "index": 1,
+    "topic": "ukraine_russland",
+    "position": "Warnte 2022 wiederholt gegen einen vorschnellen Waffenstillstand oder Diktatfrieden in der Ukraine, da dieser dem Kreml nur Zeit zur Neuformierung verschaffe.",
+    "quote": null,
+    "date": "2022-07",
+    "source": "https://de.wikipedia.org/wiki/Leonid_Michailowitsch_Wolkow"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Bezeichnete Ende Dezember 2025 in geleakten privaten Nachrichten den RDK-Kommandeur Denis Kapustin nach Berichten über dessen (später als inszeniert entlarvten) Tod als „Nazi“ und Geschenk für die Kreml-Propaganda (wofür er sich später entschuldigte); dies führte am 13.01.2026 zu einem ukrainischen Ermittlungsverfahren und einer litauischen Sicherheitsprüfung, nach der Litauen am 29.01.2026 entschied, seine Aufenthaltserlaubnis nicht zu widerrufen.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://meduza.io/en/feature/2026/01/07/he-doesn-t-get-along-with-neo-nazis"
+   }
+  ]
+ },
+ {
+  "person": "dror_etkes",
+  "name": "Dror Etkes",
+  "identity": "Israelischer Menschenrechts- und Anti-Besatzungs-Aktivist, Gründer und Leiter der NGO Kerem Navot zur Erforschung der israelischen Siedlungspolitik",
+  "affiliation": "Kerem Navot (Gründer und Direktor, seit 2012); zuvor Peace Now (2002–2007) und Yesh Din",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Etkes gehört seit über zwei Jahrzehnten zum klar linken, besatzungskritischen Menschenrechtslager Israels und kritisiert auch die traditionelle zionistische Mitte-links-Politik wegen ihrer Mitverantwortung für den Siedlungsbau (lr […]). Mit Peace Now, Yesh Din und seiner NGO Kerem Navot bekämpft er staatlich gestützte Landenteignung, Siedlergewalt und ethnonationalistische Entrechtung im Westjordanland zugunsten universeller Menschen- und Bürgerrechte für Palästinenser (la […]). Zur allgemeinen Wirtschafts-, Steuer- und Sozialstaatspolitik liegen keine eigenständigen programmatischen Positionierungen vor (ki null).",
+  "note": "Eigentumsfragen behandelt Etkes spezifisch im völker- und menschenrechtlichen Kontext palästinensischer Landenteignung unter Besatzung, nicht als allgemeine makroökonomische Programmatik.",
+  "verified": [
+   "Leitete von 2002 bis 2007 das Projekt „Settlement Watch“ bei Peace Now und war danach bei Yesh Din tätig",
+   "Gründete 2012 die israelische NGO Kerem Navot zur kartografischen und juristischen Analyse der Landnahme im Westjordanland",
+   "Veröffentlicht regelmäßig Berichte und Analysen u. a. bei Kerem Navot und +972 Magazine"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert die uneingeschränkte Geltung universeller Menschenrechte und politischer Gleichberechtigung für Palästinenser gegen die israelische Besatzungs- und Siedlerpolitik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.972mag.com/whats-so-threatening-about-human-rights/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Dokumentiert den israelischen Siedlungs- und Außenpostenbau im Westjordanland als systematische staatlich-bürokratische Landenteignung, die eine Zweistaatenlösung faktisch zerstört habe.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.972mag.com/the-man-on-the-heels-of-israels-settlement-enterprise/"
+   }
+  ]
+ },
+ {
+  "person": "hans_werner_sinn",
+  "name": "Hans-Werner Sinn",
+  "identity": "Deutscher Ökonom; Präsident des ifo Instituts (1999–2016), emeritierter Professor für Nationalökonomie und Finanzwissenschaft an der LMU München",
+  "affiliation": "Als Jugendlicher bei den Falken und Ende der 1960er-Jahre SPD-Mitglied (Austritt ca. 1970); seither parteilos",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: über mehr als 25 Jahre konsistent dokumentiertes markt- und angebotsorientiertes Profil – Ideengeber der Agenda 2010 ('aktivierende Sozialhilfe' statt Lohnersatzleistungen, 'Ist Deutschland noch zu retten?' 2003), Mitunterzeichner des 'Hamburger Appells' (Juni 2005) gegen staatliches Deficit Spending, konsequente Ablehnung des gesetzlichen Mindestlohns, Kritik an der Reform der Schuldenbremse und dem 500-Mrd.-Euro-Sondervermögen 2025 ('Wachstum auf Pump') sowie Forderung nach höherem Rentenalter, Bürgergeld-Reform und Deregulierung (2025/2026); begründet den Sozialstaat zugleich ordoliberal als Versicherung gegen Lebensrisiken (daher […], nicht […]+). lr und la bewusst null (keine Parteibindung seit ca. 1970; Migrationskritik primär sozialökonomisch begründet).",
+  "note": "Korrektur R1: Der 'Hamburger Appell' wurde am 30. Juni 2005 (nicht 2004) veröffentlicht und von Sinn mitunterzeichnet; Konfidenz für die allein vergebene Wirtschafts-/Sozialachse ki […] wegen jahrzehntelanger, konsistenter Mehrfach-Primärquellenlage bis Okt. 2026 auf 'hoch' angehoben. Bestätigt: frühe SPD-/Falken-Zugehörigkeit (bis ca. 1970), Kritik an Energiewende ('Zappelstrom'), EU-CO2-Regulierung der Autoindustrie ('Anschlag auf das Herz unserer Industrie', Ronzheimer-Podcast Okt. 2026), Euro-Rettungspolitik/Target-Salden sowie sozialökonomische Migrationsargumente.",
+  "verified": [
+   "Korrektur R1: 'Hamburger Appell' erschien am 30. Juni 2005 (nicht 2004), von Sinn mitunterzeichnet (Wikipedia, boeckler.de, hanswernersinn.de)",
+   "Frühe SPD- und Falken-Mitgliedschaft (späte 1960er-Jahre) sowie spätere Hinwendung zur Marktwirtschaft über hanswernersinn.de und ifo.de bestätigt",
+   "Jahrzehntelange Positionen zu aktivierender Sozialhilfe, Ablehnung des Mindestlohns und ordoliberaler Sozialstaatsbegründung über ifo.de und kas.de bestätigt",
+   "Aktuelle Positionen 2025/2026 gegen Sondervermögen/Schuldenbremse-Aufweichung, für längere Lebensarbeitszeit und gegen EU-CO2-Auflagen (u. a. Ronzheimer-Podcast 10/2026) über hanswernersinn.de, faz.net und bild.de bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Scharfer Kritiker der Energiewende ('Zappelstrom'), des Atomausstiegs sowie strenger EU-CO2-Vorgaben für Autobauer, die er als 'Anschlag auf das Herz unserer Industrie' bezeichnet",
+    "quote": "Anschlag auf das Herz unserer Industrie",
+    "date": "2026-10",
+    "source": "https://www.bild.de/politik/inland/hans-werner-sinn-der-lebensstandard-in-deutschland-wird-sich-deutlich-verringern-6adf43cb44ab625f2110c1b1"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Argumentiert aus finanz- und sozialökonomischer Sicht kritisch zu Anreizwirkungen des Sozialstaats bei Zuwanderung (u. a. 2015 und in der Bürgergeld-Debatte)",
+    "quote": null,
+    "date": "2015",
+    "source": "https://www.spiegel.de/wirtschaft/soziales/hans-werner-sinn-im-faktencheck-wo-die-migrantenrechnung-falsch-ist-a-1010741.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Vertritt das Konzept der 'aktivierenden Sozialhilfe' (Lohnzuschüsse statt Lohnersatzleistungen), fordert höheres Renteneintrittsalter und Bürgergeld-Reformen, begründet den Sozialstaat aber zugleich ordoliberal als Versicherung gegen Lebensrisiken",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.kas.de/documents/252038/253252/Soziale_Marktwirtschaft_sinn.pdf/769d63a0-2b63-f6d9-e484-60d30ca90e80"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die Reform der Schuldenbremse und das 500-Mrd.-Euro-Sondervermögen (2025) als schuldenfinanziertes 'Wachstum auf Pump', das die Bonität gefährde; Investitionen seien primär Aufgabe der Privatwirtschaft",
+    "quote": "Wachstum auf Pump",
+    "date": "2026-10",
+    "source": "https://www.bild.de/politik/inland/hans-werner-sinn-der-lebensstandard-in-deutschland-wird-sich-deutlich-verringern-6adf43cb44ab625f2110c1b1"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Lehnt den gesetzlichen Mindestlohn als schädlich für einfache Arbeitsplätze ab, unterzeichnete 2005 den 'Hamburger Appell' für Arbeitsmarktreformen und fordert 2026 Abbau von Regulierungen und Lieferkettenauflagen",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://www.bild.de/politik/inland/hans-werner-sinn-der-lebensstandard-in-deutschland-wird-sich-deutlich-verringern-6adf43cb44ab625f2110c1b1"
+   }
+  ]
+ }
+]

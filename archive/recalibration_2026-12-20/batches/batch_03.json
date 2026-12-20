@@ -1,0 +1,465 @@
+[
+ {
+  "person": "wolfgang_bosbach",
+  "name": "Wolfgang Bosbach",
+  "identity": "CDU-Politiker, ehem. Bundestagsabgeordneter (1994–2017) und Innenausschussvorsitzender (2009–2015), heute Publizist und Podcaster ('Dreimal freie Meinung')",
+  "affiliation": "CDU (seit 1972); MdB 1994–2017; stellv. Unionsfraktionsvorsitzender 2000–2009; Vorsitzender Innenausschuss 2009–2015; Berliner Kreis; kein Amt mehr seit 2017",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger konservativer CDU-Spitzenpolitiker (MdB 1994–2017, Berliner Kreis). ki […]: Stimmte gegen EFSF-Erweiterung (2011) und Griechenland-Hilfen ('Transferunion'), mahnt 2025/2026 Haushaltsdisziplin an, kritisiert große Schuldenpakete vor Koalitionsverhandlungen und warnt vor wirtschaftlicher Stagnation sowie explodierenden Sozialversicherungskosten. la […]: Langjähriger Innenpolitiker mit klar ordnungsorientiertem, wertkonservativem Kurs: kritisiert Überforderung bei Migration, fordert strengere Grenzkontrollen und konsequentere Abschiebungen (2025) und lehnte im Juli 2025 die Verfassungsrichter-Kandidatin Frauke Brosius-Gersdorf aus Gründen des Lebensschutzes ab; hält zugleich strikt an der Brandmauer zur AfD fest.",
+  "note": "Zog sich 2017 u. a. wegen Merkels Flüchtlingspolitik aus dem Bundestag zurück; Tochter Caroline Bosbach ist seit 2025 CDU-MdB. Moderiert mit Hans-Ulrich Jörges und Christian Rach den Podcast 'Dreimal freie Meinung'. Kritisierte im Juli 2025 den Umgang der Unionsführung unter Friedrich Merz mit der Nominierung von Frauke Brosius-Gersdorf.",
+  "verified": [
+   "Podcast 'Dreimal freie Meinung' (mit Hans-Ulrich Jörges und Christian Rach) sowie Bundestagsmandat der Tochter Caroline Bosbach (CDU, seit 2025) bestätigt (Apple Podcasts, CDU Rhein-Berg)",
+   "Ablehnung der Verfassungsrichter-Kandidatin Frauke Brosius-Gersdorf im Juli 2025 mit Verweis auf Lebensschutz und das 'C' in der CDU bestätigt (Die Tagespost, CDU Rhein-Berg)",
+   "Aktuelle Positionen 2024–2026 zu strikter AfD-Brandmauer, härterem Migrationskurs/Abschiebungen, Haushaltsdisziplin und Sozialreformen bestätigt (WELT, Focus, Die Tagespost)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Schließt jede Koalition oder Annäherung der Union an die AfD kategorisch aus; ein 'Heranpirschen' schade der CDU/CSU, während er ein AfD-Verbotsverfahren rechtlich wie politisch für hochriskant hält.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video68efe1930dc4b85759d38a90/bosbach-zur-afd-brandmauer-nicht-obwohl-ich-konservativ-bin-sondern-weil-ich-es-bin.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnte im Juli 2025 die SPD-Kandidatin Frauke Brosius-Gersdorf für das Bundesverfassungsgericht ab, da ihre Positionen zum Lebensschutz mit konservativen Grundwerten und dem 'C' der CDU unvereinbar seien.",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://www.die-tagespost.de/politik/bosbach-stille-der-kirchen-ist-beaengstigend-art-265253"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert eine Überforderung der Aufnahme- und Integrationskapazitäten, befürwortet strengere Grenzkontrollen sowie konsequentere Abschiebungen Ausreisepflichtiger und warf Kirchen Anfang 2025 eine Übermoralisierung vor.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video6a859c6ae532e82cc4f2a756/gescheiterte-abschiebungen-der-sockel-der-grundsaetzlich-ausreisepflichtigen-ist-groesser-geworden.html"
+   },
+   {
+    "index": 3,
+    "topic": "nato_bundeswehr",
+    "position": "Sieht angesichts geopolitischer und transatlantischer Unsicherheiten dringenden Handlungsbedarf bei der Erhöhung der deutschen Verteidigungsausgaben.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/finanzen/finanz-news/infrastrukturpaket-von-union-und-spd-habe-ein-problem-damit-an-merz-schuldenpaket-stoert-cdu-bosbach-ein-detail_id_260756253.html"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Mahnt Haushaltsdisziplin an und kritisierte 2025 große Schuldenpakete vor Koalitionsverhandlungen, zeigt jedoch Verständnis für punktuelle Anpassungen der Schuldenbremse auf Länderebene.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/finanzen/finanz-news/infrastrukturpaket-von-union-und-spd-habe-ein-problem-damit-an-merz-schuldenpaket-stoert-cdu-bosbach-ein-detail_id_260756253.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Warnt vor wirtschaftlicher Stagnation, strukturellen Standortproblemen und explodierenden Sozialversicherungskosten und fordert überfällige, auch unpopuläre Reformen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article6a1d32b9fbaeffae77069254/wolfgang-bosbach-ich-glaube-daran-nicht-mehr-aus-einem-ganz-einfachen-grund-sagt-cdu-politiker-ueber-reformen.html"
+   }
+  ]
+ },
+ {
+  "person": "christoph_werner",
+  "name": "Christoph Werner",
+  "identity": "Deutscher Unternehmer; Vorsitzender der Geschäftsführung von dm-drogerie markt (seit 2019); ältester Sohn des dm-Gründers Götz W. Werner",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (gemischtes, eigenständiges Profil): Einerseits deutliche wirtschaftsliberale Kritik an staatlicher Überregulierung und Bürokratie (EU-Lieferkettengesetz als 'Holzweg'/'übergriffig', Kritik am Standort-Reformstau 2024–2026); andererseits aktive Befürwortung eines bedingungslosen Grundeinkommens (bGE) zur Stärkung von Selbstbestimmung und als Antwort auf KI-bedingten Arbeitsmarktwandel (in Anknüpfung an seinen Vater Götz W. Werner). Keine Parteibindung und keine belastbaren Belege für lr oder la.",
+  "note": "Korrektur R1: ki von […] auf […] angepasst, da Werner neben seiner Kritik an Bürokratie und EU-Lieferkettengesetz auch das bedingungslose Grundeinkommen (bGE) befürwortet, was eine rein marktorientierte (+1) Einordnung nicht trägt; Konfidenz bleibt wegen des unkonventionellen, parteiunabhängigen Profils niedrig. Kontroversen 2025/2026 um AfD-Gesprächsbereitschaft von Verbänden und Campact-Boykott-/Werbeentzugskampagnen gegen dm sind als Stances dokumentiert.",
+  "verified": [
+   "Kritik am EU-Lieferkettengesetz ('Holzweg') und Forderung nach Bürokratieabbau (2024–2026) über Wikipedia und Ludwig-Erhard-Stiftung bestätigt",
+   "Korrektur R1: Aktive Befürwortung des bedingungslosen Grundeinkommens (bGE, u. a. mit Blick auf KI und Selbstbestimmung) über dm.de, Wikipedia und Focus nachrecherchiert; ki entsprechend von […] auf 0 korrigiert",
+   "Debatte Nov./Dez. 2025 um Verband der Familienunternehmer (dm bereits Monate zuvor ausgetreten), AfD-Dialog und Campact-Boykottaufrufe sowie 2026-Kontroverse um Werbeverbote auf YouTube-Kanälen über Berliner Zeitung, Spiegel und Welt bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt Positionen der AfD ab, verteidigt aber den demokratischen Dialog mit gewählten Parlamentariern aller Bundestagsparteien gegen pauschale Ausgrenzung; stellte zugleich klar, dass dm bereits zuvor aus dem Verband der Familienunternehmer ausgetreten war.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.berliner-zeitung.de/article/drogeriekettenchef-berichtet-von-angriffen-und-drohungen-ich-lasse-mich-nicht-unter-druck-setzen-10008900"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Weist Boykott- und Werbeentzugskampagnen der NGO Campact (u. a. gegen bestimmte YouTube-Kanäle) zurück und betont, sich von Aktivisten nicht unter Druck setzen zu lassen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/plus6a8da10cd8b561d61897174a/dm-drogerie-chef-werner-gegen-campact-ich-lasse-mich-von-einer-ngo-nicht-verhoeren-und-bedrohen.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Befürwortet das bedingungslose Grundeinkommen (bGE) zur Stärkung von Selbstbestimmung und Arbeitsbereitschaft sowie als Antwort auf KI-bedingten Arbeitsmarktwandel, statt sanktionsbehaftetem Bürgergeld.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://newsroom.dm.de/news/christoph-werner-bedingungsloses-grundeinkommen-staerkt-arbeitsbereitschaft-und-selbstbestimmung-496603"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert das EU-Lieferkettengesetz als 'Holzweg' bzw. Überregulierung und fordert einen radikalen Abbau von Bürokratie und Reformstau am Wirtschaftsstandort Deutschland.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.ludwig-erhard.de/lesetipp-ich-erlebe-bei-behoerden-wirklich-handwerkliche-unzulaenglichkeiten-interview-mit-dm-chef-christoph-werner/"
+   }
+  ]
+ },
+ {
+  "person": "manon_garcia",
+  "name": "Manon Garcia",
+  "identity": "Französische Philosophin und Sachbuchautorin, Professorin für Praktische Philosophie an der Freien Universität Berlin",
+  "affiliation": "Freie Universität Berlin (Professorin für Praktische Philosophie, seit 2022)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Manon Garcia vertritt in ihren international rezipierten Büchern („Wir werden nicht unterwürfig geboren“, „Das Gespräch der Geschlechter“, „Living with Men“ zum Pelicot-Prozess) eine klar linke, emanzipatorisch-feministische Sozial- und Moralphilosophie in der Tradition Simone de Beauvoirs (lr […]). Gesellschafts- und rechtspolitisch kämpft sie gegen patriarchale Herrschaftsstrukturen, sexualisierte Gewalt und Vergewaltigungskultur und fordert eine tiefgreifende Reform von Sexualethik und Justiz hin zu echter wechselseitiger Autonomie (la […]). Zugleich kritisiert sie die Verschränkung patriarchaler Unterordnung mit neoliberaler Vertrags- und Arbeitsmarktlogik und entwirft Leitlinien einer feministischen Politik der Arbeit und materiellen Gleichstellung (ki […]).",
+  "note": "Parteipolitisch ungebundene Philosophin, deren Werk jedoch explizit normativ in die Debatten um Patriarchat, Sexualstrafrecht, Sorgearbeit und soziale Herrschaftsverhältnisse eingreift.",
+  "verified": [
+   "Professorin für Praktische Philosophie an der Freien Universität Berlin (zuvor Stationen an Harvard, University of Chicago und Yale)",
+   "Autorin von „On ne naît pas soumise, on le devient“ (2018), „La Conversation des sexes“ (2021) und einem Buch über den Pelicot-Prozess in Avignon (2025)",
+   "Gast bei Jung & Naiv #820 (April 2026) über männliche Gewalt und Patriarchat"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert ein rein vertragsförmiges Verständnis sexueller Zustimmung („Consent as Permission“) als unzureichend und plädiert in Recht und Ethik für echte wechselseitige Autonomie auf Augenhöhe.",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.hup.harvard.edu/file/feeds/PDF/9780674279131_sample.pdf"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Analysiert anhand des Pelicot-Prozesses männliche sexualisierte Gewalt nicht als Tat einzelner „Monster“, sondern als strukturelle Folge alltäglicher patriarchaler Sozialisation und Anspruchsmentalität.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.theguardian.com/world/2025/oct/13/these-men-think-theyve-done-nothing-wrong-philosopher-tried-understand-gisele-pelicot-rapists"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Zeigt, wie ökonomische Ungleichheit, unbezahlte Sorgearbeit und neoliberale Vertragslogik weibliche Unterordnung strukturell erzwingen, und fordert eine feministische Neuordnung der Arbeits- und Sozialpolitik.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.manon-garcia.com/public-philosophy-1"
+   }
+  ]
+ },
+ {
+  "person": "sophie_marie_schulz",
+  "name": "Sophie-Marie Schulz",
+  "identity": "Journalistin, bis Dez. 2026 Politik-Ressortleiterin der Berliner Zeitung; ab Dez. 2026 Regierungssprecherin der AfD-geführten Landesregierung in Sachsen-Anhalt unter Ulrich Siegmund",
+  "affiliation": "Staatskanzlei Sachsen-Anhalt (AfD-Landesregierung, ab Dez. 2026; zuvor Berliner Zeitung)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "Wechselte im Dezember 2026 von der Leitung des Politikressorts der Berliner Zeitung als Regierungssprecherin in die von AfD-Ministerpräsident Ulrich Siegmund geführte Staatskanzlei Sachsen-Anhalt, woraufhin die Berliner Zeitung sie sofort freistellte. Zuvor kritisierte sie in Gastbeiträgen für die EMMA (Mai/Juli 2026) identitätspolitische Strömungen im modernen Feminismus.",
+  "note": "Einordnung auf lr beruht primär auf der Übernahme des politischen Spitzenamts als Regierungssprecherin einer AfD-Landesregierung im Dez. 2026; eigenständige wirtschafts- oder ordnungspolitische Positionen sind bislang kaum dokumentiert (ki/la daher null).",
+  "verified": [
+   "Politik-Ressortleiterin Berliner Zeitung (Okt. 2025 bis Dez. 2026)",
+   "Wechsel als Regierungssprecherin in die Staatskanzlei Sachsen-Anhalt unter Ulrich Siegmund (AfD) im Dez. 2026",
+   "EMMA-Gastbeiträge mit Kritik an Identitätsfeminismus (2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Übernahm im Dezember 2026 das Amt der Regierungssprecherin der AfD-geführten Landesregierung in Sachsen-Anhalt unter Ulrich Siegmund.",
+    "quote": null,
+    "date": "2026-12",
+    "source": "https://www.juedische-allgemeine.de/politik/journalistin-der-berliner-zeitung-wird-siegmund-sprecherin/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisierte in EMMA-Gastbeiträgen identitätspolitische Abgrenzungen und Betroffenheitshierarchien im modernen Feminismus.",
+    "quote": null,
+    "date": "2026-05",
+    "source": "https://www.emma.de/artikel/der-neue-feminismus-berlin-342443"
+   }
+  ]
+ },
+ {
+  "person": "joerg_kachelmann",
+  "name": "Jörg Kachelmann",
+  "identity": "Deutsch-schweizerischer Meteorologe, Unternehmer und Moderator",
+  "affiliation": "Laut Appenzeller Zeitung (2011, zitiert auf Wikipedia) Mitglied der Schweizer CVP (heute Die Mitte); aktueller Mitgliedschaftsstatus nicht belegt",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Einziger parteipolitischer Anhaltspunkt ist die berichtete Mitgliedschaft in der Schweizer Mitte-Partei CVP (heute Die Mitte, Stand 2011; aktueller Status unbestätigt). Daneben tritt er öffentlich scharf gegen die AfD und Rechtsextremismus auf (bezeichnet die AfD u. a. als „FaschistInnen“ und sagte 03/2025 einen Vortrag in Thüringen nach Gewalt- und Morddrohungen ab), was jedoch allein nicht eindeutig links oder rechts verortet. Für ki und la liegen keine belastbaren eigenen Positionen vor.",
+  "note": "Vertritt klar den wissenschaftlichen Konsens zum menschengemachten Klimawandel, kritisiert aber im Podcast „RONZHEIMER.“ (08/2026) scharf Deutschlands mangelnde Hitzevorsorge (u. a. Ablehnung von solarbetriebenen Klimaanlagen) sowie Medien und Politik für aus seiner Sicht physikalisch fehlerhafte Darstellungen von Dürren und Waldbränden (menschliche Brandursachen). R1-Quelle apollo-news.net durch seriöse Leitmedien (WELT, Berliner Zeitung, BILD, KStA, t-online) ersetzt. Wegen der veralteten CVP-Angabe (2011) bleibt lr […] bei niedriger Konfidenz.",
+  "verified": [
+   "CVP-Mitgliedschaft weiterhin nur über Wikipedia-Verweis auf Appenzeller Zeitung (2011) auffindbar; kein aktueller Beleg für aktive Parteimitgliedschaft",
+   "Scharfe Anti-AfD-Positionierung sowie Vortragsabsage in Thüringen (03/2025) wegen Morddrohungen über BILD und Berliner Zeitung bestätigt",
+   "Klimawandel- und Hitzevorsorge-Positionen aus dem Podcast „RONZHEIMER.“ (08/2026) über WELT, KStA und t-online verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Positioniert sich öffentlich kompromisslos gegen die AfD (bezeichnet sie u. a. als rechtsextrem bzw. „FaschistInnen“), begründet seine Einmischung aus der Schweiz mit der Gefahr eines Rechtsrucks im Nachbarland und sagte im März 2025 einen Vortrag in Thüringen nach Gewalt- und Morddrohungen ab.",
+    "quote": null,
+    "date": "2025-03",
+    "source": "https://www.bild.de/regional/thueringen/nach-morddrohungen-kachelmann-sagt-vortrag-in-thueringen-ab-67c585b08f96ab2d6ca95d72"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Bestätigt den menschengemachten Klimawandel eindeutig, kritisiert aber Deutschlands mangelnde Hitzevorsorge und fehlende Klimatisierung in Schulen, Krankenhäusern und Pflegeheimen scharf und wirbt für solarbetriebene Klimaanlagen als Lebensschutz.",
+    "quote": "Es ist anders halt nicht erklärbar. Wir heizen halt die Atmosphäre auf.",
+    "date": "2026-08",
+    "source": "https://www.welt.de/vermischtes/article6a7eba892ea28efdb2790ff2/wetterexperte-kachelmann-ueber-deutschland-ihr-seid-einfach-ein-durchgeknalltes-land.html"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Kritisiert verkürzte Medien- und Politikdebatten zu Extremwetter: unterscheidet physikalisch zwischen Hitze und Dürre (Regenmangel) und betont, dass Waldbrände fast ausschließlich durch menschliches Verschulden (Fahrlässigkeit oder Brandstiftung) bei Trockenheit entstehen.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://www.ksta.de/panorama/joerg-kachelmann-kritisiert-toedliche-hitzetipps-und-schimpft-auf-koeln-1349729"
+   }
+  ]
+ },
+ {
+  "person": "marie_hoffmann",
+  "name": "Marie Hoffmann",
+  "identity": "Deutsche Landwirtin (Kreis Soest / Soester Börde, NRW), Agrarwissenschaftlerin (M.Sc.) und reichweitenstarke Agrarinfluencerin; zeitweise Mitarbeiterin im Deutschen Bundestag",
+  "affiliation": "CDU-Mitglied (laut FAZ und weiteren Berichten); vernetzt im CDU-/Junge-Union-Umfeld (u.a. Gast im CDU-Podcast von Carsten Linnemann, Porträt der JU NRW, Austausch mit Friedrich Merz und Hendrik Wüst), tritt in ihrer Agrarkommunikation jedoch nach eigener Darstellung sach- und parteiunabhängig auf",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Belegte CDU-Mitgliedschaft (u.a. FAZ) und Vernetzung im CDU-/Junge-Union-Umfeld (u.a. Auftritt im CDU-Podcast von Carsten Linnemann). Kein Parteiamt oder Mandat; agrarpolitische Positionen (Forderung nach Erhalt der Agrardiesel-Subventionen bei gleichzeitiger Bürokratiekritik) sind für ki zu ambivalent.",
+  "note": "Korrektur R1: Identität, agrarpolitisches Engagement und CDU-Mitgliedschaft nachrecherchiert; daher von n.e. auf lr […] (Konfidenz 'niedrig', da kein Parteiamt/Mandat und überwiegend agrarpolitische Ein-Themen-Profilierung) geändert.",
+  "verified": [
+   "Identität als Landwirtin im Kreis Soest, Agrarwissenschaftlerin und Agrarinfluencerin verifiziert",
+   "CDU-Mitgliedschaft (FAZ) sowie politische Vernetzung im CDU-/JU-Umfeld (u.a. Carsten Linnemann Podcast, JU NRW) verifiziert",
+   "Mitinitiierung der Agrardiesel-Petition und Auftritt im Petitionsausschuss des Bundestags (Jan. 2024) verifiziert",
+   "Abgrenzung gegen Rechtsextreme während der Bauernproteste 2024 dokumentiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Positionierte sich während der Bauernproteste unmissverständlich gegen eine Vereinnahmung durch Rechtsextreme und rief zur klaren Distanzierung auf.",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.oekoreich.com/medium/baeuerin-ruft-auf-lasst-uns-gemeinsam-gegen-rechts-aufstehen"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Wirbt für moderne, technologieoffene und regenerative Landwirtschaft sowie Tierwohl im Ausgleich mit wirtschaftlicher Tragfähigkeit der Betriebe.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschland.de/de/topic/wirtschaft/marie-hoffmann-agrar-influencerin"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Mitinitiatorin einer Bundestagspetition zum Erhalt der Agrardieselrückvergütung; warnte im Petitionsausschuss vor den wirtschaftlichen Folgen für Betriebe und kritisiert übermäßige Bürokratie sowie praxisferne Vorgaben.",
+    "quote": null,
+    "date": "2024-01",
+    "source": "https://www.bundestag.de/dokumente/textarchiv/2024/kw03-pa-petitionen-agrardiesel-985334"
+   }
+  ]
+ },
+ {
+  "person": "michel_friedman",
+  "name": "Michel Friedman",
+  "identity": "Publizist, Philosoph, Jurist und Moderator; früherer CDU-Politiker (1983–Jan. 2025) und stellv. Vorsitzender des Zentralrats der Juden in Deutschland (2000–2003)",
+  "affiliation": "CDU 1983–Jan. 2025 (Austritt nach Bundestagsabstimmung über Unions-Migrationsantrag mit AfD-Stimmen); CDU-Bundesvorstand 1994–1996; Stadtverordneter Frankfurt 1984–1997; seither parteilos, tritt 2026 wiederholt als Gastredner bei Veranstaltungen und Wahlkampfauftritten von Bündnis 90/Die Grünen auf (kein Parteimitglied)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr ([…]): Über vier Jahrzehnte CDU-Mitglied (inkl. Bundesvorstand), Austritt Ende Januar 2025 nach Abstimmung der Union mit AfD-Stimmen, seither parteiloser Gastredner bei Veranstaltungen und im Wahlkampf der Grünen – Verortung in der politischen Mitte mit leichter Tendenz nach links. la ([…]): Organisierte 2015 eine große Willkommensveranstaltung für Geflüchtete in der Frankfurter Paulskirche, verurteilte den Unions-Asylantrag vom Jan. 2025 als folgenschweren Tabubruch und tritt dezidiert für Menschenwürde, Minderheitenrechte und eine wehrhafte liberale Demokratie ein.",
+  "note": "Präzisierung zu R1: Friedman betont, kein Mitglied der Grünen zu sein, tritt aber nach seinem CDU-Austritt (01/2025) u. a. 2026 wiederholt als prominenter Gastredner bei den Grünen auf (Neujahrsempfang Hamburg, Parteikongress 05/2026, Wahlkampf Mecklenburg-Vorpommern 09/2026). ki nicht belegt. Scharfer AfD-Kritiker ('Partei des Hasses', offen für AfD-Verbotsverfahren); sprach 2026 zum 70. Geburtstag im Ronzheimer-Podcast über Demokratie, Freiheit und Antisemitismus.",
+  "verified": [
+   "CDU-Austritt Ende Januar 2025 wegen Abstimmung über Unions-Asylantrag mit AfD-Stimmen bestätigt (Spiegel, taz, Wikipedia)",
+   "Auftritte als parteiloser Gastredner bei Bündnis 90/Die Grünen 2026 (Hamburg, Parteikongress 05/2026, Wahlkampf MV 09/2026) bestätigt (Spiegel, Tagesspiegel, Jüdische Allgemeine)",
+   "Willkommensveranstaltung 2015 in der Frankfurter Paulskirche ('Frankfurt hilft. Herzlich willkommen.') sowie scharfe AfD-Kritik und Unterstützung der AfD-Verbotsdebatte bestätigt",
+   "Ronzheimer-Podcast-Auftritt 2026 zum 70. Geburtstag über Freiheit, Menschenwürde und Antisemitismus bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Bezeichnet die AfD als „Partei des Hasses“, lehnt jede parlamentarische Zusammenarbeit ab, trat wegen der Unions-Abstimmung mit AfD-Stimmen im Januar 2025 aus der CDU aus und unterstützt Debatten über ein AfD-Verbotsverfahren.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://www.spiegel.de/politik/deutschland/michel-friedman-juedischer-publizist-tritt-nach-40-jahren-aus-cdu-aus-wegen-afd-abstimmung-a-bd01389f-5b8b-4fb2-9ecb-17d3106108b4"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Warnt im Ronzheimer-Podcast 2026 vor wachsendem Antisemitismus, gesellschaftlicher Polarisierung und einer Gefährdung von Freiheit, Menschenwürde und jüdischem Leben in Deutschland.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://podcasts.apple.com/tr/podcast/was-mir-an-deutschland-angst-macht-mit-michel-friedman/id1700432142?i=1000752044458&l=tr"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Organisierte 2015 mit Johnny Klinke die Willkommensveranstaltung „Frankfurt hilft. Herzlich willkommen.“ für Geflüchtete in der Paulskirche und verurteilte den Unions-Asylantrag vom Januar 2025 scharf.",
+    "quote": null,
+    "date": "2015",
+    "source": "https://rheinmainkultur.de/frankfurt-hilft-grosses-buntes-fest-fuer-fluechtlinge-und-helfer-in-der-paulskirche-am-1-november-2015/"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Tritt nach über 40 Jahren CDU-Mitgliedschaft (Austritt 01/2025) als Parteiloser 2026 wiederholt als Gastredner bei Veranstaltungen und im Wahlkampf der Grünen auf, um für die demokratischen Parteien zu werben.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.spiegel.de/politik/deutschland/michel-friedman-moderator-und-ex-cdu-mitglied-wirbt-im-wahlkampf-fuer-die-gruenen-in-mv-a-075dcb67-b439-4ee1-803d-0be38aaa4b07"
+   }
+  ]
+ },
+ {
+  "person": "steffi_lemke",
+  "name": "Steffi Lemke",
+  "identity": "Deutsche Politikerin (Bündnis 90/Die Grünen); Bundesumweltministerin (2021–2025), MdB",
+  "affiliation": "Bündnis 90/Die Grünen; Bundesministerin für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz (2021–2025); MdB",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / la […]: grüne Politikerin mit klar sozialliberalem, ökologisch-progressivem Profil, starkem Fokus auf Demokratie, Bürgerrechte, Minderheitenschutz und Klimagerechtigkeit. ki […]: befürwortet aktive staatliche Regulierung und Investitionen für Umwelt-/Klima-/Verbraucherschutz und sozial gerechte Transformation (Klimageld, Förderpolitik, Naturschutzprogramme). Hohe Sicherheit durch langjährige Spitzenämter.",
+  "note": "Nationale deutsche Einordnung. Werte spiegeln grünes Regierungsprofil (ökologisch-sozial, bürgerrechtlich-liberal).",
+  "verified": [
+   "Bündnis 90/Die Grünen, MdB",
+   "Bundesumweltministerin 2021–2025",
+   "Langjährige grüne Politikerin (u. a. Politische Geschäftsführerin der Grünen 2002–2013)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verbindet Umweltpolitik mit demokratischen, inklusiven und rechtsstaatlichen Prinzipien und betont Schutz von Minderheiten und zivilgesellschaftlicher Beteiligung.",
+    "quote": "Wir setzen uns für Demokratie, Freiheit, den Schutz von Minderheiten und Gerechtigkeit, Umwelt- und Klimaschutz ein.",
+    "date": "2024-08-24",
+    "source": "https://www.tagesspiegel.de/politik/die-bundes-umweltministerin-im-gesprach-bis-mitte-des-jahrhunderts-mussen-und-konnen-wir-ein-endlager-finden-12246401.html"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Setzt auf starken staatlichen Natur- und Klimaschutz, Ausbau erneuerbarer Energien und öffentlich finanzierte Transformationsprogramme für ökologische Modernisierung.",
+    "quote": "Deshalb muss man \"Natürlichen Klimaschutz\" groß denken.",
+    "date": "2025-05-17",
+    "source": "https://www.n-tv.de/politik/Steffi-Lemke-geht-es-der-Umwelt-nach-Ihrer-Amtszeit-Klima-Labor-article25769576.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Unterstützt eine menschenrechts- und integrationsorientierte Migrationspolitik mit fairen Verfahren und Schutz für Geflüchtete.",
+    "quote": "Es gilt, Migration vorausschauend und realistisch zu gestalten.",
+    "date": "2024-2025",
+    "source": "https://www.gruene-bundestag.de/wir-im-bundestag/unsere-fraktion/fachbereiche-und-arbeitsgruppen/"
+   }
+  ]
+ },
+ {
+  "person": "johannes_hillje",
+  "name": "Johannes Hillje",
+  "identity": "Politik- und Kommunikationsberater, Politikwissenschaftler (Dr.) und Autor (u. a. „Propaganda 4.0“, „Das ‚Wir‘ der AfD“, „Mehr Emotionen wagen“, 2025)",
+  "affiliation": "Keine Parteimitgliedschaft belegt; 2014 Wahlkampfmanager der Europäischen Grünen Partei (Europawahl); laut SPIEGEL Berater im Umfeld/Wahlkampf der Grünen 2025; berät darüber hinaus parteiübergreifend (u. a. parteinahe Stiftungen wie Heinrich-Böll-Stiftung sowie Gliederungen von Grünen, SPD und FDP)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Wiederholte strategische Wahlkampf-Tätigkeit für die Grünen (Wahlkampfmanager Europäische Grüne 2014; laut SPIEGEL Beratung im Bundestagswahlkampf 2025) sowie enge Zusammenarbeit mit der Heinrich-Böll-Stiftung und dem Progressiven Zentrum. Einschränkung: Keine Parteimitgliedschaft belegt, zudem Beratung für SPD- und FDP-Gliederungen; eigene Positionen zu Wirtschaft (ki) und detaillierter Gesellschafts-/Sicherheitspolitik (la) jenseits von Populismus- und Kommunikationsanalyse nicht belastbar dokumentiert.",
+  "note": "Im Podcast „RONZHEIMER.“ (22.08.2026) stritt er mit Jan Fleischhauer über eine mögliche AfD-Regierungsbeteiligung in Sachsen-Anhalt und warnte eindringlich vor den Folgen. Die Gegenüberstellung zum „konservativen“ Fleischhauer ist redaktionelles Framing und kein eigener Beleg. Wegen fehlender Parteimitgliedschaft und mandatsübergreifender Beratung bleibt die Konfidenz niedrig.",
+  "verified": [
+   "Tätigkeit als Wahlkampfmanager der Europäischen Grünen (2014) und Beraterrolle im Grünen-Kontext 2025 (laut SPIEGEL/Wikipedia) bestätigt; keine Parteimitgliedschaft belegt",
+   "RONZHEIMER.-Streitgespräch mit Jan Fleischhauer (22.08.2026) zur Landtagswahl Sachsen-Anhalt und AfD-Regierungsbeteiligung verifiziert",
+   "Buch „Mehr Emotionen wagen“ (2025) und Analysen zur AfD-Kommunikation über johanneshillje.de, Blätter und Vorwärts verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt im Streitgespräch mit Jan Fleischhauer im Podcast „RONZHEIMER.“ eindringlich vor den gesellschaftlichen und wirtschaftlichen Folgen einer AfD-Regierungsbeteiligung in Sachsen-Anhalt und lehnt ein Regierenlassen der AfD ab.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://ronzheimer.podigee.io/815-streit-was-wenn-die-afd-regiert-jan-fleischhauer-vs-johannes-hillje"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Plädiert in „Mehr Emotionen wagen“ (2025) dafür, dass demokratische Parteien Populisten nicht das Monopol auf Emotionen überlassen, sondern jenseits bloßer Technokratie positive Zukunftsbilder und Hoffnung vermitteln.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://johanneshillje.de/blog/buecher/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Warnt demokratische Parteien davor, das migrationspolitische Framing der AfD zu übernehmen, da dies rechtspopulistische Narrative normalisiere und das Original stärke; plädiert für eine eigenständige Haltung zwischen Humanität und Ordnung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.blaetter.de/autoren/johannes-hillje"
+   }
+  ]
+ },
+ {
+  "person": "jean_asselborn",
+  "name": "Jean Asselborn",
+  "identity": "Luxemburgischer Politiker (LSAP) und ehemaliger Außen- sowie Migrationsminister Luxemburgs (2004–2023)",
+  "affiliation": "LSAP – Lëtzebuerger Sozialistesch Aarbechterpartei (Außen- und Migrationsminister Luxemburgs 2004–2023; Vizepremierminister 2004–2013)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als langjähriger sozialdemokratischer Außen- und Migrationsminister der LSAP mit gewerkschaftlichen Wurzeln steht Asselborn für eine klassisch europäische Sozialdemokratie (lr […]) sowie den Schutz von Arbeitnehmerrechten, Wohlfahrtsstaat und einem sozialen Europa (ki […]). Besonders profiliert ist sein stark linksliberales, menschen- und völkerrechtliches Engagement für eine solidarische EU-Flüchtlingsaufnahme gegen Abschottung, für harte Rechtsstaatsauflagen gegenüber illiberalen EU-Regierungen und für das Völkerrecht im Nahostkonflikt (la […]).",
+  "note": "Dienstältester Außenminister der EU bei seinem Ausscheiden aus der Regierung im November 2023; leicht linksliberaler und migrationspolitisch offener profiliert als der deutsche SPD-Anker Lars Klingbeil.",
+  "verified": [
+   "Amtierte von Juli 2004 bis November 2023 als Minister für auswärtige und europäische Angelegenheiten (sowie für Immigration und Asyl) Luxemburgs",
+   "War von 2004 bis 2013 Vizepremierminister Luxemburgs und zuvor Parteivorsitzender der sozialdemokratischen LSAP (1997–2004)",
+   "Setzte sich über Jahre für verbindliche EU-Flüchtlingsverteilung, Rechtsstaatskonditionalität und eine Zwei-Staaten-Lösung in Nahost ein"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Verteidigt die europäische Integration und verlangt konsequente finanzielle und juristische Sanktionen bei Verstößen von EU-Mitgliedstaaten gegen die Rechtsstaatlichkeit.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.faces-of-democracy.org/jean-asselborn/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert die israelische Siedlungspolitik als völkerrechtswidrig und wirbt für eine koordinierte Anerkennung Palästinas durch EU-Staaten zur Rettung der Zwei-Staaten-Lösung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/international/world/jean-asselborn-on-israel-s-plan-annexation-is-a-gross-violation-of-international-law-a-7f11734d-2f04-4587-809f-11b3b877141f"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert verbindliche Solidarität bei der EU-Flüchtlingsaufnahme und lehnt Grenzabschottung sowie automatische Inhaftierungen von Asylsuchenden entschieden ab.",
+    "quote": "Solidarität praktiziert man, oder man lässt es",
+    "date": "2023",
+    "source": "https://en.paperjam.lu/article/eu-edges-towards-migration-pac"
+   }
+  ]
+ }
+]

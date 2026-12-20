@@ -1,0 +1,465 @@
+[
+ {
+  "person": "sabine_nuss",
+  "name": "Sabine Nuss",
+  "identity": "Deutsche Politikwissenschaftlerin, Publizistin und Journalistin; frühere Geschäftsführerin des Karl Dietz Verlags Berlin",
+  "affiliation": "Publizistin/Autorin (u. a. isw, Dietz Berlin); Karl Dietz Verlag Berlin (Geschäftsführerin 2017–2025/2026 Umfeld)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […]: Nuss ist eine explizit kapitalismuskritische, marxistisch geprägte Autorin und zentrale Stimme der Vergesellschaftungs-/Enteignungsdebatte (gegen Privateigentum an Produktionsmitteln, für demokratische Gemeinwirtschaft). la […]: feministisch-emanzipatorische, demokratische und anti-autoritär-linke Orientierung; klare Unterstützung demokratischer Teilhabe und Kritik rechter/konservativer Eigentums- und Gesellschaftspolitik. Hohe Sicherheit durch langjähriges publiziertes Werk.",
+  "note": "Klare linke/sozialistische Einordnung über Werk und politische Praxisnähe (Vergesellschaftungsdebatte). Keine AfD-Position als Einzelzitat nötig; antiautoritär-demokratisches Profil konsistent.",
+  "verified": [
+   "Politikwissenschaftlerin/Publizistin, Autorin zu Privateigentum, Vergesellschaftung, Kapitalismuskritik",
+   "Frühere Geschäftsführerin des Karl Dietz Verlags Berlin",
+   "Zentraler Bezug in deutscher Vergesellschaftungsdebatte (Artikel 15 GG)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Unterstützt Vergesellschaftung zentraler Daseinsvorsorge (z. B. Wohnen) als demokratische Alternative zu Marktlogik und Renditeorientierung.",
+    "quote": "Die Vergesellschaftung der Wohnungsbestände in Berlin würde ich eine ‚kleine Wiederaneignung‘ nennen...",
+    "date": "2026-09-24",
+    "source": "https://www.rosalux.de/news/id/55270/vergesellschaftung-ist-learning-by-doing"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert die Überwindung von Privateigentum an Produktionsmitteln zugunsten demokratisch vergesellschafteter Gemeinwirtschaft statt Profitlogik.",
+    "quote": "Vergesellschaftung der Produktionsmittel bedeutet die Demokratisierung der Wirtschaft.",
+    "date": "2026-09-24",
+    "source": "https://www.rosalux.de/news/id/55270/vergesellschaftung-ist-learning-by-doing"
+   }
+  ]
+ },
+ {
+  "person": "rene_pfister",
+  "name": "René Pfister",
+  "identity": "SPIEGEL-Journalist, seit August 2025 Korrespondent in Paris, zuvor 2019–2025 Büroleiter in Washington, D.C.; Buchautor, dreifacher Nannen-Preisträger",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Plädoyer für Meinungsfreiheit und offenen pluralistischen Diskurs („Ein falsches Wort“, 2022) bei scharfer Warnung vor rechtspopulistischem Autoritarismus (Trump/MAGA), zugleich aber konservative Kritik an linker Identitätspolitik und ungesteuerter Migration – insgesamt nahe der liberalen Mitte ([…]). Konfidenz niedrig wegen journalistischer Berufsrolle ohne Parteibindung.",
+  "note": "Korrektur R1: Nicht mehr SPIEGEL-Korrespondent in Washington – wechselte nach sechs Jahren als Washington-Büroleiter (2019–2025) im August 2025 als SPIEGEL-Korrespondent nach Paris. Seine Kritik an linker Identitätspolitik wurde u.a. in rechten Medien positiv rezipiert, macht ihn aber nicht zu einem Rechten; zugleich bezeichnet er Donald Trump als fundamentale Gefahr für demokratische Institutionen. In APuZ 2023 ('Cancel Culture Revisited') räumte er ein, der Begriff sei durch Übergebrauch diffus geworden. Blind-Audit-Abgleich: la von […] auf […] Richtung Mitte kalibriert (Mischung aus liberaler Meinungsfreiheits-/Anti-MAGA-Haltung und konservativer Identitätspolitik-Kritik).",
+  "verified": [
+   "Korrektur R1: Wechsel von Washington, D.C. (Büroleiter 2019–2025) als SPIEGEL-Korrespondent nach Paris im August 2025 über SPIEGEL und Wikipedia verifiziert",
+   "Buch 'Ein falsches Wort' (08/2022), APuZ-Beitrag 2023 und Interviews zu Meinungsfreiheit und Trump/MAGA verifiziert",
+   "Ronzheimer-Podcast-Auftritt (Frühjahr 2026) zu MAGA-Machtkämpfen und Tucker Carlson verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Plädiert in 'Ein falsches Wort' (2022) für offene Meinungsfreiheit gegen Denk- und Sprachtabus aus links-identitätspolitischen Milieus ('Cancel Culture'), differenzierte den Begriff 2023 in APuZ wegen Übergebrauchs.",
+    "quote": null,
+    "date": "2022-08",
+    "source": "https://www.bpb.de/shop/zeitschriften/apuz/diskurskultur-2023/541916/cancel-culture-revisited-zwei-perspektiven/"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Sieht Donald Trump als fundamentale Gefahr für demokratische Institutionen und analysiert Risse und Machtkämpfe im MAGA-Lager (u.a. um J.D. Vance und Tucker Carlson); beschreibt gegenseitige Eskalation zwischen linker Identitätspolitik und Rechtspopulismus.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://podcasts.apple.com/us/podcast/der-radikale-kampf-um-die-trump-nachfolge-mit-ren%C3%A9-pfister/id1700432142?i=1000756538116"
+   }
+  ]
+ },
+ {
+  "person": "nikolaus_blome",
+  "name": "Nikolaus Blome",
+  "identity": "Deutscher Journalist und Publizist; seit 2020 Leiter des Ressorts Politik und Gesellschaft bei RTL/ntv sowie wöchentlicher SPIEGEL-Kolumnist („Jetzt erst recht(s)“); zuvor u. a. stellvertretender Chefredakteur von BILD und DER SPIEGEL; Autor mehrerer politischer Sachbücher",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Profilierter bürgerlich-konservativer bzw. liberal-konservativer Publizist (Fremdeinschätzung u. a. Tagesspiegel/Wikipedia); schreibt die SPIEGEL-Kolumne „Jetzt erst recht(s)“ und rechnet im Buch „Falsche Wahrheiten. 12 linke Glaubenssätze, die unser Land in die Irre führen“ (Januar 2025, Neuausgabe 2026) mit linken/progressiven Narrativen ab. ki […]: Fordert in seinen SPIEGEL-Kolumnen (2025/2026) und in „Falsche Wahrheiten“ durchgreifende Reformen des Sozialstaats und des Bürgergelds, stärkere Arbeitsanreize und Eigenverantwortung („Holschuld“ statt „Bringschuld des Staates“), kritisiert „Gerechtigkeits-Gebarme“ sowie Reformblockaden der SPD und wirbt für einen schlankeren Staat (bleibt haushaltspolitisch aber pragmatisch statt radikal-marktfundamentalistisch). la […]: Vertritt in der Migrations- und Asylpolitik eine strikt ordnungsorientierte Linie (spürbare Senkung der Asylzahlen, klare Trennung von Asyl und Fachkräftezuwanderung, Kritik am Narrativ vom „Einwanderungsland“ statt faktischem „Fluchtland“) und plädiert für „bürgerliche Härte“, grenzt sich zugleich aber entschieden demokratisch gegen die AfD und jede Normalisierung politischer Ränder ab.",
+  "note": "Korrektur R1: Gegenüber R1 (nur lr […]; ki und la null) wurden über sein Buch „Falsche Wahrheiten“ (Januar 2025) und SPIEGEL-Kolumnen 2025/2026 belastbare Positionen auf den Achsen ki ([…]) und la ([…], ordnungsorientiert-demokratisch) belegt. Keine Parteimitgliedschaft dokumentiert; Konfidenz bleibt daher sauber kalibriert auf „mittel“ (publizistisches Profil ohne Parteiamt/Mandat).",
+  "verified": [
+   "Aktuelle Rollen als RTL/ntv-Politikchef und SPIEGEL-Kolumnist („Jetzt erst recht(s)“) bestätigt",
+   "Buch „Falsche Wahrheiten. 12 linke Glaubenssätze, die unser Land in die Irre führen“ (DVA, Januar 2025; Taschenbuch Pantheon, Frühjahr 2026) über deutschlandfunk.de und spiegel.de verifiziert",
+   "Korrektur R1: Achsen ki ([…]) und la ([…]) anhand konkreter 2025/2026-Belege zu Sozialstaat/Bürgergeld und Migration/Ordnung ergänzt",
+   "Scharfe Abgrenzung gegen AfD-Normalisierung (inkl. kontroverser SPIEGEL-Kolumne vom 24.08.2026 zu Sachsen-Anhalt „Diese Ossis wollen Sünde ohne Reue“) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt jede Normalisierung der AfD und taktische Koalitionen mit extremen Rändern (rechts wie links) strikt ab; löste im August 2026 im Vorfeld der Landtagswahl in Sachsen-Anhalt mit der SPIEGEL-Kolumne „Diese Ossis wollen Sünde ohne Reue“ Debatten über verfassungs- und finanzpolitische Konsequenzen möglicher AfD-Landesregierungen aus.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://www.spiegel.de/politik/deutschland/ost-west-verhaeltnis-diese-ossis-wollen-suende-ohne-reue-oder-suehne-kolumne-a-1e8b6ff1-03d8-43ff-b17d-7f0a3c19c334"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Attackiert in „Falsche Wahrheiten“ (2025) zwölf aus seiner Sicht links-progressive Glaubenssätze des politischen Mainstreams (u. a. zu Rente, Sozialstaat, Asyl und Klima), die notwendige Reformen blockierten und paradoxerweise Populisten stärkten.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://bilder.deutschlandfunk.de/c3/fc/3a/2e/c3fc3a2e-a976-4340-b63a-130bd2b7a0e9/nikolaus-blome-falsche-wahrheiten-12-linke-glaubenssaetze-die-unser-land-in-die-irre-fuehren-rezension-buchkritik-100.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert eine spürbare Senkung der Asylzahlen und eine klare Trennung zwischen humanitärem Asyl und ökonomischer Fachkräftezuwanderung; kritisiert in „Falsche Wahrheiten“ die Formel vom „Einwanderungsland“, da Deutschland faktisch vor allem ein „Fluchtland“ sei.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://bilder.deutschlandfunk.de/c3/fc/3a/2e/c3fc3a2e-a976-4340-b63a-130bd2b7a0e9/nikolaus-blome-falsche-wahrheiten-12-linke-glaubenssaetze-die-unser-land-in-die-irre-fuehren-rezension-buchkritik-100.pdf"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Fordert von der Regierung Merz tiefgreifende Reformen des Sozialstaats und des Bürgergelds mit stärkeren Arbeitsanreizen und Eigenverantwortung; kritisiert, das Bürgergeld sei in der Wahrnehmung Arbeitender zu nah an ein bedingungsloses Grundeinkommen gerückt, und warnt vor moralischem „Gerechtigkeits-Gebarme“ als Reformbremse.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.spiegel.de/politik/deutschland/friedrich-merz-der-kanzler-ist-das-kleinste-problem-dieser-koalition-kolumne-a-59df316b-0c2d-4f5b-81cd-ab895118f620"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Konstatiert 2025/2026 angesichts von Aufrüstungsbedarf („das neue Corona“) und wirtschaftlicher Stagnation pragmatisch, dass die „schwarze Null“ auf absehbare Zeit nicht zurückkehren wird, begleitet die Aufweichung fiskalischer Regeln jedoch kritisch.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/impressum/autor-0e3f066b-0001-0003-0000-000000018833/p4"
+   }
+  ]
+ },
+ {
+  "person": "rainer_schanz",
+  "name": "Rainer Schanz",
+  "identity": "Ehemaliger deutscher Polizeibeamter, Personenschützer (u. a. für Bundeskanzler), zeitweise BND-Mitarbeiter und Sachbuchautor",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Nach 35 Jahren im Polizeidienst, Personenschutz (u. a. für Brandt, Schröder, Merkel) und zeitweiliger BND-Tätigkeit veröffentlichte Schanz mehrere gesellschaftskritische Sachbücher, darunter „Der verlorene Staat: Deutschlands Kontrollverlust seit 2015“ und „Werte – Das Fundament des Miteinanders“. Er kritisiert darin eine aus seiner Sicht zu lasche Justiz, mangelnde Durchsetzungskraft bei innerer Sicherheit und Clankriminalität sowie ungesteuerte Migration seit 2015 und fordert mehr Rechtsstaatlichkeit, klare Grenzen, Stärkung der Sicherheitsbehörden sowie traditionelle Werte und Patriotismus. Eine Parteimitgliedschaft ist nicht bekannt.",
+  "note": "Klar ordnungsorientiertes, staats- und migrationskritisches Profil durch eigene Bücher und Interviews belegt; keine Parteibindung und keine belastbare wirtschaftspolitische Verortung (ki: null).",
+  "verified": [
+   "ehem. Polizeibeamter, Personenschützer und zeitweise BND-Mitarbeiter",
+   "Autor von Der verlorene Staat: Deutschlands Kontrollverlust seit 2015",
+   "scharfe Kritik an Migrationspolitik seit 2015 und innerer Sicherheit",
+   "keine dokumentierte Parteimitgliedschaft"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Betont traditionelle Werte wie Anstand, Respekt, Pflichterfüllung und Patriotismus als Fundament des gesellschaftlichen Miteinanders.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://rainerschanz.de/"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Beklagt einen Kontrollverlust bei innerer Sicherheit und Clankriminalität, kritisiert eine zu lasche Justiz und fordert eine Stärkung von Polizei und Sicherheitsbehörden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://zeilenkraft-verlag.de/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Übt in seinem Buch „Der verlorene Staat“ scharfe Kritik an der Migrationspolitik seit 2015 sowie Integrationsversäumnissen und fordert klare Grenzen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://zeilenkraft-verlag.de/"
+   }
+  ]
+ },
+ {
+  "person": "ruud_koopmans",
+  "name": "Ruud Koopmans",
+  "identity": "Niederländischer Soziologe und Migrationsforscher; Professor für Soziologie und Migrationsforschung an der Humboldt-Universität zu Berlin und Direktor der Forschungsabteilung 'Migration, Integration, Transnationalisierung' am Wissenschaftszentrum Berlin für Sozialforschung (WZB)",
+  "affiliation": "Bis ca. 1994 bei GroenLinks (NL) aktiv (Bruch wegen Debatte um ein Verbot von Salman Rushdies 'Satanischen Versen'); bis 2022 Vorsitzender des Kuratoriums (DeZIM-Beirat) am Deutschen Zentrum für Integrations- und Migrationsforschung; keine Parteimitgliedschaft in Deutschland",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Plädiert langjährig und konsistent für eine deutlich restriktivere, ordnungsorientierte Asyl- und Integrationspolitik: bezeichnete Merkels Flüchtlingspolitik 2016 als 'absolute Fehlleistung', fordert in 'Assimilation oder Multikulturalismus?' (2017) kulturelle Assimilation statt Multikulturalismus und in 'Die Asyl-Lotterie' (2023) einen Systemwechsel hin zu begrenzten humanitären Kontingenten und Asylverfahren in Drittstaaten (Orientierung an Dänemark und Australien). Widersprach im Mai 2026 bei RONZHEIMER. der Aussage von Bärbel Bas, es wandere niemand in die Sozialsysteme ein, als 'faktisch falsch'. lr null: Lehnt Links-Rechts-Einordnung ausdrücklich ab ('Ich bin weder links noch rechts', Focus 2023). ki null: Sozialstaatskritik richtet sich spezifisch auf Pull-Faktoren in der Fluchtmigration, nicht auf generellen Sozialstaatsabbau.",
+  "note": "Korrektur R1: Präzisierung der DeZIM-Funktion als Vorsitzender des Kuratoriums (bis 2022). R1-Angaben zum GroenLinks-Bruch (~1994 wegen Salman-Rushdie-Debatte), zum Zitat 'absolute Fehlleistung' (05/2016) sowie zur Erstunterzeichnung des offenen Briefs 'Kein Platz für Antisemitismus an Hochschulen!' (07/2024) bestätigt. Fremdeinschätzungen: Laut taz und Wikipedia von konservativen Medien als 'Tabubrecher' gelobt, von linken/studentischen Gruppen u. a. mit dem Vorwurf antimuslimischen Rassismus kritisiert; das Netzwerk Wissenschaftsfreiheit dokumentiert ihn als Fall akademischer Anfeindung.",
+  "verified": [
+   "GroenLinks-Engagement und Bruch um 1994 wegen Debatte um Salman Rushdies 'Satanische Verse' bestätigt (Wikipedia, Die Presse)",
+   "Zitat 'absolute Fehlleistung' zur Flüchtlingspolitik (05/2016, Huffington Post) und Thesen aus 'Die Asyl-Lotterie' (2023) bestätigt",
+   "Erstunterzeichnung des offenen Briefs 'Kein Platz für Antisemitismus an Hochschulen!' (07/2024) bestätigt",
+   "RONZHEIMER.-Auftritt (05/2026) mit Widerspruch zu Bärbel Bas ('faktisch falsch') und Verweis auf Dänemark/Australien bestätigt",
+   "Selbstverortung 'Ich bin weder links noch rechts' (Focus 2023) bestätigt",
+   "Korrektur R1: DeZIM-Funktion präzisiert (Vorsitzender des Kuratoriums bis 2022)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Forderte als Erstunterzeichner des offenen Briefs 'Kein Platz für Antisemitismus an Hochschulen!' ein entschiedeneres Vorgehen von Hochschulleitungen und Politik gegen Antisemitismus, Israelhass und Gewalt an Universitäten.",
+    "quote": null,
+    "date": "2024-07",
+    "source": "https://www.bild.de/politik/inland/offener-brief-gegen-antisemitismus-aufstand-der-anstaendigen-uni-profs-6683b57f3572dd5fa688f9f4"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Bezeichnete die Flüchtlingspolitik von Bundeskanzlerin Angela Merkel im Mai 2016 als 'absolute Fehlleistung'.",
+    "quote": "absolute Fehlleistung",
+    "date": "2016-05",
+    "source": "https://www.wzb.eu/system/files/docs/mad/mit/MIT%20Research%20Report%202016-2022_Full%20version.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert in 'Die Asyl-Lotterie' das bestehende europäische Asylsystem als ungerecht und schlepperbegünstigend und fordert einen Systemwechsel hin zu kontrollierten humanitären Kontingenten sowie der Auslagerung von Asylverfahren in Drittstaaten.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.pw-portal.de/aussen-und-sicherheitspolitik/ueberblick/ruud-koopmans-die-asyl-lotterie-eine-bilanz-der-fluechtlingspolitik-von-2015-bis-zum-ukraine-krieg"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Widerspricht Bärbel Bas' Aussage, niemand wandere in die deutschen Sozialsysteme ein, als 'faktisch falsch'; verweist auf den hohen Ausländeranteil beim Bürgergeld sowie Sekundärmigration wegen sozialstaatlicher Pull-Faktoren und empfiehlt eine Orientierung an der Migrationssteuerung Dänemarks oder Australiens.",
+    "quote": "faktisch falsch",
+    "date": "2026-05",
+    "source": "https://www.youtube.com/watch?v=wxELGuAYdHc"
+   }
+  ]
+ },
+ {
+  "person": "marina_kormbaki",
+  "name": "Marina Kormbaki",
+  "identity": "Deutsche Politikjournalistin und stellvertretende Leiterin des SPIEGEL-Hauptstadtbüros in Berlin",
+  "affiliation": "Der Spiegel (stellvertretende Leiterin Hauptstadtbüro seit 2024, Redakteurin seit 2022); zuvor ThePioneer",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Kormbaki ist parteipolitisch nicht gebunden (lr: null) und vertritt kein konsistentes verteilungs- oder sozialpolitisches Programm (ki: null; ihre Befürwortung einer Reform der Schuldenbremse erfolgte primär pragmatisch mit Blick auf Verteidigung und Infrastruktur). Auf der Achse la ([…]) verbindet sie in ihren SPIEGEL-Leitartikeln eine klar liberal-demokratische Abgrenzung gegen die Normalisierung der AfD, externe Wahlbeeinflussung und populistische Panikmache in der Migrationsdebatte mit einer sicherheitspolitisch ordnungs- und abschreckungsorientierten Haltung (Offenheit für Wehrpflichtdebatte und Bundeswehr-Absicherung der Ukraine).",
+  "note": "Als Hauptstadtjournalistin primär analytisch tätig, bezieht in SPIEGEL-Kommentaren und Leitartikeln jedoch regelmäßig normativ Stellung zur Verteidigungsfähigkeit gegenüber Russland, zu Donald Trump und zur Abwehr des Rechtspopulismus.",
+  "verified": [
+   "Seit August 2022 Redakteurin im SPIEGEL-Hauptstadtbüro, seit November 2024 stellvertretende Ressortleiterin",
+   "Zuvor politische Reporterin bei ThePioneer mit Schwerpunkt Bundes- und Außenpolitik sowie Grüne",
+   "Diskussionsgast bei Jung & Naiv ('Der Entscheidende Punkt') am 21. September 2026 nach den Landtagswahlen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor einer schleichenden gesellschaftlichen Normalisierung der AfD sowie vor populistischer Panikmache, die das Vertrauen in demokratische Institutionen untergräbt.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/waehrend-hunderttausende-gegen-die-remigrations-plaene-der-afd-protestieren-verschaerft-die-partei-ihren-kurs-im-laufe-des-jahres-weiter-a-87f02983-051d-40e1-b9fd-1becf94d0052"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Begrüßte Friedrich Merz' Abkehr von starren Wahlversprechen zur Schuldenbremse als realpolitische Notwendigkeit angesichts massiver Investitionsbedarfe für Verteidigung und Infrastruktur.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/impressum/autor-2e204bdb-476a-4511-bc24-b84e2f4fc6b3/p6"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Plädiert für eine militärisch entschlossene europäische Führungsrolle gegenüber Russland und hält eine Beteiligung der Bundeswehr an Sicherheitsgarantien für die Ukraine im Zweifel für geboten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/impressum/autor-2e204bdb-476a-4511-bc24-b84e2f4fc6b3/p6"
+   }
+  ]
+ },
+ {
+  "person": "sahra_wagenknecht",
+  "name": "Sahra Wagenknecht",
+  "identity": "Deutsche Politikerin, Publizistin und Gründerin des BSW (seit Okt. 2026 'Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft'); Parteivorsitzende bis Dez. 2025, danach Leiterin der BSW-Grundwertekommission.",
+  "affiliation": "BSW",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Sahra Wagenknecht gründete das BSW, das bei der Bundestagswahl 2025 mit 4,981 % knapp scheiterte (Wahlbeschwerde im Herbst 2026 vom BVerfG abgewiesen; JUVE, BSW). Nach ihrem Rückzug vom Parteivorsitz Ende 2025 blieb sie Leiterin der Grundwertekommission (SRF, ZDFheute) und unterstützte im Nov. 2026 die Öffnung gegenüber der AfD auf Landesebene ('Magdeburger Weg'), was zu prominenten Parteiaustritten führte (taz, Deutsche Börse). Programmatisch verbindet sie klar umverteilungs- und sozialstaatsorientierte Wirtschafts- und Industriepolitik mit einer restriktiven Migrationspolitik und strikter Ablehnung von Waffenlieferungen an die Ukraine.",
+  "note": "Ausgeprägtes links-konservatives Profil (wirtschaftlich klar sozialstaatlich-links, bei Migration und Gesellschaft ordnungsorientiert-konservativ); die Gesamtverortung `lr` bildet diese Querlage ab.",
+  "verified": [
+   "Gründerin des BSW, Vorsitzende bis Dezember 2025",
+   "Leiterin der BSW-Grundwertekommission (2026)",
+   "BSW scheiterte bei BTW 2025 mit 4,981 % (BVerfG lehnte Beschwerde Okt./Nov. 2026 ab)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Unterstützte im November 2026 den Dresdner Parteitagsbeschluss ('Magdeburger Weg') gegen eine pauschale Abgrenzung von der AfD auf Landesebene.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://live.deutsche-boerse.com/nachrichten/Wagenknecht-bedauert-Austritt-von-BSW-Gruendungsmitgliedern-04d9b4ff-a654-4f88-8942-ca29e31e03f6"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertritt einen restriktiven Kurs mit deutlicher Begrenzung ungesteuerter Zuwanderung und konsequenteren Rückführungen zur Entlastung von Kommunen und Sozialsystemen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://bundestagswahl-2029.com/bsw/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Fordert stärkere Umverteilung, höhere Löhne, besseren Inflationsschutz für Rentner und Arbeitnehmer sowie staatliche Eingriffe gegen Deindustrialisierung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://bundestagswahl-2029.com/bsw/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Lehnt deutsche Waffenlieferungen an die Ukraine sowie US-Mittelstreckenraketen in Deutschland kategorisch ab und fordert sofortige Verhandlungen sowie billige Energieimporte aus Russland.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://bsw-vg.de/"
+   }
+  ]
+ },
+ {
+  "person": "juergen_trittin",
+  "name": "Jürgen Trittin",
+  "identity": "Grünen-Politiker und Publizist; Bundesumweltminister 1998–2005, Fraktionsvorsitzender 2009–2013, MdB 1998–01/2024; seither Autor und Kommentator",
+  "affiliation": "Bündnis 90/Die Grünen seit 1980 (in den 1970ern Kommunistischer Bund/Umfeld in Göttingen); Bundessprecher 1994–1998; Bundesumweltminister 1998–2005; MdB 1998–05.01.2024; ver.di-Mitglied (zuvor ÖTV)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): Langjähriger Spitzenpolitiker von Bündnis 90/Die Grünen (Bundessprecher, Minister, Fraktionsvorsitzender), traditionell dem linken Parteiflügel zugerechnet, zugleich als Bundesumweltminister (1998–2005) regierungspragmatisch. ki ([…]): Warb u. a. als Spitzenkandidat 2013 für eine Vermögensabgabe für sehr hohe Vermögen (Bundestag 2012, Tagesspiegel) und ist langjähriges Gewerkschaftsmitglied (ver.di). la ([…]): Jahrzehntelanges Eintreten für liberale Asyl- und Bürgerrechte – scharfe Kritik an der Asylrechtsänderung 1993, Asylforderung für NSA-Whistleblower Edward Snowden 2013 sowie konsequente Verteidigung des Völkerrechts und des Multilateralismus gegen Großmacht-Interventionen 2026.",
+  "note": "Alle zentralen R1-Angaben (KB-Vergangenheit, Grünen-Ämter, Mandatsniederlegung am 5.1.2024, ver.di-Mitgliedschaft, Snowden-Forderung) wurden bestätigt. Präzisierung R1: Die 1993er-Aussage („rassistische Antwort“ zur Asylrechtsänderung) stammt laut Landtagsakten aus Berichten über seinen Londoner Vortrag (02/1993), wobei Trittin das ihm zugleich zugeschriebene Zitat „rassistisch infiziertes Land“ (Übersetzung von „affected“) bestritt. 2025/2026 tritt er als Publizist (u. a. Blätter für deutsche und internationale Politik) und in Debatten (u. a. bei Ronzheimer zu Venezuela und Grönland) auf.",
+  "verified": [
+   "Biografie (Kommunistischer Bund 1970er, Grüne seit 1980, Bundessprecher 1994–1998, Bundesumweltminister 1998–2005, Fraktionsvorsitzender 2009–2013) bestätigt",
+   "Mandatsniederlegung im Bundestag am 05.01.2024 bestätigt",
+   "ver.di-Mitgliedschaft über Bundestagsbiografie bestätigt",
+   "Snowden-Asylforderung (2013) über Spiegel bestätigt",
+   "Kontext der 1993er-London-Rede („rassistische Antwort“ / Asylrecht; Streit um „affected“ vs. „infiziert“) über Landtag Niedersachsen und Correctiv präzisiert",
+   "Aktuelle Positionen 2026 (Kritik an Trumps Venezuela-Eingriff, Forderung nach europäischer Abschreckung/Grönland-Manövern) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Forderte 2013 in der NSA-Affäre Schutz und Asyl in Deutschland für Whistleblower Edward Snowden und nannte es peinlich, dass dieser bei Despoten Unterschlupf suchen müsse.",
+    "quote": null,
+    "date": "2013",
+    "source": "https://www.spiegel.de/politik/deutschland/spaehaffaere-trittin-fordert-schutz-fuer-snowden-von-deutschland-a-908698.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Verteidigte das Grundrecht auf Asyl 1993 scharf gegen die geplante Asylrechtsänderung und kritisierte die politische Reaktion laut Berichten über seinen Londoner Vortrag als „rassistische Antwort“.",
+    "quote": null,
+    "date": "1993-02",
+    "source": "https://www.landtag-niedersachsen.de/Drucksachen/Drucksachen_12_5000/4501-5000/12-4508.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Regte im Ronzheimer-Podcast angesichts von US-Drohungen gegen Grönland europäische Militärmanöver zur Abschreckung an und plädiert für ein souveräneres Europa gegenüber Großmacht-Einflusssphären.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.t-online.de/nachrichten/deutschland/id_101077344/juergen-trittin-gruenen-politiker-fordert-bundeswehr-in-groenland.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Warb im Bundestag und als Grünen-Spitzenkandidat für eine Vermögensabgabe auf sehr hohe Vermögen zur sozialen Umverteilung und Krisenfinanzierung.",
+    "quote": null,
+    "date": "2012-09",
+    "source": "https://www.bundestag.de/webarchiv/textarchiv/2012/40770290_kw39_de_vermoegensabgabe-209554"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Bewertete Trumps militärisches Eingreifen in Venezuela als klaren Völkerrechtsbruch ohne UN-Mandat und macht- bzw. ressourcenpolitischen „Ölwechsel“ statt Demokratieförderung.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.trittin.de/2026/01/08/trump-will-europa-beherrschen/"
+   }
+  ]
+ },
+ {
+  "person": "michael_hampe",
+  "name": "Michael Hampe",
+  "identity": "Deutscher Philosoph, emeritierter Professor für Philosophie an der ETH Zürich und Buchautor ('Die Dritte Aufklärung', 'Wozu?', 'Krise der Aufklärung')",
+  "affiliation": "ETH Zürich (ordentlicher Professor für Philosophie bis Juli 2026, seither emeritiert)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Hampe gehört keiner Partei an und nimmt keine parteipolitische Selbstverortung vor (lr: null). Auf der Achse ki ([…]) übt er in 'Wozu?' (2024) und 'Krise der Aufklärung' (2025) grundlegende Kapitalismus- und Konkurrenzkritik: Er kritisiert die Verallgemeinerung kapitalistischer Marktkonkurrenz zum schleichenden Sozialdarwinismus sowie die Profitlogik von Big-Tech-Plattformen und plädiert für kooperative, solidarische Vergesellschaftungsformen. Auf der Achse la ([…]) wendet er sich scharf gegen neoreaktionären Autoritarismus, 'Intelligenzfaschismus' im Silicon Valley (u. a. um Elon Musk und den Trumpismus) sowie Kolonialismus und verteidigt eine erneuerte, pluralistische und rationale Aufklärungskultur.",
+  "note": "Nicht zu verwechseln mit dem gleichnamigen Opernregisseur und Intendanten Michael Hampe (1935–2022). Seine Werte auf ki und la beruhen auf seinen gesellschaftsphilosophischen Büchern und Interviews, nicht auf konkreten partei- oder steuerpolitischen Programmen.",
+  "verified": [
+   "Geboren 1961 in Hannover; lehrte bis zu seiner Emeritierung im Juli 2026 Philosophie an der ETH Zürich",
+   "Autor von 'Wozu? Eine Philosophie der Zwecklosigkeit' (Hanser, 2024) und 'Krise der Aufklärung. Über die Fortsetzbarkeit einer Lebensform' (Suhrkamp, 2025)",
+   "Gast bei Jung & Naiv Folge #858 am 20. Oktober 2026 über Big Tech, Sozialdarwinismus, Faschismus und die Krise der Aufklärung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Warnt vor einer Zerstörung der demokratischen Öffentlichkeit durch algorithmische Desinformation und autoritären 'Intelligenzfaschismus' und plädiert für eine antianthropozentrisch erneuerte Aufklärung.",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://www.youtube.com/watch?v=XJ73R2jR3Qw"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Zieht Parallelen zwischen neoreaktionären US-Strömungen und Silicon-Valley-Eliten (u. a. Elon Musk) und der historischen 'Konservativen Revolution' als Wegbereiterin des Faschismus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/philosoph-michael-hampe-ueber-die-neue-aufklaerungskrise-accg-110809327.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert die Ausdehnung kapitalistischer Marktkonkurrenz auf alle Lebensbereiche als schleichenden Sozialdarwinismus sowie die kommerzielle Empörungsökonomie von Big-Tech-Konzernen und fordert kooperative, solidarische Gesellschaftsformen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Michael-Hampes-Krise-der-Aufklaerung/!6134368/"
+   }
+  ]
+ },
+ {
+  "person": "benedikt_franke",
+  "name": "Benedikt Franke",
+  "identity": "Deutscher Politikwissenschaftler; CEO (seit Feb. 2020) und stellvertretender Vorsitzender (seit Feb. 2022) der Münchner Sicherheitskonferenz (MSC); Oberstleutnant d.R.; früher persönlicher Referent Kofi Annans",
+  "affiliation": "2012–2014 Beauftragter für Strategiefragen der CSU-Landesleitung (Wahlkampfteam 2013, Koalitionsverhandlungen); 2013 erfolglose Bewerbung um CSU-Landtagskandidatur (Stimmkreis Starnberg); als Mitglied der Internationalen Kommission der CSU geführt (aktueller Parteimitgliedsstatus 2026 nicht abschließend verifiziert)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Hauptamtliche Spitzenfunktion in der CSU-Landesleitung (Beauftragter für Strategiefragen 2012–2014, inneres Wahlkampfteam 2013, Delegation Koalitionsverhandlungen), CSU-interne Kandidaturbewerbung in Starnberg 2013 sowie Führung als Mitglied der Internationalen Kommission der CSU. Keine eigenen wirtschafts- oder gesellschaftspolitischen Positionen jenseits seiner überparteilichen MSC-Tätigkeit belegt.",
+  "note": "Korrektur R1: Konfidenz von „mittel“ auf „niedrig“ herabgestuft, da die hauptamtliche CSU-Strategiefunktion (2012–2014) und Kandidaturbewerbung (2013) über zwölf Jahre zurückliegen, der aktuelle CSU-Mitgliedsstatus 2026 nicht abschließend verifiziert ist und Franke seit Jahren in überparteilicher MSC-Rolle ohne eigene innen- oder parteipolitische Positionierung auftritt. CSU-Strategiefunktion 2012–2014 mehrfach unabhängig bestätigt; CSU-Bindung über die Wikipedia-Kategorie hinaus durch frühere Führung als Mitglied der Internationalen Kommission der CSU gestützt. 2025/2026 weiterhin CEO und stellv. Vorsitzender der MSC (u. a. MSC 2025 mit JD-Vance-Rede sowie Übergang in der MSC-Führung rund um Jens Stoltenberg).",
+  "verified": [
+   "Funktion als CEO und stellv. Vorsitzender der MSC 2025/2026 bestätigt",
+   "Tätigkeit als Beauftragter für Strategiefragen der CSU-Landesleitung 2012–2014 und Wahlkampfteam 2013 mehrfach bestätigt",
+   "Erfolglose CSU-Kandidaturbewerbung Starnberg 2013 (Wikipedia) geprüft",
+   "Mitgliedschaft in der Internationalen Kommission der CSU über globalgovernance.eu belegt (aktueller Parteistatus 2026 nicht unabhängig bestätigt)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "nato_bundeswehr",
+    "position": "Betont angesichts des Ukraine-Kriegs und gewandelter transatlantischer Erwartungen die Dringlichkeit europäischer Verteidigungsfähigkeit und strategischer Eigenständigkeit.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://securityconference.org/news/meldung/debatte-ueber-die-zukunft-der-nato-benedikt-franke-beim-raisina-dialogue-in-neu-delhi/"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Begleitete und dokumentierte die MSC 2025 samt Rede von US-Vizepräsident JD Vance und betonte, Europa müsse sich angesichts veränderter US-Prioritäten stärker um eigene Sicherheit kümmern.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.tagesspiegel.de/politik/der-ceo-der-munchner-sicherheitskonferenz-im-interview-wir-sollten-endlich-das-tun-was-wir-standig-ankundigen-13180702.html"
+   }
+  ]
+ }
+]

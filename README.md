@@ -37,7 +37,8 @@ frühere bleiben als Verlauf erhalten. Keine Einordnung (`NONE`) heißt „noch 
   ([Ronzheimer](archive/research/ronzheimer/AUDIT_R3_BLIND.md),
   [{ungeskriptet}](archive/research/ungeskriptet/AUDIT_BLIND.md),
   [Jung & Naiv](archive/research/jungundnaiv/AUDIT_BLIND.md);
-  aktuelle Anleitung: [`INSTRUCTIONS_JN.md`](archive/research/jungundnaiv/INSTRUCTIONS_JN.md))
+  aktuelle Anleitung: [`INSTRUCTIONS_R9.md`](archive/research/INSTRUCTIONS_R9.md), Bezugspunkte aus dem Chapel Hill
+  Expert Survey 2024; für neue Recherchen zusätzlich [`INSTRUCTIONS_JN.md`](archive/research/jungundnaiv/INSTRUCTIONS_JN.md))
 - `archive/publications/` — übernommene Werke und was weggelassen wurde
 - `archive/importers/`, `archive/r1/`, `archive/migrate_people_first.py` — frühere Skripte, nicht mehr in Gebrauch
 

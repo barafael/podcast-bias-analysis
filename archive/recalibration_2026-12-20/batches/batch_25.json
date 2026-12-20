@@ -1,0 +1,442 @@
+[
+ {
+  "person": "johannes_volkmann",
+  "name": "Johannes Volkmann",
+  "identity": "CDU-Politiker und Volkswirt (geb. 1996); Bundestagsabgeordneter seit März 2025 (Direktmandat Wahlkreis Lahn-Dill, Hessen), ordentliches Mitglied im Auswärtigen Ausschuss und im Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung; Mitglied im CDU-Bundesvorstand; Enkel Helmut Kohls",
+  "affiliation": "CDU; MdB seit 25.03.2025 (Wahlkreis Lahn-Dill), Junge Gruppe der Unionsfraktion, Mitglied im CDU-Bundesvorstand; zuvor Büroleiter MdEP Sven Simon",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): CDU-Bundestagsabgeordneter (Direktmandat Lahn-Dill) und Mitglied im CDU-Bundesvorstand; wirbt für bürgerliche Regierungen und grenzt sich scharf von der AfD ab. ki ([…]): Als Volkswirt und Mitglied der Jungen Gruppe der Unionsfraktion stimmte er im Dezember 2025 als Abweichler im Bundestag gegen das Rentenpaket (Generationengerechtigkeit), bekennt sich zur Schuldenbremse und fordert Sozialstaats-/Bürgergeldreformen nach dem Prinzip 'Fördern und Fordern' sowie eine steuerfreie Aktivrente (bei Differenzierung für körperlich schwere Berufe und Offenheit für EU-Ausgleichszölle gegen China). la ([…]): Vertritt den konservativen Kurs der CDU für eine 'Migrationswende', lehnt ungesteuerte Migration nach dem 'Prinzip Hoffnung' ab, fordert schärfere Grenzkontrollen, Leitkultur sowie Rückführungen bzw. Aufenthaltsentzug für Antisemiten.",
+  "note": "Korrektur R1: ki von null auf […] ergänzt (in R1 nicht belegt; in R2 durch klare Positionen zu Rentenpaket, Schuldenbremse und Bürgergeld belegt, zugleich kein +2 wegen Differenzierung bei schweren Berufen und Offenheit für EU-Ausgleichszölle gegen China). la=[…] über Antisemitismus-Rückführungsforderung hinaus durch konsistente Migrationswende-Positionen breiter belegt. Konfidenz bleibt 'mittel', da Bundestagsmandat erst seit 03/2025 besteht.",
+  "verified": [
+   "CDU-Bundestagsmandat (Direktmandat Lahn-Dill seit 25.03.2025), Mitgliedschaft im CDU-Bundesvorstand, Auswärtigen Ausschuss und AWZ sowie Junge Gruppe bestätigt",
+   "Korrektur R1: Wirtschaftliche und sozialpolitische Positionierung (Kritik an Rentenzuschüssen, Schuldenbremse, Bürgergeld/Leistungsprinzip) für ki=[…] verifiziert",
+   "Konservative Migrationspolitik ('Migrationswende', Kritik an 'Prinzip Hoffnung', Grenzkontrollen, Rückführung von Antisemiten) für la=[…] mehrfach bestätigt",
+   "Außen- und handelspolitisches Profil (China-Berichterstatter, EU-Ausgleichszölle, 'Frieden durch Stärke', Ronzheimer-Podcast zu Washington/Trump/AfD) verifiziert",
+   "Abweichende Nein-Stimme im Bundestag gegen das Rentenpaket im Dezember 2025 bestätigt (t-online)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "china",
+    "position": "Warnt vor einem 'China-Schock […]' durch chinesische Subventionen und industrielle Überkapazitäten und befürwortet gezielte handelspolitische Schutzinstrumente der EU wie Ausgleichszölle zur Wiederherstellung fairen Wettbewerbs.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/cdu-aussenpolitiker-volkmann-raet-eu-zu-handelsschutzinstrumenten-gegen-unfairen-wettbewerb-aus-chin-102.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertritt den CDU-Kurs einer 'Migrationswende' mit schärferen Grenzkontrollen, stärkerer Begrenzung irregulärer Migration und besserem EU-Außengrenzschutz; lehnt ungesteuerte Migration nach dem 'Prinzip Hoffnung' ab und fordert Rückführungen von Antisemiten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/article68dbd19b1b9f01e517478f1f/johannes-volkmann-ich-halte-eine-migrationspolitik-nach-dem-prinzip-hoffnung-fuer-einen-fehler.html"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt Appeasement gegenüber Russland ab, setzt auf 'Frieden durch Stärke', NATO-Einbindung und eine verteidigungsfähige Bundeswehr und warnt davor, den Friedensbegriff AfD oder BSW zu überlassen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/article68dbd19b1b9f01e517478f1f/johannes-volkmann-ich-halte-eine-migrationspolitik-nach-dem-prinzip-hoffnung-fuer-einen-fehler.html"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Stimmte im Dezember 2025 mit weiteren jungen Unionsabgeordneten als Abweichler im Bundestag gegen das Rentenpaket, kritisiert ausufernde Rentenzuschüsse als generationenungerecht und fordert Reformen bei Rente (u. a. Aktivrente) und Bürgergeld nach dem Leistungsprinzip ('Fördern und Fordern'), bei Differenzierung für körperlich schwere Berufe.",
+    "quote": null,
+    "date": "2025-12",
+    "source": "https://www.welt.de/politik/deutschland/video68ef84581163706683d93d90/streit-um-das-rentenpaket-wir-moechten-dass-der-koalitionsvertrag-eingehalten-wird-und-darauf-insistieren-wir.html"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Berichtet nach Gesprächen in Washington, dass Donald Trump das transatlantische Verhältnis deutlich 'transaktionaler' macht, plädiert für größere strategische Unabhängigkeit Europas und beobachtet Verbindungen zwischen MAGA-Umfeld und AfD kritisch.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=jacTt1pNnpU"
+   }
+  ]
+ },
+ {
+  "person": "sven_beckert",
+  "name": "Sven Beckert",
+  "identity": "Deutsch-US-amerikanischer Historiker; Laird Bell Professor of History an der Harvard University, Kapitalismus- und Globalgeschichtler",
+  "affiliation": "Harvard University (Laird Bell Professor of History)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (niedrig): Beckert betont in seinen historischen Hauptwerken („Empire of Cotton“, „Capitalism: A Global History“) und Interviews die konstitutive Rolle staatlicher Regulierung und Machtasymmetrien im Kapitalismus, kritisiert neoliberalen Marktfundamentalismus und plädiert für eine stärkere politische Einhegung und Umverteilung gegen extreme Ungleichheit. Für eine parteipolitische Verortung (lr) oder ein eigenständiges bürgerrechtspolitisches Programm (la) liegen keine Belege vor.",
+  "note": "Audit-Korrektur: lr und la mangels tagespolitischer Partei-/Bürgerrechtspositionierung auf null gesetzt.",
+  "verified": [
+   "Historiker in Harvard, Autor von 'Empire of Cotton' und 'Capitalism: A Global History'",
+   "Forschung zu globaler Kapitalismusgeschichte, Baumwolle, Sklaverei und Ungleichheit",
+   "Guggenheim Fellow, Bancroft-Preis für 'Empire of Cotton'"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Sieht hohe Ungleichheit als politisch problematisch und unterstützt Umverteilung/sozialstaatliche Korrekturen in demokratischen Gesellschaften.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/sven-beckert-inequality-jobs-and-capitalism"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Betont die Rolle von Staat, Zwang und Regulierung in der Geschichte des Kapitalismus und plädiert für politisch eingehegten, regulierten Kapitalismus statt Marktfundamentalismus.",
+    "quote": "...if we want to have a different capitalism, we can have a different capitalism.",
+    "date": "2020-2026",
+    "source": "https://www.hks.harvard.edu/centers/mrcbg/programs/growthpolicy/sven-beckert-inequality-jobs-and-capitalism"
+   }
+  ]
+ },
+ {
+  "person": "paula_piechotta",
+  "name": "Paula Piechotta",
+  "identity": "Deutsche Politikerin (Bündnis 90/Die Grünen) und Fachärztin für Radiologie, MdB",
+  "affiliation": "Bündnis 90/Die Grünen; Mitglied des Deutschen Bundestages (seit 2021); gesundheitspolitische Sprecherin (Fraktion)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Grünen-Bundestagsabgeordnete, klar im grün-linksliberalen Spektrum. ki […]: setzt auf stärkere staatliche Regulierung und Gemeinwohlorientierung im Gesundheitswesen (gegen Profitorientierung/Privatisierungsdruck, für solidarische Strukturen, Transparenz und bessere öffentliche Versorgung). la […]: grün-typisch bürgerrechtlich/liberal in Gesellschaftspolitik; gesundheitspolitisch für patientenorientierte, rechtsstaatlich kontrollierte, transparente Strukturen und gegen intransparente Machtmissbrauchsstrukturen.",
+  "note": "Einordnung primär über Parteirolle und gesundheitspolitische Positionen; keine abweichende Eigenverortung gefunden.",
+  "verified": [
+   "Fachärztin für Radiologie",
+   "MdB (Bündnis 90/Die Grünen) seit 2021, Wahlkreis Leipzig II / Sachsen",
+   "Gesundheitspolitische Sprecherin der Grünen-Bundestagsfraktion (u. a. ab 2021/2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Setzt sich für Transparenz, rechtsstaatliche Kontrolle und den Schutz individueller Rechte/Patientenrechte gegenüber Machtmissbrauch und Intransparenz ein.",
+    "quote": null,
+    "date": "2024-2026",
+    "source": "https://www.bundestag.de/abgeordnete/biografien/P/piechotta_paula-1046542"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Befürwortet eine solidarische, gemeinwohlorientierte Gesundheitsversorgung mit stärkerer staatlicher Steuerung und weniger Profitorientierung im Gesundheitswesen.",
+    "quote": null,
+    "date": "2021-2026",
+    "source": "https://paula-piechotta.de/"
+   }
+  ]
+ },
+ {
+  "person": "geraldine_rauch",
+  "name": "Geraldine Rauch",
+  "identity": "Deutsche Mathematikerin (Medizinische Biometrie), von April 2022 bis März 2026 Präsidentin der Technischen Universität Berlin",
+  "affiliation": "Technische Universität Berlin (Präsidentin 2022–2026, Professorin für Biometrie)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Rauch vertrat als Präsidentin der TU Berlin (2022–2026) ein explizit gesellschaftspolitisch engagiertes Amtsverständnis mit Schwerpunkt auf Diversität, Gleichstellung, Klimaschutz und scharfer Abgrenzung gegen Rechtsextremismus an Hochschulen (la […]), etwa in ihrem Gastbeitrag gegen das „Netzwerk Wissenschaftsfreiheit“ („Die Demokratie muss auch in der Wissenschaft verteidigt werden“). Kritiker warfen ihr dabei eine Einschränkung akademischer Neutralität vor; moderat-linksliberale Gesamteinordnung auf la. Parteipolitisch ist sie ungebunden (lr null), und ihre Forderungen nach höherer Hochschulfinanzierung und besseren Nachwuchsbedingungen (WissZeitVG) bleiben hochschulspezifische Amtsvertretung ohne allgemeine Wirtschaftsprogrammatik (ki null).",
+  "note": "Geriet im Mai 2024 wegen X-„Likes“ unter antisemitischen Karikaturen zu Gaza in massive Kritik, wofür sie sich entschuldigte; die Berliner Senatsverwaltung zog die Disziplinarverfügung im Mai 2026 vor dem Verwaltungsgericht zurück. Unterlag bei der Präsidentschaftswahl im Dezember 2025 Fatma Deniz.",
+  "verified": [
+   "Professorin für Medizinische Biometrie und von April 2022 bis März 2026 Präsidentin der TU Berlin",
+   "Veröffentlichte Anfang 2024 scharfe Kritik am „Netzwerk Wissenschaftsfreiheit“ wegen mangelnder Abgrenzung nach rechts",
+   "Disziplinarverfahren wegen eines X-Likes im Mai 2024 wurde im Mai 2026 vor Gericht zurückgenommen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Positionierte die Hochschulleitung aktiv für Diversität, Gleichstellung, Klimaschutz und eine aktive Verteidigung der Demokratie gegen rechtsoffene Narrative in der Wissenschaft.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.jmwiarda.de/2024/02/23/die-demokratie-muss-auch-in-der-wissenschaft-verteidigt-werden"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Kritisierte die geplante Reform des Wissenschaftszeitvertragsgesetzes (WissZeitVG) als unzureichend und forderte verlässliche staatliche Grundfinanzierung für sozial attraktive Karrierewege in der Wissenschaft.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschlandfunk.de/praesidentin-der-tu-berlin-kritisiert-neue-gesetzesplaene-100.html"
+   }
+  ]
+ },
+ {
+  "person": "johann_wadephul",
+  "name": "Johann Wadephul",
+  "identity": "Deutscher Politiker (CDU); seit 6. Mai 2025 Bundesminister des Auswärtigen im Kabinett Merz; seit 2009 Mitglied des Deutschen Bundestages",
+  "affiliation": "CDU-Mitglied seit 1982; 2000–2002 Landesvorsitzender der CDU Schleswig-Holstein; 2000–2009 MdL (ab 2005 Fraktionsvorsitzender); seit 2009 MdB; 2017–2025 stellv. Vorsitzender der CDU/CSU-Bundestagsfraktion (Außen/Verteidigung); seit Mai 2025 Bundesaußenminister",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: langjähriges CDU-Mitglied (seit 1982), früherer CDU-Landesvorsitzender, langjähriger Unions-Fraktionsvize und seit Mai 2025 CDU-Bundesaußenminister im Kabinett Merz. Zu ki und la gemischte Signale ohne eindeutige Einordnung: verteidigte 2025 Grenzkontrollen und schaffte Gendervorgaben sowie die 'feministische Außenpolitik' im AA ab, stimmte aber 2017 für die Ehe für alle und äußerte sich im Herbst 2025 gegen rasche Syrien-Rückführungen; finanzpolitisch unterstützte er im Sommer 2026 eine Bereichsausnahme der Schuldenbremse für zivile Ukraine-Hilfen.",
+  "note": "R1-Amt und -Einordnung (lr […], Konfidenz hoch) bestätigt. Auch Ende 2026 im Amt (innerparteiliche Kritik nach Syrien-Äußerungen im Herbst 2025 führte nicht zum Rücktritt). Außenpolitik (nicht in den Achsen): klare Ukraine-Unterstützung und harte Linie gegen Moskau (u. a. Schließung russisches Generalkonsulat Bonn Herbst 2026), pro Israels Existenz- und Sicherheitsrecht, forderte im Februar 2026 gemeinsam mit Frankreich den Rücktritt der UN-Sonderberichterstatterin Francesca Albanese.",
+  "verified": [
+   "R1-Rolle als CDU-Bundesaußenminister (seit Mai 2025, auch Ende 2026 im Amt) über Wikipedia, CDU, Auswärtiges Amt und Medien bestätigt",
+   "Ehe-für-alle-Abstimmung 2017 (WELT), Kurswechsel/Gendervorgaben im AA 2025 (SPIEGEL/taz) und Syrien-Kontroverse Herbst 2025 (ZDF/SPIEGEL) verifiziert",
+   "Rücktrittsforderung gegen UN-Berichterstatterin Francesca Albanese (Feb. 2026) über ZEIT/SPIEGEL/WELT bestätigt",
+   "R1-Achse lr […] (Konfidenz hoch) sowie ki/la null bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Beendete 2025 im Auswärtigen Amt die 'feministische Außenpolitik' und untersagte behördliche Gendervorgaben; stimmte 2017 im Bundestag hingegen gegen die Mehrheit der Unionsfraktion für die 'Ehe für alle'",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/auswaertiges-amt-johann-wadephul-kaempft-gegen-gendersternchen-aus-der-baerbock-zeit-a-38a069da-486d-4d05-aee7-a6d5b5a6a227"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Betont das Existenz- und Sicherheitsrecht Israels bei gleichzeitiger Mahnung zum Schutz von Zivilisten und forderte im Februar 2026 gemeinsam mit Frankreich den Rücktritt der UN-Sonderberichterstatterin Francesca Albanese",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.zeit.de/politik/ausland/2026-02/un-francesca-albanese-forderungen-ruecktritt-gxe"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Verteidigt verschärfte Grenzkontrollen zur Begrenzung irregulärer Migration, äußerte sich im Herbst 2025 jedoch zurückhaltend zu schnellen Rückführungen nach Syrien",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.auswaertiges-amt.de/de/newsroom/interview-wadephul-rnd-2727316"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Unterstützte im Sommer 2026 den Vorstoß, auch zivile und humanitäre Ukraine-Hilfen unter die Bereichsausnahme der Schuldenbremse zu fassen",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.welt.de/politik/deutschland/article6a63187fefccf0c0d553790d/ukraine-hilfen-jetzt-kommt-in-der-regierung-eine-neue-ausnahme-von-der-schuldenbremse-ins-spiel.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Unterstützt die Ukraine mit harten Sanktionen gegen Moskau, Befürwortung eines EU-Beitritts als Sicherheitsgarantie und Gegenmaßnahmen gegen russische hybride Aktivitäten (Schließung Generalkonsulat Bonn), mahnt aber Begrenzung auf legitime militärische Ziele an",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.focus.de/politik/hier-verkuendet-wadephul-sechs-massnahmen-gegen-russland_56f24f8a-9e8f-4101-9ed1-2aab89bd6269.html"
+   }
+  ]
+ },
+ {
+  "person": "yuli_novak",
+  "name": "Yuli Novak",
+  "identity": "Israelische Menschenrechtsaktivistin; Geschäftsführerin von B'Tselem, zuvor Executive Director von Breaking the Silence",
+  "affiliation": "B'Tselem (Executive Director seit 2023); zuvor Breaking the Silence (Executive Director 2012–2017)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […] / la […]: Als Geschäftsführerin von B'Tselem (seit 2023) und frühere Leiterin von Breaking the Silence (2012–2017) gehört Novak zu den profiliertesten Stimmen des linken israelischen Menschenrechts- und Anti-Besatzungslagers; sie bekämpft das von B'Tselem als Apartheid bzw. jüdische Vorherrschaft analysierte Besatzungsregime sowie Kriegsverbrechen in Gaza und fordert universelle Menschenrechte und internationale Rechenschaftspflicht. ki bleibt ohne eigenes Wirtschaftsprogramm null.",
+  "note": "Audit-Korrektur: Amtsantritt bei B'Tselem auf 2023 korrigiert, unbelegtes ki ([…]) auf null gesetzt und lr/la mit Dror Etkes ([…] / […]) harmonisiert.",
+  "verified": [
+   "Executive Director von B'Tselem (seit Juni 2023)",
+   "Executive Director von Breaking the Silence (2012–2017)",
+   "Israelische Menschenrechts- und Anti-Besatzungs-Aktivistin"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt Menschenrechte, Dokumentation von Armee-/Siedlerviolenz und zivilgesellschaftliche Kritik trotz politischer Repression.",
+    "quote": null,
+    "date": "2012-2026",
+    "source": "https://en.wikipedia.org/wiki/Yuli_Novak"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert die israelische Besatzung und das Regime jüdischer Vorherrschaft gegenüber Palästinensern und fordert gleiche Rechte und Rechenschaftspflicht.",
+    "quote": null,
+    "date": "2022-2026",
+    "source": "https://www.btselem.org/about_btselem"
+   }
+  ]
+ },
+ {
+  "person": "irene_khan",
+  "name": "Irene Khan",
+  "identity": "Bangladeschische Juristin und Menschenrechtsexpertin, seit 2020 UN-Sonderberichterstatterin für Meinungsfreiheit und 2001–2009 Generalsekretärin von Amnesty International",
+  "affiliation": "UN-Sonderberichterstatterin für Meinungs- und Informationsfreiheit (seit 2020); zuvor Generalsekretärin Amnesty International (2001–2009)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Khan setzt sich seit Jahrzehnten als Amnesty-Generalsekretärin und UN-Sonderberichterstatterin kompromisslos für universelle Meinungs-, Presse-, Versammlungs- und Wissenschaftsfreiheit, Frauen- und Minderheitenrechte sowie das humanitäre Völkerrecht ein (la […]). Zudem verankerte sie wirtschaftliche und soziale Rechte als Kernbestandteil der Menschenrechtsarbeit und argumentiert in ihrem Buch „The Unheard Truth: Poverty and Human Rights“, dass Armut strukturelle Rechtsverweigerung ist, der Staaten durch soziale Sicherung und Umverteilung begegnen müssen (ki […]). Parteipolitisch ist sie international überparteilich tätig (lr null).",
+  "note": "lr bleibt null, da Khan keine nationale Parteibindung oder parteipolitische Selbstverortung besitzt; ihre menschenrechtsbasierten Positionen zu Armutsbekämpfung (ki) und Grundfreiheiten (la) sind hingegen über Jahrzehnte programmatisch dokumentiert.",
+  "verified": [
+   "Amtierte von 2001 bis 2009 als erste weibliche, asiatische und muslimische Generalsekretärin von Amnesty International",
+   "Seit August 2020 UN-Sonderberichterstatterin für die Förderung und den Schutz des Rechts auf Meinungs- und freie Meinungsäußerung",
+   "Ko-Autorin des Buches „The Unheard Truth: Poverty and Human Rights“ (2009)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Rügt weltweit Zensur, Doppelstandards und Einschränkungen der friedlichen Versammlungs-, Kunst- und Wissenschaftsfreiheit, insbesondere bei Protesten zum Gazakrieg.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.un.org/unispal/en/document/report-special-rapporteur-23aug24"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Verurteilt die massenhafte Tötung palästinensischer Journalisten in Gaza, das Zugangsverbot für internationale Medien sowie eine unverhältnismäßige Einschränkung palästinensischer Stimmen auf Online-Plattformen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.un.org/unispal/en/document/report-special-rapporteur-23aug24"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Begreift extreme Armut als Folge struktureller Menschenrechtsverletzungen und fordert verbindliche staatliche Garantien für wirtschaftliche und soziale Rechte.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.ohchr.org/en/special-procedures/sr-freedom-of-opinion-and-expression/ms-irene-khan"
+   }
+  ]
+ },
+ {
+  "person": "constanze_kurz",
+  "name": "Constanze Kurz",
+  "identity": "Deutsche Informatikerin, Sachbuchautorin, Redakteurin bei netzpolitik.org und langjährige Sprecherin des Chaos Computer Clubs (CCC)",
+  "affiliation": "Chaos Computer Club (ehrenamtliche Sprecherin); netzpolitik.org (Redakteurin, seit 2015)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Kurz ist seit über zwei Jahrzehnten eine der profiliertesten deutschen Bürgerrechtlerinnen für Datenschutz, Informationsfreiheit und Grundrechtsschutz gegen staatliche Überwachung (Vorratsdatenspeicherung, BND-Befugnisse, biometrische Gesichtserkennung, EU-Chatkontrolle, polizeiliche Palantir-Software) (la […]). Zudem kritisiert sie Big-Tech-Monopole und plädierte u. a. im Buch 'Arbeitsfrei' (mit Frank Rieger) für eine Vergesellschaftung bzw. gerechte Umverteilung der Automatisierungsdividende (ki […]).",
+  "note": "Parteilos (lr: null; 2012 einmalig von den Grünen als Kandidatin für das Amt der Thüringer Datenschutzbeauftragten nominiert).",
+  "verified": [
+   "Promovierte Informatikerin, langjährige ehrenamtliche Sprecherin des Chaos Computer Clubs und seit 2015 Redakteurin bei netzpolitik.org",
+   "Mehrfach Sachverständige vor dem Bundesverfassungsgericht zu Überwachungsgesetzen und Wahlcomputern; Mitautorin von 'Die Datenfresser' und 'Arbeitsfrei'",
+   "Zu Gast in Jung & Naiv #827 (Mai 2026) über Palantir und KI-Modelle"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Bekämpft anlasslose Massenüberwachung wie Vorratsdatenspeicherung, biometrische Gesichtserkennung und Chatkontrolle als Gefahr für Grundrechte und Demokratie.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://netzpolitik.org/2025/automatisierte-datenanalyse-palantir-gesetze-missachten-vorgaben-aus-karlsruhe/"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Lehnt den polizeilichen Einsatz von Palantir-Datenanalysesoftware als intransparentes Data-Mining zulasten Unbeteiligter und demokratischer Kontrolle entschieden ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://freiheitsrechte.org/ueber-die-gff/presse/pressemitteilungen-der-gesellschaft-fur-freiheitsrechte/blackbox-palantir-gff-erhebt-verfassungsbeschwerde-gegen-massenhafte-datenauswertung-durch-polizei-in-bayern"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert die Konzentration von Automatisierungs- und Plattformgewinnen bei wenigen Eigentümern und plädiert für eine gesellschaftliche Umverteilung der Automatisierungsdividende.",
+    "quote": null,
+    "date": "2013",
+    "source": "https://taz.de/Schlagloch-Menschen-und-Maschinen/!5042398/"
+   }
+  ]
+ },
+ {
+  "person": "sebastian_diemer",
+  "name": "Sebastian Diemer",
+  "identity": "Deutscher Seriengründer (u. a. Kreditech, Finiata, Farmako, Wallfair) und Investor",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Sebastian Diemer ist parteilos, tritt aber in Wirtschaftspresse, Gründer-Studien (u. a. Deutscher Startup Monitor) und Podcasts (u. a. OMR) wiederholt mit ausgeprägt marktorientierten und wirtschaftsliberalen Positionen auf: Er fordert Bürokratie- und Regulierungsabbau, eine Vereinfachung des Steuersystems sowie bessere Anreize für Wagniskapital, kritisiert die hohe Abgabenlast für Leistungsträger und eine staatszentrierte Absicherungsmentalität. Zu Gesellschafts- oder Parteipolitik fehlt ein belastbares Profil.",
+  "note": "Einordnung ausschließlich auf der wirtschaftlich-individualistischen Achse (ki) anhand wiederkehrender wirtschaftspolitischer Aussagen aus Unternehmerperspektive; lr und la nicht belegbar.",
+  "verified": [
+   "Seriengründer (Kreditech, Finiata, Farmako, Wallfair) und Investor",
+   "Forderte u. a. im Kontext des Deutschen Startup Monitors Bürokratieabbau und steuerliche Vereinfachung",
+   "Parteilos ohne belastbares gesellschaftspolitisches Profil"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die Komplexität und hohe Belastung des deutschen Steuersystems für Leistungsträger und plädiert für steuerliche Vereinfachung sowie unternehmerische Steueroptimierung.",
+    "quote": null,
+    "date": null,
+    "source": "https://financefwd.com/de/sebastian-diemer-true-deals/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert Abbau von Regulierung und Bürokratie sowie bessere Rahmenbedingungen für Gründer, Wagniskapital und eigenverantwortliches Unternehmertum.",
+    "quote": null,
+    "date": null,
+    "source": "https://assets.kpmg.com/content/dam/kpmg/pdf/2015/09/deutscher-startup-monitor-2015-KPMG.pdf"
+   }
+  ]
+ },
+ {
+  "person": "roger_koeppel",
+  "name": "Roger Köppel",
+  "identity": "Schweizer Journalist, Verleger und Chefredaktor der 'Weltwoche' sowie ehemaliger SVP-Nationalrat (2015–2023).",
+  "affiliation": "SVP / Die Weltwoche",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Roger Köppel saß von 2015 bis 2023 für die nationalkonservative SVP im Schweizer Nationalrat und leitet die 'Weltwoche' (Wikipedia, NZZ). Medienberichte (NZZ, SRF, Watson, Deutschlandfunk) dokumentieren sein prononciert nationalkonservatives, EU-skeptisches, migrationsrestriktives und wirtschaftsliberales Profil (tiefe Steuern, schlanker Staat, Kritik an Klimapolitik) sowie seine deutliche Unterstützung für Donald Trump, Offenheit gegenüber der AfD und Kritik an westlichen Russland-Sanktionen.",
+  "note": "Ehemaliger SVP-Nationalrat und prägender Publizist im deutschsprachigen nationalkonservativen bzw. rechtspopulistischen Spektrum.",
+  "verified": [
+   "SVP-Nationalrat (2015–2023)",
+   "Verleger und Chefredaktor der Weltwoche",
+   "Ehemaliger Chefredaktor der Welt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Lehnt eine engere institutionelle Anbindung der Schweiz an die EU zugunsten nationaler Souveränität und bilateraler Sonderwege strikt ab.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.nzz.ch/zuerich/roger-koeppel-die-wahlkampfmaschine-ld.1511189"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Fordert eine strikte Begrenzung der Zuwanderung, lehnt den UN-Migrationspakt ab und warnt vor Überforderung der Sozialsysteme sowie Verlust kultureller Identität.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.nzz.ch/zuerich/roger-koeppel-die-wahlkampfmaschine-ld.1511189"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Gibt NATO und Westen eine Mitschuld an der Eskalation, lehnt Schweizer Sanktionen gegen Russland ab und kritisiert die westliche Ukraine-Linie.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.watson.ch/schweiz/international/425990863-roger-koeppel-ueber-schweizer-sanktionen-im-ukraine-krieg-ein-skandal"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Tritt seit Jahren als prononcierter europäischer Fürsprecher Donald Trumps und dessen 'America First'-Politik auf.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.srf.ch/news/schweiz/gewalteskalation-in-washington-schweizer-trump-fans-in-erklaerungsnot"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für freie Marktwirtschaft, tiefe Steuern, schlanken Staat, Bürokratieabbau und wendet sich scharf gegen staatliche Klimapolitik.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.nzz.ch/zuerich/roger-koeppel-die-wahlkampfmaschine-ld.1511189"
+   }
+  ]
+ }
+]

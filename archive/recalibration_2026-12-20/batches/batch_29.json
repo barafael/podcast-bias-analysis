@@ -1,0 +1,537 @@
+[
+ {
+  "person": "jan_beckers",
+  "name": "Jan Beckers",
+  "identity": "Deutscher Fondsmanager und Tech-Investor; Gründer und Chief Investment Officer (CIO) von BIT Capital (Berlin); Mitgründer der Global Technology Risk Foundation (GTR Foundation, 2023)",
+  "affiliation": "Mitgründer der Global Technology Risk Foundation (GTR Foundation, 2023)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Kritisiert in Interviews (u. a. bei BILD/Ronzheimer im Februar 2025 sowie FinanceFWD) scharf steigende Steuern, ausufernde Bürokratiekosten, übermäßige Regulierung (u. a. im KI-Bereich) und eine aus seiner Sicht verfehlte Energie- und Industriepolitik (Verbrenner-Aus) als wirtschaftspolitische „Eigentore“. Zugleich privates Engagement für KI-Sicherheit (50 Mio. Euro über GTR Foundation, Sept. 2026). Keine Parteimitgliedschaft und keine belastbaren Positionen zu Gesellschafts- oder Sozialstaatspolitik belegt.",
+  "note": "Korrektur R1: Gegenüber R1 (n.e.) wurden klare wirtschafts- und regulierungspolitische Positionierungen in Medieninterviews (BILD/Ronzheimer 02/2025, RONZHEIMER.-Podcast 04/2026, FinanceFWD) nachgewiesen; daher ki […] bei niedriger Konfidenz (Ein-Themen-/Standortfokus, keine Parteibindung, keine Aussagen zu Sozialstaat oder Gesellschaftspolitik). Rolle bei BIT Capital (inkl. ETF-Umwandlung 08/2026) und 50-Mio.-Euro-Zusage für den GTR AI Safety Fund (09/2026) bestätigt.",
+  "verified": [
+   "Rolle als Gründer und CIO von BIT Capital (inkl. Umwandlung des Flaggschiff-Fonds in aktiven ETF im August 2026) über bitcap.com bestätigt",
+   "Zusage von 50 Mio. Euro über die GTR Foundation für KI-Sicherheitsforschung (GTR AI Safety Fund, September 2026) über investing.com bestätigt",
+   "Korrektur R1: Wirtschafts- und regulierungskritische Interviews (BILD/Ronzheimer 02/2025, RONZHEIMER.-Podcast 04/2026, FinanceFWD) nachgewiesen; darauf basierend ki […] (Konfidenz niedrig) vergeben"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Kritisiert die deutsche Energiewende als „nicht durchdacht“ wegen stark steigender Energiepreise für Unternehmen und lehnt das voreilige Verbrenner-Aus als Gefährdung der deutschen Schlüsselindustrie ab.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.bild.de/politik/inland/top-investor-nie-hat-sich-deutschland-so-viele-eigentore-geschossen-679c750a103e042fb1b7e831"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Warnt vor zu starrer europäischer KI-Regulierung im globalen Wettbewerb mit den USA und China, engagiert sich zugleich privat mit 50 Mio. Euro über die GTR Foundation (GTR AI Safety Fund) für unabhängige KI-Sicherheitsforschung in den Bereichen Cyber- und Biosicherheit.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://de.investing.com/news/global-filings/bit-capital-jan-beckers-stellt-50-mio-euro-fur-kisicherheit-bereit-93CH-3664691"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Bezeichnet die deutsche Lage als „die existentiellste Wirtschaftskrise der gesamten Nachkriegszeit“ und nennt steigende Steuern, ausufernde Bürokratiekosten sowie übermäßige Regulierung als hausgemachte „Eigentore“, die Kapitalabwanderung begünstigen und die Wettbewerbsfähigkeit gegenüber den USA und Asien schwächen.",
+    "quote": "die existentiellste Wirtschaftskrise der gesamten Nachkriegszeit",
+    "date": "2025-02",
+    "source": "https://www.bild.de/politik/inland/top-investor-nie-hat-sich-deutschland-so-viele-eigentore-geschossen-679c750a103e042fb1b7e831"
+   }
+  ]
+ },
+ {
+  "person": "jan_solwyn",
+  "name": "Jan Solwyn",
+  "identity": "Ehemaliger Bundespolizist (Polizeihauptmann), Sicherheitsanalyst und Bestsellerautor (Pseudonym); 2009–Jan. 2024 bei der Bundespolizei (ab 2016 Bundesbereitschaftspolizei für Auslandseinsätze/Frontex, u. a. Lesbos), danach Umzug nach Israel und wissenschaftlicher Mitarbeiter am Institute for National Security Studies (INSS) in Tel Aviv; Autor von 'An der Grenze' (2025) und 'Europa zerbricht an seinen Grenzen' (2026)",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Keine Parteimitgliedschaft; distanziert sich ausdrücklich von rechten, rassistischen und nationalistischen Positionen. la […] (niedrig, Ein-Themen-Positionierung): Profiliert sich in zwei Bestsellern (2025, 2026) und zahlreichen Medienauftritten mit einer scharf ordnungs- und kontrollorientierten Kritik an der deutschen und europäischen Asyl- und Migrationspolitik; bezeichnet GEAS als 'Nebelkerze', beklagt Kontrollverlust und 'Grenz-Pingpong', fordert wirksamen EU-Außengrenzschutz sowie konsequente Rückführungen und warnt vor Überforderung der inneren Sicherheit.",
+  "note": "Korrektur R1: Identität und Quellen nachgeholt (identity_uncertain -> false); 'Jan Solwyn' ist das belegte Schutz-Pseudonym des Autors von 'An der Grenze' (März 2025, Heyne) und 'Europa zerbricht an seinen Grenzen' (August 2026, Heyne / Penguin Random House). Vergabe von la […] mit Konfidenz 'niedrig' wegen klarer Ein-Themen-Positionierung (Migration/Grenzschutz/innere Sicherheit) ohne breiteres partei- oder wirtschaftspolitisches Profil.",
+  "verified": [
+   "Korrektur R1: Identität geklärt (identity_uncertain -> false); 'Jan Solwyn' ist gesichertes Pseudonym (Deutschlandfunk, Deutschlandfunk Kultur, Perlentaucher)",
+   "Beruflicher Hintergrund bestätigt: 15 Jahre Bundespolizei (2009–Jan. 2024), ab 2016 Auslandseinsätze/Frontex (u. a. Lesbos), danach Umzug nach Israel",
+   "Migrations- und sicherheitspolitische Positionen aus Büchern (2025/2026) und Medieninterviews (DLF, Welt, T-Online, Cicero, ZDFheute) belegt; explizite Distanzierung von rechten/rassistischen Rändern verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Distanziert sich im Prolog seines Buches 'An der Grenze' ausdrücklich von 'rechten, rassistischen und nationalistischen' Positionen und betont, keine Parteiinteressen oder pauschale Feindbilder zu bedienen",
+    "quote": null,
+    "date": "2025-03",
+    "source": "https://bilder.deutschlandfunk.de/c8/28/fb/08/c828fb08-a602-4e0b-91f8-59669758bdf7/jan-solwyn-an-der-grenze-verfehlte-politik-ueberforderung-fluechtlingselend-rezension-buchkritik-100.pdf"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert in 'An der Grenze' (2025) die deutsche und europäische Migrationspolitik als Kontrollverlust und ineffektives 'Grenz-Pingpong', das Einsatzkräfte überfordere",
+    "quote": null,
+    "date": "2025-03",
+    "source": "https://www.welt.de/politik/deutschland/plus6a845dbae6cb5d22726511d8/ex-bundespolizist-dann-haben-wir-einen-buergerkrieg-in-deutschen-grossstaedten.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Bewertet in 'Europa zerbricht an seinen Grenzen' (2026) und Medieninterviews das Gemeinsame Europäische Asylsystem (GEAS) als 'Nebelkerze', beklagt politischen Kontrollverlust an den EU-Außengrenzen und warnt vor Folgen für innere Sicherheit und demokratische Stabilität",
+    "quote": "Nebelkerze",
+    "date": "2026",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101403668/ex-bundespolizist-spricht-ueber-ceuta-und-kritisiert-eu-asylsystem.html"
+   }
+  ]
+ },
+ {
+  "person": "ussama_makdisi",
+  "name": "Ussama Makdisi",
+  "identity": "Palästinensisch-amerikanischer Historiker; Professor für Geschichte an der UC Berkeley, Spezialist für modernen Nahen Osten und Säkularismus",
+  "affiliation": "University of California, Berkeley (Professor of History; May Ziadeh Chair in Palestinian and Arab Studies)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Makdisi argumentiert in seinem Werk („Age of Coexistence“) und öffentlichen Stellungnahmen für säkularen, antikolonialen Pluralismus, universelle Menschenrechte und rechtliche Gleichheit gegen Ethnonationalismus, Besatzung und konfessionelle Ausgrenzung. lr und ki bleiben mangels partei- oder wirtschaftspolitischer Positionierung auf null.",
+  "note": "Audit-Korrektur: Nicht durch Wirtschafts-/Parteiprogrammatik gedeckte Werte auf lr ([…]) und ki ([…]) auf null gesetzt.",
+  "verified": [
+   "Professor of History, UC Berkeley",
+   "Autor von 'Age of Coexistence' und Arbeiten zu Palästina/Arabischer Moderne",
+   "May Ziadeh Chair in Palestinian and Arab Studies"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Kritisiert Zionismus als koloniales Projekt in seinen historischen Wirkungen und argumentiert für gleiche Rechte, anti-koloniale und säkulare politische Ordnung in Palästina/Israel.",
+    "quote": null,
+    "date": "2019-2025",
+    "source": "https://en.wikipedia.org/wiki/Ussama_Makdisi"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Betont universalistische, pluralistische Koexistenz und kritisiert ethnonationalistische Exklusion.",
+    "quote": null,
+    "date": "2019-2025",
+    "source": "https://history.berkeley.edu/people/faculty/current/ussama-makdisi"
+   }
+  ]
+ },
+ {
+  "person": "deniz_yuecel",
+  "name": "Deniz Yücel",
+  "identity": "Journalist und Publizist; 2015–April 2026 Korrespondent/Autor der WELT (zuvor Jungle World 2002–2007, taz 2007–2015); 2017–2018 in der Türkei inhaftiert; Mitgründer und Co-Sprecher von PEN Berlin",
+  "affiliation": "PEN-Zentrum Deutschland Präsident 2021–Mai 2022 (Rücktritt/Austritt); Mitgründer und Co-Sprecher PEN Berlin seit Juni 2022 (im Nov. 2026 für dritte/letzte Amtszeit wiedergewählt); keine Partei bekannt",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […] (mittel): Langjährig und über mehrere seriöse Quellen dokumentiertes Profil als offensiver Verfechter von Meinungs-, Presse- und Debattenfreiheit (Mitgründer und seit 2022 Co-Sprecher von PEN Berlin; Einsatz gegen autoritäre Verfolgung von Journalisten nach eigener Haft und EGMR-Urteil 2022; Verteidigung des 'Rechts zu schweigen' gegen moralischen Bekenntniszwang). Keine belastbare Einordnung im Parteienspektrum oder zur Wirtschaftspolitik, daher lr und ki null.",
+  "note": "Korrektur R1: Im April 2026 gab es keinen neuen türkischen Haftbefehl gegen Yücel – der erneute Haftbefehl wegen u. a. Präsidentenbeleidigung erging bereits im Mai 2023 (2026 liefen allenfalls ältere Verfahren weiter); der Abschied von der WELT zum 30. April 2026 erfolgte nach elf Jahren 'in aller Freundschaft' und unabhängig davon. Konfidenz wegen klar belegter Mehrfach-Quellenlage zu la […] von niedrig auf mittel angehoben. Frühere satirische taz-Kolumnen (2011) wurden laut Faktenchecks von Rechten aus dem Kontext gerissen; Fremdeinschätzungen als 'linker/antideutscher' Publizist stammen v. a. aus parteiischen Quellen.",
+  "verified": [
+   "Abschied von der WELT zum 30. April 2026 ('in aller Freundschaft') bestätigt",
+   "Korrektur R1: Neuer türkischer Haftbefehl erging im Mai 2023, nicht im April 2026",
+   "Wiederwahl als PEN-Berlin-Co-Sprecher im November 2026 (neben Saba-Nur Cheema) bestätigt",
+   "Positionen zu Meinungsfreiheit, Israel/BDS und Ukraine-Flugverbotszone (2022) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verurteilt mit dem PEN Berlin türkische Haftbefehle und Strafverfahren gegen Journalisten (u. a. Mai 2023 trotz EGMR-Urteil) als Verletzung von Presse- und Meinungsfreiheit.",
+    "quote": null,
+    "date": "2023-05",
+    "source": "https://penberlin.de/haftbefehl-gegen-deniz-yuecel/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Vertritt als Co-Sprecher von PEN Berlin ein weitreichendes Verständnis von Meinungs- und Pressefreiheit, einschließlich des Rechts zu schweigen gegen moralischen Bekenntniszwang.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschlandfunkkultur.de/denis-yuecel-fordert-ein-recht-auf-schweigen-in-der-kulturszene-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Lehnt Israelhass und die BDS-Bewegung entschieden ab und fordert von Institutionen eine klare Verurteilung von Antisemitismus und Hamas-Terror, verteidigt im PEN Berlin zugleich offenen Diskurs statt einheitlicher Verbandsresolutionen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.juedische-allgemeine.de/kultur/da-sind-mittlerweile-alle-daemme-gebrochen/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Forderte nach dem russischen Angriff 2022 umfassende wirtschaftliche, sportliche und kulturelle Boykotte gegen Russland sowie eine NATO-Flugverbotszone über der Ukraine.",
+    "quote": null,
+    "date": "2022-03",
+    "source": "https://www.deutschlandfunkkultur.de/juli-zeh-mischt-sich-in-debatte-um-aeusserungen-von-pen-praesident-yuecel-ein-100.html"
+   }
+  ]
+ },
+ {
+  "person": "jens_brodersen",
+  "name": "Jens Brodersen",
+  "identity": "Deutscher Nachhaltigkeits- und ESG-Experte (KGAL) sowie Podcaster („2045 – Design or Disaster“, „Wirtschaftsbriefing“)",
+  "affiliation": "KGAL Investment Management (ESG Office); Podcast „2045 – Design or Disaster“",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Brodersen vertritt in Fachinterviews und Podcasts eine sozial-ökologisch regulierende Wirtschaftsposition: Er lehnt reinen Technologie-Optimismus ohne Systemeingriffe ab, fordert eine verbindliche Einpreisung ökologischer Schäden, den Abbau fossiler Subventionen, armutsfeste Löhne sowie öffentliche Zukunftsinvestitionen statt einer dogmatischen Schuldenbremse innerhalb eines regulierten Marktrahmens (ki […]). Für eine parteipolitische Gesamtverortung (lr) oder ein eigenständiges gesellschafts- und bürgerrechtliches Profil (la) liegen keine ausreichenden unabhängigen Belege vor.",
+  "note": "Hauptberuflich im ESG-Management eines Realkapital- und Infrastrukturinvestors (KGAL) tätig; öffentliche politische Positionierungen konzentrieren sich schwerpunktmäßig auf Klimaökonomie, Nachhaltigkeitsregulierung und Investitionspolitik (daher nur ki belegt, confidence niedrig).",
+  "verified": [
+   "Tätig im ESG Office des Investment- und Assetmanagers KGAL",
+   "Co-Host des Nachhaltigkeits-Podcasts „2045 – Design or Disaster“ (mit Patrick Breitenbach)",
+   "Regelmäßiger Co-Kommentator im Format „Wirtschaftsbriefing“ von Jung & Naiv (2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Fordert eine verbindliche ökonomische Einpreisung von Treibhausgasemissionen und Umweltschäden sowie den Abbau fossiler Subventionen statt bloßer Hoffnung auf technologische Innovationen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=xMBUIDtC1wU"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert eine dogmatische Auslegung der Schuldenbremse, wenn sie staatliche Zukunftsinvestitionen in Energiewende, Infrastruktur und sozialen Ausgleich blockiert.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=hXJb0vXrPDo"
+   }
+  ]
+ },
+ {
+  "person": "bodo_ramelow",
+  "name": "Bodo Ramelow",
+  "identity": "Linken-Politiker, Ministerpräsident Thüringens 2014–2024, MdB 2005–2009 und seit 2025 (Direktmandat Erfurt), Vizepräsident des Deutschen Bundestages seit 25.03.2025",
+  "affiliation": "PDS/Die Linke seit 1999; MdL Thüringen 1999–2005, 2009–2015, 2019–2025; MdB 2005–2009 und seit 2025; Ministerpräsident Thüringen 2014–2020 und 2020–2024; Bundesratspräsident 2021/22; Bundestagsvizepräsident seit März 2025",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr ([…]): Führender Politiker der Linken, erster Ministerpräsident der Partei (2014–2024) und seit März 2025 Bundestagsvizepräsident, innerhalb der Partei dem pragmatisch-regierungsfähigen Flügel zuzurechnen. ki ([…]): Tritt langjährig für stärkere Besteuerung hoher Einkommen, großer Vermögen und Erbschaften (u. a. 'Reichensteuer'), öffentlich geförderte Beschäftigung, gegen Niedriglöhne und strikt gegen Privatisierungen der öffentlichen Daseinsvorsorge und des Sozialstaats ein. ip […] (Konfidenz mittel): Ramelow bekennt sich ausdrücklich zu Israel, ließ die israelische Fahne vor der Staatskanzlei hissen und weist den Apartheidvorwurf sowie Antizionismus in der eigenen Partei zurück. Zugleich hält er Kritik an israelischer Politik für nötig und will Anträge, die proisraelisch und propalästinensisch sind. Eigene Aussagen zu Kriegsführung in Gaza, Waffenlieferungen oder Iran wurden nicht gefunden.",
+  "note": "R1-Angaben bestätigt. la bleibt null: Vertrat als Ministerpräsident in der Migrations- und Abschiebepolitik einen pragmatischen, rechtsstaatlich-differenzierten Kurs zwischen humanitärem Asylschutz und konsequentem Vollzug bei Straftätern; 2013 BVerfG-Urteil gegen seine Verfassungsschutz-Beobachtung. Im Ronzheimer-Podcast (03/2026) scharfe Kritik am US-/israelischen Militärschlag gegen den Iran unter Verweis auf Völkerrecht und die Friedliche Revolution in der DDR (außenpolitisch). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Er hält Kritik an israelischer Politik ausdrücklich für nötig (2022), und der Gastbeitrag von 2026 verlangt auch propalästinensische Anträge. Ein Teil der Belege betrifft vor allem Antisemitismus in der Partei, nicht den Konflikt selbst.",
+  "verified": [
+   "Wahl zum Vizepräsidenten des Deutschen Bundestages am 25.03.2025 bestätigt (abgeordnetenwatch)",
+   "Positionen zu stärkerer Besteuerung hoher Einkommen/Vermögen ('Reichensteuer') und gegen Privatisierung öffentlicher Daseinsvorsorge bestätigt (WELT, Wikipedia)",
+   "BVerfG-Urteil 10/2013 gegen die Verfassungsschutz-Beobachtung Ramelows sowie pragmatisch-differenzierte Haltung zu Asyl und Abschiebung Straffälliger bestätigt",
+   "Ronzheimer-Podcast-Auftritt 03/2026 zum US-/israelischen Iran-Schlag, Völkerrecht und Vergleich mit der Friedlichen Revolution in der DDR bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Bezeichnete das iranische Mullah-Regime im Ronzheimer-Podcast als diktatorisch, lehnte die US-amerikanischen und israelischen Militärschläge aber als völkerrechtswidrigen Regimewechsel durch Bombardement ab und plädierte unter Verweis auf die Friedliche Revolution in der DDR für gewaltfreien Wandel von innen.",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.pro-medienmagazin.de/ramelow-sieht-in-friedlicher-revolution-ein-vorbild-fuer-iran/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Verbindet humanitäre Asylgrundsätze mit einem pragmatischen Kurs, wonach bei straffälligen Asylbewerbern geltendes Recht und rechtsstaatliche Verfahren anzuwenden sind, lehnt aber pauschale populistische Verschärfungen ab.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.abgeordnetenwatch.de/profile/bodo-ramelow/fragen-antworten/wie-stehen-sie-zu-abschiebungen-straffaelliger-asylbewerber-und-warum-sollte-deutschland-keine-3-fuer"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine stärkere Besteuerung hoher Einkommen, großer Vermögen und Erbschaften (u. a. Reichensteuer), um öffentliche Haushalte und soziale Aufgaben solidarisch zu finanzieren.",
+    "quote": null,
+    "date": "2015",
+    "source": "https://www.welt.de/politik/deutschland/article147715598/Asylfinanzierung-Ramelow-will-Reichensteuer-fuer-Fluechtlingskosten.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Lehnt die Privatisierung von Einrichtungen des Sozialstaats und der öffentlichen Daseinsvorsorge (etwa Krankenhäuser, Energie, Wasser, Bildung) strikt ab und stärkt staatliche bzw. kommunale Trägerschaft.",
+    "quote": null,
+    "date": null,
+    "source": "https://de.wikipedia.org/wiki/Bodo_Ramelow"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Er gibt ein \"klares Bekenntnis, gerade als Deutscher, zu Israel\" ab und lehnt die Bezeichnung Israels als Apartheidstaat ab.",
+    "quote": null,
+    "date": "2022-08-11",
+    "source": "https://www.juedische-allgemeine.de/politik/antisemitismus-nicht-durchgehen-lassen"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Als Ministerpräsident ließ er nach dem Hamas-Angriff die israelische Fahne vor der Staatskanzlei in Erfurt wehen.",
+    "quote": null,
+    "date": "2023-10-18",
+    "source": "https://www.stuttgarter-zeitung.de/politik/nahostkonflikt-die-linke-und-der-terror-gegen-israel-78984904.html"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Zum Jahrestag des 7. Oktober hisste er erneut die israelische Fahne und forderte die Freilassung der Geiseln (Quelle ist das der Linken und Israel gegenüber feindliche Parteimedium WSWS).",
+    "quote": null,
+    "date": "2024-10-07",
+    "source": "https://www.wsws.org/en/articles/2024/10/11/4be8-o11.html"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Mit Gysi und Bartsch wendet er sich gegen Antizionisten in der Linken und verlangt Anträge, die zugleich propalästinensisch und proisraelisch sind.",
+    "quote": null,
+    "date": "2026-03-28",
+    "source": "https://www.juedische-allgemeine.de/politik/gysi-bartsch-und-ramelow-kritisieren-antizionisten-in-eigener-partei/"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Wer Israel wie die PFLP eliminieren wolle, dürfe für die Linke kein Gesprächspartner und kein Freund sein.",
+    "quote": null,
+    "date": "2026-09-25",
+    "source": "https://www.news.de/politik/860029328/ramelow-appelliert-an-kocak-muss-verbindungen-aufklaeren-berlin-news-der-dpa-aktuell-zu-extremismus-partei-und-wahl/1/"
+   }
+  ]
+ },
+ {
+  "person": "richard_david_precht",
+  "name": "Richard David Precht",
+  "identity": "Deutscher Philosoph, Publizist und TV-/Podcast-Moderator (u. a. 'Lanz & Precht', 'Precht'); 2011–Okt. 2023 Honorarprofessor für Philosophie an der Leuphana Universität Lüneburg",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: tritt seit Jahren konsistent (u. a. in 'Jäger, Hirten, Kritiker' 2018 sowie 2025/2026 im Kontext von KI und Automatisierung) für ein bedingungsloses Grundeinkommen ein, finanziert über Finanztransaktionssteuern, und kritisiert den digitalen Kapitalismus. lr und la bewusst null: querliegendes, gemischtes Profil – fordert ein soziales Pflichtjahr für Jung und Alt, unterstützte zunächst Corona-Maßnahmen, lehnte aber Impfpflicht und Kinderimpfungsdruck ab, grenzt sich von der AfD ab, hält aber die Brandmauer langfristig für nicht haltbar.",
+  "note": "R1-Angaben bestätigt: Unterzeichnung des Appells 'Waffenstillstand jetzt!' (06/2022) und Eingeständnis einer militärischen Fehleinschätzung (11/2022), Medienkritik in 'Die vierte Gewalt' (09/2022 mit Harald Welzer) sowie freiwillige Rückgabe der Leuphana-Honorarprofessur nach falscher Aussage über orthodoxe Juden (10/2023, mit Entschuldigung). 2025/2026 Bücher 'Angststillstand' (2025) und 'Auserzählt?' (2026); plädierte im Ronzheimer-Podcast (10/2026) erneut gegen deutsche Aufrüstung und für Diplomatie mit Russland.",
+  "verified": [
+   "Langjähriges Eintreten für das bedingungslose Grundeinkommen und ein soziales Pflichtjahr ('Gesellschaftsjahr') über perlentaucher.de und lesering.de bestätigt",
+   "Aufgabe der Leuphana-Honorarprofessur (10/2023) nach falscher Aussage über orthodoxe Juden bei 'Lanz & Precht' über spiegel.de, deutschlandfunkkultur.de und juedische-allgemeine.de bestätigt",
+   "Unterzeichnung 'Waffenstillstand jetzt!' (06/2022), Eingeständnis der Fehleinschätzung (11/2022) und 'Die vierte Gewalt' (09/2022) über focus.de, t-online.de und uebermedien.de bestätigt",
+   "Aktuelle Positionen 2025/2026 zu Russland/Aufrüstung (Ronzheimer 10/2026), AfD-Brandmauer und Merz' 'Stadtbild'-Debatte (10/2025) über apple.com, welt.de, abendzeitung-muenchen.de und audiorella.com bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Grenzt sich politisch von der AfD ab und warnt vor Radikalisierung, hält die 'Brandmauer' angesichts hoher Wahlergebnisse aber langfristig für nicht aufrechtzuerhalten",
+    "quote": "gar nicht umhin, mit der AfD zu reden",
+    "date": "2025",
+    "source": "https://www.abendzeitung-muenchen.de/promis/afd-und-union-richard-david-precht-prophezeit-fall-der-brandmauer-art-1146453"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Fordert ein allgemeines soziales Pflichtjahr ('Gesellschaftsjahr') für Jung und Alt zur Stärkung von Gemeinsinn und gesellschaftlichem Zusammenhalt",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.lesering.de/id/4906744/Richard-David-Precht-Sozialen-Pflichtjahr-wird-unserer-Gesellschaft-viel-Gutes-tun/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert Kanzler Merz' 'Stadtbild'-Äußerungen (10/2025) als unkluges 'Rumgeraune' und unrealistische Symbolpolitik, verweist aber zugleich auf kommunale Überlastung und Fachkräftemangel",
+    "quote": "Rumgeraune",
+    "date": "2025-10",
+    "source": "https://lanz-precht.blogs.audiorella.com/219-ausgabe-216-merz-und-das-stadtbild-angriff-auf-die-afd"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Tritt langjährig (u. a. in 'Jäger, Hirten, Kritiker' 2018 sowie 2025/2026 im Kontext von KI und Automatisierung) für ein bedingungsloses Grundeinkommen ein, finanziert u. a. über Finanztransaktionssteuern",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.lesering.de/id/4906744/Richard-David-Precht-Sozialen-Pflichtjahr-wird-unserer-Gesellschaft-viel-Gutes-tun/"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Plädiert auch 2026 gegen deutsche Aufrüstung und für stärkere Diplomatie mit Russland; hält einen russischen Angriff auf Deutschland für ausgeschlossen (räumte 11/2022 nach 'Waffenstillstand jetzt!' Fehleinschätzung der ukrainischen Widerstandskraft ein)",
+    "quote": null,
+    "date": "2026-10",
+    "source": "https://podcasts.apple.com/de/podcast/wer-will-wirklich-keinen-frieden-mit-richard-david/id1700432142?i=1000797980263"
+   }
+  ]
+ },
+ {
+  "person": "gabriel_zucman",
+  "name": "Gabriel Zucman",
+  "identity": "Französischer Ökonom (Professor an der Paris School of Economics und der UC Berkeley) und Direktor des EU Tax Observatory",
+  "affiliation": "Paris School of Economics / UC Berkeley; Direktor EU Tax Observatory (seit 2021)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Zucman ist der international prominenteste ökonomische Vordenker einer globalen und nationalen Mindestvermögenssteuer von 2 % auf Vermögen ab 100 Mio. € („Taxe Zucman“), schärferer Konzernbesteuerung und der Trockenlegung von Steueroasen zur Finanzierung öffentlicher Leistungen (ki […]). Ohne formelles Parteiamt prägen seine Konzepte unmittelbar die Wirtschaftsprogramme des linken französischen Bündnisses Nouveau Front Populaire und der Sozialisten (lr […]). Demokratiepolitisch begründet er progressive Vermögensbesteuerung explizit als Schutz liberaler Demokratien vor einer „internationalen Oligarchie“ und dem Aufstieg der extremen Rechten (la […]).",
+  "note": "Schüler und langjähriger Co-Autor von Thomas Piketty und Emmanuel Saez; Träger der John Bates Clark Medal (2023).",
+  "verified": [
+   "Professor für Volkswirtschaftslehre an der Paris School of Economics und der UC Berkeley sowie Direktor des EU Tax Observatory",
+   "Träger der John Bates Clark Medal (2023) für seine Forschung zu Steuerflucht und Vermögensungleichheit",
+   "Urheber des Konzepts einer jährlichen 2-%-Mindeststeuer auf Vermögen über 100 Mio. € bzw. Milliardäre („Taxe Zucman“)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Sieht extreme Vermögenskonzentration als Gefahr einer „internationalen Oligarchie“ und als Treiber rechtsextremer Bewegungen, denen durch Steuergerechtigkeit begegnet werden müsse.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.courthousenews.com/global-wealth-tax-fight-has-only-just-begun-frances-zucman/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine jährliche Mindestvermögenssteuer von 2 % auf Nettovermögen über 100 Mio. € bzw. global auf Milliardäre sowie effektive Mindeststeuern für multinationale Konzerne.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://fr.wikipedia.org/wiki/Taxe_Zucman"
+   }
+  ]
+ },
+ {
+  "person": "jan_fleischhauer",
+  "name": "Jan Fleischhauer",
+  "identity": "Deutscher Journalist, Kolumnist ('Der schwarze Kanal', FOCUS; bis 2019 DER SPIEGEL), Buchautor und TV-/Podcast-Host",
+  "affiliation": "Keine Parteimitgliedschaft dokumentiert (wählt nach eigener Angabe seit 2005 FDP); Gründungsmitglied PEN Berlin (2022); Mitglied der Atlantik-Brücke; früher über drei Jahre Mitglied der Deutschen Islamkonferenz",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Selbstverortung als Konservativer seit 'Unter Linken. Von einem, der aus Versehen konservativ wurde' (2009), gibt an seit 2005 FDP zu wählen, profilierter bürgerlich-konservativer FOCUS-Kolumnist ('Der schwarze Kanal'). ki […]: Kritisiert in FOCUS- und WELT-Beiträgen hohe Steuern, Bürokratie, staatliche Subventionen und regulierende Energie-/Klimapolitik; greift das Bürgergeld wegen Leistungsfehlanreizen zulasten arbeitender Steuerzahler scharf an und fordert massive Kürzungen bei Entwicklungshilfe ('Streicht die Entwicklungshilfe auf Null'). la […]: Langjähriger, entschiedener Kritiker einer offenen Zuwanderungs- und Asylpolitik, moniert Einwanderung in die Sozialsysteme, Integrationsdefizite, Kriminalität und mangelnde Abschiebungen (Vorwurf einer 'Schweigestrategie'); zugleich meinungsfreiheitsorientiert (PEN-Berlin-Gründungsmitglied), daher moderat ordnungsorientiert ([…]). ur […] (Konfidenz hoch): Fleischhauer argumentiert in seinen FOCUS-Kolumnen seit 2022 durchgehend für Waffenlieferungen an die Ukraine. Er greift SPD, Linke, BSW, AfD und Intellektuelle an, die Lieferungen ablehnen, nennt das Manifest von Schwarzer und Wagenknecht selbstbezogen und hält Frieden erst für möglich, wenn die russische Armee dezimiert ist. Russland sieht er als Bedrohung für Europa, mit der man sich bereits im hybriden Krieg befinde; er fordert Aufrüstung und Verhandlungen nur aus einer Position der Stärke. Kein Maximalwert, weil er die Gegenposition ausdrücklich 'legitim' nennt und sich zu Gebietsfragen 2025/26 nicht konkret äußert.",
+  "note": "Alle wesentlichen R1-Fakten bestätigt und präzisiert: Das von der Staatsanwaltschaft München I im März 2026 eingeleitete Ermittlungsverfahren (§ 86a StGB wegen einer ironischen Podcast-Äußerung im Dez. 2025 über die AfD-Jugend mit Nennung einer NS-Parole) wurde am 9. März 2026 eingestellt (Behördenbestätigung/Bekanntgabe am 10. März 2026), da die Äußerung als Kommentierung des Zeitgeschehens nicht strafbar sei (PEN Berlin solidarisierte sich). Korrektur R1: Beim 'Wolodymyr-Selenskyj-Platz' handelte es sich laut Quellen um eine von Bekannten gegründete Vereinsinitiative, die Fleischhauer im März 2022 in einer satirischen Kolumne aufgriff. R2 ergänzt ki […] und la […] auf Basis zahlreicher FOCUS-, WELT- und SPIEGEL-Belege; Konfidenz bleibt mittel wegen fehlendem Parteiamt und Spannungsfeld zwischen Migrationsrestriktion und Meinungsfreiheits-Liberalismus. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +0.8. Einschränkend: Er nennt die Position der Verhandlungsbefürworter ausdrücklich 'legitim' (2023). Ablehnende Aussagen zu Hilfe oder Forderungen nach Gebietsabtretungen fanden sich nicht. Zu konkreten Friedensplänen 2025/26 wurde keine eigene Kolumne gefunden.",
+  "verified": [
+   "Ermittlungsverfahren der StA München I (§ 86a StGB wegen Podcast-Äußerung 12/2025 zur AfD-Jugend) und Einstellung am 09.03.2026 (offiziell bestätigt/bekanntgegeben am 10.03.2026) über SPIEGEL, WELT, Newsroom, Sonntagsblatt und PEN Berlin bestätigt",
+   "PEN-Berlin-Gründungsmitgliedschaft (2022), Atlantik-Brücke, frühere Mitgliedschaft in der Deutschen Islamkonferenz (>3 Jahre), Buch 'Unter Linken' (2009), FDP-Wahl seit 2005 und SPIEGEL-Kolumne 'Nazis rein' (01/2019) bestätigt",
+   "RONZHEIMER.-Debatte mit Johannes Hillje vor der Landtagswahl Sachsen-Anhalt (Spätsommer 2026) zur AfD-Brandmauer bestätigt",
+   "Korrektur R1: 'Wolodymyr-Selenskyj-Platz' war eine von Bekannten gegründete Vereinsinitiative, die Fleischhauer 03/2022 in einer Kolumne unterstützend aufgriff"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Plädierte in der RONZHEIMER.-Debatte mit Johannes Hillje vor der Landtagswahl in Sachsen-Anhalt dafür, die AfD bei starken Wahlergebnissen regieren zu lassen und sie an ihrem Regierungshandeln zu messen ('Entzauberungstheorie'), statt pauschal an der Brandmauer festzuhalten.",
+    "quote": null,
+    "date": "2026-08",
+    "source": "https://ronzheimer.podigee.io/815-streit-was-wenn-die-afd-regiert-jan-fleischhauer-vs-johannes-hillje"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Lehnt gesetzliche Klimaneutralitätsziele, hohe Subventionen und internationale Klimahilfe als ökonomisch schädlich ab und fordert drastische Kürzungen bei der Entwicklungshilfe ('Streicht die Entwicklungshilfe auf Null').",
+    "quote": "Streicht die Entwicklungshilfe auf Null",
+    "date": "2025-10",
+    "source": "https://www.focus.de/politik/meinung/wegen-rekord-bei-klimahilfe-macht-fleischhauer-radikalen-vorschlag_b6278df3-e63d-408c-8eec-556d34458042.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert die deutsche Zuwanderungspolitik scharf wegen Integrationsdefiziten, Kriminalität und mangelnder Abschiebungen und wirft der Politik vor, Probleme im Stadtbild und an den Grenzen mit einer 'Schweigestrategie' zu verharmlosen.",
+    "quote": "Schweigestrategie",
+    "date": "2025-11",
+    "source": "https://janfleischhauer.de/tag/migration/"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das Bürgergeld und hohe Steuer- und Abgabenlasten für die arbeitende Mittelschicht, weil staatliche Transferleistungen Arbeitsanreize untergraben und Einwanderung in die Sozialsysteme begünstigen.",
+    "quote": null,
+    "date": null,
+    "source": "https://janfleischhauer.de/tag/buergergeld/"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Unterstützte nach Beginn des russischen Angriffskriegs in einer satirischen Kolumne die Vereinsinitiative, den Berliner Straßenabschnitt vor der russischen Botschaft in 'Wolodymyr Selenskyj Platz' umzubenennen.",
+    "quote": null,
+    "date": "2022-03",
+    "source": "https://www.focus.de/politik/deutschland/schwarzer-kanal/die-focus-kolumne-von-jan-fleischhauer-frieren-fuer-die-freiheit_id_70008249.html"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Er kritisiert Gegner von Waffenlieferungen: Ohne Panzer und Haubitzen lasse sich keine Invasionsarmee aufhalten; Höckes Satz 'Es ist nicht unser Krieg' weist er zurück, und Putin werde nach einer Unterwerfung der Ukraine weitermachen.",
+    "quote": null,
+    "date": "2022-05-09",
+    "source": "https://janfleischhauer.de/mit-brennendem-herzen/"
+   },
+   {
+    "index": 6,
+    "topic": "ukraine_russland",
+    "position": "Gegen das 'Manifest für Frieden' schreibt er, Frieden sei erst in Sicht, wenn die Einsatzfähigkeit der russischen Armee dezimiert sei; Putin mache nicht halt, 'wenn er Kiew gefressen hat'. Beide Standpunkte nennt er legitim, beim Kreml sieht er aber kein Verhandlungsinteresse.",
+    "quote": null,
+    "date": "2023-03-10",
+    "source": "https://janfleischhauer.de/ich-habe-schwarzer-bewundert-jetzt-sehe-ich-bei-jedem-toten-soldaten-ihr-lachen/"
+   },
+   {
+    "index": 7,
+    "topic": "ukraine_russland",
+    "position": "Europa befinde sich mit Russland 'längst im Krieg' (Sabotage, Cyberangriffe); er fordert Aufrüstung und Abschreckung, Verhandlungen nur aus einer Position der Stärke, und nennt Scholz' Eskalationswarnungen 'faulen Budenzauber'.",
+    "quote": null,
+    "date": "2024-12-14",
+    "source": "https://janfleischhauer.de/fuerchtet-euch/"
+   },
+   {
+    "index": 8,
+    "topic": "ukraine_russland",
+    "position": "Laut Kolumnenübersicht warf er der SPD-Führung im April 2022 vor, Waffen für die Ukraine zu verschleppen, und warnte vor einem 'Frieden', der einer Kapitulation gleichkommt; im Juni 2022 kritisierte er Scholz' Telefonate mit Putin.",
+    "quote": null,
+    "date": "2022-04-25",
+    "source": "https://janfleischhauer.de/tag/ukraine/"
+   },
+   {
+    "index": 9,
+    "topic": "ukraine_russland",
+    "position": "Er kritisiert Trumps Druck auf Selenskyj (Rohstoffabkommen, verweigerte Hilfe) als Einschüchterung und Erpressung und fordert, dass Europa sich wehrt.",
+    "quote": null,
+    "date": "2025-03-01",
+    "source": "https://janfleischhauer.de/tag/russland/"
+   }
+  ]
+ },
+ {
+  "person": "jette_nietzard",
+  "name": "Jette Nietzard",
+  "identity": "Deutsche Politikerin (Bündnis 90/Die Grünen, geb. 1999) und Sozialarbeiterin; von Oktober 2024 bis Oktober 2025 Co-Bundessprecherin der Grünen Jugend.",
+  "affiliation": "Bündnis 90/Die Grünen; Grüne Jugend (Co-Bundessprecherin Okt. 2024–Okt. 2025)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Jette Nietzard profilierte sich als Co-Bundessprecherin der Grünen Jugend (2024–2025) deutlich links der Parteiführung von Bündnis 90/Die Grünen (lr […]). Wirtschaftspolitisch vertritt sie einen offensiv kapitalismuskritischen und umverteilungsorientierten Kurs gegen Überreiche, Privatiers und die Ökonomisierung sozialer Infrastruktur (ki […], u. a. „Eat the rich“-Auftritt). Gesellschafts- und innenpolitisch steht sie für eine strikt humanitäre Asyl- und Migrationspolitik gegen Verschärfungen der Mutterpartei sowie eine radikal polizei- und autoritätskritische Haltung (la […], u. a. „ACAB“-Kontroverse im Mai 2025).",
+  "note": "Trat nach wiederholten Konflikten mit der Grünen-Bundesspitze im Oktober 2025 nicht erneut für den Bundesvorsitz der Grünen Jugend an; liegt auf allen drei Achsen spürbar links des Grünen-Bundesdurchschnitts.",
+  "verified": [
+   "Oktober 2024 bis Oktober 2025 Co-Bundessprecherin der Grünen Jugend neben Jakob Blasel",
+   "Zuvor Tätigkeit in der Kinder- und Flüchtlingsarbeit sowie kapitalismuskritische Abschlussarbeit zur frühkindlichen Bildung",
+   "Bundesweite Kontroverse im Mai 2025 um Instagram-Post im „ACAB“-Pullover und Verzicht auf erneute Kandidatur im Herbst 2025"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Übt fundamentale Kritik an institutionellen Strukturen der Polizei und sorgte im Mai 2025 mit einem Social-Media-Auftritt im „ACAB“-Pullover für heftige innerparteiliche Kritik.",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.tagesspiegel.de/politik/gruner-polizist-uber-acab-streit-wie-auf-jette-nietzard-verbal-draufgehauen-wird-das-geht-zu-weit-13767115.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Lehnt Asylrechtsverschärfungen und den restriktiveren Migrationskurs des Realo-Flügels von Bündnis 90/Die Grünen ab und fordert die Wahrung humanitärer Standards für Geflüchtete.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/jette-nietzard-das-geschaeftsmodell-der-gruene-jugend-chefin-ist-provokation-a-a5a13a7f-2b59-4dd0-b666-8cc30e561169"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Vertritt einen kapitalismuskritischen Kurs, wendet sich gegen die Ökonomisierung sozialer Bereiche und fordert eine scharfe Umverteilung zulasten großer Vermögen („Eat the rich“).",
+    "quote": "Eat the rich",
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Jette_Nietzard"
+   }
+  ]
+ }
+]

@@ -1,0 +1,456 @@
+[
+ {
+  "person": "anna_aeikens",
+  "name": "Anna Aeikens",
+  "identity": "Deutsche Agrarökonomin und Politikerin (CDU), seit 2025 Mitglied des Deutschen Bundestages aus Sachsen-Anhalt",
+  "affiliation": "CDU; Mitglied des Deutschen Bundestages (seit 2025), Junge Gruppe der CDU/CSU-Fraktion (stellv. Vorsitzende), MIT",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Anna Aeikens vertritt als CDU-Bundestagsabgeordnete aus Sachsen-Anhalt und MIT-Mitglied die bürgerlich-konservative Hauptlinie der Union (lr […], nahe Friedrich Merz […]). Wirtschafts- und agrarpolitisch fordert sie Bürokratieabbau, Deregulierung, Wettbewerbsfähigkeit für Mittelstand und Landwirtschaft sowie Generationengerechtigkeit (ki […]). Gesellschafts- und innenpolitisch trägt sie den restriktiven Migrationskurs der Union (Zurückweisungen, Begrenzung des Familiennachzugs, mehr Abschiebungen) bei klarer Abgrenzung von der AfD mit (la […]).",
+  "note": "Als jüngste Abgeordnete der CDU/CSU-Fraktion (Jahrgang 1998) und stellvertretende Vorsitzende der Jungen Gruppe setzt sie Schwerpunkte in Agrarökonomie und Generationengerechtigkeit innerhalb des regulären Unionsprofils.",
+  "verified": [
+   "Agrarökonomin (M.Sc.) und seit der Bundestagswahl 2025 CDU-Bundestagsabgeordnete für den Wahlkreis Börde – Salzlandkreis in Sachsen-Anhalt",
+   "Stellvertretende Vorsitzende der Jungen Gruppe der CDU/CSU-Bundestagsfraktion sowie Mitglied im Agrar- und im Umweltausschuss",
+   "Mitglied der Mittelstands- und Wirtschaftsvereinigung der CDU/CSU (MIT)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Plädiert in der Klima- und Umweltpolitik für wirtschaftsverträglichen Realismus und Augenmaß statt ordnungsrechtlicher Verschärfungen zulasten der Agrarbranche.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://background.tagesspiegel.de/agrar-und-ernaehrung/briefing/anna-aeikens"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Unterstützt härtere Grenzkontrollen und Zurückweisungen, die Begrenzung des Familiennachzugs, mehr sichere Herkunftsstaaten und konsequentere Abschiebungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/anna-aeikens/fragen-antworten/wie-wird-die-cdu-mit-der-csu-dafuer-sorgen-dass-die-grenzen-sicher-vor-arbeitsmigranten-und-lohnkonkurrenz-sind"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert spürbaren Bürokratieabbau, Deregulierung und wettbewerbsfähige Standortbedingungen für Landwirtschaft und Mittelstand.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://dip.bundestag.de/aktivit%C3%A4t/anna-aeikens-mdb-cdu-csu/1753681"
+   }
+  ]
+ },
+ {
+  "person": "ai_weiwei",
+  "name": "Ai Weiwei",
+  "identity": "Chinesischer Konzeptkünstler, Dokumentarfilmer, Dissident und Menschenrechtsaktivist",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Ai Weiwei vertritt seit Jahrzehnten ein radikal antiautoritäres, menschen- und bürgerrechtliches Profil (la […]): Er kämpft gegen staatliche Zensur und Überwachung in China (81 Tage Haft 2011), setzt sich weltweit für Geflüchtete (Dokumentarfilm Human Flow) und palästinensische Rechte ein und verteidigt eine kompromisslose Meinungs- und Kunstfreiheit auch gegenüber westlicher Diskursverengung. Auf lr und ki erfolgt keine numerische Verortung (null), da er parteilos ist und sowohl den chinesischen Staatskapitalismus als auch westlichen Neoliberalismus moralisch-kulturell kritisiert, ohne ein eigenes fiskal- oder wirtschaftspolitisches Programm zu vertreten.",
+  "note": "Außen- und menschenrechtspolitische Interventionen zu China und Israel/Gaza sind als Stances mit axis: null erfasst, prägen aber aufgrund ihres universell-antiautoritären Grundverständnisses la deutlich mit.",
+  "verified": [
+   "Chinesischer Konzeptkünstler und Dissident; 2011 für 81 Tage in China inhaftiert",
+   "Regisseur des Dokumentarfilms Human Flow über globale Fluchtbewegungen (u. a. Dreharbeiten in Gaza 2016)",
+   "Absage seiner Ausstellung in der Londoner Lisson Gallery Ende 2023 nach kontroversem Post zum Gaza-Krieg"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt Meinungs- und Kunstfreiheit als unteilbares Grundrecht und kritisiert neben staatlicher Repression auch Selbstzensur und Cancel Culture in westlichen Gesellschaften.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.theguardian.com/artanddesign/2023/nov/15/ai-weiwei-defends-free-speech-uk-gallery-holds-up-show-israel-hamas-tweet"
+   },
+   {
+    "index": 1,
+    "topic": "china",
+    "position": "Verurteilt das autoritäre Einparteiensystem der KP Chinas, staatliche Überwachung und die Unterdrückung politischer Dissidenten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://en.wikipedia.org/wiki/Ai_Weiwei"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Solidarisiert sich mit den Palästinensern in Gaza und kritisiert westliche Militärhilfe für Israel sowie Sanktionen gegen israelkritische Künstler, geriet Ende 2023 aber wegen antisemitischer Stereotype in einem gelöschten Tweet selbst in die Kritik.",
+    "quote": null,
+    "date": "2023-11",
+    "source": "https://www.newarab.com/news/ai-weiwei-says-wests-gaza-censorship-maos-china"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Engagiert sich mit Projekten wie Human Flow für den Schutz, die Würde und die Rechte von Geflüchteten weltweit.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.theguardian.com/artanddesign/2023/nov/15/ai-weiwei-defends-free-speech-uk-gallery-holds-up-show-israel-hamas-tweet"
+   }
+  ]
+ },
+ {
+  "person": "marcus_prinz_von_anhalt",
+  "name": "Marcus Prinz von Anhalt",
+  "identity": "Deutscher Unternehmer, ehemaliger Bordellbetreiber und Reality-TV-Darsteller (bürgerlich Marcus Frank Adolf Eberhardt)",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "Marcus Prinz von Anhalt ist kein Politiker, erklärte jedoch im Vorfeld der Bundestagswahl 2017 öffentlich seine Unterstützung für die AfD („Neue Besen fegen gut – deshalb sollte man der AfD mal Rückenwind geben“) und polemisierte gegen etablierte Parteien (CDU/SPD) sowie die Flüchtlingspolitik ab 2015. Darüber hinaus verfügt er über kein konsistentes politisches Profil und ist vor allem als Boulevard- und Reality-TV-Figur sowie durch strafrechtliche Verurteilungen bekannt.",
+  "note": "Niedrige Konfidenz, da die politische Einordnung im Wesentlichen auf einer punktuellen AfD-Unterstützungserklärung aus dem Jahr 2017 beruht; ki und la sind nicht belastbar belegbar.",
+  "verified": [
+   "Kein politisches Amt; Reality-TV-Darsteller und ehem. Bordellbetreiber (Wikipedia)",
+   "Öffentliche Unterstützungserklärung für die AfD vor der Bundestagswahl 2017 (Abendzeitung München)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Erklärte 2017 öffentlich seine Unterstützung für die AfD und polemisierte gegen CDU und SPD.",
+    "quote": "Neue Besen fegen gut – deshalb sollte man der AfD mal Rückenwind geben",
+    "date": "2017",
+    "source": "https://www.abendzeitung-muenchen.de/promis/marcus-von-anhalt-deshalb-unterstuetze-ich-die-afd-art-427839"
+   }
+  ]
+ },
+ {
+  "person": "kristina_schroeder",
+  "name": "Kristina Schröder",
+  "identity": "CDU-Politikerin, Bundesfamilienministerin 2009–2013, MdB 2002–2017; Mitgründerin und Vorstand/stellv. Leiterin der Denkfabrik Republik21 (R21, seit 2021), WELT-Kolumnistin und Unternehmerin",
+  "affiliation": "CDU seit 1994 (JU seit 1991); MdB 2002–2017; Bundesministerin für Familie 2009–2013; Mitgründerin/Vorstand Republik21 (seit 2021); ehrenamtliche INSM-Botschafterin seit 2020",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): Langjährige CDU-Bundestagsabgeordnete (2002–2017) und Bundesministerin (2009–2013), profilierte bürgerlich-konservative Publizistin und R21-Mitgründerin. ki ([…]): Ehrenamtliche Botschafterin der arbeitgebernahen Initiative Neue Soziale Marktwirtschaft (INSM); warnt vor wirtschaftlicher Überforderung und Wohlstandsverlust durch eine aus ihrer Sicht zu dogmatische Klimapolitik. la ([…]): Kritisiert in WELT-Kolumnen und über R21 seit Jahren scharf die ungesteuerte Asyl- und Migrationspolitik und fordert stärkere Begrenzung, führte 2011 die 'Extremismusklausel' ein, befürwortete 2008 Verfassungsschutz-Beobachtung der Linkspartei und verbindliche Einbürgerungstests; zugleich deutliche liberale Gegenakzente (Ja-Stimme zur Ehe für alle 2017, Kritik an Corona-Grundrechtseinschränkungen ab 2022).",
+  "note": "Korrektur R1: Konfidenz von hoch auf mittel kalibriert, da ihr Bundestagsmandat seit 2017 beendet ist, die ki-Belege schmaler sind (INSM-Botschafterrolle und Klimapolitik-Kritik) und ihre la-Positionierung deutliche gegenläufige liberale Akzente aufweist (Ehe für alle 2017, Corona-Grundrechtskritik ab 2022 neben konservativer Migrations- und Ordnungspolitik). Aktuell 2025/2026: R21 und Schröder lehnen eine pauschale 'Brandmauer' gegen die AfD ab und plädieren stattdessen für inhaltliche rote Linien; die staatliche Förderung von R21 sorgte 2025/2026 für politische und rechtliche Kontroversen. Fremd- vs. Selbsteinschätzung: Wikipedia/Kritiker ordnen R21 als 'rechtskonservativ' ein, R21 selbst bezeichnet sich als 'liberal-konservativ' bzw. bürgerlich-konservativ.",
+  "verified": [
+   "CDU-Biografie (MdB 2002–2017, Familienministerin 2009–2013), R21-Vorstand (seit 2021), WELT-Kolumnistin und ehrenamtliche INSM-Botschafterin bestätigt",
+   "Extremismusklausel (2011, abgeschafft 2014), Positionen von 2008 (Linkspartei/Verfassungsschutz, Einbürgerungstest, 'deutschenfeindliche Gewalt') und Ja-Stimme zur Ehe für alle (06/2017) bestätigt",
+   "Kritik an Corona-Grundrechtseinschränkungen und Aufarbeitungsforderung (ab 2022) sowie Kritik an 'eindimensionaler' Klimapolitik bestätigt",
+   "R21-Position 2025/2026 gegen eine pauschale AfD-Brandmauer und Kontroverse um staatliche R21-Förderung (Herbst 2025) verifiziert",
+   "Aktuelle restriktive Migrationspositionen (WELT/R21 2024–2026: Kritik an 2015, Kontingentlösung statt individuellem Asylrecht) sowie Streichung der staatlichen R21-Förderung für 2027 (11/2026, NZZ) verifiziert",
+   "Korrektur R1: Konfidenz wegen gemischter la-Akzente und länger zurückliegendem Mandat (bis 2017) auf mittel herabgestuft"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert mit der Denkfabrik R21 eine pauschale Brandmauer-Politik gegen die AfD, da starre Ausgrenzung die Partei als vermeintlich einzige Opposition stärken könne, und plädiert stattdessen für klare inhaltliche rote Linien.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://denkfabrik-r21.de/keine-brandmauer-sondern-klare-rote-linien-in-der-sache/"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Kritisierte ab 2022 scharf die Grundrechtseinschränkungen sowie Schul- und Kitaschließungen während der Corona-Pandemie und forderte eine umfassende Aufarbeitung.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.nzz.ch/international/eine-ehrliche-corona-aufarbeitung-muesste-weniger-von-eigeninteressen-geleitet-sein-ld.1926687"
+   },
+   {
+    "index": 2,
+    "topic": "gesellschaft_identitaet",
+    "position": "Stimmte im Juni 2017 im Bundestag als eine von mehreren CDU-Abgeordneten für die Einführung der Ehe für alle.",
+    "quote": null,
+    "date": "2017-06",
+    "source": "https://www.welt.de/politik/deutschland/article166099805/Ehe-fuer-alle-Welcher-Abgeordnete-dafuer-und-welcher-dagegen-stimmte.html"
+   },
+   {
+    "index": 3,
+    "topic": "innere_sicherheit",
+    "position": "Führte 2011 als Bundesfamilienministerin die Extremismusklausel (Demokratieerklärung für Förderprojekte) ein und befürwortete 2008 die Verfassungsschutz-Beobachtung der Linkspartei.",
+    "quote": null,
+    "date": "2011",
+    "source": "https://de.wikipedia.org/wiki/Kristina_Schr%C3%B6der"
+   },
+   {
+    "index": 4,
+    "topic": "klima_energie",
+    "position": "Kritisiert eine aus ihrer Sicht zu dogmatische Klimapolitik und betont, nicht bereit zu sein, Wohlstand, Bildung und individuelle Freiheit pauschal dem Klimaschutz unterzuordnen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://kristinaschroeder.de/publizistin/"
+   },
+   {
+    "index": 5,
+    "topic": "migration",
+    "position": "Bezeichnet die Migrationspolitik seit 2015 in WELT-Kolumnen und R21-Papieren als „riesigen Fehler“ und fordert eine drastische Begrenzung der Asylmigration, konsequente Rückführungen sowie staatlich gesteuerte Kontingente nach kanadischem/australischem Vorbild.",
+    "quote": "riesigen Fehler",
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video249707242/Migration-Das-was-2015-geschehen-ist-war-ein-riesiger-Fehler.html"
+   }
+  ]
+ },
+ {
+  "person": "juergen_hoeller",
+  "name": "Jürgen Höller",
+  "identity": "Deutscher Motivationstrainer, Unternehmer, Autor und Gründer der Jürgen Höller Academy",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Jürgen Höller gehört keiner Partei an, äußert sich aber seit 2025 verstärkt politisch in seinem Podcast „UNAUFHALTBAR“ sowie bei Events (u. a. Focus-Berichterstattung). Er kritisiert aus unternehmerischer Sicht hohe Steuern, Bürokratie, Regulierung und Energiepolitik, verortet sich selbst eher im liberalen Spektrum (Nähe zu Christian Lindner) und sprach sich zugleich deutlich gegen ein AfD-Verbot aus.",
+  "note": "Primär Motivationstrainer und Unternehmer; politische Einordnung basiert auf jüngeren Podcast-Äußerungen und einzelnen Medienberichten (niedrige Konfidenz, keine belastbare la-Verortung).",
+  "verified": [
+   "Motivationstrainer und Unternehmer ohne Parteimitgliedschaft",
+   "Wirtschaftsliberale Kritik an Steuern, Bürokratie und Regierungspolitik",
+   "Positionierung gegen ein AfD-Verbot bei eigener Verortung im liberalen Spektrum"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Spricht sich klar gegen ein AfD-Verbot aus und fordert inhaltliche Auseinandersetzung statt Ausgrenzung; sieht sich selbst im liberalen Spektrum.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=nMTF_0xSpeI"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert Entlastungen für Leistungsträger und Unternehmen sowie Abbau von Steuern, Bürokratie und staatlicher Regulierung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/politik/meinung/absolut-kacke-bohlen-verspottet-merz-er-sollte-es-lassen_7c512902-98b6-4303-9fbd-24d9247cb4e8.html"
+   }
+  ]
+ },
+ {
+  "person": "peter_tauber",
+  "name": "Peter Tauber",
+  "identity": "Ehemaliger CDU-Politiker; seit 2022 Geschäftsführer des Deutschen Unternehmensverbandes Vermögensberatung (DUV), Berater (Vierfichten), Podcaster und Historiker; seit 08/2026 Vorsitzender des Beirats von Elbit Systems Deutschland",
+  "affiliation": "CDU; MdB 2009–2021; CDU-Generalsekretär 12/2013–02/2018; Parl. Staatssekretär BMVg 2018–2021; Geschäftsführer DUV seit 2022; Beiratsvorsitzender Elbit Systems Deutschland seit 08/2026",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Langjähriger CDU-Mandatsträger und Spitzenfunktionär (MdB 2009–2021, CDU-Generalsekretär 2013–2018, Parl. Staatssekretär BMVg 2018–2021), mehrfach unabhängig belegt. ki null: Als DUV-Geschäftsführer vertritt er zwar Interessen der Finanz- und Vermögensberatungsbranche, regte jedoch 2024 sicherheitspolitisch an, haushaltspolitische Dogmen wie die strikte Schuldenbremse zu hinterfragen – für eine eigenständige ki-Zahl zu uneinheitlich. la null: Gemischte Signale – 2015 Einwanderungsgesetz und Öffnung der CDU für Migranten (eher liberal), 2019 Forderung nach Grundrechtsverwirkung (Art. 18 GG) gegen Verfassungsfeinde, 2024 Plädoyer für Wiedereinführung der Wehrpflicht/Pflichtdienstjahr und 10/2025 Kritik an einer starren AfD-„Brandmauer“.",
+  "note": "Beiratsvorsitz bei Elbit Systems Deutschland verifiziert (konstituierende Sitzung 13.08.2026, öffentlich bekanntgegeben 09/2026). Auch in der Brandmauer-Debatte 10/2025 (gemeinsam mit Karl-Theodor zu Guttenberg und Andreas Rödder) relativierte er bei „Markus Lanz“, er meine eine stärkere inhaltliche Auseinandersetzung statt Zustimmung zu AfD-Anträgen; 2026 folgten weitere Gastbeiträge gegen Angstnarrative im Umgang mit der AfD.",
+  "verified": [
+   "CDU-Ämter (MdB 2009–2021, Generalsekretär 2013–2018, Parl. Staatssekretär BMVg 2018–2021) und DUV-Geschäftsführung seit 2022 bestätigt",
+   "Beiratsvorsitz Elbit Systems Deutschland bestätigt (konstituierende Sitzung 13.08.2026, Bekanntgabe 09/2026)",
+   "Brandmauer-Vorstoß 10/2025 (mit Guttenberg und Rödder) sowie Einordnung bei Markus Lanz bestätigt",
+   "Positionen zu Wehrpflicht/Pflichtdienstjahr und Schuldenbremse (2024) ergänzt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Forderte im Herbst 2025 (u. a. mit Karl-Theodor zu Guttenberg und Andreas Rödder) eine Neubewertung der bisherigen AfD-Brandmauer, da starre Ausgrenzung als „Brandbeschleuniger“ wirken und die Union inhaltlich „einmauern“ könne; stellte bei Markus Lanz klar, er meine härtere inhaltliche Auseinandersetzung statt Zustimmung zu AfD-Anträgen.",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-brandmauer-tauber-koepping-afd-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Warb 2015 als CDU-Generalsekretär für ein Einwanderungsgesetz und eine stärkere Öffnung der CDU für Menschen mit Migrationshintergrund.",
+    "quote": null,
+    "date": "2015-09",
+    "source": "https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/cdu-oeffnet-sich-fuer-einwanderungsgesetz-2015-09-14"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Spricht sich angesichts der russischen Bedrohung für eine Wiedereinführung der Wehrpflicht bzw. eines verpflichtenden Dienstjahres (Kontingentwehrpflicht mit zivilen Optionen wie THW, Feuerwehr oder sozialen Diensten) aus.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.kas.de/de/web/die-politische-meinung/blog/detail/-/content/wehrpflicht-jetzt"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Plädierte angesichts der sicherheitspolitischen Krisenlage dafür, haushaltspolitische Dogmen wie die strikte Einhaltung der Schuldenbremse zu hinterfragen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://table.media/berlin/news/bundeswehr-finanzierung-cdu-politiker-tauber-fuer-sondersoli-und-neue-schulden"
+   }
+  ]
+ },
+ {
+  "person": "ralf_schuler",
+  "name": "Ralf Schuler",
+  "identity": "Deutscher Journalist, Publizist und Buchautor; ehemaliger Leiter der BILD-Parlamentsredaktion (2013–2022), seit 2023 Politikchef bei NIUS.",
+  "affiliation": "NIUS",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Ralf Schuler wird öffentlich und in Medienberichten als bürgerlich- bis rechtskonservativer Publizist eingeordnet (Wikipedia, Cicero). Er verließ 2022 den Axel-Springer-Konzern aus Protest gegen institutionelle Parteinahme etwa bei LGBTQ+-Themen und kritisiert in Büchern und Beiträgen (u. a. bei Tichys Einblick, Denkfabrik R21) die Asyl- und Migrationspolitik, die strikte 'Brandmauer' gegenüber der AfD sowie hohe Steuer-, Abgaben- und Bürokratielasten.",
+  "note": "Langjähriger Hauptstadtjournalist und Autor mit konsistent konservativem, markt- und ordnungsorientiertem Profil.",
+  "verified": [
+   "Politikchef bei NIUS seit 2023",
+   "Ehemaliger Leiter der BILD-Parlamentsredaktion (2013–2022)",
+   "Autor mehrerer politischer Sachbücher"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Kritisiert die strikte politische 'Brandmauer' gegenüber der AfD als kontraproduktive 'Repräsentanzverweigerung' und plädiert für inhaltliche Auseinandersetzung statt Ausgrenzung.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.tichyseinblick.de/feuilleton/buecher/ralf-schuler-brandmauer-repraesentanzverweigerung/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Begründete 2022 seinen Abschied von BILD u. a. mit Ablehnung institutioneller Parteinahme bei LGBTQ+-Themen und kritisiert gesellschaftlichen Konformitätsdruck bei Gender- und Zeitgeistdebatten.",
+    "quote": null,
+    "date": "2022-08",
+    "source": "https://www.cicero.de/kultur/ralf-schuler-verlasst-die-bild-axel-springer-lgbtq-transaktivismus"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Bewertet das bestehende deutsche und europäische Asylsystem als überlastet und wirft der Union vor, konservative Positionen bei Migration und Integration aufgegeben zu haben.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.tichyseinblick.de/feuilleton/buecher/ralf-schuler-brandmauer-repraesentanzverweigerung/"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Plädiert aus bürgerlich-konservativer Sicht für Steuer- und Abgabenentlastungen, Bürokratieabbau und weniger staatliche Wirtschaftslenkung.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=gEJCntsieic"
+   }
+  ]
+ },
+ {
+  "person": "werner_plumpe",
+  "name": "Werner Plumpe",
+  "identity": "Wirtschaftshistoriker, emeritierter Professor an der Goethe-Universität Frankfurt (1999–2022)",
+  "affiliation": "DKP-Mitglied bis 1989; heute keine Parteimitgliedschaft bekannt",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Verteidigt im Buch „Das kalte Herz“ (2019) und weiteren Beiträgen den Kapitalismus als wohlstandsmehrende, auch ärmeren Gruppen nützende Ordnung und kritisiert staatliche Wirtschaftslenkung.",
+  "note": "Frühere DKP-Mitgliedschaft (bis 1989) liegt lange zurück und wird nicht gewertet. R1 übernommen. Blind-Audit-Abgleich: ki von […] auf […] angepasst (klar marktwirtschaftlich-kapitalismusfreundliches Profil); Konfidenz bleibt niedrig wegen schmaler Quellenbasis.",
+  "verified": [
+   "R1-Identität bestätigt (Wikipedia)",
+   "R1-ki[…] als niedrige Konfidenz beibehalten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "wirtschaft_markt",
+    "position": "Verteidigt den Kapitalismus als historisch wohlstandsmehrende Ordnung",
+    "quote": null,
+    "date": "2019-04",
+    "source": "https://de.wikipedia.org/wiki/Werner_Plumpe"
+   }
+  ]
+ },
+ {
+  "person": "ken_weinstein",
+  "name": "Ken Weinstein",
+  "identity": "Kenneth R. Weinstein, US-Politikexperte; 2005–2020 CEO bzw. ab 2011 Präsident und CEO, heute Japan Chair des Hudson Institute; seit September 2025 Ombudsmann von CBS News",
+  "affiliation": "Keine Parteimitgliedschaft belegt. Früher Heritage Foundation; National Council for the Humanities (Bush, 2006); Broadcasting Board of Governors (von Obama nominiert 2013, Vorsitz 2017–2020); Handelsberatungsgremium unter Trump (2018); 2020 von Trump als US-Botschafter in Japan nominiert (Nominierung verfiel Ende des 116. Kongresses)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (US-Spektrum): Bezeichnete sich 2004 in der NYT selbst als Neokonservativer, arbeitete bei der Heritage Foundation, leitete 2005–2020 das konservative/neokonservative Hudson Institute und erhielt politische Nominierungen unter Bush und Trump (u. a. 2020 als Botschafter in Japan); auch bei seiner Berufung als CBS-News-Ombudsmann 2025 verwiesen Medienberichte auf seine konservative Ausrichtung und Spendenhistorie. Zu Wirtschafts- und Gesellschaftspolitik keine eigenen Positionen belastbar belegt.",
+  "note": "Korrektur R1: Amtszeit an der Spitze des Hudson Institute war 2005–2020 (CEO ab Juni 2005, President & CEO März 2011–2020), nicht bis 2021. Ernennung zum CBS-News-Ombudsmann durch Paramount (nach Skydance-Fusion) im September 2025 bestätigt; er berichtet dort intern an Paramount-Präsident Jeff Shell. Außenpolitischer Schwerpunkt (USA–Japan, China, Iran) fließt nicht in die Achsen ein.",
+  "verified": [
+   "Korrektur R1: Hudson-Institute-Führung 2005–2020 (CEO ab 2005, President & CEO 2011–2020) statt bis 2021 (hudson.org)",
+   "Bestätigt: Berufung zum CBS-News-Ombudsmann im September 2025 durch Paramount (cbsnews.com, mtsu.edu)",
+   "Bestätigt: Japan Chair des Hudson Institute sowie Trump-Botschafternominierung 2020 (hudson.org, snfnostos.org)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "china",
+    "position": "Betont den strategischen und wirtschaftlichen Großmachtwettbewerb mit China im Indopazifik und wirbt für eine enge Sicherheits- und Bündnisarchitektur der USA mit Japan, Südkorea und europäischen Partnern.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.hudson.org/events/regional-reactions-us-china-summit"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Analysiert die US-Maximaldruckpolitik gegen den Iran im Zusammenhang mit der wirtschaftlichen und sicherheitspolitischen Verflechtung zwischen Peking und Teheran.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.hudson.org/events/operation-economic-outcast-china-iran-nexus-representative-michael-baumgartner"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Vertritt als neokonservativer Außenpolitiker eine robuste internationale Führungsrolle der USA sowie starke transatlantische und transpazifische Bündnisse.",
+    "quote": null,
+    "date": null,
+    "source": "https://en.wikipedia.org/wiki/Kenneth_R._Weinstein"
+   }
+  ]
+ },
+ {
+  "person": "horst_luening",
+  "name": "Horst Lüning",
+  "identity": "Diplom-Ingenieur, Unternehmer (Gründer von Whisky.de), Autor und politisch-ökonomischer YouTuber (UnterBlog)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Kommentiert auf seinem Kanal „UnterBlog“ seit Jahren regelmäßig Wirtschafts-, Finanz-, Energie- und Gesellschaftspolitik aus klar wirtschaftsliberaler bis libertärer und systemkritischer Perspektive. Kritisiert hohe Steuer- und Abgabenlasten, Wegzugsbesteuerung, Bürokratie (Lieferkettengesetz, DSGVO), Sozialstaatsausweitung, Energiewende und ungesteuerte Migration. Zeigt sich von der FDP tief enttäuscht und betrachtet die AfD als demokratisches Protestphänomen gegen verfehlte Politik der etablierten Parteien.",
+  "note": "Konfidenz „mittel“, da keine Parteibindung besteht und die Belege überwiegend aus seinem eigenen Video-Blog stammen; die von ihm thematisierte YouTube-Sperrung des Kanals datiert historisch aus September 2018 und wurde rasch aufgehoben. Blind-Audit-Abgleich: la von […] auf […] kalibriert (Spannungsfeld aus libertärer Staats-/Corona-Kritik und konservativer Migrationskritik).",
+  "verified": [
+   "Gründer von Whisky.de und Betreiber des YouTube-Kanals UnterBlog",
+   "Kurzzeitige YouTube-Sperrung des Kanals im September 2018 (anschließend wieder aktiv)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Sieht die AfD als Teil des demokratischen Spektrums und Protestphänomen gegen verfehlte Politik der etablierten Parteien, kritisiert aber auch kollektivistische Tendenzen in der AfD.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=dK8PYkaS3K8"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert ungesteuerte Zuwanderung als Belastung für soziale Sicherungssysteme, öffentliche Sicherheit und gesellschaftlichen Zusammenhalt.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=Yur6tDVc2N0"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Warnt vor einer Überlastung der Sozialkassen und einem ausufernden Sozialleistungssystem zu Lasten der produktiven Wirtschaft.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=_wh81AWMRA8"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die hohe Steuer- und Abgabenlast für Leistungsträger und Unternehmen sowie Verschärfungen der Wegzugsbesteuerung scharf.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=riYCVGlVK1k"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Prangert Bürokratie, Überregulierung (u. a. Lieferkettengesetz, DSGVO) sowie den deutschen Atomausstieg und die Energiewende als standortgefährdend an.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=FBS3rwB0yzk"
+   }
+  ]
+ }
+]

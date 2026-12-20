@@ -1,0 +1,413 @@
+[
+ {
+  "person": "micky_beisenherz",
+  "name": "Micky Beisenherz",
+  "identity": "Moderator („Kölner Treff“, ntv-Talk „#beisenherz“), Autor, seit Sommer 2016 zweiwöchentlicher Stern-Kolumnist und Podcaster („Apokalypse & Filterkaffee“)",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: Verortet sich in Interviews selbst als „menschgewordene Mitte“ (u. a. FOCUS-Podcast „Machtmenschen“, 13.11.2026) und argumentiert in Kolumnen und Podcasts gegen beide Ränder – warnt vor einer Normalisierung der AfD und unklaren Abgrenzungen der Union, grenzt sich aber ebenso scharf von dogmatischer linker Identitätspolitik, moralisierenden Online-Debatten und extremen Enteignungsdebatten ab. ki null und la null, da jenseits dieser kommentierenden Mitte-Positionierung keine konsistente Wirtschafts- oder Gesellschaftsprogrammatik belegt ist.",
+  "note": "Korrektur R1: In R1 wegen erschöpften Suchbudgets n.e.; in R2 auf Basis von Interviews, Stern-Kolumnen-Berichterstattung und Podcast-Auftritten (inkl. FOCUS-Podcast „Machtmenschen“ am 13.11.2026 und Ronzheimer-Jahresrückblick) auf lr […] mit Konfidenz 'niedrig' eingeordnet, da es sich um publizistisch-satirische Selbstverortung ohne Parteibindung oder ausgearbeitetes Programm handelt.",
+  "verified": [
+   "Zweiwöchentliche Stern-Kolumne seit Sommer 2016 und Podcast 'Apokalypse & Filterkaffee' bestätigt",
+   "Selbstbeschreibung als 'menschgewordene Mitte' im FOCUS-Podcast 'Machtmenschen' (13.11.2026, mit Franziska Reich) belegt",
+   "Ronzheimer-Jahresrückblick 2025/2026 sowie Kritik an AfD-Normalisierung und linker Identitätspolitik/Enteignungsdebatten belegt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor einer schleichenden Normalisierung der AfD und kritisiert die Union bzw. Friedrich Merz für unklare Kanten gegen rechts, plädiert aber zugleich dafür, AfD-Wähler und ihre Frustrationen nicht pauschal abzuschreiben.",
+    "quote": null,
+    "date": null,
+    "source": "https://leserservice.ga.de/data/file/default/206/2050306_a942239fc56d0d8f363d4ca3b66fb658.pdf?osc_source=last_magazine&edition=stern_20250507&_ptid=%7Bkpdx%7DAAAAvWbVpN3yggoKWks2bklrZmZwZRIQbWFuNmM1ZWwydzZyeXBzbRoMRVhYSTRVTTlUSTdNIiUxODIzNDlvMGJjLTAwMDAzNW1lajJtYWU4czlvbjd0ZTFkZ2pzKhlzaG93VGVtcGxhdGUxWldOVjUwVkUwUjczMAE6DE9UQTQzUEREVjROMEINT1RWMUhaSFBRSlZIUlISdi2DAPAXZjJiYTdsMnp3bloLNjYuMjQ5Ljc5LjJiA21iYmiypZfBBnAIeAQ"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Beschreibt sich selbst als „menschgewordene Mitte“, kritisiert dogmatische linke Identitätspolitik und moralisierende Online-Debatten (X als „Boxbude“) und grenzt sich von radikalen linken Enteignungsdebatten ab.",
+    "quote": "menschgewordene Mitte",
+    "date": "2026-11",
+    "source": "https://www.focusplus.de/politik/bin-menschgewordene-mitte-19804"
+   }
+  ]
+ },
+ {
+  "person": "wolodymyr_selenskyj",
+  "name": "Wolodymyr Selenskyj",
+  "identity": "Präsident der Ukraine (seit Mai 2019)",
+  "affiliation": "Partei Sluha Narodu (Diener des Volkes, absolute Mehrheit 2019); Präsident der Ukraine seit Mai 2019 (reguläre Wahlen unter Kriegsrecht ausgesetzt)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Wirtschaftspolitik unter Selenskyj ist mehrjährig von Marktöffnung, Deregulierung und Privatisierungsprogrammen geprägt – darunter die Agrarlandreform (Aufhebung des Verkaufsverbots für Ackerland), eine von Gewerkschaften und ILO kritisierte Deregulierung/Flexibilisierung des Arbeitsrechts sowie Privatisierungs- und Staatsunternehmensreformen im Rahmen von IWF- und EU-Programmen (Ausnahmen wie Verstaatlichungen kriegswichtiger Betriebe sind kriegsbedingt). lr und la bleiben null: Sluha Narodu ist im Links-Rechts-Schema programmatisch vage, und die Innen-/Medienpolitik ist stark vom Kriegsrecht überlagert.",
+  "note": "R1-Angabe zur NABU-Krise 2025 bestätigt und präzisiert: Im Juli 2025 schränkte Gesetz Nr. 12414 im Eilverfahren die Unabhängigkeit von NABU und SAPO ein, löste die größten Kriegsproteste seit 2022 sowie scharfe EU-Kritik aus und wurde von Selenskyj nach wenigen Tagen revidiert; 2026 hielten Spannungen um weitere NABU-Ermittlungen an. Wahlen bleiben verfassungsgemäß unter Kriegsrecht ausgesetzt. Außenpolitisch 2025/2026 unter hohem Druck durch US-Friedensinitiativen unter Donald Trump.",
+  "verified": [
+   "R1-Angabe zur Einschränkung der Unabhängigkeit von NABU/SAPO (Gesetz Nr. 12414, Juli 2025) und rascher Rücknahme nach Protesten und EU-Kritik bestätigt (WELT, HRW, taz)",
+   "R1-Angaben zu Wirtschaftspolitik (Landreform, Arbeitsrechtsderegulierung, Privatisierung/IWF-Programme) und Aussetzung von Wahlen unter Kriegsrecht (2025/2026) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Unterzeichnete im Juli 2025 zunächst Gesetz Nr. 12414 zur Einschränkung der Unabhängigkeit von NABU und SAPO, lenkte nach landesweiten Protesten und EU-Kritik jedoch ein und stellte die Unabhängigkeit wieder her",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://www.welt.de/politik/ausland/article688053560e680a76f4e92846/anti-korruptionsbehoerden-dieses-gesetz-verzeiht-die-ukraine-nicht-einmal-selenskyj.html"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Verfolgt den EU-Beitritt der Ukraine als strategisches Ziel und richtet institutionelle und wirtschaftliche Reformen an EU-Standards aus",
+    "quote": null,
+    "date": null,
+    "source": "https://euneighbourseast.eu/news/latest-news/us-peace-plan-for-ukraine-require-additional-work-says-eu-and-other-european-and-world-leaders/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Lehnt einen Diktatfrieden sowie die Legitimierung gewaltsamer Grenzveränderungen bzw. Gebietsabtretungen an Russland ab und fordert rechtlich bindende westliche Sicherheitsgarantien",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.t-online.de/nachrichten/ukraine/id_101517700/ukraine-krieg-selenskyj-aeussert-sich-zu-trumps-friedensplan.html"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Weist US-Friedensvorschläge der Trump-Administration zurück, die Gebietskonzessionen, Begrenzungen der ukrainischen Streitkräfte oder einen NATO-Verzicht ohne belastbare Sicherheitsgarantien vorsehen",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/trump-sieht-selenskyj-bei-friedensplan-im-zugzwang-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Treibt Marktöffnung und Deregulierung voran, darunter die Öffnung des Agrarlandmarktes (Landreform), Privatisierungs- und Reformprogramme für Staatsunternehmen im Rahmen von IWF- und EU-Vereinbarungen sowie eine Flexibilisierung des Arbeitsrechts",
+    "quote": null,
+    "date": null,
+    "source": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ukrea2026002.pdf"
+   }
+  ]
+ },
+ {
+  "person": "noy_katsman",
+  "name": "Noy Katsman",
+  "identity": "Israelische*r Friedensaktivist*in (nonbinär) und Organisator*in; Geschwister von Hayim Katsman, der am 7. Oktober 2023 ermordet wurde",
+  "affiliation": "Aktiv in israelischer Friedens-/Protestbewegung (u. a. Standing Together/Breaking the Silence-Kontext); in Berlin lebend (2024/2025)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […] / la […]: Katsman positioniert sich ausdrücklich im linken israelischen Friedens- und Anti-Besatzungslager (Umfeld Standing Together / Breaking the Silence), lehnt militärische Vergeltung im Namen des am 7. Oktober 2023 ermordeten Bruders Hayim Katsman ab und fordert gleiche Bürger- und Menschenrechte für Palästinenser und Israelis. ki bleibt mangels dokumentierter wirtschafts- oder fiskalpolitischer Programmatik auf null.",
+  "note": "Audit-Korrektur: Indirekt geschätzter ki-Wert ([…]) mangels ökonomischer Primärbelege auf null gesetzt.",
+  "verified": [
+   "Israelische*r Friedensaktivist*in; Geschwister des am 7. Oktober 2023 getöteten Hayim Katsman",
+   "Öffentliche Auftritte/Interviews (Democracy Now, The Guardian, Der Standard, Amnesty, The Nation) mit Forderung nach Waffenruhe/Deeskalation",
+   "Aktiv im Kontext von Standing Together / Breaking the Silence (laut Amnesty-Interview)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Setzt sich für gleiche Rechte, Sicherheit und Würde für Israelis und Palästinenser*innen sowie für eine politische Friedenslösung statt Repression ein.",
+    "quote": "Ich glaube, dass die Mehrheit der Menschen in Israel/Palästina endlich Frieden wollen.",
+    "date": "2023-10-28",
+    "source": "https://www.derstandard.de/story/3000000192675/trauer-um-bruder-nach-hamas-terror-missbraucht-unseren-schmerz-nicht-fuer-krieg"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Fordert einen sofortigen Waffenstillstand, Verhandlungen/Geiselabkommen und ein Ende kollektiver Gewalt gegen Zivilist*innen; lehnt Rachepolitik und die israelische Kriegseskalation in Gaza ab.",
+    "quote": "My call to my government: Stop killing people.",
+    "date": "2023-10-23",
+    "source": "https://www.democracynow.org/2023/10/23/noy_katsman_hayim_katsman_israel_hostages"
+   }
+  ]
+ },
+ {
+  "person": "johannes_hartl",
+  "name": "Johannes Hartl",
+  "identity": "Katholischer Theologe, Philosoph, Autor und Gründer des Gebetshauses Augsburg",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Hartl hat keine Parteibindung und lehnt eine eigene christliche Partei ab (PRO Medienmagazin). Laut EZW Berlin und katholisch.de vertritt er in ethischen und gesellschaftlichen Fragen (Ehe, Familie, Anthropologie, Sexualmoral) klassisch-christliche, wertkonservative Positionen und kritisiert Säkularisierung sowie liberale Theologie, während er sich zugleich gegen politischen Extremismus abgrenzt.",
+  "note": "Primär religiös-theologischer Autor ohne Partei- oder Wirtschaftsprofil (lr und ki daher null); gesellschaftlich klar wertkonservativ.",
+  "verified": [
+   "Katholischer Theologe und Gründer des Gebetshauses Augsburg",
+   "lehnt eigene christliche Partei ab",
+   "vertritt klassisch-christliche, wertkonservative Positionen zu Ehe, Familie und Sexualmoral"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt traditionelle christliche Vorstellungen zu Ehe, Familie und Sexualmoral und kritisiert Säkularisierungstendenzen sowie liberale Theologie.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.ezw-berlin.de/aktuelles/artikel/so-stirbt-der-glaube-der-katholische-influencer-johannes-hartl-warnt-vor-der-liberalen-theologie/"
+   }
+  ]
+ },
+ {
+  "person": "manfred_luetz",
+  "name": "Manfred Lütz",
+  "identity": "Psychiater, Psychotherapeut, katholischer Theologe und Bestsellerautor; Chefarzt Alexianer-Krankenhaus Köln-Porz 1997–2019; Mitglied vatikanischer Gremien (u. a. Päpstliche Akademie für das Leben seit 2017)",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (niedrig): Kritisierte im Bundestagswahlkampf 2025 bei 'Markus Lanz' (09.02.2025) Bundeskanzler Olaf Scholz scharf (u. a. als wirtschaftlich katastrophal und international nicht ernst genommen) und bewertete CDU-Kanzlerkandidat Friedrich Merz deutlich positiver; trat zudem im Sept. 2024 als Festredner zum 75-jährigen Jubiläum der CDU/CSU-Bundestagsfraktion auf. Keine eigene Parteimitgliedschaft bekannt. ki und la bleiben null (kirchenpolitisch-medizinethische Ablehnung aktiver Sterbehilfe begründet keine la-Einordnung).",
+  "note": "Veröffentlichte Sept. 2026 'Churchills Augen' und sprach im Sept. 2026 im Ronzheimer-Podcast über psychologische Gründe des AfD-Erfolgs; lehnt ein AfD-Verbotsverfahren ab und kritisierte die Metapher der 'Brandmauer' (Streit mit Juli Zeh bei Lanz). Bezeichnete Donald Trump 2026 als nicht psychisch krank, sondern 'vollkommen amoralisch'. Nicht zu verwechseln mit dem namensgleichen CDU-Kommunalpolitiker Manfred Lütz aus Swisttal.",
+  "verified": [
+   "Markus-Lanz-Auftritt vom 09.02.2025 (scharfe Kritik an Scholz, positivere Bewertung von Merz, Kontroverse um 'Brandmauer' mit Juli Zeh) bestätigt",
+   "Trump-Einordnung 2026 ('vollkommen amoralisch', nicht klinisch psychisch krank) bestätigt",
+   "Ronzheimer-Podcast Sept. 2026 (Ablehnung AfD-Verbotsverfahren, Kritik an 'Berliner Medienblase') ergänzt",
+   "Mitgliedschaft in der Päpstlichen Akademie für das Leben (seit 2017) und Festrede bei CDU/CSU-Bundestagsfraktion (Sept. 2024) bestätigt",
+   "Namensvetter sauber ausgeschlossen: CDU-Kommunalpolitiker Manfred Lütz (Swisttal) ist eine andere Person; Psychiater Manfred Lütz gilt als parteilos"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Hält die sprachliche Metapher der Brandmauer für psychologisch kontraproduktiv und lehnt ein AfD-Verbotsverfahren ab, da es die emotionale Entfremdung vieler Wähler nicht löse.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.youtube.com/watch?v=3h8rCyCLtZE"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnt aktive Sterbehilfe und assistierten Suizid aus medizinethischer und christlicher Perspektive vehement ab und plädiert stattdessen für Palliativ- und Hospizbegleitung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://promisglauben.de/manfred-luetz-zum-thema-sterbehilfe-man-muss-unterscheiden-zwischen-toeten-oder-menschen-sterben-lassen/"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Kritisierte Bundeskanzler Olaf Scholz im Wahlkampf 2025 bei Markus Lanz scharf (u. a. wirtschaftlich und außenpolitisch) und bewertete Unions-Herausforderer Friedrich Merz deutlich positiver.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.focus.de/kultur/kino-tv/tv-kolumne-nach-tv-duell-geht-theologe-scholz-hart-an-der-wird-nicht-ernst-genommen_id_260707829.html"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Warnt davor, Donald Trump als klinisch psychisch krank abzutun; Trump sei nicht geisteskrank, sondern handle vollkommen amoralisch.",
+    "quote": "vollkommen amoralisch",
+    "date": "2026",
+    "source": "https://www.evangelisch.de/inhalte/256154/09-06-2026/manfred-luetz-trump-handelt-nicht-geisteskrank"
+   }
+  ]
+ },
+ {
+  "person": "ole_nymoen",
+  "name": "Ole Nymoen",
+  "identity": "Journalist, Autor und Podcaster (geb. 1998), Co-Host des Podcasts \"Wohlstand für Alle\" (mit Wolfgang M. Schmitt), Autor für Jacobin; Buch \"Warum ich niemals für mein Land kämpfen würde\" (Rowohlt, 2025)",
+  "affiliation": "Früher Mitglied der Partei Die Linke (laut Wikipedia, ohne Eintritts-/Austrittsdatum); publizistisch im marxistisch-linken Spektrum verortet (u. a. Jacobin, Veranstaltungen der Rosa-Luxemburg-Stiftung und der Linken)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […] und ki […]: vertritt in seinem Podcast 'Wohlstand für Alle', bei Jacobin und in Büchern eine dezidiert sozialistische und marxistische Kapitalismuskritik (kritisiert die neoklassische Ökonomie als Naturalisierung des Kapitalismus) und war laut Wikipedia Mitglied der Linken. Sekundärquellen (u. a. taz, Wikipedia) ordnen sein Staats- und Imperialismusverständnis inhaltlich in die Nähe der marxistischen Zeitschrift GegenStandpunkt ein.",
+  "note": "Lehnt 'Kriegstüchtigkeit', Wehrpflicht und Kriegsdienst strikt aus marxistisch-staatskritischer Sicht ab (der bürgerliche Staat als Gewaltapparat, dessen Interessen nicht die der Bevölkerung seien). Da dies Verteidigungspolitik bzw. grundsätzliche Staatskritik betrifft, bleibt la null. Frühere Linken-Mitgliedschaft weiter nur über Wikipedia ohne Jahresdaten belegt.",
+  "verified": [
+   "Tätigkeit als Co-Host von 'Wohlstand für Alle', Jacobin-Autor und Buch 'Warum ich niemals für mein Land kämpfen würde' (Rowohlt, 2025) bestätigt",
+   "Marxistische Kapitalismuskritik und inhaltliche Nähe zur Staatstheorie von GegenStandpunkt über Wikipedia und taz bestätigt",
+   "Frühere Mitgliedschaft in Die Linke laut Wikipedia bestätigt, aber ohne belegtes Datum"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt die von der deutschen Politik geforderte 'Kriegstüchtigkeit', eine Wiedereinführung der Wehrpflicht sowie das Kämpfen für den eigenen Staat grundsätzlich ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.rowohlt.de/buch/ole-nymoen-warum-ich-niemals-fuer-mein-land-kaempfen-wuerde-9783499017551"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Interpretiert den bürgerlichen Staat in Anlehnung an die marxistische Staatstheorie (GegenStandpunkt) als Gewaltapparat, dessen Sicherheitsinteressen nicht identisch mit denen der Bevölkerung seien.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Daniel-Pascal-Zorn-ueber-Ole-Nymoen/!vn6101547/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt eine dezidiert marxistische Kapitalismuskritik und kritisiert die neoklassische Ökonomie dafür, kapitalistische Verhältnisse zu naturalisieren.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Ole_Nymoen"
+   }
+  ]
+ },
+ {
+  "person": "marcin_zabinski",
+  "name": "Marcin Zabinski",
+  "identity": "Deutscher Reise-YouTuber, Filmemacher und Content-Creator („Freiformation“ / „Zabination“)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Zabiński ist kein Politiker, äußert sich aber in eigenen YouTube-Dokumentationen, auf seiner Plattform „Freiformation“ sowie in alternativen Podcasts (u. a. bei Jasmin Kosubek) wiederholt gesellschafts- und deutschlandkritisch. Er konstatiert ein sinkendes Sicherheitsgefühl und veränderte Stadtbilder in deutschen Großstädten, hält bestehende Integrationsmodelle vielfach für gescheitert und betont kulturelle Unvereinbarkeiten sowie Eigenverantwortung statt staatlicher Strukturen. Zudem kritisiert er Medien-Mainstream und Einschränkungen der Meinungsfreiheit.",
+  "note": "Niedrige Konfidenz, da Zabiński primär Reise- und Lifestyle-Creator ohne Parteibindung ist und Belege vorwiegend aus eigenen YouTube-Videos und Podcast-Gesprächen stammen; ki bleibt null. Blind-Audit-Abgleich: lr von […] auf […] und la von […] auf […] kalibriert (libertär-konservative System- und Migrationskritik, Konfidenz niedrig).",
+  "verified": [
+   "Reise-YouTuber und Gründer von „Freiformation“, keine Parteibindung",
+   "Kritisiert Integrationspolitik, Sicherheitslage in deutschen Städten und Meinungsfreiheit in eigenen Videos/Podcasts"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Beklagt ein sinkendes Sicherheitsgefühl und gesellschaftliche Spannungen in deutschen Großstädten im internationalen Vergleich.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=H-fDHzpjC5o"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Hält deutsche Integrationsmodelle vielfach für gescheitert und betont kulturelle Konflikte sowie Eigenverantwortung bei Zuwanderung.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/channel/UCQDneluLZU2YYj687GksHAQ/about"
+   }
+  ]
+ },
+ {
+  "person": "ines_schwerdtner",
+  "name": "Ines Schwerdtner",
+  "identity": "Deutsche Publizistin und Politikerin (Die Linke), seit Oktober 2024 Co-Bundesvorsitzende von Die Linke und seit 2025 Bundestagsabgeordnete",
+  "affiliation": "Die Linke (seit 2023; Bundesvorsitzende seit 10/2024; MdB seit 2025); zuvor Chefredakteurin Jacobin (2020–2023)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als Co-Bundesvorsitzende der Partei Die Linke aus dem sozialistischen, gewerkschaftsnahen Flügel und frühere Jacobin-Chefredakteurin liegt Schwerdtner auf Augenhöhe mit ihrem Co-Vorsitzenden Jan van Aken (lr […]). Wirtschaftlich fordert sie Wirtschaftsdemokratie, Vergesellschaftung großer Wohnungskonzerne, bundesweite Mietendeckel, eine Vermögenssteuer für Superreiche und jährliche öffentliche Investitionen von 120 Mrd. Euro (ki […]). Gesellschafts- und migrationspolitisch vertritt sie das Grundrecht auf Asyl, Arbeitserlaubnisse ab Tag eins, erleichterte Einbürgerungen und eine antimilitaristische Friedenspolitik (la […]).",
+  "note": "Kalibriert direkt entlang der Runde-3-Anker Jan van Aken (lr […], ki […], la […]) und Maurice Höfgen (ki […]), mit besonders ausgeprägtem Schwerpunkt auf sozialistischer Klassen- und Wohnungsmarktpolitik.",
+  "verified": [
+   "Gründungs-Chefredakteurin der deutschsprachigen Ausgabe des sozialistischen Magazins Jacobin (2020–2023)",
+   "Seit Oktober 2024 gemeinsam mit Jan van Aken Bundesvorsitzende der Partei Die Linke",
+   "Seit der Bundestagswahl 2025 Mitglied des Deutschen Bundestages"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Verteidigt das Grundrecht auf Asyl und fordert Arbeitserlaubnisse für Geflüchtete ab Tag eins sowie einen Einbürgerungsanspruch nach fünf Jahren.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/ines-schwerdtner/fragen-antworten/koennen-wir-die-integration-besser-foerdern"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt militärische Aufrüstungsprogramme zugunsten von Diplomatie, Sozialstaat und Klimaschutz ab und plädiert für eine realpolitisch fundierte Friedenspolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.links-bewegt.de/de/article/927.au%C3%9Fenpolitik-f%C3%BCr-erwachsene.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Setzt auf bundesweite Mietendeckel, gemeinnützigen Wohnungsbau, Vergesellschaftungsinitiativen und eine Vermögenssteuer für Superreiche zum Ausbau des Sozialstaats.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://inesschwerdtner.de/themen/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert Wirtschaftsdemokratie mit starker Beschäftigtenmitbestimmung, politische Steuerung des Strukturwandels und rund 120 Mrd. Euro jährliche Staatsinvestitionen.",
+    "quote": "Demokratie darf nicht am Werkstor enden",
+    "date": "2025",
+    "source": "https://www.die-linke.de/start/presse/detail/news/nur-eine-wirtschaftswende-kann-unsere-industrie-retten/"
+   }
+  ]
+ },
+ {
+  "person": "gideon_sa_ar",
+  "name": "Gideon Sa'ar",
+  "identity": "Israelischer Außenminister (seit Nov. 2024) und zusätzlich Innenminister (seit Nov. 2026); Likud-Politiker, ehem. Gründer von New Hope",
+  "affiliation": "Likud (Knesset 2003–2014, 2019–2020; Rückkehr nach Fusion von New Hope/United Right mit Likud vereinbart März 2025, genehmigt Aug. 2025); Bildungsminister 2009–2013, Innenminister 2013–2014 und seit Nov. 2026, Justizminister 2021–2022, Außenminister seit Nov. 2024",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […] (im israelischen Spektrum): Langjähriger nationalkonservativer Likud-Politiker, Gründer der rechtskonservativen Partei New Hope (2020) und Rückkehr in den Likud (Fusion 2025). la […]: Nach früherer Ablehnung der weitreichenden Justizreform von 2023 initiierte Sa'ar im Jan. 2025 gemeinsam mit Justizminister Yariv Levin den modifizierten 'Levin-Sa'ar-Plan', der am 27. März 2025 von der Knesset (67:1 bei Oppositionsboykott) verabschiedet wurde; das Gesetz entfernt die Vertreter der Anwaltskammer aus dem Richterwahlausschuss und stärkt die politische Steuerung durch Koalitions- und Oppositionsvertreter (von Opposition und Demokratie-Instituten wie IDI als Politisierung der Justiz kritisiert). Gesellschaftspolitisch zugleich für gleiche Wehrpflichtlasten statt pauschaler Haredi-Ausnahmen. ki bleibt null: Konkrete eigene wirtschaftspolitische Maßnahmen sind uneinheitlich bzw. nicht ausreichend primär belegt.",
+  "note": "Korrektur R1: Fusion von New Hope (United Right) in den Likud wurde im März 2025 vereinbart und bereits im August 2025 vom Likud-Zentralkomitee genehmigt (nicht erst 2026). Zusätzliche Ernennung zum Innenminister erfolgte im Nov. 2026 nach über einjähriger Vakanz. Lehnt einen palästinensischen Staat strikt ab und unterstützt Siedlungen im Westjordanland (Nahost-Stance). la in R[…] auf Basis der im März 2025 verabschiedeten Levin-Sa'ar-Justizreform auf +1 ergänzt. Original-Interview im Podcast auf Englisch.",
+  "verified": [
+   "Korrektur R1: New-Hope-Fusion zurück in den Likud im März 2025 vereinbart und im August 2025 formell beschlossen (Times of Israel, Jewish Virtual Library)",
+   "Ernennung zusätzlich zum Innenminister im November 2026 bestätigt (gov.il, Times of Israel, JNS)",
+   "Levin-Sa'ar-Justizreformpaket zur Umbildung des Richterwahlausschusses (Jan. 2025 vorgestellt, am 27. März 2025 in der Knesset verabschiedet) bestätigt (i24NEWS, Times of Israel, IDI)",
+   "Ablehnung eines palästinensischen Staates und Unterstützung für Westjordanland-Siedlungen bestätigt (Times of Israel, TeachMideast)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Lehnt die Gründung eines unabhängigen palästinensischen Staates strikt ab, unterstützt die israelische Siedlungsbewegung im Westjordanland und befürwortete wiederholt die Ausweitung israelischer Souveränität auf Teile des Gebiets.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.timesofisrael.com/ruling-likud-party-approves-merger-with-gideon-saars-new-hope/"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Initiierte im Januar 2025 mit Justizminister Yariv Levin den am 27. März 2025 von der Knesset verabschiedeten Levin-Sa'ar-Plan zur Umbildung des Richterwahlausschusses, der die Vertreter der Anwaltskammer entfernt und durch politisch bestimmte Vertreter von Koalition und Opposition ersetzt.",
+    "quote": null,
+    "date": "2025-03",
+    "source": "https://www.i24news.tv/en/news/israel/politics/artc-knesset-passes-controversial-judicial-reform-alters-selection-committee"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Führte seine rechtskonservative Partei New Hope (United Right) 2025 per formeller Fusion zurück in Benjamin Netanyahus Likud.",
+    "quote": null,
+    "date": "2025-08",
+    "source": "https://www.timesofisrael.com/liveblog_entry/likud-to-vote-on-readmitting-gideon-saar-five-years-after-he-bolted-the-party/"
+   }
+  ]
+ },
+ {
+  "person": "thomas_schueller",
+  "name": "Thomas Schüller",
+  "identity": "Deutscher römisch-katholischer Theologe und Kirchenrechtler; Direktor des Instituts für Kanonisches Recht an der Universität Münster",
+  "affiliation": "Universität Münster (Institut für Kanonisches Recht, Direktor/Professor)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Schüller profiliert sich als Kirchenrechtler deutlich liberal-reformerisch für Gleichberechtigung von Frauen und queeren Menschen in der Kirche, Abbau klerikaler Machtmonopole, rechtsstaatliche Aufarbeitung sexuellen Missbrauchs sowie eine konsequente verfassungsrechtliche Trennung bzw. Entflechtung von Staat und Kirche. lr und ki bleiben mangels partei- oder wirtschaftspolitischer Positionierung auf null.",
+  "note": "Audit-Korrektur: Unbelegte Nebenachsen lr ([…]) und ki ([…]) auf null bereinigt.",
+  "verified": [
+   "Kirchenrechtler und Professor an der Universität Münster",
+   "Direktor des Instituts für Kanonisches Recht",
+   "Prominenter reformkatholischer Kommentator zu Missbrauchsaufarbeitung und Synodalem Weg"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert konsequente rechtsstaatliche und institutionelle Aufarbeitung von sexuellem Missbrauch sowie Schutz und Anerkennung Betroffener.",
+    "quote": null,
+    "date": "2021-2026",
+    "source": "https://www.uni-muenster.de/FB2/personen/ikr/schueller.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Unterstützt weitreichende innerkirchliche Reformen, Transparenz und Abbau klerikaler Machtstrukturen, einschließlich stärkerer Rechte für Frauen und Betroffene.",
+    "quote": null,
+    "date": "2021-2026",
+    "source": "https://de.wikipedia.org/wiki/Thomas_Sch%C3%BCller"
+   }
+  ]
+ }
+]

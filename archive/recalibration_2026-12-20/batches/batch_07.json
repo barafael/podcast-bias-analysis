@@ -1,0 +1,518 @@
+[
+ {
+  "person": "anna_lehmann",
+  "name": "Anna Lehmann",
+  "identity": "Deutsche Journalistin und Leiterin des Parlamentsbüros der taz in Berlin",
+  "affiliation": "taz – die tageszeitung (Leiterin des Parlamentsbüros seit 2021, zuvor Ressortleiterin Inland)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Anna Lehmann bezieht in zahlreichen taz-Kommentaren und Talkshow-Auftritten deutlich linksliberale und sozialstaatliche Positionen: Sie kritisiert Asylrechtsverschärfungen und Grenzkontrollen scharf, plädiert für eine offene Einwanderungspolitik und verteidigt eine strikte Brandmauer gegen die AfD (la […]). In der Sozial- und Bildungspolitik mahnt sie einen starken, solidarischen Sozialstaat, Bildungsgerechtigkeit und gerechte Lastenverteilung an (ki […]), bleibt als parteilose Parlamentskorrespondentin jedoch ohne formale Parteiverortung (lr null).",
+  "note": "Die Werte stützen sich nicht auf das Medium taz an sich, sondern auf ihre namentlich gezeichneten Meinungskommentare zu Migration, AfD-Brandmauer und Sozialpolitik; mangels Parteibindung bleibt lr auf null.",
+  "verified": [
+   "Leiterin des Parlamentsbüros der taz in Berlin seit 2021, zuvor Leiterin des Inlandsressorts",
+   "Schwerpunkte in Innen-, Sozial-, Bildungs- und Migrationspolitik",
+   "Diskussionsteilnehmerin bei Der Entscheidende Punkt (Jung & Naiv) im Dezember 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Verurteilt parlamentarische Mehrheitsbildungen mit der AfD und die Übernahme rechter Narrative durch die Union als gefährliche Normalisierung des Rechtsextremismus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Merz-und-die-AfD/!6063173/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert den Überbietungswettbewerb bei Asylrechtsverschärfungen und Grenzkontrollen und plädiert für eine menschenrechtsorientierte, aktive Einwanderungspolitik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Generaldebatte-im-Bundestag/!6032782/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Plädiert in ihren sozial- und bildungspolitischen Beiträgen für einen solidarischen Sozialstaat, Abbau sozialer Ungleichheit und öffentliche Bildungsinvestitionen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Wirtschaft--AfD/!t6133166/"
+   }
+  ]
+ },
+ {
+  "person": "claudia_roth",
+  "name": "Claudia Roth",
+  "identity": "Deutsche Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und frühere Staatsministerin für Kultur und Medien",
+  "affiliation": "Bündnis 90/Die Grünen (MdB; Staatsministerin für Kultur und Medien 2021–2025; Bundesvorsitzende 2001–2002, 2004–2013)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als langjährige Galionsfigur des linken, menschenrechtsorientierten Flügels von Bündnis 90/Die Grünen liegt Roth auf lr leicht links des grünen Parteidurchschnitts ([…]). Wirtschafts- und haushaltspolitisch wendet sie sich gegen Sozial- und Entwicklungshilfekürzungen, fordert die Einhaltung der […]-Prozent-Quote für Entwicklungszusammenarbeit und staatliche Förderung sozial-ökologischer Transformation (ki […]). Gesellschaftspolitisch steht sie seit Jahrzehnten besonders ausgeprägt für eine offene, humanitäre Migrations- und Asylpolitik, Minderheitenrechte, Antirassismus, Kunstfreiheit und postkoloniale Aufarbeitung (la […]).",
+  "note": "Sehr hohe Konfidenz aufgrund jahrzehntelanger Spitzenämter in Partei, Bundestag und Bundesregierung.",
+  "verified": [
+   "Bundesvorsitzende von Bündnis 90/Die Grünen (2001–2002 und 2004–2013) sowie Bundestagsvizepräsidentin (2013–2021)",
+   "Staatsministerin für Kultur und Medien im Kabinett Scholz (2021–2025), seit 2025 entwicklungspolitische Sprecherin der Grünen-Bundestagsfraktion",
+   "Zu Gast in Jung & Naiv #862 (November 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt in der Kultur- und Gesellschaftspolitik Schwerpunkte auf Diversität, Kampf gegen Rechtsextremismus und Rassismus sowie die Aufarbeitung kolonialen Unrechts.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bundesregierung.de/breg-de/aktuelles/kulturstaatsministerin-roth-wir-staerken-die-kultur-und-medienpolitik-des-bundes--2016668.pdf"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Betont im Nahost-Diskurs des Kulturbetriebs das Spannungsfeld zwischen Schutz der Kunstfreiheit, Bekämpfung von Antisemitismus und menschenrechtlicher Sensibilität.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Kritik-an-Statements-von-Claudia-Roth/!6228991/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Verteidigt eine menschenrechtsbasierte, offene Flüchtlings- und Migrationspolitik inklusive Familiennachzug und lehnt Abschottungsdeals sowie Sanktionspolitik ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/claudia-roth-dieses-deutschland-ist-leicht-entflammbar-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert Kürzungen bei Entwicklungszusammenarbeit und sozialen Etats scharf und fordert die Erfüllung der internationalen […]-Prozent-Quote für Entwicklungshilfe.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://fokus-afrika.de/claudia-roth-entwicklungszusammenarbeit-ist-kein-nice-to-have/"
+   }
+  ]
+ },
+ {
+  "person": "frauke_petry",
+  "name": "Frauke Petry",
+  "identity": "Deutsche Politikerin (ehemalige AfD-Bundesvorsitzende 2015–2017, ehem. MdB/MdL, seit 2025 Mitgründerin der Partei „Team Freiheit“)",
+  "affiliation": "Team Freiheit (seit 2025; zuvor AfD 2013–2017, Die Blaue Partei 2017–2019)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Mitgründerin und 2015–2017 Bundesvorsitzende der AfD, 2017 Austritt im Konflikt mit dem völkischen Flügel um Björn Höcke. Meldete sich 2025 gemeinsam mit Thomas Kemmerich mit der libertär-nationalliberalen Partei „Team Freiheit“ zurück. Fordert radikalen Staatsabbau nach Milei-Vorbild (Senkung der Staatsquote auf 25 %, Steuer- und Sozialstaatsabbau, Abschaffung des Rundfunkbeitrags), lehnt die Brandmauer ab, verlangt strengere staatliche Migrationskontrollen und vertritt zugleich libertäre Bürgerrechtspositionen (Bargeldrecht, gegen Impfpflicht, lockereres Waffenrecht).",
+  "note": "Rechtslibertäre bis nationalliberale Positionierung rechts der CDU bei expliziter Abgrenzung vom völkischen Höcke-Flügel der AfD.",
+  "verified": [
+   "AfD-Bundesvorsitzende 2015–2017, Austritt 2017 wegen Höcke-Flügel",
+   "Mitgründerin der 2025 gegründeten Partei Team Freiheit mit Thomas Kemmerich",
+   "Radikal wirtschaftslibertäres Programm (Staatsquote auf 25 %) und strenge Migrationspolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Grenzt sich scharf vom völkisch-rechtsextremen Kurs Björn Höckes ab, lehnt aber die politische Brandmauer ab und positioniert Team Freiheit rechts der CDU.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://brusselssignal.eu/2025/05/former-leader-of-germanys-afd-announces-plans-to-found-new-party/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für deutlich strengere staatliche Maßnahmen und Kontrollen in der Migrationspolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Fordert drastische Steuer- und Abgabesenkungen sowie die Abschaffung des öffentlich-rechtlichen Rundfunkbeitrags.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/mecklenburg-vorpommern-2026/580584/team-freiheit/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert mit „Team Freiheit“ einen radikalen Staatsabbau, Deregulierung und die Senkung der Staatsquote von rund 50 % auf 25 %.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.staatsanzeiger.de/nachrichten/politik-und-verwaltung/fruehere-afd-chefin-petry-will-neue-partei-gruenden/"
+   }
+  ]
+ },
+ {
+  "person": "bijan_djir_sarai",
+  "name": "Bijan Djir-Sarai",
+  "identity": "FDP-Politiker, ehem. Generalsekretär (2021–2024) und MdB (2009–2013, 2017–2025), seit 1.1.2026 Dezernent für Finanzen und Kämmerer des Rhein-Kreises Neuss; im Podcast als Iran-Experte",
+  "affiliation": "FDP; MdB 2009–2013 und 2017–2025; FDP-Generalsekretär Dez. 2021–Nov. 2024 (Rücktritt nach 'D-Day-Papier'); seit 1.1.2026 Kämmerer Rhein-Kreis Neuss",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger FDP-Spitzenpolitiker (MdB 2009–2013 und 2017–2025, FDP-Generalsekretär Dez. 2021–Nov. 2024). ki […]: Fordert weniger Steuern, Abgaben und Bürokratie sowie stärkere Arbeitsanreize; sprach sich 2024 für die Rücknahme der Bürgergeld-Erhöhung sowie den Wechsel neu ankommender ukrainischer Kriegsflüchtlinge ins Asylbewerberleistungsgesetz aus. la […]: Vertritt in der Migrations- und Sicherheitspolitik einen ordnungsorientierten Kurs ('steuern, ordnen, begrenzen' laut FDP-Papier Sept. 2024, Nennung der Nationalität von Tatverdächtigen; laut Tagesspiegel nahe an der Unionslinie) bei gleichzeitiger Betonung von Arbeitsmarktintegration und Rechtsstaatlichkeit.",
+  "note": "1976 in Teheran geboren (1987 nach Deutschland gekommen); prägt laut eigener Darstellung sein Freiheitsverständnis durch Erfahrungen im autoritären Iran. Langjähriger Vorsitzender der Deutsch-Iranischen Parlamentariergruppe, scharfer Kritiker des Teheraner Regimes und klar pro-israelisch. Trat am 29.11.2024 im Zuge des 'D-Day-Papiers' als FDP-Generalsekretär zurück; seit 1.1.2026 Kämmerer des Rhein-Kreises Neuss. Aberkennung des Doktortitels durch die Universität zu Köln im März 2012 wegen Plagiats verifiziert.",
+  "verified": [
+   "Amtsantritt als Kämmerer und Finanzdezernent des Rhein-Kreises Neuss zum 1.1.2026 bestätigt (Rhein-Kreis Neuss, Der Neue Kämmerer, Wikipedia)",
+   "Rücktritt als FDP-Generalsekretär am 29.11.2024 nach Bekanntwerden des 'D-Day-Papiers' bestätigt (Stuttgarter Zeitung, t-online)",
+   "Aberkennung des Doktortitels wegen Plagiats durch die Universität zu Köln im März 2012 bestätigt (Spiegel, taz)",
+   "Ukraine-Aussage ('Schande unserer Zeit', 2022) sowie Iran-Kritik und pro-israelische Linie bestätigt (FDP, nau.ch, Deutschlandfunk, Jüdische Allgemeine)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Steht klar an der Seite Israels, lehnt BDS ab und fordert als scharfer Kritiker des iranischen Regimes härtere EU-Sanktionen sowie die Terrorlistung der iranischen Revolutionsgarden.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.deutschlandfunk.de/interview-bijan-djir-sarai-fdp-generalsekretaer-zu-den-protesten-in-iran-dlf-62444882-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertrat im FDP-Migrationspapier (Sept. 2024) den Kurs, Migration zu 'steuern, ordnen, begrenzen' und Tatverdächtigen-Nationalitäten zu nennen, bei gleichzeitiger Betonung von Arbeitsmarktintegration.",
+    "quote": null,
+    "date": "2024-09",
+    "source": "https://www.tagesspiegel.de/politik/flirt-mit-der-union-auf-offener-buhne-lasst-die-fdp-die-ampel-an-der-migration-zerbrechen-12362183.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Forderte 2024 die Rücknahme der Bürgergeld-Erhöhung, stärkere Arbeitsanreize sowie den Wechsel neu ankommender ukrainischer Kriegsflüchtlinge vom Bürgergeld ins Asylbewerberleistungsgesetz.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_100386330/fdp-im-umfragetief-djir-sarai-warnt-deutschland-ist-zu-teuer-geworden-.html"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Warnte 2024, Deutschland sei 'zu teuer geworden', und forderte niedrigere Steuern und Abgaben sowie Bürokratieabbau.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_100386330/fdp-im-umfragetief-djir-sarai-warnt-deutschland-ist-zu-teuer-geworden-.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Bezeichnete 2022 den russischen Angriffskrieg als 'Schande unserer Zeit' und forderte die schnellstmögliche Beendigung wirtschaftlicher Zusammenarbeit mit Russland.",
+    "quote": "Schande unserer Zeit",
+    "date": "2022",
+    "source": "https://www.nau.ch/politik/international/djir-sarai-nennt-ukraine-krieg-die-schande-unserer-zeit-66162144"
+   }
+  ]
+ },
+ {
+  "person": "max_mannhart",
+  "name": "Max Mannhart",
+  "identity": "Deutscher Journalist, Gründer, Geschäftsführer und Chefredakteur des Online-Portals Apollo News",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Mannhart (zuvor Achse des Guten, Tichys Einblick, pleiteticker.de/Nius) beschreibt sich selbst als bürgerlich, liberal-konservativ und offen für \"rechtslibertär\"; Medienwissenschaftler und Beobachter ordnen ihn und Apollo News im rechtskonservativen bis rechtsalternativen/rechtspopulistischen Spektrum ein. Wirtschaftspolitisch vertritt er klar marktorientierte, abgaben- und bürokratiekritische Positionen sowie scharfe Kritik an der Energiewende und Klimapolitik; gesellschaftspolitisch fordert er eine deutlich restriktivere Migrationspolitik und kritisiert Gender-Politik sowie den ÖRR. Außenpolitisch grenzt er sich prowestlich, proamerikanisch, proisraelisch und proukrainisch von Teilen der Neuen Rechten ab.",
+  "note": "Klar dokumentiertes publizistisches Profil als Chefredakteur und Kommentator; verbindet rechtslibertäre Wirtschafts- und Klimakritik mit migrationskritisch-konservativer Gesellschaftslinie und prowestlicher Außenpolitik.",
+  "verified": [
+   "Gründer und Chefredakteur von Apollo News",
+   "Zuvor Tichys Einblick und pleiteticker.de (Nius-Vorläufer)",
+   "Selbstverortung liberal-konservativ/rechtslibertär; Fremdeinordnung rechtskonservativ bis rechtsalternativ",
+   "Prowestliche, proisraelische und proukrainische Außenpolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Lehnt deutsche und europäische Energiewende- und Dekarbonisierungsvorgaben als wirtschaftsschädliche staatliche Lenkung ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=qcvlgG7d_H0"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert die deutsche Asyl- und Migrationspolitik scharf und betont negative Folgen für innere Sicherheit, Integration und öffentliche Haushalte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.newsroom.de/news/aktuelle-meldungen/vermischtes-3/apollo-news-jung-erfolgreich-rechts-970158/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Positioniert sich klar prowestlich, proamerikanisch, proisraelisch und an der Seite der Ukraine gegen Russland.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.die-tagespost.de/kultur/medien/apollo-news-gruender-max-mannhart-er-startete-im-kinderzimmer-art-279709"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt dezidiert marktwirtschaftliche Positionen, kritisiert hohe staatliche Abgaben, Subventionen, Bürokratie und warnt vor Deindustrialisierung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://apollo-news.net/haushalt-steuern-migration-so-schlimm-ist-die-lage-wirklich-stefan-kooths-im-gespraech/"
+   }
+  ]
+ },
+ {
+  "person": "erich_vad",
+  "name": "Erich Vad",
+  "identity": "Brigadegeneral a. D., 2006–2013 militärpolitischer Berater von Bundeskanzlerin Angela Merkel im Kanzleramt; selbstständiger Berater und Publizist",
+  "affiliation": "Früher CDU (Referent CDU/CSU-Bundestagsfraktion 2000–2006, Vorsitzender CDU-Gemeindeverband Schwielowsee 2001–2007, Beisitzer Landesvorstand CDU Brandenburg 2009–2013); laut eigener Angabe parteilos (2025 bestätigt)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (niedrig): Langjährige CDU-Funktionärs- und Beraterrollen bis 2013 sowie frühere (frühe 2000er) publizistische Schnittstellen ins rechtskonservative/neurechte Spektrum; inzwischen parteilos und ohne belastbare eigene Positionierung zu Wirtschafts- oder Gesellschaftspolitik, weshalb ki und la null bleiben.",
+  "note": "Alle geprüften R1-Angaben (CDU-Ämter bis 2013, heutige Parteilosigkeit, frühere Auftritte/Beiträge um 2003 bei Burschenschaft Gothia, Institut für Staatspolitik/Sezession und Junge Freiheit sowie der 2023 erhobene Vorwurf einer nicht staatlich gesteuerten 'Gleichschaltung der Medien') bestätigt. Seine dominierenden Positionen betreffen Ukraine-Krieg und NATO (Ablehnung von Waffenlieferungen, Forderung nach Verhandlungen; inhaltliche Schnittmengen mit BSW- und AfD-Außenpolitik ohne Parteibindung) und fließen regelgemäß nicht in die Achsen ein.",
+  "verified": [
+   "CDU-Ämter (Schwielowsee 2001–2007, Landesvorstand CDU Brandenburg 2009–2013) und heutige Parteilosigkeit (2025) bestätigt",
+   "Frühere Referenten-/Autorentätigkeiten (ca. 2003) im Umfeld von Burschenschaft Gothia, Institut für Staatspolitik (IfS)/Sezession und Junge Freiheit bestätigt",
+   "Aussage Anfang 2023 (u. a. in Emma) zu einer 'Gleichschaltung der Medien' durch 'Eigenermächtigung' (nicht staatlich gesteuert) bestätigt",
+   "Aktuelle 2025/2026-Positionen zu Ukraine, NATO und USA/Trump (u. a. Buch 'Vergeltungsschlag') verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "nato_bundeswehr",
+    "position": "Kritisiert die NATO-Osterweiterung (insbesondere den Bukarester Gipfel 2008) als konfliktverschärfend sowie die deutsche Fixierung auf 'Kriegstüchtigkeit'; fordert zugleich eine eigenständigere europäische Sicherheitsrolle.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.diplo.news/articles/in-der-eskalationsfalle"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Warf deutschen Medien Anfang 2023 in der Ukraine-Berichterstattung eine 'Gleichschaltung' durch selbstauferlegte Meinungsverengung ('Eigenermächtigung', ohne staatliche Steuerung) vor.",
+    "quote": null,
+    "date": "2023-01",
+    "source": "https://www.rundschau-online.de/politik/interview-mit-erich-vad-sind-waffenlieferungen-militarismus-pur-395436"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Hält den Ukraine-Krieg für militärisch nicht gewinnbar, lehnt weitere westliche Waffenlieferungen sowie Schläge tief auf russisches Territorium wegen Eskalationsgefahr ab und fordert sofortige Friedensverhandlungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.tabularasamagazin.de/marc-fridrich-erich-vad-warnt-vor-einer-eskalation-des-ukraine-kriegs-und-spricht-ueber-russland-trump-china-nato-friedrich-merz-und-die-chancen-der-diplomatie/"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Deutet Donald Trumps Druck auf die NATO als strategisches 'Jobsharing' statt Ende des Bündnisses und sieht die Weltordnung im Übergang zu einer multipolaren Großmachtstruktur.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.diplo.news/articles/in-der-eskalationsfalle"
+   }
+  ]
+ },
+ {
+  "person": "sigmar_gabriel",
+  "name": "Sigmar Gabriel",
+  "identity": "Ehemaliger SPD-Vorsitzender (2009–2017), Vizekanzler und Bundesaußenminister; Vorsitzender der Atlantik-Brücke",
+  "affiliation": "SPD; MdB 2005–2019; Bundesumweltminister 2005–2009, Wirtschaftsminister 2013–2018, Außenminister 2017–2018; Vorsitzender Atlantik-Brücke",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: langjähriger SPD-Vorsitzender und Minister. ki […]: kritisiert 2026 den SPD-Kurs bei Sozialstaat und Rente als falsches Verständnis des Sozialstaats und mahnt Reformen an (Volksstimme/ZDF 2026). la […]: sieht 2023 Versagen bei der Integration, verteidigte aber 2025 die Grenzöffnung von 2015 (Tagesspiegel) – restriktive Diagnose, aber nicht durchgängig autoritär. ur […] (Konfidenz mittel): Gabriel räumte seine Fehler bei Nord Stream 2 ein und vertrat 2024 eine harte Linie: Russland müsse wie im Kalten Krieg 'niedergerungen' werden, westliche Truppen wollte er Putin gegenüber nicht ausschließen. 2026 betont er dagegen stärker Diplomatie: Er warnt vor Eskalation und atomarer Drohung, fordert direkte europäische Gespräche mit Putin über einen Waffenstillstand und unterstützt eine schrittweise Lockerung der Sanktionen bei Waffenruhe. Da neuere Aussagen Vorrang haben, ergibt sich ein nur noch leicht positiver Wert.",
+  "note": "Außenpolitisch transatlantisch, ukrainesolidarisch, warnt vor Putin und AfD-Russlandreisen (außenpolitische Stance, nicht Achse). R1 übernommen. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +1.2. Einschränkend: Seine harte Rhetorik von 2024 (Russland niederringen, Bodentruppen nicht ausschließen) steht im Kontrast zum stärker verhandlungsorientierten Kurs 2026; konkrete Aussagen zu Taurus oder Waffenlieferungen 2025/26 fand ich nicht.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt",
+   "R1-Achsen lr[…]/ki[…]/la[…] durch Zitate zu Sozialstaat und Integration gestützt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Sieht Versagen bei der Integration von Migranten und fordert ehrlichere Migrationspolitik",
+    "quote": null,
+    "date": "2023-12",
+    "source": "https://www.tagesspiegel.de/politik/die-menschen-sind-ja-nicht-blind-sigmar-gabriel-sieht-versagen-bei-integration-vom-migranten-10974190.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert den SPD-Kurs als zu ausgabenorientiert und fordert Reformen bei Sozialstaat und Rente",
+    "quote": null,
+    "date": "2026-03",
+    "source": "https://www.volksstimme.de/deutschland-und-welt/deutschland/gabriel-kritisiert-spd-kurs-beim-sozialstaat-und-bei-rente-4302768"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Warnt vor Putin und kritisiert Russlandnähe der AfD; unterstützt ukrainische Selbstverteidigung im transatlantischen Rahmen",
+    "quote": null,
+    "date": "2024-04",
+    "source": "https://www.zdfheute.de/politik/deutschland/spd-ex-chef-gabriel-kritik-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Gabriel sagte, man werde Russland noch einmal so niederringen müssen wie die Sowjetunion im Kalten Krieg; man brauche das Signal 'Stopp diesen Krieg – oder wir tragen ihn zu dir' und solle westliche Truppen nicht ausschließen, forderte zugleich eine zweite Friedenskonferenz mit Russlands Gesprächspartnern.",
+    "quote": null,
+    "date": "2024-06-15",
+    "source": "https://www.echo24.de/welt/sigmar-gabriel-putin-russland-nato-scholz-bundeswehr-soldaten-truppen-ukraine-krieg-zr-93125130.html"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Bei Markus Lanz warnte er vor weiterer Eskalation und atomarer Drohung und befürwortete eine mit Kiew abgestimmte EU-Initiative für Gespräche mit Russland: Die Europäer müssten 'einen Fuß in die Tür bekommen'.",
+    "quote": null,
+    "date": "2026-05",
+    "source": "https://www.bluewin.ch/en/news/international/former-vice-chancellor-calls-for-talks-with-putin-now-of-all-times-li.3252079"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Er unterstützte Merz' Idee, Sanktionen gegen Russland bei Waffenruhe schrittweise zu lockern, und nannte die frühere Forderung, Putin müsse vorher alle Bedingungen erfüllen, eine 'verrückte Position'.",
+    "quote": null,
+    "date": "2026-11-20",
+    "source": "https://www.berliner-zeitung.de/article/gabriel-unterstuetzt-merz-vorstoss-zu-russland-sanktionen-10617219"
+   }
+  ]
+ },
+ {
+  "person": "radosaw_sikorski",
+  "name": "Radosław Sikorski",
+  "identity": "Polnischer Politiker; Außenminister (2007–2014 und seit Dezember 2023) sowie stellvertretender Ministerpräsident (Vizepremier, seit 24. Juli 2025)",
+  "affiliation": "Koalicja Obywatelska (KO, seit Parteifusion im Oktober 2025); zuvor Platforma Obywatelska (PO, 2007–2025, Bundesvorstand ab 2008); 2005–2007 parteiloser Verteidigungsminister in einer PiS-Regierung; MdEP 2019–2023; Sejmmarschall 2014–2015",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: langjähriger Spitzenpolitiker der liberal-konservativen Platforma Obywatelska bzw. seit 10/2025 der vereinten Koalicja Obywatelska (EVP-Familie wie CDU/CSU), dort dem konservativeren Flügel zugerechnet (Fremdeinschätzung). ki bewusst null: Frühere marktwirtschaftliche Positionierungen (insb. als Resident Fellow beim American Enterprise Institute 2002–2005) liegen über 20 Jahre zurück bzw. sind thinktank-gebunden; sein öffentliches Profil seit 2007 ist ganz überwiegend außen- und sicherheitspolitisch, und aktuelle eigenständige wirtschafts- oder sozialpolitische Positionierungen reichen für eine ki-Vergabe nicht aus. la bewusst null: gemischt – vertritt einerseits eine strikt sicherheits- und grenzschutzorientierte Migrationspolitik gegen verpflichtende EU-Quoten, tritt andererseits entschieden für Rechtsstaatlichkeit, unabhängige Gerichte, EU-Integration sowie eine Liberalisierung des strengen polnischen Abtreibungsrechts ein.",
+  "note": "ki bleibt wie in R[…] null: Seine wirtschaftsliberale AEI-Phase (2002–2005) liegt über 20 Jahre zurück und ist als Thinktank-Station für eine aktuelle ki-Einordnung zu dünn; la nach Prüfung von Migrations-, Abtreibungs- und Rechtsstaatlichkeitspositionen bewusst als gemischt (null) belassen. Ernennung zum Vizepremier am 24.07.2025, formale Parteifusion von PO, Nowoczesna und Inicjatywa Polska zur Koalicja Obywatelska (24./25.10.2025) sowie Niederlage in der KO-Vorwahl gegen Rafał Trzaskowski (11/2024: 25,25 % zu 74,75 %) bestätigt.",
+  "verified": [
+   "Ernennung zum Vizepremier am 24.07.2025 sowie anhaltende Funktion als polnischer Außenminister (bis 12/2026) über PAP, Interia und Bild bestätigt",
+   "Formale Fusion von Platforma Obywatelska, Nowoczesna und Inicjatywa Polska zur Partei Koalicja Obywatelska am 24./25.10.2025 über Gazeta.pl und RMF24 bestätigt",
+   "Niederlage in der KO-Präsidentschaftsvorwahl am 22./23.11.2024 gegen Rafał Trzaskowski (25,25 % zu 74,75 %) über Rzeczpospolita und Polsat News bestätigt",
+   "Positionen zu Migration, Rechtsstaatlichkeit, EU und Abtreibung über rp.pl, wyborcza.pl und gov.pl verifiziert; AEI-Fellowship (2002–2005) als zu alt/thinktank-gebunden für aktuelle ki-Achsenvergabe bewertet"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Unterstützt die Wiederherstellung unabhängiger Gerichte und rechtsstaatlicher Standards nach den PiS-Justizreformen, eine rechtssichere EU-Kondionalität sowie eine Liberalisierung des strengen polnischen Abtreibungsrechts.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://wyborcza.pl/7,82983,29873611,sikorski-podniose-reke-za-liberalizacja-prawa-aborcyjnego.html"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Setzt sich für eine starke europäische Verteidigungsunion und strategische Autonomie der EU in enger Abstimmung mit NATO und USA ein und fordert mehr Gewicht für Mittel- und Osteuropa neben Berlin und Paris.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.gov.pl/web/dyplomacja/wicepremier-radoslaw-sikorski-w-debacie-jasne-ze-europa"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt eine strikte Grenzkontrollpolitik, bezeichnet den russisch-belarussischen Migrationsdruck als hybride Waffe und lehnt eine verpflichtende Umverteilung von Migranten nach Polen ab; warnt zugleich vor anti-immigrantischer Hysterie im Inland.",
+    "quote": "Es gibt kein automatisches Recht darauf, sich niederzulassen, wo man will",
+    "date": "2025",
+    "source": "https://www.rp.pl/polityka/art40540141-radoslaw-sikorski-o-imigrantach-nie-ma-prawa-do-zamieszkania-gdzie-sie-chce"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Warnte im Ronzheimer-Podcast, Russland greife die NATO durch Sabotageakte sowie Drohnen- und Marschflugkörpervorfälle bereits praktisch an, wertete dies als Staatsterror und kritisierte prorussische Kräfte in Europa (u. a. AfD-Chefin Alice Weidel).",
+    "quote": "Staatsterror",
+    "date": "2026-12",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/polens-aussenminister-sikorski-putin-ist-nicht-auf-dem-weg-zum-sieg-6b10666571f28591f6e4852b"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Vertrat insbesondere während seiner Zeit beim American Enterprise Institute und in der PO marktwirtschaftliche Reformen, Haushaltsdisziplin und europäischen Steuerwettbewerb zur Modernisierung von Wohlfahrtsstaaten.",
+    "quote": null,
+    "date": "2005",
+    "source": "https://www.aei.org/commentary/radek-sikorski-says-tax-competition-could-save-old-europe/"
+   }
+  ]
+ },
+ {
+  "person": "mohammad_abuajwa",
+  "name": "Mohammad Abuajwa",
+  "identity": "Palästinensischer Autor und Englischlehrer aus Deir al-Balah (Gazastreifen), Beitragender bei 'We Are Not Numbers' und Masterstudent in Deutschland",
+  "affiliation": "We Are Not Numbers (Autor)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Abuajwa gehört keiner Partei an und äußert sich nicht zu Wirtschafts- oder Sozialstaatspolitik (lr: null, ki: null). Über seine Rolle als Kriegsbetroffener hinaus wirkt er jedoch öffentlich als Autor (u. a. bei 'We Are Not Numbers' und AGNI) sowie auf Dialogpodien im Umfeld der jüdisch-palästinensischen Friedens- und Gleichberechtigungsbewegung 'Standing Together' in Berlin, wo er für gleiche Menschen- und Bürgerrechte, ein Ende von Besatzung und Blockade sowie gegen gegenseitige Entmenschlichung eintritt (la: […]).",
+  "note": "Ein-Themen-Profil mit Fokus auf Menschenrechte, ziviles Leid in Gaza und israelisch-palästinensische Verständigung; daher niedrige Konfidenz und null auf lr und ki.",
+  "verified": [
+   "Palästinensischer Autor und Englischlehrer aus Deir al-Balah (Gaza), Autor bei 'We Are Not Numbers' und nach Kriegsausbruch zum Studium nach Deutschland gekommen",
+   "Teilnehmer an Dialogveranstaltungen u. a. mit 'Friends of Standing Together' in Berlin sowie Gast im ersten Teil der Jung-&-Naiv-Veranstaltung 'Palastrevolution 2025' (veröffentlicht am 22. Juni 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Schreibt über das Leben unter Blockade und Krieg in Gaza und engagiert sich auf gemeinsamen israelisch-palästinensischen Dialogpodien (u. a. mit Friends of Standing Together) gegen Dehumanisierung und für Gleichberechtigung, Gerechtigkeit und ein Ende der Besatzung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://friendsofst.de/news/how-can-we-break-free-from-intergenerational-trauma/"
+   }
+  ]
+ },
+ {
+  "person": "roland_koch",
+  "name": "Roland Koch",
+  "identity": "Ehemaliger Ministerpräsident von Hessen (1999–2010); Vorsitzender der Ludwig-Erhard-Stiftung (seit 2020); Professor of Management Practice an der Frankfurt School of Finance & Management (seit 2017); Senior Advisor DACH bei KKR (seit September 2025)",
+  "affiliation": "CDU; Landesvorsitzender CDU Hessen 1998–2010; stv. CDU-Bundesvorsitzender bis 2010; MdL Hessen 1987–2010; Ministerpräsident 1999–2010; Bilfinger-CEO 2011–2014",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger CDU-Ministerpräsident und stv. CDU-Bundesvorsitzender, konservativer Parteiflügel; verteidigte 2025/2026 Bundeskanzler Friedrich Merz gegen Kanzlertausch-Debatten. ki […]: Koch-Steinbrück-Liste zum Subventionsabbau (2003), Privatisierung des Uniklinikums Gießen/Marburg (2005), Studiengebühren (2007), Vorsitz der ordoliberalen Ludwig-Erhard-Stiftung (seit 2020) sowie aktuelle 2025/2026-Plädoyers für Strukturreformen und Wettbewerbsfähigkeit statt Schulden- und Verteilungsdebatten. la […]: CDU-Unterschriftenkampagne gegen die doppelte Staatsbürgerschaft (1999), hessisches Kopftuchverbot für Beamtinnen (2004), Law-and-Order-Wahlkampf 2007/2008 für schärferes Jugendstrafrecht und schnellere Ausweisung krimineller Ausländer.",
+  "note": "Wahlkämpfe 1999 und 2008 wurden von Kritikern als ausländerfeindlich bezeichnet (Fremdeinschätzung). Korrektur R1 (Präzisierung): Das Bild-Zitat zur Ausweisung krimineller Ausländer stammt bereits aus Ende 2007 (Auftakt zum hessischen Landtagswahlkampf 2008); KKR-Tätigkeit seit Sept. 2025 als Senior Advisor DACH präzisiert.",
+  "verified": [
+   "Tätigkeit als Senior Advisor DACH bei KKR seit Sept. 2025 (kkr.com), Vorsitz der Ludwig-Erhard-Stiftung (ludwig-erhard.de) und Professur an der Frankfurt School seit Nov. 2017 (Wikipedia) bestätigt",
+   "Historische Kernbelege bestätigt: Unterschriftenkampagne 1999, Koch-Steinbrück-Liste, UKGM-Privatisierung 2005, Studiengebühren 2007, Jugendstrafrechts-Wahlkampf 2007/2008 (Spiegel, Wikipedia)",
+   "Korrektur R1: Bild-Zitat ('Wer sich als Ausländer nicht an unsere Regeln hält, ist hier fehl am Platz') auf 2007 (im Vorfeld der Wahl 2008) datiert",
+   "Aktuelle Positionen 2025/2026 zur Unterstützung von Friedrich Merz, Abgrenzung zur AfD und Standortreformen über Welt und FAZ bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Vertritt ein striktes Abgrenzungsgebot der CDU gegenüber der AfD; Extremismus an den Rändern müsse durch Reformfähigkeit der demokratischen Mitte gestoppt werden.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.faz.net/aktuell/politik/inland/roland-koch-anfuehrer-muessen-ihren-kopf-riskieren-accg-200666193.html"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Forderte im Vorfeld der hessischen Landtagswahl 2008 ein schärferes Jugendstrafrecht und schnellere Ausweisungen krimineller junger Ausländer.",
+    "quote": "Wer sich als Ausländer nicht an unsere Regeln hält, ist hier fehl am Platz",
+    "date": "2007",
+    "source": "https://de.wikipedia.org/wiki/Roland_Koch"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Initiierte 1999 die hessische CDU-Unterschriftenkampagne gegen die geplante Einführung der doppelten Staatsbürgerschaft.",
+    "quote": null,
+    "date": "1999",
+    "source": "https://www.spiegel.de/politik/debatte/jugendgewalt-neue-pruegelfaelle-heizen-debatte-an-koch-startet-kampagne-a-526077.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert angebotsorientierte Strukturreformen und ein neues Wohlstandsversprechen statt Subventionen und Umverteilung; ohne Wachstum sei der Sozialstaat in aktueller Form nicht finanzierbar.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.faz.net/aktuell/politik/inland/roland-koch-anfuehrer-muessen-ihren-kopf-riskieren-accg-200666193.html"
+   }
+  ]
+ }
+]

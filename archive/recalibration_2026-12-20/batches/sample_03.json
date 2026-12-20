@@ -1,0 +1,481 @@
+[
+ {
+  "person": "philippa_sigl_gloeckner",
+  "name": "Philippa Sigl-Glöckner",
+  "identity": "Ökonomin, Gründerin und Direktorin des Thinktanks „Dezernat Zukunft – Institut für Makrofinanzen“; SPD-Politikerin",
+  "affiliation": "SPD (seit 2017); Bundestags-Direktkandidatin 2025 (Wahlkreis München-Nord, 19,8 %, nicht eingezogen) und bayerische Landesliste; Mitglied/Ko-Vorsitzende im Wirtschaftspolitischen Beirat der SPD; BMF 2018–2020 (u. a. Referentin/Büroleiterin von StS Wolfgang Schmidt)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: SPD-Mitglied seit 2017, SPD-Bundestags-Direktkandidatin 2025 in München-Nord, führende Rolle im Wirtschaftspolitischen Beirat der SPD. ki […]: langjährig dokumentierte keynesianisch-investitionsorientierte Fiskalpolitik (Buch „Gutes Geld“ 2024, Wahlkampf 2025, Bundestagsanhörungen 2026): fordert grundlegende Reform der Schuldenbremse zugunsten öffentlicher Zukunftsinvestitionen, Vollbeschäftigung als fiskalisches Ziel, aktive Industriepolitik sowie eine Reform der Erbschaftsteuer („eine der größten Subventionen, die wir haben“). Gesellschaftspolitik (la) nicht eigenständig hinreichend belegt.",
+  "note": "R1-Angaben über Mehrfachquellen verifiziert und aktualisiert: Bei der Bundestagswahl im Februar 2025 erreichte sie im WK 216 (München-Nord) 19,8 % der Erststimmen und zog nicht in den Bundestag ein; nach vorübergehender Wahlkampf-Beurlaubung bei Dezernat Zukunft (interimistisch Max Krahé/Janek Steitz) kehrte sie in die wirtschaftspolitische Debatte und Arbeit rund um den Thinktank zurück. Finanzierung von Dezernat Zukunft u. a. über Open Philanthropy (Dustin Moskovitz) und frühere Tätigkeit für Wolfgang Schmidt bestätigt.",
+  "verified": [
+   "SPD-Mitgliedschaft seit 2017 und Rolle im Wirtschaftspolitischen Beirat der SPD bestätigt",
+   "Bundestagskandidatur Feb. 2025 (WK München-Nord, 19,8 % Erststimmen, kein Mandat) über wahlen-muenchen.de verifiziert",
+   "BMF-Tätigkeit 2018–2020 (Büro Wolfgang Schmidt) und Open-Philanthropy-Finanzierung von Dezernat Zukunft (Welt, Dezernat Zukunft) bestätigt",
+   "Positionen zu Schuldenbremse und Erbschaftsteuer über taz, Abendzeitung München, SPD München und Dezernat Zukunft bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Betont die volkswirtschaftliche Notwendigkeit von Zuwanderung zur Fachkräftesicherung angesichts des demografischen Wandels, fordert dafür aber zugleich massive Investitionen in öffentliche Infrastruktur, Bildung und Integration.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://materialist.media/in-fruehkindliche-bildung-zu-investieren-hat-die-rendite-eines-hedgefonds/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine grundlegende Reform der Schuldenbremse für eine investitionsorientierte Fiskalpolitik, um öffentliche Infrastruktur und Transformation kreditfinanziert zu stärken.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Philippa-Sigl-Gloeckner/!6070761/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert Ausnahmen und Verschonungsregeln der Erbschaftsteuer für große Betriebsvermögen scharf und fordert eine gerechtere Besteuerung großer Vermögen gegen Vermögenskonzentration.",
+    "quote": "eine der größten Subventionen, die wir haben",
+    "date": "2025",
+    "source": "https://www.abendzeitung-muenchen.de/politik/buendnis-fordert-mehr-konsequenz-bei-der-erbschaftssteuer-art-911332"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für aktive staatliche Investitions- und Industriepolitik sowie eine auf Vollbeschäftigung ausgerichtete Makrofinanzpolitik.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://spd-muenchen.de/parlamente/bundestag/team-muenchen-fuer-berlin-unsere-kandidierenden-fuer-die-bundestagswahl-2025/"
+   }
+  ]
+ },
+ {
+  "person": "anna_lehmann",
+  "name": "Anna Lehmann",
+  "identity": "Deutsche Journalistin und Leiterin des Parlamentsbüros der taz in Berlin",
+  "affiliation": "taz – die tageszeitung (Leiterin des Parlamentsbüros seit 2021, zuvor Ressortleiterin Inland)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Anna Lehmann bezieht in zahlreichen taz-Kommentaren und Talkshow-Auftritten deutlich linksliberale und sozialstaatliche Positionen: Sie kritisiert Asylrechtsverschärfungen und Grenzkontrollen scharf, plädiert für eine offene Einwanderungspolitik und verteidigt eine strikte Brandmauer gegen die AfD (la […]). In der Sozial- und Bildungspolitik mahnt sie einen starken, solidarischen Sozialstaat, Bildungsgerechtigkeit und gerechte Lastenverteilung an (ki […]), bleibt als parteilose Parlamentskorrespondentin jedoch ohne formale Parteiverortung (lr null).",
+  "note": "Die Werte stützen sich nicht auf das Medium taz an sich, sondern auf ihre namentlich gezeichneten Meinungskommentare zu Migration, AfD-Brandmauer und Sozialpolitik; mangels Parteibindung bleibt lr auf null.",
+  "verified": [
+   "Leiterin des Parlamentsbüros der taz in Berlin seit 2021, zuvor Leiterin des Inlandsressorts",
+   "Schwerpunkte in Innen-, Sozial-, Bildungs- und Migrationspolitik",
+   "Diskussionsteilnehmerin bei Der Entscheidende Punkt (Jung & Naiv) im Dezember 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Verurteilt parlamentarische Mehrheitsbildungen mit der AfD und die Übernahme rechter Narrative durch die Union als gefährliche Normalisierung des Rechtsextremismus.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Merz-und-die-AfD/!6063173/"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Kritisiert den Überbietungswettbewerb bei Asylrechtsverschärfungen und Grenzkontrollen und plädiert für eine menschenrechtsorientierte, aktive Einwanderungspolitik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Generaldebatte-im-Bundestag/!6032782/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Plädiert in ihren sozial- und bildungspolitischen Beiträgen für einen solidarischen Sozialstaat, Abbau sozialer Ungleichheit und öffentliche Bildungsinvestitionen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Wirtschaft--AfD/!t6133166/"
+   }
+  ]
+ },
+ {
+  "person": "christian_duerr",
+  "name": "Christian Dürr",
+  "identity": "Deutscher Politiker (FDP); ehem. Vorsitzender der FDP-Bundestagsfraktion (2021–2025) und FDP-Bundesvorsitzender (Mai 2025 bis Frühjahr 2026), anschließend Wechsel in die Privatwirtschaft",
+  "affiliation": "FDP",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Christian Dürr war bis zum Bundestags-Ausscheiden der FDP im Februar 2025 Fraktionsvorsitzender und ab Mai 2025 bis Frühjahr 2026 Bundesvorsitzender der FDP, bevor er im Sommer 2026 in die Wirtschaft wechselte. Er steht für eine klar marktwirtschaftliche Reformpolitik (Entbürokratisierung, Steuersenkungen, Technologieoffenheit/E-Fuels, digitale Verwaltung), eine strikte Begrenzung irregulärer Migration (Asylprüfung außerhalb der EU, konsequente Rückführungen, Einwanderung in den Arbeitsmarkt statt in Sozialsysteme) sowie eine scharfe Abgrenzung von der AfD.",
+  "note": "Klassisch wirtschaftsliberaler FDP-Spitzenpolitiker der bürgerlichen Mitte-Rechts; in der Migrationspolitik ordnungsorientiert, zugleich klare demokratische Abgrenzung gegen die AfD. Blind-Audit-Abgleich: la von […] auf […] kalibriert (FDP-Bürgerrechtsliberalismus im Gleichgewicht mit strengerer Migrationssteuerung).",
+  "verified": [
+   "FDP-Bundesvorsitzender Mai 2025 bis Frühjahr 2026",
+   "Ehem. FDP-Bundestagsfraktionsvorsitzender (bis Feb. 2025)",
+   "Wechsel in die Privatwirtschaft (E-Fuels-Start-up) im Sommer 2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die AfD scharf ab und bezeichnet deren Wirtschafts- und EU-Programm als schädlich für Deutschland",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp-nds.de/christian-duerr-der-migrationspolitik-darf-es-keine-trippelschritte-mehr-geben"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für strikte Begrenzung irregulärer Migration, Asylverfahren außerhalb der EU, konsequente Rückführungen und Fokus auf Arbeitsmarktmigration statt Sozialsysteme",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp.de/migrationspolitik-braucht-ein-umdenken"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert umfassende Wirtschaftswende mit Entbürokratisierung, Steuersenkungen, digitaler Verwaltung und marktwirtschaftlicher Technologieoffenheit",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.fdp-nds.de/christian-duerr-der-migrationspolitik-darf-es-keine-trippelschritte-mehr-geben"
+   }
+  ]
+ },
+ {
+  "person": "nico_lange",
+  "name": "Nico Lange",
+  "identity": "Sicherheits- und Militärexperte; Gründer und Direktor des Instituts für Risikoanalyse und Internationale Sicherheit (IRIS), Nonresident Senior Fellow bei CEPA; 2022–2026 Senior Fellow der Münchner Sicherheitskonferenz (MSC); 2019–2022 Leiter des Leitungsstabs im BMVg unter Kramp-Karrenbauer",
+  "affiliation": "Ehemaliger CDU-Spitzenfunktionär (2018–2019 stv. Bundesgeschäftsführer und Leiter Politische Planung der CDU), zuvor Büroleiter der CDU-nahen Konrad-Adenauer-Stiftung (Ukraine 2006–2012, USA 2017–2018); formelle CDU-Mitgliedschaft (R1 aus Wikipedia-Kategorie) nicht separat über Primärquelle bestätigt, kein Austritt dokumentiert",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (mittel): Langjährige Spitzenfunktionen in CDU und Unionsumfeld (stv. CDU-Bundesgeschäftsführer 2018–2019, Büroleiter der Konrad-Adenauer-Stiftung, Leiter des Leitungsstabs im BMVg unter CDU-Ministerin Kramp-Karrenbauer 2019–2022). Aktuelle formelle CDU-Mitgliedschaft (R1 aus Wikipedia-Kategorie) nicht separat außerhalb Wikipedias verifiziert, aber kein Parteiaustritt bekannt. Keine eigenen wirtschafts- oder gesellschaftspolitischen Positionen dokumentiert (ki/la null). ip […] (Konfidenz mittel): Er hält deutsche Waffenlieferungen an Israel laut DW für richtig und kritisierte laut WELT den Teilstopp von Merz 2025. Das iranische Regime sieht er als Hauptursache der regionalen Probleme. Zugleich nennt er Kritik an Israels Kriegsführung legitim und den Iran-Krieg 2026 völkerrechtlich nicht legitimiert, was den Wert deutlich unter klar proisraelisch hält. ur […] (Konfidenz hoch): Lange fordert seit Jahren konsequent mehr und weitreichendere Waffen für die Ukraine. Den Taurus nennt er eine „militärische Notwendigkeit“, Reichweitenbeschränkungen hält er für unnötig, und Russland müsse mit Stärke begegnet werden. Nach seiner Einschätzung beenden nicht Vermittler den Krieg, sondern militärische Unterstützung, die Putin zum Aufhören zwingt. Er sieht Russland als Bedrohung für Europa („Putin hat uns längst den Krieg erklärt“).",
+  "note": "Korrektur R1: Neben CEPA (Nonresident Senior Fellow) und der MSC-Tätigkeit (2022–2026) ist Lange Gründer und Direktor des Beratungsinstituts IRIS. Tritt 2025/2026 öffentlich vor allem als unabhängiger Sicherheitsexperte zu Ukraine, NATO, USA/Trump und Nahost/Iran auf (nicht achsenrelevant). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Er bezeichnet den Iran-Krieg als völkerrechtlich nicht legitimiert, hält Kritik an Israels Kriegsführung für legitim und nannte laut Suchtreffer zu einem X-Post (November 2023) humanitäres Völkerrecht und Völkerstrafrecht als Maßstab. Viele seiner Auftritte sind rein militäranalytisch. Blind-Audit Ukraine/Russland, 18.12.2026: bisher +1.0.",
+  "verified": [
+   "CDU-Spitzenfunktion 2018–2019, KAS-Büroleitungen und BMVg-Leitungsstab 2019–2022 über unabhängige Quellen (nicolange.eu, bvai.de) bestätigt",
+   "Formelle CDU-Mitgliedschaft (R1 nur Wikipedia-Kategorie) nicht separat außerhalb Wikipedias bestätigt, kein Austritt bekannt",
+   "Korrektur R1: Gründung und Leitung von IRIS ergänzt; MSC-Senior-Fellowship auf 2022–2026 präzisiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Ordnete Trumps Iran- und Nahost-Politik im Frühjahr 2026 als Chaos-Kurs ein und bewertete den iranischen 10-Punkte-Plan nach der Waffenruhe im April 2026 als für die US-Ziele völlig unzureichend.",
+    "quote": null,
+    "date": "2026-04",
+    "source": "https://www.bild.de/politik/ausland-und-internationales/sicherheitsexperte-zu-iran-plan-lehnt-alles-ab-was-trump-eigentlich-wollte-69d5f884463e9a2d40d1610f"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Fordert angesichts der unberechenbaren US-Politik einen massiven Ausbau der europäischen Verteidigungsfähigkeit, geschlossenes europäisches Auftreten und einen raschen Hochlauf der Verteidigungsindustrie.",
+    "quote": "Make Europe’s Defenses Great Again",
+    "date": "2026-04",
+    "source": "https://cepa.org/article/make-europes-defenses-great-again/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Plädiert bei Verhandlungen mit Moskau für realistische, niedrige Erwartungen, da Russland weiterhin auf Unterwerfung der Ukraine ausgerichtet sei und ein umfassender Frieden durch bloßen US-Druck nicht erzwingbar sei.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.zdfheute.de/politik/ausland/ukraine-russland-usa-sicherheitsexperte-abu-dhabi-100.html"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Kritisiert Donald Trumps Verhandlungsansätze zur Ukraine scharf und wirft ihm vor, vor allem wirtschaftliche und politische Eigeninteressen statt einer nachhaltigen europäischen Friedensordnung zu verfolgen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.t-online.de/nachrichten/ukraine/id_101519692/sicherheitsexperte-wirft-trump-eigeninteressen-bei-ukraine-deal-vor.html"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Laut DW-Titel findet er deutsche Waffenlieferungen an Israel richtig; laut Beschreibung nennt er Kritik an der israelischen Kriegsführung zugleich legitim (nur Titel und Beschreibung gelesen, Video nicht angesehen).",
+    "quote": null,
+    "date": "2024-10-25",
+    "source": "https://www.youtube.com/watch?v=DWNUSRVA1NY"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er kritisiert laut WELT-Titel Merz' Waffenstopp für Israel und verweist auf Deutschlands Abhängigkeit von israelischen Systemen wie Arrow 3 (nur Titel und Beschreibung gelesen).",
+    "quote": null,
+    "date": "2025-08-09",
+    "source": "https://www.youtube.com/watch?v=t_MY-0_Co6U"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Israel müsse seine Bevölkerung schützen; militärische Ziele in Iran ins Visier zu nehmen könne bei weiteren iranischen Drohungen eine sinnvolle Überlegung sein.",
+    "quote": null,
+    "date": "2024-04-19",
+    "source": "https://www.t-online.de/nachrichten/ausland/krisen/id_100389530/iran-israel-konflikt-eskalation-warme-worte-reichen-nicht-.html"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Er nennt den Iran-Krieg völkerrechtlich nicht legitimiert, sieht aber ein berechtigtes Interesse an der Eindämmung des Regimes und befürwortet einen deutschen Beitrag in der Straße von Hormus.",
+    "quote": null,
+    "date": "2026-03-18",
+    "source": "https://www.zdfheute.de/politik/iran-krieg-interessen-hormus-experte-lange-100.html"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Die Hauptursache der regionalen Probleme sei das Mullah-Regime des Irans.",
+    "quote": null,
+    "date": "2026-05-01",
+    "source": "https://www.watson.ch/international/iran/712803800-trump-und-die-waffenruhe-im-iran-einordnung-vom-experten-nico-lange"
+   },
+   {
+    "index": 9,
+    "topic": "ukraine_russland",
+    "position": "Er nennt die Aufhebung der Reichweitenbeschränkung „gut und richtig“ und Taurus-Lieferungen eine „militärische Notwendigkeit“.",
+    "quote": null,
+    "date": "2025-05-28",
+    "source": "https://www.zdfheute.de/politik/ausland/lange-ukraine-krieg-russland-100.html"
+   }
+  ]
+ },
+ {
+  "person": "christian_huberts",
+  "name": "Christian Huberts",
+  "identity": "Deutscher Kultur- und Medienwissenschaftler sowie Publizist zu digitaler Spielekultur",
+  "affiliation": "Stiftung Digitale Spielekultur (Projektleiter, seit 2020)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Huberts engagiert sich publizistisch und in Bildungsprojekten konsequent gegen rechtsextreme Unterwanderung von Gaming-Plattformen, gegen misogyne und antiprogressive Kampagnen wie GamerGate sowie für Diversität, demokratische Teilhabe und kritische NS-Erinnerungskultur in digitalen Spielen (la […]). Belastbare parteipolitische (lr) oder wirtschafts- und sozialpolitische Forderungen (ki) liegen nicht vor.",
+  "note": "Seine medienwissenschaftliche Kritik an meritokratischen Spielmechaniken (z. B. in GTA oder Aufbauspielen) ist analytisch-kulturwissenschaftlicher Natur und begründet keinen fiskal- oder wirtschaftspolitischen ki-Wert.",
+  "verified": [
+   "Geboren 1982; Studium der Kulturwissenschaften und ästhetischen Praxis an der Universität Hildesheim (2003–2008)",
+   "Projektleiter bei der Stiftung Digitale Spielekultur ('Erinnern mit Games' 2020–2024; 'Schule mit Games gestalten NRW' ab 2025)",
+   "Zu Gast in Jung & Naiv #866 (November 2026) über GTA 6 und Ideologie in Computerspielen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor der gezielten Nutzung unmoderierter Gaming-Plattformen wie Steam durch Rechtsextreme zur Rekrutierung und Vernetzung und fordert stärkere Gegenstrategien.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunk.de/radikalisierung-durch-computerspiele-rechtsextreme-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Setzt sich für Diversität, demokratische Bildung und eine reflektierte NS-Erinnerungskultur in digitalen Spielen ein und kritisiert misogyne Backlashes seit GamerGate.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://christianhuberts.de/"
+   }
+  ]
+ },
+ {
+  "person": "ami_ayalon",
+  "name": "Ami Ayalon",
+  "identity": "Ehemaliger Direktor des israelischen Inlandsgeheimdienstes Shin Bet (1996–2000), Ex-Marinebefehlshaber und früherer Knesset-Abgeordneter (Awoda)",
+  "affiliation": "Awoda / Israelische Arbeitspartei (Knesset-Abgeordneter 2006–2009, Minister 2007–2008); Shin Bet (Direktor 1996–2000); Israel Democracy Institute (Senior Fellow)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Ami Ayalon gehört als früherer Abgeordneter, Minister und Vorsitzkandidat der sozialdemokratischen Arbeitspartei (Awoda) sowie Mitinitiator der Friedensinitiative The People's Voice klar dem israelischen Mitte-Links-Lager an (lr […]). Er warnt in seinen Büchern und am Israel Democracy Institute vor wachsender sozioökonomischer Ungleichheit und kritisiert die Umlenkung öffentlicher Mittel in den Siedlungsbau zulasten sozialer Infrastruktur (ki […]). Trotz seines sicherheitspolitischen Hintergrunds verteidigt er entschieden Rechtsstaatlichkeit, Gewaltenteilung und Minderheitenrechte gegen Netanjahus Justizumbau und fordert ein Ende der Besatzung durch eine Zweistaatenlösung (la […]).",
+  "note": "Verortung im israelischen Parteienspektrum (Mitte-Links / Friedenslager); seine Position zum Nahostkonflikt ist als Stance mit axis: null erfasst, fließt aber über die Ablehnung von Besatzung, Siedlergewalt und illiberalem Staatsumbau in la ein.",
+  "verified": [
+   "Direktor des israelischen Inlandsgeheimdienstes Shin Bet von 1996 bis 2000 und zuvor Oberbefehlshaber der israelischen Marine",
+   "Knesset-Abgeordneter der israelischen Arbeitspartei (Awoda) ab 2006 und Minister ohne Geschäftsbereich (2007–2008)",
+   "Mitgründer der israelisch-palästinensischen Friedensinitiative The People's Voice (2003) mit Sari Nusseibeh und Autor von Friendly Fire"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verurteilt den Justizumbau der Regierung Netanjahu und politische Eingriffe in Justiz und Sicherheitsbehörden als Gefährdung der liberalen Demokratie in Israel.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.al-monitor.com/originals/2025/04/ayalon-netanyahu-firing-shin-bet-chief-shield-inner-circle-qatar-probe"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Plädiert entschieden für eine Zweistaatenlösung und argumentiert, dass Israel die Hamas nicht rein militärisch besiegen kann, sondern den Palästinensern eine glaubwürdige Perspektive staatlicher Unabhängigkeit bieten muss.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://nationalsecuritynews.com/2024/06/former-israeli-intelligence-officer-calls-for-political-solutions-alongside-military-action-in-gaza/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Sieht wachsende sozioökonomische Ungleichheit und die Schwächung sozialer Sicherungsnetze als innere Bedrohung der demokratischen Resilienz Israels.",
+    "quote": null,
+    "date": "2021",
+    "source": "https://www.jewishbookcouncil.org/book/friendly-fire-how-israel-became-its-own-worst-enemy-and-the-hope-for-its-future"
+   }
+  ]
+ },
+ {
+  "person": "johannes_volkmann",
+  "name": "Johannes Volkmann",
+  "identity": "CDU-Politiker und Volkswirt (geb. 1996); Bundestagsabgeordneter seit März 2025 (Direktmandat Wahlkreis Lahn-Dill, Hessen), ordentliches Mitglied im Auswärtigen Ausschuss und im Ausschuss für wirtschaftliche Zusammenarbeit und Entwicklung; Mitglied im CDU-Bundesvorstand; Enkel Helmut Kohls",
+  "affiliation": "CDU; MdB seit 25.03.2025 (Wahlkreis Lahn-Dill), Junge Gruppe der Unionsfraktion, Mitglied im CDU-Bundesvorstand; zuvor Büroleiter MdEP Sven Simon",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): CDU-Bundestagsabgeordneter (Direktmandat Lahn-Dill) und Mitglied im CDU-Bundesvorstand; wirbt für bürgerliche Regierungen und grenzt sich scharf von der AfD ab. ki ([…]): Als Volkswirt und Mitglied der Jungen Gruppe der Unionsfraktion stimmte er im Dezember 2025 als Abweichler im Bundestag gegen das Rentenpaket (Generationengerechtigkeit), bekennt sich zur Schuldenbremse und fordert Sozialstaats-/Bürgergeldreformen nach dem Prinzip 'Fördern und Fordern' sowie eine steuerfreie Aktivrente (bei Differenzierung für körperlich schwere Berufe und Offenheit für EU-Ausgleichszölle gegen China). la ([…]): Vertritt den konservativen Kurs der CDU für eine 'Migrationswende', lehnt ungesteuerte Migration nach dem 'Prinzip Hoffnung' ab, fordert schärfere Grenzkontrollen, Leitkultur sowie Rückführungen bzw. Aufenthaltsentzug für Antisemiten.",
+  "note": "Korrektur R1: ki von null auf […] ergänzt (in R1 nicht belegt; in R2 durch klare Positionen zu Rentenpaket, Schuldenbremse und Bürgergeld belegt, zugleich kein +2 wegen Differenzierung bei schweren Berufen und Offenheit für EU-Ausgleichszölle gegen China). la=[…] über Antisemitismus-Rückführungsforderung hinaus durch konsistente Migrationswende-Positionen breiter belegt. Konfidenz bleibt 'mittel', da Bundestagsmandat erst seit 03/2025 besteht.",
+  "verified": [
+   "CDU-Bundestagsmandat (Direktmandat Lahn-Dill seit 25.03.2025), Mitgliedschaft im CDU-Bundesvorstand, Auswärtigen Ausschuss und AWZ sowie Junge Gruppe bestätigt",
+   "Korrektur R1: Wirtschaftliche und sozialpolitische Positionierung (Kritik an Rentenzuschüssen, Schuldenbremse, Bürgergeld/Leistungsprinzip) für ki=[…] verifiziert",
+   "Konservative Migrationspolitik ('Migrationswende', Kritik an 'Prinzip Hoffnung', Grenzkontrollen, Rückführung von Antisemiten) für la=[…] mehrfach bestätigt",
+   "Außen- und handelspolitisches Profil (China-Berichterstatter, EU-Ausgleichszölle, 'Frieden durch Stärke', Ronzheimer-Podcast zu Washington/Trump/AfD) verifiziert",
+   "Abweichende Nein-Stimme im Bundestag gegen das Rentenpaket im Dezember 2025 bestätigt (t-online)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "china",
+    "position": "Warnt vor einem 'China-Schock […]' durch chinesische Subventionen und industrielle Überkapazitäten und befürwortet gezielte handelspolitische Schutzinstrumente der EU wie Ausgleichszölle zur Wiederherstellung fairen Wettbewerbs.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.deutschlandfunk.de/cdu-aussenpolitiker-volkmann-raet-eu-zu-handelsschutzinstrumenten-gegen-unfairen-wettbewerb-aus-chin-102.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Vertritt den CDU-Kurs einer 'Migrationswende' mit schärferen Grenzkontrollen, stärkerer Begrenzung irregulärer Migration und besserem EU-Außengrenzschutz; lehnt ungesteuerte Migration nach dem 'Prinzip Hoffnung' ab und fordert Rückführungen von Antisemiten.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/article68dbd19b1b9f01e517478f1f/johannes-volkmann-ich-halte-eine-migrationspolitik-nach-dem-prinzip-hoffnung-fuer-einen-fehler.html"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt Appeasement gegenüber Russland ab, setzt auf 'Frieden durch Stärke', NATO-Einbindung und eine verteidigungsfähige Bundeswehr und warnt davor, den Friedensbegriff AfD oder BSW zu überlassen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/kultur/article68dbd19b1b9f01e517478f1f/johannes-volkmann-ich-halte-eine-migrationspolitik-nach-dem-prinzip-hoffnung-fuer-einen-fehler.html"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Stimmte im Dezember 2025 mit weiteren jungen Unionsabgeordneten als Abweichler im Bundestag gegen das Rentenpaket, kritisiert ausufernde Rentenzuschüsse als generationenungerecht und fordert Reformen bei Rente (u. a. Aktivrente) und Bürgergeld nach dem Leistungsprinzip ('Fördern und Fordern'), bei Differenzierung für körperlich schwere Berufe.",
+    "quote": null,
+    "date": "2025-12",
+    "source": "https://www.welt.de/politik/deutschland/video68ef84581163706683d93d90/streit-um-das-rentenpaket-wir-moechten-dass-der-koalitionsvertrag-eingehalten-wird-und-darauf-insistieren-wir.html"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Berichtet nach Gesprächen in Washington, dass Donald Trump das transatlantische Verhältnis deutlich 'transaktionaler' macht, plädiert für größere strategische Unabhängigkeit Europas und beobachtet Verbindungen zwischen MAGA-Umfeld und AfD kritisch.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=jacTt1pNnpU"
+   }
+  ]
+ },
+ {
+  "person": "nadia_zaboura",
+  "name": "Nadia Zaboura",
+  "identity": "Deutsch-palästinensische Kommunikations- und Politikwissenschaftlerin, Medienkritikerin, Publizistin und Politik-/Kommunikationsberaterin",
+  "affiliation": "Selbstständig (Beratung/Moderation/Wissenschaft); Co-Autorin \"Medien zwischen Macht und Ohnmacht\" (2025)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Zaboura vertritt in publizistischen und wissenschaftlichen Beiträgen eine klar menschenrechts- und völkerrechtszentrierte, macht- und diskriminierungskritische Position (u. a. zur deutschen Nahost-Berichterstattung), fordert Gleichheitsstandards, Schutz von Pressefreiheit/Minderheitenperspektiven und kritisiert Doppelstandards/entmenschlichende Rahmungen; dies belegt ein deutlich bürgerrechtlich-liberales/egalitäres Gesellschaftsverständnis. lr/ki: keine belastbare parteipolitische oder wirtschafts-/sozialpolitische Eigenverortung gefunden (Fokus Medienethik, Nahost, Antirassismus, Journalismus).",
+  "note": "Teilweise Einordnung nur auf la; keine Parteizugehörigkeit belegt. Stances zu Israel/Palästina sind primär medien- und völkerrechtsbezogen.",
+  "verified": [
+   "Kommunikationswissenschaftlerin/Medienkritikerin/Publizistin (eigene Website/Profil)",
+   "Co-Autorin von \"Medien zwischen Macht und Ohnmacht. Wie Journalismus Vertrauen zurückgewinnen kann\" (2025)",
+   "Öffentliche medienkritische Positionen zur deutschen Berichterstattung über Israel/Palästina (u. a. taz, re:publica, KNA-Mediendienst, Interviews)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Betont Pressefreiheit, journalistische Integrität und den Schutz gleicher Menschenwürde als Grundlage demokratischer Öffentlichkeit.",
+    "quote": "Der ideale Journalismus ... ist fest verankert im Völkerrecht, Menschenrecht und der Menschenwürde als zivilisatorische Errungenschaften.",
+    "date": "2025-10-20",
+    "source": "https://taz.de/Autorin-zu-Vertrauensverlust-in-Medien/!6117949/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert eine einseitige, völkerrechtlich inkonsistente deutsche Medien- und Politikdebatte zu Israel/Palästina und fordert eine menschenrechts- und völkerrechtsbasierte, kontextualisierte Berichterstattung ohne Doppelstandards.",
+    "quote": "Es ist ein Dienst der Kontrolle von Macht – egal wer sie ausübt und ohne Doppelstandards.",
+    "date": "2025-10-20",
+    "source": "https://taz.de/Autorin-zu-Vertrauensverlust-in-Medien/!6117949/"
+   }
+  ]
+ },
+ {
+  "person": "julia_friedrichs",
+  "name": "Julia Friedrichs",
+  "identity": "Journalistin, Autorin und Dokumentarfilmerin (Bücher „Wir Erben“ 2015, „Working Class“ 2021, „Crazy Rich“ 2024; ZDF-Dokus u. a. mit Jochen Breyer, darunter „Weil du mir gehörst“ Nov. 2025)",
+  "affiliation": "2022 Mitglied der 17. Bundesversammlung auf Vorschlag der SPD-Landtagsfraktion NRW (keine Parteimitgliedschaft bekannt)",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (mittel): Vertritt in Interviews (u. a. Spiegel, Deutschlandfunk Kultur) und Büchern klare verteilungs- und steuerpolitische Forderungen: Sie plädiert nachdrücklich für ein Vermögensregister und Transparenz über effektive Steuersätze Vermögender, kritisiert die Verschonungsregeln bei der Erbschaftsteuer für große Betriebsvermögen als ungerecht gegenüber Arbeitnehmern, widerspricht dem Kapitalflucht-Argument gegen höhere Reichtumsbesteuerung und nennt die Zurückhaltung der Politik (auch der SPD) beim Thema Reichtumsbesteuerung „rätselhaft und feige“. Keine belastbare Gesamtverortung auf lr oder la.",
+  "note": "Korrektur R1: In R1 fehlten wegen erschöpften Suchbudgets Belege für eigene Forderungen; die Nachrecherche belegt nun klare steuer- und vermögenspolitische Positionierungen rund um „Crazy Rich“ (Aug. 2024), weshalb ki […] (mittel) vergeben wird. Ihre ZDF-Doku „Weil du mir gehörst! – Wenn Männer ihre Frauen töten“ (Nov. 2025, mit Jochen Breyer) untersucht 104 Femizid-Fälle von 2024 und ist journalistische Recherche ohne la-Einordnung.",
+  "verified": [
+   "Korrektur R1: Konkrete eigene Forderungen nach Vermögensregister, Reform der Erbschaftsteuer-Privilegien und stärkerer Besteuerung Superreicher über Spiegel, Deutschlandfunk Kultur und regionalheute (Aug. 2024) belegt",
+   "Mitgliedschaft in der 17. Bundesversammlung 2022 auf Vorschlag der SPD NRW über bundestag.de verifiziert",
+   "ZDF-Doku „Weil du mir gehörst!“ (Nov. 2025) über zdf.de verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Fordert ein Vermögensregister sowie Transparenz über den effektiven Steuersatz Vermögender und kritisiert die Zurückhaltung der Parteien (einschließlich der SPD) bei der Reichtumsbesteuerung.",
+    "quote": "rätselhaft und feige",
+    "date": "2024-08",
+    "source": "https://regionalheute.de/crazy-rich-autorin-fordert-vermoegensregister-fuer-superreiche-1724492762/"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert die bestehenden Erbschaftsteuer-Verschonungsregeln für große Betriebsvermögen als ungerecht zulasten von Arbeitnehmenden und weist das Kapitalflucht-Argument gegen stärkere Vermögensbesteuerung zurück.",
+    "quote": null,
+    "date": "2024-08",
+    "source": "https://www.spiegel.de/wirtschaft/soziales/erbschaft-und-vermoegensteuer-julia-friedrich-ueber-die-last-mit-dem-erbe-a-1023477.html"
+   }
+  ]
+ },
+ {
+  "person": "wolfgang_benz",
+  "name": "Wolfgang Benz",
+  "identity": "Deutscher Zeithistoriker; emeritierter Leiter des Zentrums für Antisemitismusforschung der TU Berlin",
+  "affiliation": "TU Berlin, Zentrum für Antisemitismusforschung (Direktor 1990–2011, emeritiert)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Benz tritt als Zeithistoriker und langjähriger Leiter des Zentrums für Antisemitismusforschung entschieden gegen Antisemitismus, Rassismus, antimuslimische Ressentiments und Rechtsextremismus ein, stuft den völkischen AfD-Flügel als faschistisch ein und warnt vor Parallelen zur Zerstörung der Weimarer Demokratie. lr und ki bleiben null, da keine Parteibindung und kein wirtschafts- oder sozialpolitisches Forderungsprogramm vorliegen.",
+  "note": "Audit-Korrektur: Schwach inferierte Werte auf lr ([…]) und ki ([…]) mangels Partei-/Wirtschaftsprogramm auf null gesetzt.",
+  "verified": [
+   "Zeithistoriker, Leiter des Zentrums für Antisemitismusforschung TU Berlin (1990–2011)",
+   "Herausgeber/Autor zahlreicher Werke zu Antisemitismus, Nationalsozialismus und Vorurteilsforschung",
+   "Öffentliche Interventionen gegen Antisemitismus und Rechtsextremismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Warnt vor rechtsextremen und autoritären Entwicklungen und betont die Notwendigkeit demokratischer Abwehr.",
+    "quote": null,
+    "date": "2015-2026",
+    "source": "https://www.tagesspiegel.de/politik/historiker-wolfgang-benz-im-gesprach-die-linke-ist-nicht-antisemitisch-16090948.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Tritt entschieden gegen Antisemitismus, Rassismus und rechtsextreme Ideologien ein und verteidigt eine pluralistische demokratische Gesellschaft.",
+    "quote": null,
+    "date": "1990-2026",
+    "source": "https://de.wikipedia.org/wiki/Wolfgang_Benz"
+   }
+  ]
+ }
+]

@@ -1,0 +1,480 @@
+[
+ {
+  "person": "johannes_winkel",
+  "name": "Johannes Winkel",
+  "identity": "Deutscher Politiker (CDU); Bundesvorsitzender der Jungen Union (seit 2022, wiedergewählt 2024 und Oktober 2026); Bundestagsabgeordneter (seit 2025, Düsseldorf II); stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion (seit September 2026)",
+  "affiliation": "CDU; JU-Bundesvorsitzender seit 2022 (wiedergewählt 2024, 10/2026); MdB seit 2025 (Düsseldorf II); stv. Vorsitzender der CDU/CSU-Fraktion seit 09/2026 (Arbeit/Soziales, Arbeitnehmer, Sport, Ehrenamt; Nachfolge Carsten Linnemann); Parlamentskreis Mittelstand, Arbeitnehmergruppe, Junge Gruppe",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Bundestagsabgeordneter, JU-Bundesvorsitzender und seit Sept. 2026 stv. Vorsitzender der CDU/CSU-Fraktion. ki […]: Führte 2025/2026 als Sprecher der Jungen Gruppe den Widerstand gegen Rentenkompromisse der schwarz-roten Koalition an, forderte die Abschaffung der 'Rente mit 63', Nachhaltigkeitsfaktor, Kapitalrente sowie eine stärkere Verknüpfung von Grundsicherung/Bürgergeld mit vorherigen Beitragsleistungen; Mitglied im Parlamentskreis Mittelstand (zugleich Mitglied in der Arbeitnehmergruppe und frühe biografische Offenheit für den Mindestlohn, daher […]). la […]: Drängt mit der JU auf deutlich schärfere Kurskorrekturen in der Migrations-, Grenz- und Integrationspolitik (u. a. Rücknahme von Erleichterungen im Einbürgerungsrecht, strengere Werteprüfungen, konsequente Grenzkontrollen) und knüpft Sozialstaatsreformen explizit an Begrenzung von Zuwanderung in die Sozialsysteme.",
+  "note": "Korrektur R1: la von null auf […] ergänzt aufgrund aktueller 2025/2026-Belege zu restriktiver Migrations-, Grenz- und Einbürgerungspolitik sowie beitragsabhängiger Grundsicherung im Migrationskontext; Konfidenz bleibt 'mittel', da la schmaler belegt ist als lr/ki. Wehrpflicht-Forderung bleibt als verteidigungspolitische Stance ohne Achsenwert. Ämter 2026 präzisiert (stv. Fraktionsvorsitzender seit Sept. 2026 in Nachfolge von Carsten Linnemann, JU-Wiederwahl Okt. 2026 mit 94,6 %); R1-Mindestlohn-Hinweis als frühe biografische Position laut Spiegel kontextualisiert.",
+  "verified": [
+   "Wahl zum stv. Unionsfraktionsvorsitzenden im Sept. 2026 (Nachfolge Carsten Linnemann, cducsu.de) und JU-Wiederwahl im Okt. 2026 mit 94,6 % (zdfheute.de, spiegel.de) bestätigt",
+   "Renten- und Sozialstaatskurs 2025/2026 ('Rentenrebellen', Abschaffung 'Rente mit 63', beitragsabhängige Grundsicherung) über Focus, Berliner Zeitung, Bild und Welt bestätigt",
+   "Korrektur R1: la […] durch Belege zu JU-Migrations-, Grenz- und Einbürgerungspolitik (Welt, Zeit) ergänzt; Wehrpflicht-Forderung (ZDFheute, Deutschlandfunk) als verteidigungspolitische Stance ohne Achsenwert dokumentiert",
+   "Mindestlohn-Angabe aus R1 als frühe biografische Reibung an der CDU (Spiegel-Porträt) verifiziert; kein aktueller Schwerpunkt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Grenzt sich gegen die AfD ab und argumentiert, die demokratischen Volksparteien müssten ihr durch konsequente Migrationsbegrenzung und innere Sicherheit den Nährboden entziehen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zeit.de/politik/deutschland/2025-10/johannes-winkel-cdu-schwarz-rote-koalition-junge-union-gxe"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Fordert ein konsequentes staatliches Durchgreifen gegen islamistische Parallelgesellschaften und extremistische Ausschreitungen (inkl. Ausweisung extremistischer Imame) und regte nach dänischem Vorbild Obergrenzen bzw. Quoten gegen Ghettobildung in Wohngebieten und Schulen an.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.tagesspiegel.de/politik/die-danen-haben-so-etwas-schon-junge-union-chef-fordert-migrantenquoten-fur-wohngebiete-und-schulen-10768738.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Drängt mit der Jungen Union auf eine restriktivere Migrations- und Integrationspolitik, einschließlich der weitgehenden Rücknahme von Erleichterungen im Einbürgerungsrecht.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/themen/johannes-winkel/"
+   },
+   {
+    "index": 3,
+    "topic": "nato_bundeswehr",
+    "position": "Lehnt rein freiwillige Wehrdienstmodelle als unzureichend gegen die russische Bedrohung ab und fordert die verbindliche Wiedereinführung der allgemeinen Wehrpflicht (u. a. zum 1. Januar 2027).",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101208654/ju-chef-verlangt-abkehr-vom-koalitionskompromiss.html"
+   },
+   {
+    "index": 4,
+    "topic": "sozialstaat",
+    "position": "Kritisiert die Rentenkompromisse der schwarz-roten Koalition scharf, fordert die Abschaffung der 'Rente mit 63', eine verbindliche Kapitalrente sowie den Nachhaltigkeitsfaktor und droht mit Ablehnung im Bundestag.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.focus.de/politik/deutschland/ju-chef-winkel-nennt-paket-kurzfristigen-murks_9ec73ed7-2a42-4ad1-8526-1d3aec21ce44.html"
+   },
+   {
+    "index": 5,
+    "topic": "sozialstaat",
+    "position": "Plädiert dafür, die Höhe von Bürgergeld/Grundsicherung stark von vorherigen Beitragszahlungen abhängig zu machen, und sieht bei Zuwanderung in die Sozialsysteme ein zentrales 'Gerechtigkeitsproblem'.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.bild.de/politik/inland/bei-paul-ronzheimer-junge-union-chef-warnt-cdu-vor-dem-tod-6ab7e92ea8b3f6fdb1edc2cb"
+   }
+  ]
+ },
+ {
+  "person": "jekaterina_schulmann",
+  "name": "Jekaterina Schulmann",
+  "identity": "Russische Politikwissenschaftlerin und Publizistin (Spezialistin für Gesetzgebung und Autokratien), seit 2022 im Berliner Exil",
+  "affiliation": "Carnegie Russia Eurasia Center Berlin / Robert Bosch Academy (seit 2022); zuvor Russischer Präsidialrat für Zivilgesellschaft und Menschenrechte (2018–2019)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Schulmann vertritt ein klar rechtsstaatlich-liberales, anti-autoritäres Profil: Sie verteidigt Gewaltenteilung, Parlamentarismus, Meinungs- und Versammlungsfreiheit, Säkularismus sowie die Rechte politischer Gefangener und sexueller Minderheiten gegen staatliche Repression in Russland und verurteilt den Angriffskrieg gegen die Ukraine (la […]). Da sie sich bewusst als institutionelle Politikwissenschaftlerin außerhalb parteipolitischer Links-Rechts-Lager positioniert und Wirtschaftsfragen analytisch statt verteilungspolitisch-programmatisch behandelt, bleiben lr und ki null.",
+  "note": "Transkriptionsvarianten: Jekaterina Michailowna Schulmann / Ekaterina Schulmann. Wurde im Oktober 2019 nach ihrem Einsatz für Angeklagte der Moskauer Proteste per Dekret aus dem russischen Menschenrechtsrat ausgeschlossen und im April 2022 in Russland als „ausländische Agentin“ eingestuft.",
+  "verified": [
+   "Gehörte von Dezember 2018 bis zu ihrer Abberufung im Oktober 2019 dem Präsidialrat der Russischen Föderation für Zivilgesellschaft und Menschenrechte an",
+   "Verließ Russland im Frühjahr 2022 nach Kriegsbeginn, wurde als „ausländische Agentin“ gelistet und forscht in Berlin u. a. an der Robert Bosch Academy und am Carnegie Russia Eurasia Center",
+   "Analysiert öffentlich Gesetzgebungsprozesse, Fassadendemokratie und Repression im Putin-Regime"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Setzt sich für Gewaltenteilung, Rechtsstaatlichkeit, den Schutz politischer Gefangener und Bürgerfreiheiten gegen die autoritäre Machtkonzentration und Repression in Russland ein.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.bundestag.de/presse/pressemitteilungen/2025/pm-251218-vorab-interview-duma-1134152"
+   },
+   {
+    "index": 1,
+    "topic": "ukraine_russland",
+    "position": "Verurteilt den russischen Angriffskrieg gegen die Ukraine als völkerrechtswidrige und für Russland selbst historisch destruktive Entscheidung des Putin-Regimes.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/ausland/politologin-aus-russland-wie-kaempfen-russische-oppositionelle-gegen-den-krieg-a-59931064-0953-4f0a-aba1-be786e7733ed"
+   }
+  ]
+ },
+ {
+  "person": "marie_christine_heinze",
+  "name": "Marie-Christine Heinze",
+  "identity": "Deutsche Sozialanthropologin, Friedens- und Konfliktforscherin sowie Mitgründerin und Präsidentin des Bonner Nahost-Thinktanks CARPO mit Schwerpunkt Jemen",
+  "affiliation": "CARPO – Center for Applied Research in Partnership with the Orient (Mitgründerin und Präsidentin seit 2014)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Heinze agiert als überparteiliche Friedens- und Konfliktforscherin ohne Parteibindung (lr: null) und ohne öffentliche Positionierungen zu Wirtschafts- oder Sozialstaatspolitik (ki: null). Auf der gesellschaftlich-rechtsstaatlichen Achse (la: […]) vertritt sie in Studien und Interviews jedoch konsistent ein völker- und menschenrechtliches Profil: Sie kritisiert westliche und deutsche Rüstungsexporte an die kriegführenden Golfstaaten angesichts schwerer Verstöße gegen das humanitäre Völkerrecht im Jemen, fordert juristische Rechenschaftspflicht für Kriegsverbrechen und plädiert für die Einbindung von Frauen und lokaler Zivilgesellschaft in Friedensprozesse.",
+  "note": "Primär wissenschaftlich-beratende Nahost- und Jemen-Expertin (u. a. Studien für FES, KAS und bpb); die moderate Verortung auf la stützt sich ausschließlich auf ihre normativen Forderungen zu Völkerrecht, Rüstungsexportkontrolle und inklusiver Zivilgesellschaft, daher niedrige Konfidenz.",
+  "verified": [
+   "Mitgründerin und Vorstandsvorsitzende (Präsidentin) des Bonner Thinktanks CARPO",
+   "Promotion in Sozialanthropologie an der Universität Bielefeld; Herausgeberin von 'Yemen and the Search for Stability' (2018)",
+   "Gast bei Jung & Naiv Folge #757 am 6. März 2025 zum Krieg im Jemen und den Huthis"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert die systematische Stärkung lokaler Zivilgesellschaft und insbesondere von Frauen in jemenitischen Friedens- und Wiederaufbauprozessen sowie die konsequente Ahndung von Menschenrechtsverletzungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://qantara.de/en/article/interview-yemen-expert-marie-christine-heinze-now-time-start-preparing-reconstruction"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Kritisiert westliche und deutsche Waffenlieferungen an Saudi-Arabien und die VAE angesichts dokumentierter Verstöße gegen das humanitäre Völkerrecht im Jemen-Krieg und fordert Rechenschaftspflicht.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://collections.fes.de/publikationen/ident/fes/20473"
+   }
+  ]
+ },
+ {
+  "person": "tom_hyem",
+  "name": "Tom Høyem",
+  "identity": "Dänisch-deutscher Politiker (ehem. Centrum-Demokraterne, später FDP/Venstre-Kontext), ehemaliger dänischer Grönlandminister",
+  "affiliation": "Dänemark: Grönlandminister (1982–1987, Centrum-Demokraterne); Deutschland: FDP Karlsruhe (Gemeinderat 2004–2024)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […] / ki […] (niedrig): Høyem war Centrum-Demokraterne-Minister (1982–87) und ist FDP-Mitglied (Karlsruher Gemeinderat 2004–2024); programmatische Eigenaussagen sind dünn belegt, la bleibt null.",
+  "note": "Audit 2: la ([…]) ohne Beleg auf null; EU-Stance ohne Achsenwert (war lr […]). Gemeinderat 2004–2024 per Recherche bestätigt.",
+  "verified": [
+   "Dänischer Grönlandminister 1982–1987 (Centrum-Demokraterne)",
+   "Später FDP-Politiker und Gemeinderat in Karlsruhe (2004–2024)",
+   "Direktor mehrerer Europäischer Schulen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "eu_integration",
+    "position": "Als ehemaliger Minister in europapolitischen Fragen (Grönland-Vertrag/EG) und später FDP-Politiker vertrat er eine pragmatisch pro-europäische, bürgerlich-liberale Linie.",
+    "quote": null,
+    "date": "1982-2016",
+    "source": "https://de.wikipedia.org/wiki/Tom_H%C3%B8yem"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Befürwortete als Grönlandminister die geordnete Umsetzung grönländischer Autonomie und die Abwicklung des Grönlandministeriums nach dem Hjemmestyre.",
+    "quote": null,
+    "date": "1982-1987",
+    "source": "https://biografiskleksikon.lex.dk/Tom_H%C3%B8yem"
+   }
+  ]
+ },
+ {
+  "person": "peter_hahne",
+  "name": "Peter Hahne",
+  "identity": "Ehemaliger ZDF-Moderator, Journalist, evangelikal-konservativer Publizist und Bestsellerautor",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Langjähriger ZDF-Moderator (nach eigenen Angaben nie CDU-Mitglied), der sich in Bestsellern („Warum macht ihr uns kaputt?“), Vorträgen und Auftritten (u. a. ServusTV, Tichys Einblick) als scharf rechtskonservativer bis rechtspopulistischer Publizist positioniert. Er rechnet hart mit der CDU unter Merz und Söder ab, lehnt die Brandmauer ab, lobt AfD-Politiker wie Ulrich Siegmund als „absolute Politprofis“ und wertet die Ausgrenzung der AfD als „Anschlag auf die Demokratie“. Gesellschaftspolitisch vertritt er scharfe Migrationskritik, christlich-konservative Familienwerte sowie Kulturkampf gegen „Wokeness“, Gender-Politik und den ÖRR.",
+  "note": "Langjährig und mehrfach in Büchern und Interviews dokumentiertes Profil; wirtschaftspolitisch (ki) keine konsistente marktradikale oder sozialstaatliche Achsenverortung belegt, daher ki: null.",
+  "verified": [
+   "ehemaliger ZDF-Moderator und Bestsellerautor",
+   "parteilos (nie CDU-Mitglied)",
+   "Ablehnung der CDU-Brandmauer und Lob für AfD-Politiker",
+   "fundamentale Migrations-, ÖRR- und Wokeness-Kritik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt die Brandmauer der CDU gegen die AfD strikt ab, bezeichnet die Ausgrenzung der Partei als „Anschlag auf die Demokratie“ und lobt führende AfD-Politiker als „absolute Politprofis“.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.servustv.com/de/page/AAHUGYJ9EPCJZ2FG4NIA/peter-hahne-merz-und-soder-richten-land-zugrunde"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Wendet sich als evangelikal-konservativer Publizist scharf gegen „woken Zeitgeist“, Gender-Identitätspolitik und Säkularisierung und verteidigt traditionelle Familienbilder.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://katapult-mv.de/artikel/greifswald-600-leute-lauschen-der-rechtspopulistischen-dunkelpredigt-von-peter-hahne/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Übt fundamentale Kritik an der deutschen Migrationspolitik und warnt vor Überlastung der Sozialsysteme, innerer Unsicherheit sowie Verlust nationaler Identität.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://katapult-mv.de/artikel/greifswald-600-leute-lauschen-der-rechtspopulistischen-dunkelpredigt-von-peter-hahne/"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Übt Fundamentalkritik am öffentlich-rechtlichen Rundfunk als „Regierungsverlautbarungsorgan“ und fordert drastische Reformen bis hin zur Abschaffung des Rundfunkbeitrags.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://presse.servustv.com/news-klartext-deutschland-mit-peter-hahne?id=253526&menueid=28760&l=deutsch"
+   }
+  ]
+ },
+ {
+  "person": "hans_georg_maassen",
+  "name": "Hans-Georg Maaßen",
+  "identity": "Jurist, ehemaliger Präsident des Bundesamtes für Verfassungsschutz (2012–2018), Gründer und ehemaliger Bundesvorsitzender der WerteUnion (2024–2025)",
+  "affiliation": "parteilos (ehemals WerteUnion bis Okt. 2025, CDU bis Jan. 2024)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Langjähriges CDU-Mitglied (Austritt Jan. 2024), ab Feb. 2024 Bundesvorsitzender der von ihm mitgegründeten Partei WerteUnion bis zu seinem Rücktritt und Austritt im Okt. 2025; seit Anfang 2024 vom BfV als Beobachtungsobjekt im Bereich Rechtsextremismus geführt. Vertritt stark rechtskonservative, migrationskritische, wirtschaftsliberale und kulturpolitisch konservative Positionen.",
+  "note": "Erklärte die WerteUnion im Oktober 2025 nach internen Machtkämpfen und schwachen Wahlergebnissen für gescheitert und trat aus.",
+  "verified": [
+   "BfV-Präsident 2012–2018",
+   "CDU-Austritt Januar 2024",
+   "Gründung und Vorsitz der Partei WerteUnion ab Februar 2024",
+   "Rücktritt und Austritt aus der WerteUnion Oktober 2025",
+   "Beobachtungsobjekt des BfV im Bereich Rechtsextremismus seit Anfang 2024"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Corona-Maßnahmen und Impfpflichten sowie eine aus seiner Sicht politische Instrumentalisierung der Sicherheitsbehörden.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnt Identitätspolitik, Gendersprache, das Selbstbestimmungsgesetz und die Cannabis-Legalisierung ab.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Lehnt die bisherige Energiewende als „wirtschaftsfeindliche Plan- und Kommandowirtschaft“ ab und befürwortet eine Rückkehr zur Kernkraft.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Fordert ein Ende ungesteuerter Zuwanderung, strikte Beschränkung des Asylrechts auf politisch Verfolgte und warnt vor einer „millionenfachen Ansiedlung von Ausländern“.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Vertritt einen wirtschaftsliberalen Kurs mit drastischen Steuersenkungen, Bürokratieabbau, Rückzug des Staates aus der Wirtschaft und Erhalt des Bargelds.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   }
+  ]
+ },
+ {
+  "person": "rainer_zitelmann",
+  "name": "Rainer Zitelmann",
+  "identity": "Deutscher Historiker, Soziologe, Publizist, Immobilieninvestor und langjähriges FDP-Mitglied",
+  "affiliation": "FDP",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Zitelmann ist langjähriges FDP-Mitglied (wirtschafts- bzw. nationalliberaler Flügel) und einer der profiliertesten libertären Kapitalismus-Verfechter im deutschsprachigen Raum (u. a. „Kapitalismus ist nicht das Problem, sondern die Lösung“, „ZERO SUM MINDSET“ 2026). Er fordert konsequent Deregulierung, Steuersenkungen, Sozialstaatsabbau und Kernkraft, lehnt das Verbrenner-Aus und „Öko-Planwirtschaft“ ab und verlangt deutliche Restriktionen in der Migrationspolitik. Gegenüber der AfD hinterfragt er eine pauschale Brandmauer („in manchem Recht und in manchem Unrecht“), lehnt jedoch deren Russland-, USA- und Israel-Politik strikt ab.",
+  "note": "Langjähriges FDP-Mitglied mit jahrzehntelang und bis 2026 vielfach dokumentiertem wirtschaftslibertärem und nationalliberal-konservativem Profil.",
+  "verified": [
+   "langjähriges FDP-Mitglied",
+   "Autor zahlreicher Kapitalismus-Bücher (u. a. ZERO SUM MINDSET 2026)",
+   "scharfe Kritik an Energiewende, Verbrenner-Aus und Migrationspolitik",
+   "differenzierte Kritik an AfD-Brandmauer bei Ablehnung der AfD-Außenpolitik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Stellt pauschale Brandmauer-Abgrenzung infrage („Die AfD hat in manchem Recht und in manchem Unrecht“), lehnt aber deren Russland-, USA- und Israel-Politik strikt ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.nzz.ch/international/ist-die-party-brandmauer-gefallen-ein-spiegel-bericht-ueber-muellers-geburtstagsparty-unterstellt-er-wolle-die-afd-regierungsfaehig-machen-ld.1900308"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Lehnt Verbrenner-Aus, Energiewende-Subventionen und „Öko-Planwirtschaft“ ab und befürwortet Kernkraft sowie marktwirtschaftliche Lösungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/politik/gastbeitrag-von-rainer-zitelmann-atomausstieg-blinde-staatsglaeubigkeit-hat-deutschland-in-energienot-gebracht_id_125428707.html"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert die deutsche Zuwanderungs- und Integrationspolitik scharf und fordert deutliche Restriktionen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Rainer_Zitelmann"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Prominenter Kapitalismus-Verfechter und Libertärer; fordert Deregulierung, Steuersenkungen, Sozialstaatsabbau und Eigenverantwortung statt Umverteilung.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://hirschberg.freie-demokraten.de/wohlstand-entsteht-durch-leistung-freiheit-und-unternehmergeist"
+   }
+  ]
+ },
+ {
+  "person": "alina_schwermer",
+  "name": "Alina Schwermer",
+  "identity": "Freie deutsche Sport- und Gesellschaftsjournalistin (u. a. taz) sowie Sachbuchautorin",
+  "affiliation": "Freie Journalistin (u. a. taz) und Buchautorin",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Alina Schwermer formuliert in ihrem Buch Futopia (2022) und öffentlichen Debatten eine explizit linke, postkapitalistische Gesellschafts- und Sportkritik (lr […]). Sie argumentiert, dass ein solidarischer Profifußball innerhalb kapitalistischer Verwertungslogik unmöglich sei, und plädiert für Entkommerzialisierung, demokratische Vergesellschaftung von Vereinen, Postwachstumsmodelle und Konzepte wie ein bedingungsloses Grundeinkommen (ki […]) sowie für basisdemokratische Teilhabe, Inklusion und Menschenrechte (la […]).",
+  "note": "Kein Parteiamt, aber in Sachbüchern und Interviews ausdrücklich system- und kapitalismuskritisch im linken Spektrum positioniert.",
+  "verified": [
+   "Freie Sport- und Gesellschaftsjournalistin, u. a. für die taz",
+   "Autorin des Sachbuchs Futopia: Ideen für eine bessere Fußballwelt (Verlag Die Werkstatt, 2022)",
+   "Gast in Jung & Naiv Folge #760 am 10. April 2025 zum Thema Fußball-Kapitalismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Plädiert für inklusive, basisdemokratische Vereins- und Verbandsstrukturen unter Einbindung von Fans, Beschäftigten sowie Klima- und Menschenrechtsinitiativen.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.fussball-kultur.org/buch/book/futopia"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Verknüpft die Reform des Sports mit gesellschaftlichen Utopien jenseits des Wachstumszwangs und Modellen wie dem bedingungslosen Grundeinkommen.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.fussball-kultur.org/buch/book/futopia"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert die Überwindung kapitalistischer Profitlogik im Profisport durch Entkommerzialisierung, Gemeinwohlorientierung und demokratische Eigentumsformen statt Finanzinvestoren.",
+    "quote": "Wir spielen, wie wir wirtschaften.",
+    "date": "2022",
+    "source": "https://www.ipg-journal.de/aus-meinem-buecherschrank/artikel/ist-das-noch-fussball-oder-kann-das-weg-7632/"
+   }
+  ]
+ },
+ {
+  "person": "andy_yen",
+  "name": "Andy Yen",
+  "identity": "Taiwanisch-amerikanischer Physiker (ehemals CERN), Mitgründer und CEO des Schweizer Datenschutz- und Technologieunternehmens Proton (Proton Mail, Proton VPN).",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Langjährig profilierter Verfechter digitaler Bürgerrechte, starker Ende-zu-Ende-Verschlüsselung und Online-Anonymität; prominenter Kritiker der EU-'Chatkontrolle' und staatlicher Überwachungsgesetze. Befürwortet zugleich kartellrechtliche Regulierung gegen Big Tech (u. a. EU Digital Markets Act) und betont Protons parteipolitische Neutralität (nach Kontroverse um Lob für Trumps Kartellamts-Kandidatin Gail Slater).",
+  "note": "Klar bürgerrechtlich-liberales Profil auf der la-Achse (Datenschutz/Anti-Überwachung); lr und ki bleiben null wegen expliziter parteipolitischer Neutralität und wettbewerbspolitischer Mischposition (pro Kartellrecht/DMA, gegen Überregulierung).",
+  "verified": [
+   "Mitgründer und CEO von Proton (Genf, Schweiz)",
+   "Führender Kritiker der EU-Chatkontrolle und Verfechter von Ende-zu-Ende-Verschlüsselung",
+   "Unterstützt den EU Digital Markets Act (DMA) gegen Big-Tech-Monopole",
+   "Betont parteipolitische Neutralität nach Kontroverse um X-Post zu Gail Slater (2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Bekämpft die EU-'Chatkontrolle' und staatliche Eingriffe in Ende-zu-Ende-Verschlüsselung sowie Anonymität abbauende digitale ID-Pflichten als Gefahr für Privatsphäre und Grundrechte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://proton.me/blog/eu-chat-control"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Lobte auf X die Nominierung von Gail Slater für die US-Kartellabteilung wegen ihrer harten Linie gegen Big Tech und stellte anschließend klar, dass Proton parteipolitisch neutral bleibe.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://techstory.in/proton-mail-faces-backlash-over-claims-of-political-neutrality-amid-ceos-praise-for-republican-party/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Unterstützt den EU Digital Markets Act (DMA) und striktes Kartellrecht gegen Big-Tech-Monopole (Google, Apple, Meta) zugunsten von Wettbewerb und europäischer digitaler Souveränität.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.forbes.com/sites/hessiejones/2023/07/24/preserving-privacy-in-the-surveillance-economy-a-conversation-with-andy-yen-ceo-of-proton/"
+   }
+  ]
+ },
+ {
+  "person": "georg_restle",
+  "name": "Georg Restle",
+  "identity": "Journalist (WDR/ARD); von 2012 bis März 2026 Redaktionsleiter und Moderator des ARD-Politmagazins Monitor, seit 1. Juni 2026 Leiter des crossmedialen ARD-Studios Nairobi",
+  "affiliation": "Keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: bezeichnete die AfD im Juli 2019 in einem Tagesthemen-Kommentar als \"parlamentarischen Arm\" der rechtsextremistischen Szene, tritt offensiv für werte- bzw. haltungsorientierten Journalismus gegen Rechtsextremismus ein und kritisiert regelmäßig die europäische Abschottungspolitik im Mittelmeer sowie Kooperationen mit autoritären Regimen in Nordafrika/Libyen. Zu Wirtschaftspolitik (ki) und parteipolitischer Gesamtverortung (lr) keine belastbaren eigenen Positionen belegt (Fremdzuschreibungen als 'links-grün' aus Kritikerkreisen reichen nicht aus).",
+  "note": "Korrektur R1: Das in R1 genannte wörtliche Zitat 'Schande' für einen Tagesthemen-Kommentar von 2017 zu Libyen ließ sich in der Gegenprüfung nicht direkt verifizieren (die Formulierung ist 2017 u. a. von Ärzte ohne Grenzen dokumentiert); Restles regelmäßige Kritik an EU-Abschottungspolitik und Libyen-Kooperation ist jedoch belegt. Bestätigt: Wechsel zum ARD-Studio Nairobi (1. Juni 2026); Zurückweisung von Unterstellungen im Fall Julia Ruhs (Herbst 2025); Kontroverse und WDR-Rundfunkratsbeschwerde im August 2026 nach kommentarlos geteiltem Zitat aus 'The Nation' (Stephen Zunes) zur Ceuta-Migrationskrise ('US-israelisch-marokkanische Allianz'), was Restle als Fehler einräumte, während er Antisemitismusvorwürfe entschieden zurückwies.",
+  "verified": [
+   "Wechsel von Monitor (2012–März 2026) zur Leitung des ARD-Studios Nairobi ab 1. Juni 2026 über WDR bestätigt",
+   "Tagesthemen-Kommentar Juli 2019 (AfD als 'parlamentarischer Arm') über Tagesspiegel, Spiegel und DLF bestätigt",
+   "Eintreten für werte-/haltungsorientierten Journalismus bestätigt",
+   "Kontroverse im August 2026 um kommentarlos geteiltes The-Nation-Zitat zur Ceuta-Krise und Rundfunkratsbeschwerde (Felix Schotland) über DLF, DLF Kultur, Jüdische Allgemeine und taz bestätigt",
+   "R1-Zitat 'Schande' (Tagesthemen 2017 zu Libyen) nicht wortgenau verifizierbar; allgemeine Kritik an EU-Abschottungspolitik bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Bezeichnete die AfD im Juli 2019 in einem Tagesthemen-Kommentar als 'parlamentarischen Arm' der rechtsextremistischen Szene.",
+    "quote": "parlamentarischen Arm",
+    "date": "2019-07",
+    "source": "https://www.tagesspiegel.de/gesellschaft/medien/streit-mit-der-afd-ist-vergeudete-zeit-4101673.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Tritt offensiv für werte- und haltungsorientierten Journalismus ein und argumentiert, es gebe keinen kritischen Journalismus ohne Haltung.",
+    "quote": null,
+    "date": "2018",
+    "source": "https://www.ksta.de/kultur-medien/georg-restle-zu-feindeslisten-die-haltung-die-dahinter-steht-verachte-ich-zutiefst-249164"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert in Monitor-Beiträgen und Kommentaren wiederholt die europäische Abschottungspolitik im Mittelmeer und Kooperationen mit autoritären Regimen in Nordafrika/Libyen.",
+    "quote": null,
+    "date": "2017",
+    "source": "https://koerber-stiftung.de/site/assets/files/23706/24_wettbewerbsmagazin_spurensuchen.pdf"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Räumte im August 2026 nach Kritik und WDR-Rundfunkratsbeschwerde ein, es sei ein Fehler gewesen, ein Zitat aus 'The Nation' zur Ceuta-Migrationskrise kommentarlos auf X zu teilen, wies Antisemitismusvorwürfe jedoch entschieden zurück.",
+    "quote": "Daher war es ein Fehler, dieses Zitat so kommentarlos wiederzugeben",
+    "date": "2026-08",
+    "source": "https://www.deutschlandfunkkultur.de/kritik-an-wdr-journalist-restle-wegen-post-zu-ceuta-krise-102.html"
+   }
+  ]
+ }
+]

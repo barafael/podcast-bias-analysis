@@ -1,0 +1,515 @@
+[
+ {
+  "person": "felix_banaszak",
+  "name": "Felix Banaszak",
+  "identity": "Grünen-Politiker, Bundesvorsitzender von Bündnis 90/Die Grünen (seit 16.11.2024, im Dez. 2026 wiedergewählt, gemeinsam mit Franziska Brantner), MdB seit 2021 (2025 wiedergewählt)",
+  "affiliation": "Bündnis 90/Die Grünen seit 2009; Bundessprecher Grüne Jugend 2013–2014; NRW-Landesvorsitzender 2018–2022; MdB seit 2021 (2025 wiedergewählt); Bundesvorsitzender seit Nov. 2024 (Dez. 2026 wiedergewählt)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr ([…]): Bundesvorsitzender von Bündnis 90/Die Grünen (im Dez. 2026 mit 81,77 % wiedergewählt); wird von Medien wie Spiegel und WELT dem linken Parteiflügel zugerechnet, agiert als Parteichef aber integrierend. ki ([…]): Fordert eine Reform/Modernisierung der Schuldenbremse für staatliche Zukunftsinvestitionen (Infrastruktur, Klimaschutz, Bildung), verteidigt das Bürgergeld und den Sozialstaat und unterstützt stärkere Abgaben auf Höchstvermögen (Vermögensteuer). la ([…]): Kritisierte im Dez. 2025 scharf die Verschärfung der EU-Asylregeln (Drittstaatenverfahren/„Ruanda-Modell“) wegen Gefährdung von Menschenrechten, setzte 2013 gegen die Parteispitze einen Parteitagsbeschluss gegen V-Leute des Verfassungsschutzes durch und engagiert sich für LGBTIQ*-Rechte (Festnahme bei der Istanbul Pride 2016).",
+  "note": "Korrektur R1: ki von null auf […] ergänzt (Schuldenbremse-Reform, Bürgergeld-Verteidigung, Vermögensteuer/Umverteilung sowie Fremdeinschätzung laut Spiegel/WELT als Vertreter des linken Flügels), la=[…] durch aktuelle EU-Asyl-Kritik (12/2025) zusätzlich breit belegt und Konfidenz auf hoch angehoben. Aktualisierung Stand 12/2026: Wiederwahl zum Bundesvorsitzenden beim Berliner Bundesparteitag im Dezember 2026 (81,77 %). Verifiziert: Im Juni 2026 leitete die Staatsanwaltschaft Berlin Ermittlungen wegen seit 2022 zu wenig gezahlter Berliner Zweitwohnungssteuer ein, was Banaszak öffentlich einräumte. Im Ronzheimer-Podcast (02/2026) Verteidigung der AfD-Brandmauer als Machtfrage sowie scharfe Kritik an der US-Behörde ICE.",
+  "verified": [
+   "Bundesvorsitzender von Bündnis 90/Die Grünen (seit 11/2024) und MdB-Wiederwahl 2025 bestätigt",
+   "Wirtschafts-/Finanzpositionen (Schuldenbremse-Reform, Bürgergeld-Verteidigung, Vermögensteuer/Abgaben auf Höchstvermögen) sowie Fremdeinschätzung als linker Flügel (Spiegel, WELT) verifiziert – ki=[…] ergänzt",
+   "Parteitagsbeschluss 2013 gegen V-Leute des Verfassungsschutzes und Festnahme bei Istanbul Pride 06/2016 bestätigt",
+   "Staatsanwaltschaftliche Ermittlungen 06/2026 wegen zu wenig gezahlter Berliner Zweitwohnungssteuer (seit 2022) und Banaszaks Eingeständnis bestätigt",
+   "Ronzheimer-Podcast-Auftritt 02/2026 zu AfD-Brandmauer und US-Einwanderungsbehörde ICE bestätigt",
+   "Wiederwahl als Bundesvorsitzender von Bündnis 90/Die Grünen Anfang Dezember 2026 (81,77 %, gemeinsam mit Franziska Brantner) bestätigt",
+   "Aktuelle la-Positionen Ende 2025 (scharfe Kritik an EU-Asylverschärfungen/Drittstaatenverfahren und Warnung vor Gleichsetzung von Migration und Kriminalität) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Verteidigt die Brandmauer zur AfD als Machtfrage, um Rechtsextremisten von Regierungsverantwortung fernzuhalten, betont aber, dass Abgrenzung ohne konkrete Problemlösung nicht genügt.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.welt.de/politik/deutschland/article69876a493d6dd556b41a1420/ronzheimer-podcast-das-weckt-in-mir-erinnerungen-wie-sa-und-ss-hier-aufgetreten-sind-mahnt-banaszak.html"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Setzte 2013 als Bundessprecher der Grünen Jugend gegen die damalige Parteispitze einen Parteitagsbeschluss für einen vollständigen Stopp des Einsatzes von V-Leuten beim Verfassungsschutz durch.",
+    "quote": null,
+    "date": "2013",
+    "source": "https://de.wikipedia.org/wiki/Felix_Banaszak"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisierte im Dezember 2025 die Verschärfung des EU-Asyl- und Migrationspakets (inkl. Drittstaatenverfahren nach dem „Ruanda-Modell“) scharf, da grundlegende Menschenrechte Schutzsuchender aufs Spiel gesetzt würden, und wandte sich gegen eine Politik, die „nur noch blind auf massive Verschärfungen setzt“.",
+    "quote": "nur noch blind auf massive Verschärfungen setzt",
+    "date": "2025-12",
+    "source": "https://www.welt.de/politik/deutschland/article694481c0f6fc544dba9ace66/felix-banaszak-gruenen-chef-kritisiert-eu-asyl-verschaerfung-in-europa-gibt-es-keine-brandmauer-mehr.html"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Verteidigt das Bürgergeld sowie den Sozialstaat und befürwortet stärkere Besteuerung großer Vermögen zur Finanzierung öffentlicher Aufgaben und sozialer Gerechtigkeit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.spiegel.de/politik/deutschland/bundestagswahl-2025-gruenen-chef-felix-banaszak-ist-stolz-aufs-buergergeld-a-3e02b8ba-a088-4bbd-8d9a-9aeb1b5a754f"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Reform bzw. Modernisierung der Schuldenbremse, um höhere staatliche Zukunftsinvestitionen in Infrastruktur, Klimaschutz, Schulen und Kitas zu ermöglichen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/politik/deutschland/schuldenbremse-die-gruenen-signalisieren-unterstuetzung-fuer-umfassende-reform-a-05e82f76-023a-427a-bda0-58655c34ee8e"
+   },
+   {
+    "index": 5,
+    "topic": "usa_trump",
+    "position": "Kritisierte im Ronzheimer-Podcast im Februar 2026 das Vorgehen der US-Einwanderungsbehörde ICE unter Donald Trump scharf und zog historische Vergleiche zur Weimarer Republik.",
+    "quote": null,
+    "date": "2026-02",
+    "source": "https://www.tagesspiegel.de/politik/vorgehen-der-us-einwanderungsbehorde-ice-grunen-chef-banaszak-fuhlt-sich-an-ns-truppe-erinnert-15229483.html"
+   }
+  ]
+ },
+ {
+  "person": "philip_hopf",
+  "name": "Philip Hopf",
+  "identity": "Deutscher Finanzanalyst, ehemaliger Geschäftsführer von HKCM und Co-Host des ehemaligen Podcasts „Hoss & Hopf“",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Hopf war bis 2024 Geschäftsführer der Finanzanalysefirma HKCM und betrieb bis Ende 2025 den reichweitenstarken Podcast „Hoss & Hopf“. Medien (Spiegel, Deutschlandfunk, taz) und Politikwissenschaftler ordnen seine Inhalte im rechtslibertären bis rechtspopulistischen Spektrum ein: Er bezeichnet das deutsche Steuersystem als „Raub am kleinen Mann“, kritisiert scharf staatliche Regulierung, Subventionen, „Wokeness“ und die deutsche/europäische Migrationspolitik, prognostiziert den Fall der AfD-Brandmauer und zeigt Sympathie für US-konservative bzw. Trump-Positionen.",
+  "note": "Kein Parteiamt, aber klar und breit in seriösen Medien dokumentiertes rechtslibertäres bis rechtspopulistisches Kommentarprofil (2022–2026).",
+  "verified": [
+   "ehem. Geschäftsführer HKCM (bis 2024)",
+   "Co-Host Hoss & Hopf (2022–2025)",
+   "rechtslibertäre Steuer- und Staatskritik",
+   "migrationskritische und AfD-nahe Narrative laut Medienanalysen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Prognostiziert den Fall der Brandmauer gegen die AfD; Medien und Politikwissenschaftler attestieren ihm regelmäßige Nähe zu rechtspopulistischen und AfD-kompatiblen Narrativen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Hoss_und_Hopf"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Übt scharfe Kritik an der deutschen und europäischen Migrationspolitik sowie ungesteuerter Zuwanderung und Integrationsproblemen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://germany.mom-gmr.org/en/media/socialmedia/outlet/hoss-hopf-115034/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert das deutsche Steuersystem als „Raub am kleinen Mann“ sowie hohe Abgaben, Bürokratie und Subventionen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Rechte-Influencer/!6016268/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Hinterfragt westliche Waffenlieferungen an die Ukraine sowie Russland-Sanktionen kritisch und fordert diplomatische Lösungen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Rechte-Influencer/!6016268/"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Betrachtet Donald Trump und US-konservative Bewegungen häufig positiv als Gegenentwurf zur etablierten europäischen Politik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://germany.mom-gmr.org/en/media/socialmedia/outlet/hoss-hopf-115034/"
+   }
+  ]
+ },
+ {
+  "person": "anat_saragusti",
+  "name": "Anat Saragusti",
+  "identity": "Israelische Journalistin, Dokumentarfilmerin, Juristin und Bürgerrechtlerin; Leiterin des Bereichs Pressefreiheit der israelischen Journalistengewerkschaft",
+  "affiliation": "Union of Journalists in Israel (Ressortleiterin Pressefreiheit); zuvor u. a. ACRI (Vorstand), Itach-Maaki (Mitgründerin) und Agenda (CEO)",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Anat Saragusti kämpft als Verantwortliche für Pressefreiheit der israelischen Journalistengewerkschaft, ehemaliges Vorstandsmitglied der Bürgerrechtsorganisation ACRI sowie Friedens- und Frauenrechtsaktivistin entschieden für Presse- und Meinungsfreiheit, Minderheitenschutz und ein Ende der Besatzung (la […]). Über ihre Mitgründung von Itach-Maaki (Juristinnen für soziale Gerechtigkeit), ihre Führung von Agenda und gewerkschaftlich-feministische Initiativen gegen Lohn- und soziale Ungleichheit ist zudem eine klar sozialstaatlich-egalitäre Position belegt (ki […]); mangels Parteiamt bleibt lr auf null.",
+  "note": "Zivilgesellschaftlich eng im linksliberalen israelischen Friedens- und Bürgerrechtslager verankert, jedoch ohne formale Parteibindung oder politisches Mandat (daher lr null).",
+  "verified": [
+   "Leiterin des Bereichs Pressefreiheit bei der israelischen Journalistengewerkschaft (Union of Journalists in Israel)",
+   "Ehemaliges Vorstandsmitglied der Association for Civil Rights in Israel (ACRI) und Mitgründerin von Itach-Maaki (Women Lawyers for Social Justice)",
+   "Regisseurin des Dokumentarfilms The Citizen Aloni über die Bürgerrechtlerin Schulamit Aloni"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Eingriffe in die Medienaufsicht, Einschüchterungsklagen und wirtschaftlichen Druck gegen kritische Medien wie Haaretz als systematischen Angriff auf Pressefreiheit und Demokratie.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.peacenowcanada.org/past-webinars/anat-saragusti-on-the-erosion-of-press-freedom-in-isreal/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Setzt sich für eine friedliche politische Lösung des israelisch-palästinensischen Konflikts ein und kritisiert die mediale Ausblendung der humanitären Folgen von Besatzung und Gaza-Krieg in Israel.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.peacenowcanada.org/newsletter/when-the-press-is-silenced-peace-is-at-risk/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Engagiert sich über Organisationen wie Itach-Maaki und gewerkschaftliche Medieninitiativen für soziale Gerechtigkeit, Abbau von Lohnlücken und die Stärkung marginalisierter Gruppen.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://en.wikipedia.org/wiki/Anat_Saragusti"
+   }
+  ]
+ },
+ {
+  "person": "desiree_schrade",
+  "name": "Désirée Schrade",
+  "identity": "CDU-Politikerin und Juristin (ehem. selbstständige Fachanwältin für Straf- und Familienrecht); seit Mai 2026 Leiterin der Zentralen Ausländerbehörde des Landes Brandenburg (ZABH) in Eisenhüttenstadt; Kreisvorsitzende der CDU Frankfurt (Oder) und Vorsitzende der Stadtverordnetenversammlung Frankfurt (Oder)",
+  "affiliation": "CDU; Kreisvorsitzende CDU Frankfurt (Oder); Vorsitzende der Stadtverordnetenversammlung Frankfurt (Oder) seit Juli 2024; Bundestagskandidatin 2025 (Wahlkreis 63 / Landesliste Platz 6, nicht gewählt); OB-Kandidatin Frankfurt (Oder) 2025 (28,8 %, 3. Platz); seit 1. Mai 2026 Leiterin der Zentralen Ausländerbehörde Brandenburg (ZABH)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: CDU-Kreisvorsitzende in Frankfurt (Oder), Vorsitzende der Stadtverordnetenversammlung, CDU-Bundestagskandidatin 2025 und OB-Kandidatin 2025 (unterstützt von CDU, FDP und Grünen). Auf Abgeordnetenwatch (Feb. 2025) für EU-Bürokratieabbau – für eine eigenständige ki-Einordnung zu dünn. Auch für la fehlen hinreichend trennscharfe eigene programmatische Positionierungen (fordert von der CDU ausdrücklich eine breitere Themenaufstellung über Migration, innere Sicherheit und Wirtschaft hinaus).",
+  "note": "Korrektur R1: Übernahm zum […]. Mai 2026 die Leitung der Zentralen Ausländerbehörde des Landes Brandenburg (ZABH) in Eisenhüttenstadt (zuvor selbstständige Rechtsanwältin; fehlte in R1). Im Sommer 2026 entzog ihr der Kreiswahlleiter wegen angeblichen Hauptwohnsitzverlusts das SVV-Mandat, das Verwaltungsgericht Frankfurt (Oder) hob dies im Eilverfahren als „offensichtlich rechtswidrig“ auf, sodass sie SVV-Vorsitzende blieb. Bei der OB-Wahl am 21.09.2025 erreichte sie 28,8 % (7.056 Stimmen, 3. Platz knapp hinter Strasser 32,4 % und Möller/AfD 30,2 %). Kritisierte im Nov. 2026 im Ronzheimer-Podcast Kanzler Merz scharf („herablassend“, „spöttisch“) wegen mangelnder Strategie gegen die AfD.",
+  "verified": [
+   "CDU-Kreisvorsitz, SVV-Vorsitz (seit 07/2024; Mandatsentzug im Sommer 2026 gerichtlich als rechtswidrig gestoppt) und erfolglose Bundestagskandidatur 2025 (WK 63, Listenplatz 6) über cdu-frankfurt-oder.de, moz.de, lr-online.de und oderwelle.de bestätigt",
+   "OB-Wahlergebnis Frankfurt (Oder) vom 21.09.2025 über brandenburg.de und frankfurt-oder.de bestätigt: 28,8 % (3. Platz, knapp nicht in Stichwahl)",
+   "Korrektur R1: Berufs- und Amtswechsel zur Leiterin der Zentralen Ausländerbehörde Brandenburg (ZABH) zum 01.05.2026 über brandenburg.de, moz.de und tagesspiegel.de verifiziert",
+   "Öffentliche Kritik an Friedrich Merz im Ronzheimer-Podcast (Nov. 2026) und strikte Absage an AfD-Zusammenarbeit über welt.de, t-online.de und oderwelle.de bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Schließt jede Zusammenarbeit oder Duldung durch die AfD strikt aus, wirft Bundes-CDU und Parteichef Friedrich Merz jedoch Strategielosigkeit im Umgang mit dem AfD-Zuspruch im Osten vor.",
+    "quote": "Wenn es eine Zusammenarbeit mit der AfD gibt, bin ich weg",
+    "date": "2026-11",
+    "source": "https://oderwelle.de/podcast/nach-kritik-an-friedrich-merz-desiree-schrade-fordert-grundlegendes-umdenken-in-der-cdu/"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Fordert als CDU-Kreisvorsitzende ein breiteres programmatisches Profil der Union über Migration, innere Sicherheit und Wirtschaft hinaus (u. a. Bildung, Familie und soziale Fragen), um verlorenes Vertrauen an der Basis zurückzugewinnen.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://oderwelle.de/podcast/nach-kritik-an-friedrich-merz-desiree-schrade-fordert-grundlegendes-umdenken-in-der-cdu/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädierte im Bundestagswahlkampf 2025 für Bürokratieabbau insbesondere auf EU-Ebene zur Entlastung von Wirtschaft, Bürgern und Verwaltung.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.abgeordnetenwatch.de/profile/desiree-schrade/fragen-antworten/wo-wuerden-sie-beim-buerokratieabbau-ansetzen-wollen-um-wirtschaft-buerger-und-verwaltung-zu-entlasten"
+   }
+  ]
+ },
+ {
+  "person": "marcus_prinz_von_anhalt",
+  "name": "Marcus Prinz von Anhalt",
+  "identity": "Deutscher Unternehmer, ehemaliger Bordellbetreiber und Reality-TV-Darsteller (bürgerlich Marcus Frank Adolf Eberhardt)",
+  "affiliation": null,
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "Marcus Prinz von Anhalt ist kein Politiker, erklärte jedoch im Vorfeld der Bundestagswahl 2017 öffentlich seine Unterstützung für die AfD („Neue Besen fegen gut – deshalb sollte man der AfD mal Rückenwind geben“) und polemisierte gegen etablierte Parteien (CDU/SPD) sowie die Flüchtlingspolitik ab 2015. Darüber hinaus verfügt er über kein konsistentes politisches Profil und ist vor allem als Boulevard- und Reality-TV-Figur sowie durch strafrechtliche Verurteilungen bekannt.",
+  "note": "Niedrige Konfidenz, da die politische Einordnung im Wesentlichen auf einer punktuellen AfD-Unterstützungserklärung aus dem Jahr 2017 beruht; ki und la sind nicht belastbar belegbar.",
+  "verified": [
+   "Kein politisches Amt; Reality-TV-Darsteller und ehem. Bordellbetreiber (Wikipedia)",
+   "Öffentliche Unterstützungserklärung für die AfD vor der Bundestagswahl 2017 (Abendzeitung München)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Erklärte 2017 öffentlich seine Unterstützung für die AfD und polemisierte gegen CDU und SPD.",
+    "quote": "Neue Besen fegen gut – deshalb sollte man der AfD mal Rückenwind geben",
+    "date": "2017",
+    "source": "https://www.abendzeitung-muenchen.de/promis/marcus-von-anhalt-deshalb-unterstuetze-ich-die-afd-art-427839"
+   }
+  ]
+ },
+ {
+  "person": "wolfgang_bosbach",
+  "name": "Wolfgang Bosbach",
+  "identity": "CDU-Politiker, ehem. Bundestagsabgeordneter (1994–2017) und Innenausschussvorsitzender (2009–2015), heute Publizist und Podcaster ('Dreimal freie Meinung')",
+  "affiliation": "CDU (seit 1972); MdB 1994–2017; stellv. Unionsfraktionsvorsitzender 2000–2009; Vorsitzender Innenausschuss 2009–2015; Berliner Kreis; kein Amt mehr seit 2017",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger konservativer CDU-Spitzenpolitiker (MdB 1994–2017, Berliner Kreis). ki […]: Stimmte gegen EFSF-Erweiterung (2011) und Griechenland-Hilfen ('Transferunion'), mahnt 2025/2026 Haushaltsdisziplin an, kritisiert große Schuldenpakete vor Koalitionsverhandlungen und warnt vor wirtschaftlicher Stagnation sowie explodierenden Sozialversicherungskosten. la […]: Langjähriger Innenpolitiker mit klar ordnungsorientiertem, wertkonservativem Kurs: kritisiert Überforderung bei Migration, fordert strengere Grenzkontrollen und konsequentere Abschiebungen (2025) und lehnte im Juli 2025 die Verfassungsrichter-Kandidatin Frauke Brosius-Gersdorf aus Gründen des Lebensschutzes ab; hält zugleich strikt an der Brandmauer zur AfD fest.",
+  "note": "Zog sich 2017 u. a. wegen Merkels Flüchtlingspolitik aus dem Bundestag zurück; Tochter Caroline Bosbach ist seit 2025 CDU-MdB. Moderiert mit Hans-Ulrich Jörges und Christian Rach den Podcast 'Dreimal freie Meinung'. Kritisierte im Juli 2025 den Umgang der Unionsführung unter Friedrich Merz mit der Nominierung von Frauke Brosius-Gersdorf.",
+  "verified": [
+   "Podcast 'Dreimal freie Meinung' (mit Hans-Ulrich Jörges und Christian Rach) sowie Bundestagsmandat der Tochter Caroline Bosbach (CDU, seit 2025) bestätigt (Apple Podcasts, CDU Rhein-Berg)",
+   "Ablehnung der Verfassungsrichter-Kandidatin Frauke Brosius-Gersdorf im Juli 2025 mit Verweis auf Lebensschutz und das 'C' in der CDU bestätigt (Die Tagespost, CDU Rhein-Berg)",
+   "Aktuelle Positionen 2024–2026 zu strikter AfD-Brandmauer, härterem Migrationskurs/Abschiebungen, Haushaltsdisziplin und Sozialreformen bestätigt (WELT, Focus, Die Tagespost)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Schließt jede Koalition oder Annäherung der Union an die AfD kategorisch aus; ein 'Heranpirschen' schade der CDU/CSU, während er ein AfD-Verbotsverfahren rechtlich wie politisch für hochriskant hält.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video68efe1930dc4b85759d38a90/bosbach-zur-afd-brandmauer-nicht-obwohl-ich-konservativ-bin-sondern-weil-ich-es-bin.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnte im Juli 2025 die SPD-Kandidatin Frauke Brosius-Gersdorf für das Bundesverfassungsgericht ab, da ihre Positionen zum Lebensschutz mit konservativen Grundwerten und dem 'C' der CDU unvereinbar seien.",
+    "quote": null,
+    "date": "2025-07",
+    "source": "https://www.die-tagespost.de/politik/bosbach-stille-der-kirchen-ist-beaengstigend-art-265253"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert eine Überforderung der Aufnahme- und Integrationskapazitäten, befürwortet strengere Grenzkontrollen sowie konsequentere Abschiebungen Ausreisepflichtiger und warf Kirchen Anfang 2025 eine Übermoralisierung vor.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/video6a859c6ae532e82cc4f2a756/gescheiterte-abschiebungen-der-sockel-der-grundsaetzlich-ausreisepflichtigen-ist-groesser-geworden.html"
+   },
+   {
+    "index": 3,
+    "topic": "nato_bundeswehr",
+    "position": "Sieht angesichts geopolitischer und transatlantischer Unsicherheiten dringenden Handlungsbedarf bei der Erhöhung der deutschen Verteidigungsausgaben.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/finanzen/finanz-news/infrastrukturpaket-von-union-und-spd-habe-ein-problem-damit-an-merz-schuldenpaket-stoert-cdu-bosbach-ein-detail_id_260756253.html"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Mahnt Haushaltsdisziplin an und kritisierte 2025 große Schuldenpakete vor Koalitionsverhandlungen, zeigt jedoch Verständnis für punktuelle Anpassungen der Schuldenbremse auf Länderebene.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.focus.de/finanzen/finanz-news/infrastrukturpaket-von-union-und-spd-habe-ein-problem-damit-an-merz-schuldenpaket-stoert-cdu-bosbach-ein-detail_id_260756253.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Warnt vor wirtschaftlicher Stagnation, strukturellen Standortproblemen und explodierenden Sozialversicherungskosten und fordert überfällige, auch unpopuläre Reformen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/article6a1d32b9fbaeffae77069254/wolfgang-bosbach-ich-glaube-daran-nicht-mehr-aus-einem-ganz-einfachen-grund-sagt-cdu-politiker-ueber-reformen.html"
+   }
+  ]
+ },
+ {
+  "person": "benjamin_duesberg",
+  "name": "Benjamin Düsberg",
+  "identity": "Deutscher Rechtsanwalt und Strafverteidiger in Berlin; Mitglied im Republikanischen Anwältinnen- und Anwälteverein (RAV) und im Lawyers Collective.",
+  "affiliation": "Republikanischer Anwältinnen- und Anwälteverein (RAV); Lawyers Collective",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Engagiert sich im linken, bürgerrechtlich-aktivistischen Anwaltsspektrum (RAV, Lawyers Collective), begleitet antimilitaristische und palästinasolidarische Proteste juristisch und erstattete Strafanzeigen gegen Bundesregierungsmitglieder wegen deutscher Rüstungsexporte nach Israel. la […]: Kritisiert in Fachbeiträgen (u. a. Verfassungsblog) und rund um den „Ulm 5“-Prozess (§ 129 StGB, Isolationshaft) scharf die Kriminalisierung politischen Protests, Versammlungsverbote und einen autoritären Ausbau des Sicherheits- und Strafrechts. ip […] (Konfidenz mittel): Düsberg verteidigt seit 2023 vor allem Aktivisten der Palästina-Solidaritätsbewegung (u.a. im Ulm-5-Prozess um den Einbruch bei Elbit Systems). In Interviews bezeichnet er Israels Vorgehen in Gaza in eigenem Namen als Genozid, wirft Deutschland Beihilfe zum Völkermord vor und nennt die Unterstützung Israels völkerrechtswidrig. Ein Teil davon wird in anwaltlicher Rolle geäußert, die Wertungen sind aber erkennbar eigene.",
+  "note": "Für ki liegen keine eigenständigen öffentlichen Positionierungen zu Steuer-, Fiskal- oder Sozialstaatspolitik vor (daher null). Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.4. Einschränkend: Keine Gegenbelege gefunden. Einschränkung: Viele Aussagen fallen in seine Rolle als Verteidiger; die Belege stammen aus linken bzw. Israel-kritischen Medien (etos.media, NachDenkSeiten).",
+  "verified": [
+   "Rechtsanwalt und Strafverteidiger in Berlin, Mitglied im RAV und im Lawyers Collective",
+   "Verteidiger im „Ulm 5“-Prozess vor dem OLG/LG Stuttgart (Aktion gegen Elbit Systems Deutschland)",
+   "Mitautor auf dem Verfassungsblog zur Meinungs- und Versammlungsfreiheit bei Nahost-Protesten; Gast bei Jung & Naiv #851 (September 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert die Verfolgung der „Ulm 5“-Aktivisten nach § 129 StGB und strenge Untersuchungshaftbedingungen als politische Repression gegen antimilitaristischen Protest sowie Einschränkungen der Meinungs- und Versammlungsfreiheit.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.grundrechtekomitee.de/details/rechtfertigender-notstand-prozessbeginn-gegen-die-ulm-5-in-stuttgart-stammheim-interview-mit-ra-duesberg"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Wendet sich gegen eine pauschale strafrechtliche Kriminalisierung pro-palästinensischer Parolen und ging juristisch gegen deutsche Waffenexporte nach Israel vor.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://verfassungsblog.de/gnd/4044381-4/"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Im etos.media-Interview spricht er von deutscher 'Politik der Genozid-Beihilfe' und davon, dass Deutschland Waffen liefern wolle, 'selbst wenn in Gaza gerade ein Genozid passiert'.",
+    "quote": null,
+    "date": "2024-12-20",
+    "source": "https://etosmedia.de/politik/die-staatsraeson-durchknueppeln/"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "In den NachDenkSeiten nennt er die deutsche Unterstützung Israels völkerrechtswidrig, sieht Beihilfe zum Genozid und schreibt, Elbit-Systeme hätten zum 'KI-gestützten Massenmord in Gaza' beigetragen.",
+    "quote": null,
+    "date": "2026-07-10",
+    "source": "https://www.nachdenkseiten.de/?p=153546"
+   }
+  ]
+ },
+ {
+  "person": "christian_neuhaeuser",
+  "name": "Christian Neuhäuser",
+  "identity": "Deutscher Philosoph und Professor für Praktische Philosophie an der TU Dortmund",
+  "affiliation": "Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen); TU Dortmund (Professor für Praktische Philosophie, seit 2014)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Neuhäuser ist Funktionsträger bei Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen, Grüne Akademie der Heinrich-Böll-Stiftung) und vertritt ein deutlich linksgrünes, kapitalismuskritisches Gesamtprofil (lr […]). In seinen Büchern und Interviews fordert er Vermögensobergrenzen ('Superreichtum verbieten'), drastische Vermögens- und Erbschaftssteuern bis nahe 100 Prozent ab hohen Schwellenwerten sowie postkapitalistische Wirtschaftsformen (ki […]) und begründet dies mit gleicher demokratischer Teilhabe, Menschenwürde und Klimagerechtigkeit (la […]).",
+  "note": "Alle drei Achsen sind durch Buchpublikationen ('Reichtum als moralisches Problem', 'Wie reich darf man sein?'), Interviews und Parteifunktionen konsistent belegt.",
+  "verified": [
+   "Geboren 1977; seit 2014 Professor für Praktische Philosophie an der TU Dortmund",
+   "Autor von 'Reichtum als moralisches Problem' (2018) und 'Wie reich darf man sein?' (2019)",
+   "Mitglied von Bündnis 90/Die Grünen (u. a. Landesvorstand Bremen und Grüne Akademie der Heinrich-Böll-Stiftung)",
+   "Zu Gast in Jung & Naiv #776 (August 2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Argumentiert, dass extreme Reichtumskonzentration die Menschenwürde Ärmerer verletzt und die gleiche demokratische politische Teilhabe untergräbt.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunkkultur.de/ungleiche-verteilung-von-vermoegen-superreichtum-verbieten-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Fordert Vermögensobergrenzen zur Abschaffung von Superreichtum sowie radikal progressive Vermögens- und Erbschaftssteuern (im Extrembereich bis zu 100 Prozent).",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.deutschlandfunkkultur.de/ungleiche-verteilung-von-vermoegen-superreichtum-verbieten-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert das kapitalistische Wachstumsdogma angesichts ökologischer Grenzen und plädiert für postkapitalistische Wirtschaftsformen mit breit gestreutem Kapital.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.srf.ch/kultur/gesellschaft-religion/gesellschaft-religion-ist-reichtum-ein-moralisches-problem"
+   }
+  ]
+ },
+ {
+  "person": "andy_yen",
+  "name": "Andy Yen",
+  "identity": "Taiwanisch-amerikanischer Physiker (ehemals CERN), Mitgründer und CEO des Schweizer Datenschutz- und Technologieunternehmens Proton (Proton Mail, Proton VPN).",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Langjährig profilierter Verfechter digitaler Bürgerrechte, starker Ende-zu-Ende-Verschlüsselung und Online-Anonymität; prominenter Kritiker der EU-'Chatkontrolle' und staatlicher Überwachungsgesetze. Befürwortet zugleich kartellrechtliche Regulierung gegen Big Tech (u. a. EU Digital Markets Act) und betont Protons parteipolitische Neutralität (nach Kontroverse um Lob für Trumps Kartellamts-Kandidatin Gail Slater).",
+  "note": "Klar bürgerrechtlich-liberales Profil auf der la-Achse (Datenschutz/Anti-Überwachung); lr und ki bleiben null wegen expliziter parteipolitischer Neutralität und wettbewerbspolitischer Mischposition (pro Kartellrecht/DMA, gegen Überregulierung).",
+  "verified": [
+   "Mitgründer und CEO von Proton (Genf, Schweiz)",
+   "Führender Kritiker der EU-Chatkontrolle und Verfechter von Ende-zu-Ende-Verschlüsselung",
+   "Unterstützt den EU Digital Markets Act (DMA) gegen Big-Tech-Monopole",
+   "Betont parteipolitische Neutralität nach Kontroverse um X-Post zu Gail Slater (2025)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Bekämpft die EU-'Chatkontrolle' und staatliche Eingriffe in Ende-zu-Ende-Verschlüsselung sowie Anonymität abbauende digitale ID-Pflichten als Gefahr für Privatsphäre und Grundrechte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://proton.me/blog/eu-chat-control"
+   },
+   {
+    "index": 1,
+    "topic": "usa_trump",
+    "position": "Lobte auf X die Nominierung von Gail Slater für die US-Kartellabteilung wegen ihrer harten Linie gegen Big Tech und stellte anschließend klar, dass Proton parteipolitisch neutral bleibe.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://techstory.in/proton-mail-faces-backlash-over-claims-of-political-neutrality-amid-ceos-praise-for-republican-party/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Unterstützt den EU Digital Markets Act (DMA) und striktes Kartellrecht gegen Big-Tech-Monopole (Google, Apple, Meta) zugunsten von Wettbewerb und europäischer digitaler Souveränität.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.forbes.com/sites/hessiejones/2023/07/24/preserving-privacy-in-the-surveillance-economy-a-conversation-with-andy-yen-ceo-of-proton/"
+   }
+  ]
+ },
+ {
+  "person": "hans_georg_maassen",
+  "name": "Hans-Georg Maaßen",
+  "identity": "Jurist, ehemaliger Präsident des Bundesamtes für Verfassungsschutz (2012–2018), Gründer und ehemaliger Bundesvorsitzender der WerteUnion (2024–2025)",
+  "affiliation": "parteilos (ehemals WerteUnion bis Okt. 2025, CDU bis Jan. 2024)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Langjähriges CDU-Mitglied (Austritt Jan. 2024), ab Feb. 2024 Bundesvorsitzender der von ihm mitgegründeten Partei WerteUnion bis zu seinem Rücktritt und Austritt im Okt. 2025; seit Anfang 2024 vom BfV als Beobachtungsobjekt im Bereich Rechtsextremismus geführt. Vertritt stark rechtskonservative, migrationskritische, wirtschaftsliberale und kulturpolitisch konservative Positionen.",
+  "note": "Erklärte die WerteUnion im Oktober 2025 nach internen Machtkämpfen und schwachen Wahlergebnissen für gescheitert und trat aus.",
+  "verified": [
+   "BfV-Präsident 2012–2018",
+   "CDU-Austritt Januar 2024",
+   "Gründung und Vorsitz der Partei WerteUnion ab Februar 2024",
+   "Rücktritt und Austritt aus der WerteUnion Oktober 2025",
+   "Beobachtungsobjekt des BfV im Bereich Rechtsextremismus seit Anfang 2024"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert staatliche Corona-Maßnahmen und Impfpflichten sowie eine aus seiner Sicht politische Instrumentalisierung der Sicherheitsbehörden.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Lehnt Identitätspolitik, Gendersprache, das Selbstbestimmungsgesetz und die Cannabis-Legalisierung ab.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Lehnt die bisherige Energiewende als „wirtschaftsfeindliche Plan- und Kommandowirtschaft“ ab und befürwortet eine Rückkehr zur Kernkraft.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Fordert ein Ende ungesteuerter Zuwanderung, strikte Beschränkung des Asylrechts auf politisch Verfolgte und warnt vor einer „millionenfachen Ansiedlung von Ausländern“.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   },
+   {
+    "index": 4,
+    "topic": "steuern_finanzen",
+    "position": "Vertritt einen wirtschaftsliberalen Kurs mit drastischen Steuersenkungen, Bürokratieabbau, Rückzug des Staates aus der Wirtschaft und Erhalt des Bargelds.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558942/werteunion/"
+   }
+  ]
+ }
+]

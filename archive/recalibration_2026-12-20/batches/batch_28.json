@@ -1,0 +1,402 @@
+[
+ {
+  "person": "jimmy_wales",
+  "name": "Jimmy Wales",
+  "identity": "US-amerikanisch-britischer Internetunternehmer (geb. 1966); Mitgründer der Online-Enzyklopädie Wikipedia (2001) und Kuratoriumsmitglied der Wikimedia Foundation.",
+  "affiliation": "Wikimedia Foundation (Mitgründer und Board of Trustees seit 2003); Fandom/Wikia (Mitgründer 2004); parteilos",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Jimmy Wales beschreibt seine politische Grundhaltung selbst als klassisch-liberal bzw. libertär, geprägt durch Friedrich August von Hayek und individuelle Freiheitsrechte: Wirtschaftlich bevorzugt er freie Märkte, freiwillige dezentrale Ordnung und privatwirtschaftliche Kooperation gegenüber staatlichem Zwang und Überregulierung (ki […]). Bürgerrechtlich und gesellschaftlich vertritt er ein stark liberales Profil (la […]) für globale Meinungs- und Informationsfreiheit gegen staatliche Zensur (sowohl autoritärer Staaten als auch durch Gesetze wie den britischen Online Safety Act) sowie für offene Grenzen und Freizügigkeit. Auf lr bleibt er null, da sein klassisch-liberales Profil quer zur Links-Rechts-Achse liegt (Distanz zur US Libertarian Party, Kritik an Donald Trump, punktuelle Sympathien für UK Labour bei gleichzeitiger scharfer Regulierungskritik).",
+  "note": "Klassisch-liberales/libertäres Querprofil aus Marktorientierung (ki > […]) und Bürgerrechtsliberalismus (la < […]), das sich einer eindimensionalen Links-Rechts-Parteienverortung entzieht.",
+  "verified": [
+   "Mitgründer von Wikipedia (2001, gemeinsam mit Larry Sanger) und Mitglied des Board of Trustees der Wikimedia Foundation",
+   "Beruft sich philosophisch auf Friedrich August von Hayeks Theorie dezentralen Wissens und individuelle Freiheitsrechte",
+   "Scharfe Kritik an staatlicher Internetzensur sowie am britischen Online Safety Act und an Donald Trumps Rhetorik"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt das offene Internet und die freie Meinungsäußerung gegen staatliche Zensur in autoritären Staaten ebenso wie gegen weitreichende Plattformregulierung wie den britischen Online Safety Act.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.theguardian.com/technology/2025/oct/27/people-thought-i-was-a-communist-doing-this-as-a-non-profit-is-wikipedias-jimmy-wales-the-last-decent-tech-baron"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Spricht sich aus libertär-individualrechtlicher Perspektive für offene Grenzen und internationale Freizügigkeit aus.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://en.wikipedia.org/wiki/Jimmy_Wales"
+   },
+   {
+    "index": 2,
+    "topic": "usa_trump",
+    "position": "Kritisiert Donald Trumps Umgang mit Fakten und Institutionen als gefährlich und grenzt sich von einer politischen Anbiederung großer Tech-Konzerne an die Trump-Regierung ab.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.politicshome.com/news/article/wikipedia-v-uk-government-jimmy-wales-warns-political-showdown-online-safety-act"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Befürwortet freie Märkte, freiwillige Kooperation und dezentrale Wissens- und Wirtschaftsordnungen im Sinne Friedrich August von Hayeks gegenüber zentralstaatlicher Bürokratie.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.commonwealmagazine.org/wikipedia-kitsch-knowledge"
+   }
+  ]
+ },
+ {
+  "person": "desiree_schrade",
+  "name": "Désirée Schrade",
+  "identity": "CDU-Politikerin und Juristin (ehem. selbstständige Fachanwältin für Straf- und Familienrecht); seit Mai 2026 Leiterin der Zentralen Ausländerbehörde des Landes Brandenburg (ZABH) in Eisenhüttenstadt; Kreisvorsitzende der CDU Frankfurt (Oder) und Vorsitzende der Stadtverordnetenversammlung Frankfurt (Oder)",
+  "affiliation": "CDU; Kreisvorsitzende CDU Frankfurt (Oder); Vorsitzende der Stadtverordnetenversammlung Frankfurt (Oder) seit Juli 2024; Bundestagskandidatin 2025 (Wahlkreis 63 / Landesliste Platz 6, nicht gewählt); OB-Kandidatin Frankfurt (Oder) 2025 (28,8 %, 3. Platz); seit 1. Mai 2026 Leiterin der Zentralen Ausländerbehörde Brandenburg (ZABH)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: CDU-Kreisvorsitzende in Frankfurt (Oder), Vorsitzende der Stadtverordnetenversammlung, CDU-Bundestagskandidatin 2025 und OB-Kandidatin 2025 (unterstützt von CDU, FDP und Grünen). Auf Abgeordnetenwatch (Feb. 2025) für EU-Bürokratieabbau – für eine eigenständige ki-Einordnung zu dünn. Auch für la fehlen hinreichend trennscharfe eigene programmatische Positionierungen (fordert von der CDU ausdrücklich eine breitere Themenaufstellung über Migration, innere Sicherheit und Wirtschaft hinaus).",
+  "note": "Korrektur R1: Übernahm zum […]. Mai 2026 die Leitung der Zentralen Ausländerbehörde des Landes Brandenburg (ZABH) in Eisenhüttenstadt (zuvor selbstständige Rechtsanwältin; fehlte in R1). Im Sommer 2026 entzog ihr der Kreiswahlleiter wegen angeblichen Hauptwohnsitzverlusts das SVV-Mandat, das Verwaltungsgericht Frankfurt (Oder) hob dies im Eilverfahren als „offensichtlich rechtswidrig“ auf, sodass sie SVV-Vorsitzende blieb. Bei der OB-Wahl am 21.09.2025 erreichte sie 28,8 % (7.056 Stimmen, 3. Platz knapp hinter Strasser 32,4 % und Möller/AfD 30,2 %). Kritisierte im Nov. 2026 im Ronzheimer-Podcast Kanzler Merz scharf („herablassend“, „spöttisch“) wegen mangelnder Strategie gegen die AfD.",
+  "verified": [
+   "CDU-Kreisvorsitz, SVV-Vorsitz (seit 07/2024; Mandatsentzug im Sommer 2026 gerichtlich als rechtswidrig gestoppt) und erfolglose Bundestagskandidatur 2025 (WK 63, Listenplatz 6) über cdu-frankfurt-oder.de, moz.de, lr-online.de und oderwelle.de bestätigt",
+   "OB-Wahlergebnis Frankfurt (Oder) vom 21.09.2025 über brandenburg.de und frankfurt-oder.de bestätigt: 28,8 % (3. Platz, knapp nicht in Stichwahl)",
+   "Korrektur R1: Berufs- und Amtswechsel zur Leiterin der Zentralen Ausländerbehörde Brandenburg (ZABH) zum 01.05.2026 über brandenburg.de, moz.de und tagesspiegel.de verifiziert",
+   "Öffentliche Kritik an Friedrich Merz im Ronzheimer-Podcast (Nov. 2026) und strikte Absage an AfD-Zusammenarbeit über welt.de, t-online.de und oderwelle.de bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Schließt jede Zusammenarbeit oder Duldung durch die AfD strikt aus, wirft Bundes-CDU und Parteichef Friedrich Merz jedoch Strategielosigkeit im Umgang mit dem AfD-Zuspruch im Osten vor.",
+    "quote": "Wenn es eine Zusammenarbeit mit der AfD gibt, bin ich weg",
+    "date": "2026-11",
+    "source": "https://oderwelle.de/podcast/nach-kritik-an-friedrich-merz-desiree-schrade-fordert-grundlegendes-umdenken-in-der-cdu/"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Fordert als CDU-Kreisvorsitzende ein breiteres programmatisches Profil der Union über Migration, innere Sicherheit und Wirtschaft hinaus (u. a. Bildung, Familie und soziale Fragen), um verlorenes Vertrauen an der Basis zurückzugewinnen.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://oderwelle.de/podcast/nach-kritik-an-friedrich-merz-desiree-schrade-fordert-grundlegendes-umdenken-in-der-cdu/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädierte im Bundestagswahlkampf 2025 für Bürokratieabbau insbesondere auf EU-Ebene zur Entlastung von Wirtschaft, Bürgern und Verwaltung.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.abgeordnetenwatch.de/profile/desiree-schrade/fragen-antworten/wo-wuerden-sie-beim-buerokratieabbau-ansetzen-wollen-um-wirtschaft-buerger-und-verwaltung-zu-entlasten"
+   }
+  ]
+ },
+ {
+  "person": "aya_jaff",
+  "name": "Aya Jaff",
+  "identity": "Deutsche Sachbuchautorin („Moneymakers“, „Broligarchie“), Kolumnistin und ehemalige Tech-Gründerin (geb. 1995 im Nordirak).",
+  "affiliation": null,
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "ki […]: Übt in ihrem Buch „Broligarchie“ (2025) und Interviews scharfe Kritik an Tech-Monopolen, extremer Vermögenskonzentration und cyberlibertärer Deregulierung und fordert eine starke staatliche Regulierung von Digitalkonzernen sowie eine höhere Besteuerung Superreicher. la […]: Warnt vor der Aushöhlung demokratischer Grundrechte und Privatsphäre durch datengetriebene Überwachungskonzerne und fordert Transparenz sowie strikte Parlamentsvorbehalte beim Einsatz militärischer KI-Systeme.",
+  "note": "Wandelte sich von einer Börsen- und Startup-Protagonistin („Moneymakers“, 2020) zur profilierten Tech- und Kapitalismuskritikerin („Broligarchie“, 2025). Mangels Parteibindung und angesichts dieses biografischen Wandels bleibt lr auf null.",
+  "verified": [
+   "Autorin von „Moneymakers“ (2020) und „Broligarchie. Die Machtspiele der Tech-Elite und wie sie Fortschritt verhindern“ (Econ, 2025)",
+   "Kritisiert Machtkonzentration und Demokratieumgehung durch US-Tech-Milliardäre",
+   "Gast bei Jung & Naiv #810 (Februar 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert die Offenlegung staatlicher Verträge mit Rüstungs- und Überwachungs-Tech-Firmen sowie ein Verbot autonomer oder KI-gestützter Militäreinsätze ohne Parlamentsbeschluss.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://kontrast.at/tech-konzerne-aya-jaff-interview/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert die Monopol- und Vermögensmacht von Tech-Milliardären („Broligarchie“) und fordert eine strenge staatliche und demokratische Regulierung großer Technologiekonzerne.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.fluter.de/aya-jaff-broligarchie"
+   }
+  ]
+ },
+ {
+  "person": "hans_joachim_watzke",
+  "name": "Hans-Joachim Watzke",
+  "identity": "Unternehmer und Fußballfunktionär (langjähriger BVB-Geschäftsführer, DFL-Aufsichtsratsvorsitzender, DFB-Vizepräsident); enger Vertrauter von Friedrich Merz",
+  "affiliation": "CDU-Mitglied seit 1975; Junge Union seit 1976; keine politischen Ämter",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: laut Wikipedia seit 1975 CDU-Mitglied, lernte Merz in der Jungen Union kennen und gilt als dessen enger Vertrauter; teile nach eigener Aussage viele von Merz' Ansichten (News.de/Wikipedia).",
+  "note": "Keine belegten eigenen Positionen zu Wirtschafts- oder Gesellschaftspolitik gefunden; Befürworter der 50+1-Regel im Fußball. R1 übernommen.",
+  "verified": [
+   "R1-Identität/CDU-Mitgliedschaft seit 1975 bestätigt (Wikipedia)"
+  ],
+  "stances": []
+ },
+ {
+  "person": "bjoern_duphorn",
+  "name": "Björn Duphorn",
+  "identity": "Deutscher Unternehmer aus Leipzig (Björn-Hendrik Duphorn, Geschäftsführer der INUMA GmbH für Messe-/Laden-/Innenausbau sowie der Messeprojekt GmbH) und ehrenamtlicher Vizepräsident des Unternehmerverbandes Sachsen e.V.",
+  "affiliation": "Ehrenamtlicher Vizepräsident des Unternehmerverbandes Sachsen e.V.; keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Kritisiert im Ronzheimer-Podcast (Feb. 2025) aus mittelständischer Unternehmerperspektive übermäßige Bürokratie, hohe Energie- und Personalkosten, kurzfristige politische Eingriffe sowie eine als bürokratisch „aufoktroyiert“ empfundene Umsetzung der Wärmewende und fordert einen wirtschafts- und energiepolitischen Kurswechsel (gleichzeitig Betonung sozialer Nachhaltigkeit und UN-SDGs im eigenen Betrieb). Keine Parteimitgliedschaft oder belastbare Basis für lr/la.",
+  "note": "Korrektur R1: Identität, Unternehmens- und Verbandsfunktion (INUMA GmbH, Messeprojekt GmbH, Vizepräsident UV Sachsen) sowie konkrete wirtschafts- und energiepolitische Aussagen im Ronzheimer-Podcast (Feb. 2025) nachrecherchiert; daher von n.e. auf ki […] (Konfidenz 'niedrig', da schmale Quellenbasis aus Verbandsrolle und einzelnem Interview) geändert.",
+  "verified": [
+   "Identität als Björn-Hendrik Duphorn (Leipzig, Geschäftsführer INUMA GmbH und Messeprojekt GmbH) verifiziert",
+   "Ehrenamt als Vizepräsident des Unternehmerverbandes Sachsen e.V. verifiziert",
+   "Auftritt im Ronzheimer-Podcast (Feb. 2025) zu Wirtschaft, Bürokratie, Wärmewende und AfD in Ostdeutschland verifiziert",
+   "Keine Parteimitgliedschaft gefunden"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Analysiert die Stärke der AfD in Ostdeutschland als Ausdruck von Politikverdrossenheit und wirtschaftlicher Unsicherheit und warnt davor, AfD-Wähler pauschal abzustempeln.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.youtube.com/watch?v=sdPKgNjD0Vg"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Kritisiert die Umsetzung der Wärmewende als bürokratisch aufoktroyiert und ohne verlässliche, bezahlbare Alternativen, was das Vertrauen in politische Prozesse beschädige.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.youtube.com/watch?v=fKjUFtqXxiI"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert übermäßige Bürokratie, hohe Energie- und Personalkosten sowie politische Verunsicherung für den Mittelstand und fordert einen grundlegenden wirtschafts- und energiepolitischen Kurswechsel.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.youtube.com/watch?v=fKjUFtqXxiI"
+   }
+  ]
+ },
+ {
+  "person": "ronen_steinke",
+  "name": "Ronen Steinke",
+  "identity": "Deutscher promovierter Jurist, rechtspolitischer Korrespondent der Süddeutschen Zeitung und Sachbuchautor.",
+  "affiliation": "Süddeutsche Zeitung",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Ronen Steinke ist langjähriger rechtspolitischer Korrespondent der Süddeutschen Zeitung und Autor mehrerer politischer Sachbücher (Wikipedia, Perlentaucher). Er profiliert sich als entschiedener Befürworter eines AfD-Verbotsverfahrens im Sinne einer wehrhaften Demokratie, kritisiert in 'Vor dem Gesetz sind nicht alle gleich' (2022) soziale Ungleichheit und 'Klassenjustiz' zulasten Armer (FES, Perlentaucher), warnt in 'Meinungsfreiheit' vor überzogener Kriminalisierung von Meinungsäußerungen (Wochenblatt) und fordert konsequenteren staatlichen Schutz gegen Antisemitismus (Jüdische Allgemeine).",
+  "note": "Klar dokumentiertes linksliberales, bürgerrechtlich und sozialkritisch geprägtes publizistisches Profil.",
+  "verified": [
+   "Promovierter Jurist und SZ-Korrespondent",
+   "Befürworter eines AfD-Verbotsverfahrens",
+   "Autor von 'Terror gegen Juden', 'Vor dem Gesetz sind nicht alle gleich' und 'Meinungsfreiheit'"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Gehört zu den profiliertesten publizistischen Befürwortern eines AfD-Verbotsverfahrens vor dem Bundesverfassungsgericht zum Schutz der freiheitlich-demokratischen Grundordnung.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=0C3vph14jkU"
+   },
+   {
+    "index": 1,
+    "topic": "buergerrechte",
+    "position": "Plädiert gegen eine übermäßige strafrechtliche Verfolgung und Hausdurchsuchungen bei Internet-Beleidigungen und mahnt Augenmaß zum Schutz der Meinungsfreiheit an.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.wochenblatt.net/konstanz/c-nachrichten/gerichtsurteile-und-strafen-als-gefahr-fuer-die-demokratie_a158919"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Kritisiert staatliches Versagen beim Schutz jüdischen Lebens vor Antisemitismus und differenziert zwischen legitimer Kritik an der israelischen Regierung und Israel-bezogenem Antisemitismus.",
+    "quote": null,
+    "date": "2020",
+    "source": "https://www.juedische-allgemeine.de/unsere-woche/der-staat-und-der-antisemitismus/"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Kritisiert soziale Ungleichheit im Strafrecht ('Klassenjustiz'), insbesondere die Benachteiligung Armer durch Ersatzfreiheitsstrafen und mangelnde Waffengleichheit vor Gericht.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.fes.de/asd/buch-essenz/ronen-steinke-2022-vor-dem-gesetz-sind-nicht-alle-gleich-die-neue-klassenjustiz"
+   }
+  ]
+ },
+ {
+  "person": "jens_van_scherpenberg",
+  "name": "Jens van Scherpenberg",
+  "identity": "Deutscher Historiker, Volkswirt und Politikwissenschaftler (geb. 1946); langjähriger Forscher und ehemaliger Leiter der Forschungsgruppe Amerika der Stiftung Wissenschaft und Politik (SWP), Autor von „Großmachtsucht“ (2026).",
+  "affiliation": "Stiftung Wissenschaft und Politik (SWP, ab 1977; Leiter Forschungsgruppe Amerika 1997–2006); LMU München (Lehrbeauftragter bis 2012); keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "ki",
+   "la"
+  ],
+  "evidence": "Jens van Scherpenberg vertritt in seinem Buch „Großmachtsucht. Deutschland rüstet für die Führung Europas“ (2026) sowie in Interviews eine deutlich kapitalismus- und verteilungskritische Perspektive (ki […]): Er deutet die deutsche Aufrüstung als „maßlose Machtlogik einer kapitalistischen Großmacht“ zur Sicherung von Märkten und Ressourcen für nationales Kapital und kritisiert scharf, dass hohe Rüstungsausgaben zulasten von Sozialleistungen und der Bevölkerung gehen. Auf la ([…]) wendet er sich entschieden gegen „Kriegstüchtigkeitspropaganda“, die Re-Militarisierung der Gesellschaft, eine Rückkehr zur Wehrpflicht sowie staatlich eingefordertes nationales Pathos. Da keine Parteizugehörigkeit oder explizite parteipolitische Selbstverortung vorliegt, bleibt lr null.",
+  "note": "Außen- und sicherheitspolitische Analysen zur transatlantischen Emanzipation Deutschlands und zur EU-Führungsrolle sind als Stances ohne Achsenwert (axis: null) erfasst; in ki und la fließen seine expliziten verteilungs-, kapitalismus- und antimilitaristisch-bürgerrechtlichen Positionierungen ein.",
+  "verified": [
+   "Ab 1977 wissenschaftlicher Mitarbeiter der SWP, 1997–2006 Leiter der SWP-Forschungsgruppe Amerika",
+   "Lehrbeauftragter für Internationale Politische Ökonomie an der LMU München bis 2012",
+   "Autor des im Januar 2026 im Westend Verlag erschienenen Buches „Großmachtsucht. Deutschland rüstet für die Führung Europas“"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Wendet sich gegen eine Re-Militarisierung der Gesellschaft, Diskussionen über die Wiedereinführung der Wehrpflicht sowie staatliche Vereinnahmung durch nationales Pathos.",
+    "quote": "Es ist kein Glück, einem Staat mit Großmachtsucht anzugehören.",
+    "date": "2026-01",
+    "source": "https://www.socialnet.de/rezensionen/34194.php"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Argumentiert, die Bundesregierung nutze den Ukrainekrieg und transatlantische Spannungen als Hebel, um Deutschlands ökonomische Vormachtstellung in Europa in eine militärische Führungsrolle der EU umzuwandeln.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://westendverlag.de/media/e6/cb/66/1770297391/Leseprobe_Scherpenberg_Grossmachtsucht.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert, dass massive deutsche Rüstungsausgaben auf Kosten der Bevölkerung gehen, zu Einschnitten bei Sozialleistungen führen und der globalen Markt- und Ressourcensicherung nationalen Kapitals dienen.",
+    "quote": null,
+    "date": "2026-01",
+    "source": "https://www.nachdenkseiten.de/?p=146189"
+   }
+  ]
+ },
+ {
+  "person": "anne_marie_grossmann",
+  "name": "Anne-Marie Großmann",
+  "identity": "Deutsche Unternehmerin und promovierte Volkswirtin (geb. 1988, Tochter von Jürgen Großmann); Gesellschafterin sowie Vorständin/Chief Development Officer (CDO) der GMH Gruppe (Georgsmarienhütte)",
+  "affiliation": "Mitglied im Bundesvorstand sowie im Ausschuss für Energiepolitik des Wirtschaftsrates der CDU e. V. (eigenständiger, CDU-naher Unternehmerverband); Präsidiumsmitglied des Verbandes der Bahnindustrie in Deutschland (VDB); keine formelle Parteimitgliedschaft dokumentiert",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "ki […]: Fordert im Rahmen ihres Engagements beim Wirtschaftsrat der CDU drastischen Bürokratieabbau, Entlastungen bei Steuern/Abgaben und Reformen der Sozialversicherungen, verlangt zugleich aber ausdrücklich staatliche Eingriffe wie einen subventionierten Industriestrompreis (~40 €/MWh) für energieintensive Betriebe – daher moderat +0.7. lr […]: Mitglied im Bundesvorstand des CDU-nahen Wirtschaftsrates der CDU e. V.; la null (keine gesellschaftspolitischen Belege). Konfidenz niedrig wegen fehlender formeller Parteimitgliedschaft.",
+  "note": "Korrektur R1: Identität eindeutig bestätigt (identity_uncertain von true auf false) und Quellen nachgeholt – es handelt sich um Dr. Anne-Marie Großmann (GMH Gruppe), Gast bei RONZHEIMER. im Mai 2026 ('Diese Politik macht Arbeiter immer wütender' / 'Stahl-Chefin schlägt Alarm'). Zudem Engagement im Bundesvorstand des Wirtschaftsrates der CDU e. V. sowie klare wirtschafts- und standortpolitische Positionen dokumentiert (Wechsel von n.e. zu lr […], ki […]; Konfidenz 'niedrig' wegen fehlender formeller Parteimitgliedschaft, reinen Wirtschaftsfokus und fehlender la-Belege). Blind-Audit-Abgleich: ki von […] auf […] abgesenkt, da die Forderung nach staatlichem Industriestrompreis/Energiepreisdeckel den wirtschaftsliberalen Impuls deutlich dämpft.",
+  "verified": [
+   "Korrektur R1: Identität als Dr. Anne-Marie Großmann (Gesellschafterin und Mitglied der Geschäftsführung / CDO der GMH Gruppe) über RONZHEIMER.-Folge (05/2026), BILD, Manager Magazin und GMH Gruppe eindeutig bestätigt; identity_uncertain auf false gesetzt",
+   "Mitgliedschaft im Bundesvorstand und Ausschuss für Energiepolitik des Wirtschaftsrates der CDU e. V. über wirtschaftsrat.de bestätigt",
+   "Positionen zu Bürokratieabbau, Energiekosten/Industriestrompreis, Netzentgelten sowie Sozialversicherungs- und Lohnzusatzkostenreformen über Wirtschaftsrat, WELT, Manager Magazin und RONZHEIMER. bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "klima_energie",
+    "position": "Kritisiert die international nicht wettbewerbsfähigen Energiepreise für energieintensive Betriebe; fordert eine Entlastung bei Netzentgelten, eine Flankierung der CO2-Bepreisung sowie übergangsweise einen wettbewerbsfähigen Industriestrompreis (~40 €/MWh) für die Transformation zu Green Steel.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.manager-magazin.de/unternehmen/georgsmarienhuette-ein-stahlwerk-zieht-nicht-so-einfach-um-anne-marie-grossmann-im-interview-a-9c6e246f-7ec2-43a4-9a04-06ae277a0baa"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert im Rahmen wirtschaftspolitischer Debatten und des Wirtschaftsrates der CDU die wachsende Belastung durch Sozialabgaben und Lohnzusatzkosten und plädiert für strukturelle Reformen der Sozialversicherungen mit stärkeren Arbeitsanreizen und mehr Eigenverantwortung.",
+    "quote": null,
+    "date": null,
+    "source": "https://table.media/forum/tableforum-regierungsagenda/streitet-euch-aber-mit-stil-und-mut"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fordert eine Rückbesinnung auf marktwirtschaftliche Ordnungspolitik, drastischen Bürokratieabbau, schnellere Genehmigungsverfahren und weniger staatliche Eingriffe für mehr unternehmerische Freiheit.",
+    "quote": null,
+    "date": null,
+    "source": "https://wirtschaftsrat.de/fileadmin/Presse/Publikationen/P25972_Wirtschaftsrat_Bilanz_RZ13_1-low.pdf"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Warnte im Mai 2026 bei RONZHEIMER. vor fortschreitender Deindustrialisierung sowie dem Verlust tausender Industriearbeitsplätze pro Monat und verwies darauf, dass wirtschaftlicher Frust Arbeiter zunehmend in Richtung politischer Ränder wie der AfD treibe.",
+    "quote": null,
+    "date": "2026-05",
+    "source": "https://www.bild.de/politik/inland/stahl-chefin-schlaegt-alarm-diese-politik-macht-arbeiter-immer-wuetender-6a06cc09847da7a92c144c08"
+   }
+  ]
+ },
+ {
+  "person": "andreas_peichl",
+  "name": "Andreas Peichl",
+  "identity": "Ökonom; Leiter des ifo Zentrums für Makroökonomik und Befragungen (auch ifo Zentrum für Finanzwissenschaft) und Professor für Volkswirtschaftslehre (Makroökonomie und Finanzwissenschaft) an der LMU München",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […] (mittel): Vertritt in Studien und öffentlichen Debatten eine pragmatisch-ausgewogene wirtschafts- und finanzpolitische Linie der Mitte. Einerseits plädiert er für stärkere Arbeitsanreize im Bürgergeld (Absenkung hoher Transferentzugsraten, Zusammenlegung von Transferleistungen), eine generationengerechte Rentenreform (Kopplung des Rentenalters an die Lebenserwartung bzw. stärkere private Vorsorge nach skandinavischem Vorbild) und lehnt eine klassische Nettovermögensteuer sowie drastische Erhöhungen des Spitzensteuersatzes ab. Andererseits fordert er eine konsequentere Besteuerung von Kapitaleinkommen und Erbschaften, steuerfinanzierte Grundrenten-Elemente, die Entlastung unterer und mittlerer Einkommen und widerspricht politisch überzogenen Kürzungs- bzw. Einsparversprechen beim Bürgergeld.",
+  "note": "Korrektur R1: In R1 war die Recherche wegen erschöpften Suchbudgets unvollständig; Funktion (ifo/LMU) und konkrete eigene Positionen zu Rente (u. a. im Ronzheimer-Podcast Nov. 2025), Bürgergeld und Steuern wurden nun breit verifiziert und begründen ki […] (mittel). Keine Parteizugehörigkeit und keine Positionierung zu lr oder la.",
+  "verified": [
+   "Korrektur R1: Funktion als Leiter des ifo Zentrums für Makroökonomik und Befragungen sowie Professor für VWL an der LMU München über ifo.de bestätigt",
+   "Rentenpositionen (Kritik an Haltelinie/Demografie-Last für Jüngere, Kopplung Rentenalter / skandinavisches Modell) über Ronzheimer-Folge (Nov. 2025) und ifo.de verifiziert",
+   "Bürgergeld- und Steuerpositionen (Transferentzugsraten, Ablehnung Nettovermögensteuer, konsequentere Kapital-/Erbschaftsbesteuerung, Kritik an unrealistischen Bürgergeld-Einsparversprechen) über ifo.de, Spiegel, Wirtschaftsdienst und t-online belegt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Fordert die Zusammenlegung von Bürgergeld, Wohngeld und Kinderzuschlag sowie niedrigere Transferentzugsraten für stärkere Arbeitsanreize, weist zugleich aber parteipolitische Milliarden-Einsparversprechen beim Bürgergeld als unrealistisch zurück.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.ifo.de/jb2024-3-fragen-andreas-peichl"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert politische Renten-Haltelinien und steigende Bundeszuschüsse zulasten jüngerer Generationen; plädiert für nachhaltige Reformen wie eine Kopplung des Rentenalters an die Lebenserwartung bzw. skandinavische Modelle mit Grundrente und verpflichtender privater Vorsorge.",
+    "quote": null,
+    "date": "2025-11",
+    "source": "https://www.ifo.de/DocDL/sd-2018-22-blum-etal-oekonomenpanel-rente-2018-11-22.pdf"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Lehnt eine klassische Nettovermögensteuer sowie drastische Erhöhungen des Spitzensteuersatzes ab, befürwortet aber eine konsequentere Besteuerung von Kapitaleinkommen und Erbschaften sowie Entlastungen für untere und mittlere Einkommen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2020/heft/3/beitrag/acht-elemente-einer-grundlegenden-reform-des-steuer-und-transfersystems.html"
+   }
+  ]
+ },
+ {
+  "person": "dominik_geppert",
+  "name": "Dominik Geppert",
+  "identity": "Historiker, Professor für Geschichte des 19./20. Jh. an der Universität Potsdam (seit 2018), Präsident der Kommission für Geschichte des Parlamentarismus und der politischen Parteien",
+  "affiliation": "Keine Parteimitgliedschaft gefunden",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: Plädierte 2003 in einem Essay für Reformen nach Vorbild der Thatcher-„Rosskur“ sowie Agenda 2010 und kritisierte 2013 die Euro-Rettungspolitik; aufgrund des Alters der Belege und der primär akademischen Rolle als Zeithistoriker moderat […] (Konfidenz niedrig).",
+  "note": "Mitherausgeber des Jahrbuchs zur Liberalismus-Forschung (Friedrich-Naumann-Stiftung) ist wissenschaftliche Tätigkeit, keine Parteizuordnung. R1 übernommen. Blind-Audit-Abgleich: ki von […] auf […] abgeschwächt, da die Positionen überwiegend aus 2003/2013 stammen und Geppert heute primär als akademischer Historiker auftritt.",
+  "verified": [
+   "R1-Identität bestätigt (Wikipedia)",
+   "R1-ki[…] als niedrige Konfidenz beibehalten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "wirtschaft_markt",
+    "position": "Befürwortete marktorientierte Reformen im Sinne der Agenda 2010/Thatcher'scher Reformkurs",
+    "quote": null,
+    "date": "2003-01",
+    "source": "https://de.wikipedia.org/wiki/Dominik_Geppert"
+   }
+  ]
+ }
+]

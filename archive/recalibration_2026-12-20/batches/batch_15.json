@@ -1,0 +1,461 @@
+[
+ {
+  "person": "ardalan_ibrahim",
+  "name": "Ardalan Ibrahim",
+  "identity": "Deutscher Philosoph, Coach sowie Gründer und Bundesvorsitzender der Kleinpartei „Losdemokratie – Partei für eine starke Bürgerschaft“ (Partei für Losdemokratie).",
+  "affiliation": "Partei für Losdemokratie (Gründer und Bundesvorsitzender)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Tritt als Gründer und Bundesvorsitzender der Partei für Losdemokratie programmatisch für den Ersatz repräsentativer Wahlen durch ausgeloste Bürgergremien (aleatorische Demokratie), den Abbau politischer Elitenherrschaft und eine strikt hierarchie- und machtkritische Organisationskultur ein. lr und ki bleiben null, da die Partei sich ausdrücklich „jenseits von links und rechts“ positioniert und bewusst auf eigene wirtschafts-, steuer- oder sozialpolitische Sachprogramme verzichtet.",
+  "note": "Reines Ein-Themen- bzw. Verfahrensprogramm zur Demokratieerneuerung durch Losverfahren; inhaltliche Sachfragen (Steuern, Sozialstaat, Wirtschaft) sollen nach Parteikonzept ausschließlich von repräsentativ ausgelosten Bürgerräten entschieden werden.",
+  "verified": [
+   "Gründer und Bundesvorsitzender der Partei für Losdemokratie (Losdemokratie – Partei für eine starke Bürgerschaft)",
+   "Plädiert für aleatorische Demokratie (Besetzung politischer Entscheidungsgremien per Los statt Wahl)",
+   "Gast bei Jung & Naiv #850 (September 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert die Einführung einer aleatorischen Demokratie (Losverfahren statt Wahlen), um politische Elitenherrschaft und Machtkonzentration abzubauen und alle Bürger gleichberechtigt einzubinden.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=HVojqYBttw0"
+   },
+   {
+    "index": 1,
+    "topic": "sonstiges",
+    "position": "Lehnt ein klassisches inhaltliches Links-Rechts-Parteiprogramm ab und beschränkt die Parteiarbeit bewusst auf faire demokratische Aushandlungs- und Losverfahren.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.machtlos.net/32-wer-will-was-von-wem-wofuer-wie-warum/"
+   }
+  ]
+ },
+ {
+  "person": "wolfgang_m_schmitt",
+  "name": "Wolfgang M. Schmitt",
+  "identity": "Deutscher Film- und Kulturkritiker, Publizist, Autor und Podcaster (Die Filmanalyse, Wohlstand für Alle, Die Neuen Zwanziger).",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Laut taz, Welt, Tagesspiegel, Berliner Zeitung und Wikipedia vertritt Schmitt ein klar linkes, marxistisch inspiriertes und fundamental kapitalismuskritisches Profil. Er kritisiert Austeritätspolitik, Schuldenbremse sowie Kürzungen im Sozialstaat/Bürgergeld und plädiert für starke Umverteilung und Vermögensbesteuerung; gesellschaftspolitisch wendet er sich gegen Abschottung, Rassismus und Militarisierung ('Zeitenwende'), kritisiert aber auch rein identitätspolitische Debatten zugunsten der Klassenfrage.",
+  "note": "Langjährig und umfassend dokumentierter linker Publizist und Kapitalismuskritiker ohne Parteiamt.",
+  "verified": [
+   "Host von Die Filmanalyse, Wohlstand für Alle und Die Neuen Zwanziger",
+   "Klar kapitalismuskritisches und marxistisch inspiriertes Werk"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Kritisiert Austeritätspolitik, Schuldenbremse und Verschärfungen beim Bürgergeld; fordert starke soziale Sicherungssysteme, Umverteilung sowie Vermögens- und Erbschaftsbesteuerung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.surplusmagazin.de/autoren/wolfgang-schmitt/"
+   },
+   {
+    "index": 1,
+    "topic": "ukraine_russland",
+    "position": "Steht Aufrüstung ('Zeitenwende'), Waffenlieferungen und Militarisierung kritisch gegenüber und vertritt eine anti-militaristische Grundhaltung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://jungle.world/artikel/2025/16/kritik-an-ole-nymoen-antikriegsbuch-alles-jacke-wie-hose"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Fundamentale marxistisch geprägte Kapitalismuskritik; sieht Krisen, Ausbeutung und soziale Ungleichheit als strukturelle Folgen der kapitalistischen Wirtschaftsordnung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://taz.de/Podcaster-ueber-Wohlstand-fuer-alle/!5717757/"
+   }
+  ]
+ },
+ {
+  "person": "judith_scheytt",
+  "name": "Judith Scheytt",
+  "identity": "Deutsche Klima- und Menschenrechtsaktivistin (geb. ca. 2007) aus dem Raum Stuttgart; ehemalige Sprecherin von Fridays for Future Stuttgart und Teilnehmerin der Global Sumud Flotilla nach Gaza (2025).",
+  "affiliation": "Fridays for Future Stuttgart (Orga-Team 2021–ca. 2024, Sprecherin 2022); Global Sumud Flotilla (Teilnehmerin 2025); keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Judith Scheytt vertritt ein klar im links-alternativen, herrschaftskritischen Bewegungsspektrum verankertes Profil (lr […]; Auftritte und Interviews u. a. bei Jacobin und Der Freitag, Kritik an der deutschen FFF-Spitze von links). Auf la ([…]) engagiert sie sich seit Jugendjahren offensiv für Klimaklagen, queere Rechte, Versammlungs- und Meinungsfreiheit, zivilen Ungehorsam sowie palästinensische Menschenrechte bis hin zur Teilnahme an der Gaza-Flotilla im Herbst 2025. Mangels detailliert dokumentierter eigener Steuer-, Sozialstaats- oder Fiskalkonzepte bleibt ki null.",
+  "note": "Im Januar 2025 mit der Besonderen Ehrung des Donnepp-Media-Preises für Medienkritik zur Gaza-Berichterstattung ausgezeichnet, die ihr im Spätsommer 2025 nach Antisemitismus- und Einseitigkeitsvorwürfen (u. a. der Kölnischen Gesellschaft für Christlich-Jüdische Zusammenarbeit) wieder aberkannt wurde und zu Protest-Rückgaben weiterer Preisträger führte.",
+  "verified": [
+   "2021–2024 im Stuttgarter Organisationsteam von Fridays for Future aktiv (2022 Sprecherin) sowie Mitklägerin einer Klimaklage gegen das Land Baden-Württemberg (2021)",
+   "Auszeichnung mit der Besonderen Ehrung des Donnepp-Media-Preises Anfang 2025 und anschließende Aberkennung im Spätsommer 2025 nach Kontroverse um ihre Gaza-Posts",
+   "Teilnahme an der Global Sumud Flotilla im September/Oktober 2025, kurzzeitige Inhaftierung durch Israel und Abschiebung nach Deutschland"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verteidigt zivilen Ungehorsam in Klima- und Menschenrechtsbewegungen und kritisiert die Aberkennung ihres Donnepp-Media-Preises als Unterdrückung palästinasolidarischer Medienkritik.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.spiegel.de/kultur/grimme-regisseure-lehnen-online-preis-wegen-fall-um-judith-scheytt-ab-a-0b2799ad-bcf0-47ed-a70e-1aeaeff3d06f"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Wirft Israel im Gazakrieg Völkermord und Apartheid sowie der Bundesregierung und deutschen Leitmedien Doppelmoral vor und beteiligte sich im Herbst 2025 an der Global Sumud Flotilla zur Durchbrechung der Seeblockade.",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://jacobin.de/sumud-flotilla-gaza-judith-scheytt-israel-palaestina-genozid-idf/"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Engagierte sich bei Fridays for Future Stuttgart, verklagte 2021 das Land Baden-Württemberg auf ein schärferes Landesklimagesetz und verband Klimaschutz später mit antikolonialer Klimagerechtigkeitskritik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.stuttgarter-nachrichten.de/thema/fridays-for-future/"
+   }
+  ]
+ },
+ {
+  "person": "karl_theodor_zu_guttenberg",
+  "name": "Karl-Theodor zu Guttenberg",
+  "identity": "CSU-Politiker (ohne Amt), Ex-Bundesverteidigungsminister (2009–2011) und Ex-Bundeswirtschaftsminister (2009); heute Unternehmer, Berater, Publizist und Podcaster ('Gysi gegen Guttenberg')",
+  "affiliation": "CSU-Mitglied (weiterhin bestätigt 2025/2026); CSU-Generalsekretär 2008–2009; MdB 2002–2011; seit März 2011 ohne politische Ämter",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Weiterhin CSU-Mitglied und ehemaliger CSU-Generalsekretär sowie Bundesminister (2009–2011) mit bürgerlich-konservativem, klar pro-transatlantischem Profil. ki […]: Marktwirtschaftlich-ordnungspolitisches Profil aus der Ministerzeit (2009 Ablehnung von Staatshilfen für Opel/Arcandor, Befürwortung von Steuersenkungen, Skepsis gegenüber Mindestlöhnen). Gesellschaftspolitisch (Migration, innere Sicherheit) äußert er sich 2025/2026 kaum eigenständig, daher la null; Konfidenz mittel wegen älterer Wirtschaftspolitik-Belege und fehlendem aktuellem Mandat.",
+  "note": "Alle R1-Angaben (CSU-Mitgliedschaft, Ablehnung eines Aufweichens der AfD-Brandmauer im Okt. 2025, Befürwortung einer Wiedereinführung der Wehrpflicht 2025) bestätigt und um aktuelle 2025/2026-Positionen zu Donald Trump, NATO und Ukraine ergänzt. Profiliert sich 2025/2026 primär als transatlantischer und geopolitischer Kommentator (u. a. im Podcast 'Gysi gegen Guttenberg'). Frühere Lobbyarbeit u. a. für Wirecard (2016–2020) bleibt umstritten.",
+  "verified": [
+   "Fortbestehende CSU-Mitgliedschaft 2025/2026 bestätigt",
+   "Positionierung Okt. 2025 gegen Aufweichung der AfD-Brandmauer bei gleichzeitiger inhaltlicher Konfrontation bestätigt",
+   "Befürwortung einer Wiedereinführung der Wehrpflicht 2025/2026 bestätigt",
+   "Aktuelle 2025/2026-Kritik an Donald Trump sowie entschiedene Ukraine-Unterstützung verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Spricht sich im Oktober 2025 strikt gegen ein Aufweichen der Brandmauer bzw. des Unvereinbarkeitsbeschlusses zur AfD aus, solange Extremisten geduldet werden; fordert aber furchtlose inhaltliche Konfrontation statt bloßen Boykotts.",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.t-online.de/nachrichten/deutschland/id_100962786/guttenberg-an-keiner-stelle-fuer-aufweichen-der-brandmauer-.html"
+   },
+   {
+    "index": 1,
+    "topic": "nato_bundeswehr",
+    "position": "Befürwortet 2025/2026 angesichts der veränderten Bedrohungslage eine Wiedereinführung der allgemeinen Wehrpflicht, obwohl er diese 2011 als Verteidigungsminister ausgesetzt hatte.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-guttenberg-koalition-wehrpflicht-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Lehnt einen erzwungenen Diktatfrieden ab, warnt davor, die Ukraine 'zum Fraß vorzuwerfen', und fordert, dass Europa die militärische und finanzielle Ukraine-Hilfe notfalls weitgehend allein schultert.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.thepioneer.de/originals/others/articles/karl-theodor-zu-guttenberg-sargnagel-in-westliche-werteordnung-gerammt"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Kritisiert Donald Trumps Angriffe auf die NATO und Verbündete scharf (u. a. Trumps Rhetorik zu NATO-Veteranen/Afghanistan) und mahnt Europa zu deutlich mehr sicherheitspolitischer Eigenverantwortung.",
+    "quote": "groteske Verdrehung der Tatsachen",
+    "date": "2025",
+    "source": "https://www.focus.de/politik/ausland/die-ukraine-putin-zum-frass-vorwerfen-zu-guttenberg-erklaert-was-dann-passiert_69e41ada-ed86-44ad-b478-5bd75e97c354.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Vertrat als Wirtschaftsminister 2009 marktwirtschaftliche Positionen (Ablehnung von Staatshilfen für Opel und Arcandor, Befürwortung von Steuersenkungen, Skepsis gegenüber Mindestlöhnen).",
+    "quote": null,
+    "date": "2009",
+    "source": "https://de.wikipedia.org/wiki/Karl-Theodor_zu_Guttenberg"
+   }
+  ]
+ },
+ {
+  "person": "kimberle_crenshaw",
+  "name": "Kimberlé Crenshaw",
+  "identity": "US-amerikanische Rechtswissenschaftlerin und Bürgerrechtlerin, Professorin an der UCLA und der Columbia Law School sowie Mitbegründerin der Critical Race Theory",
+  "affiliation": "Columbia Law School & UCLA School of Law (Professorin für Rechtswissenschaft); African American Policy Forum – AAPF (Mitgründerin und Executive Director, seit 1996)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Kimberlé Crenshaw zählt als Begründerin des Konzepts der Intersektionalität (1989), Mitbegründerin der Critical Race Theory und Leiterin des African American Policy Forum zu den prägenden Stimmen der progressiven US-Linken (lr […]). Auf la ([…]) kämpft sie seit Jahrzehnten für Bürger- und Minderheitenrechte, gegen rassistische und geschlechtsspezifische Polizeigewalt (#SayHerName), gegen die „school-to-prison pipeline“ sowie gegen rechte Zensur-, Anti-DEI- und „Project 2025“-Vorstöße. Auf ki ([…]) kritisiert sie strukturelle sozioökonomische Ungleichheit und neoliberale „Colorblindness“, die materielle Benachteiligungen entlang von Klasse, Race und Geschlecht zementiert, und fordert aktive staatliche Gleichstellungs- und Sozialpolitik.",
+  "note": "Verortung im US-amerikanischen Spektrum deutlich links der demokratischen Parteimitte; der Schwerpunkt ihres Werks liegt auf Antidiskriminierungsrecht, Bürgerrechten und struktureller Gleichstellung.",
+  "verified": [
+   "Professorin für Rechtswissenschaft an der UCLA School of Law und der Columbia Law School",
+   "Prägte 1989 den Begriff „Intersectionality“ und ist Mitbegründerin der Critical Race Theory",
+   "Mitgründerin des African American Policy Forum (1996), Initiatorin der #SayHerName-Kampagne (2015) und Gast bei Jung & Naiv #830 (Juni 2026)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kämpft mit dem African American Policy Forum und der Kampagne #SayHerName gegen Polizeigewalt, strukturellen Rassismus im Justizsystem und die Demontage der Bürgerrechtsgesetzgebung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.aclu.org/bios/kimberle-crenshaw"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Verteidigt Critical Race Theory, intersektionale Gleichstellungspolitik und Lehrfreiheit gegen Buchverbote und Anti-DEI-Gesetze der US-Rechten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.theguardian.com/us-news/2023/mar/04/critical-race-theory-kimberle-crenshaw-segregation-us-democracy"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Analysiert ökonomische Ungleichheit intersektional an der Schnittstelle von Klasse, Race und Geschlecht und fordert aktive öffentliche Sozial- und Gleichstellungspolitik statt marktförmiger „Colorblindness“.",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.law.columbia.edu/news/archive/kimberle-crenshaw-intersectionality-more-two-decades-later"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Warnt vor Trumps Regierungsagenda und „Project 2025“ als systematischem autoritärem Angriff auf die nach 1964 geschaffene Bürgerrechtsinfrastruktur und die multirassische Demokratie in den USA.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://capitalbnews.org/crenshaw-interview-project-2025/"
+   }
+  ]
+ },
+ {
+  "person": "joerg_sartor",
+  "name": "Jörg Sartor",
+  "identity": "Langjähriger Vorsitzender/Leiter der Essener Tafel (über 20 Jahre, Abschied im Mai 2026) und ehemaliger Bergmann; Träger des NRW-Verdienstordens (August 2025); Autor von \"Schicht im Schacht\" (2019)",
+  "affiliation": "Parteilos; stammt aus einer sozialdemokratischen Arbeiterfamilie und war laut Medienberichten in seiner Jugend SPD-Mitglied bzw. langjähriger SPD-Wähler, brach jedoch im März 2018 öffentlich mit der SPD; lehnt die AfD ab",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: verhängte Anfang 2018 als Chef der Essener Tafel einen vorübergehenden Aufnahmestopp für Neukunden ohne deutschen Pass und kritisiert seither in seinem Buch 'Schicht im Schacht' (2019) sowie in Interviews (WELT, Cicero, BILD, 2018–2025) eine aus seiner Sicht ungesteuerte Zuwanderung, fehlende Belastungsgrenzen und gescheiterte Integration im Ruhrgebiet (\"Wir schaffen das – Ja, aber nicht so\"). Zu lr (nach Bruch mit der SPD bei gleichzeitiger Ablehnung der AfD) und ki (Bürgergeld-Kritik aus Arbeitsethik/Praxissicht eines Tafel-Leiters, aber kein wirtschaftsliberales Gesamtprogramm) keine belastbare Einordnung.",
+  "note": "Korrektur R1: R1 hatte Sartor wegen erschöpften Suchbudgets ohne Quellen als n.e. geführt. Nachrecherche belegt seine Rolle (Abschied von der Essener Tafel im Mai 2026, NRW-Verdienstorden Aug. 2025) sowie eine konsistente ordnungs- und migrationskritische Positionierung seit 2018; aufgrund des zivilgesellschaftlichen Praxis-/Ein-Themen-Fokus wird nur la ([…]) mit Konfidenz 'niedrig' vergeben.",
+  "verified": [
+   "Über 20-jährige Leitung der Essener Tafel, Abschied im Mai 2026 und NRW-Verdienstorden (August 2025) bestätigt",
+   "Temporärer Aufnahmestopp für Neukunden ohne deutschen Pass (Jan.–Apr. 2018) und öffentlicher Bruch mit der SPD (März 2018) bestätigt",
+   "Buch 'Schicht im Schacht' (2019), Kritik an Integrationspolitik und Bürgergeld sowie Ablehnung der AfD (inkl. Ronzheimer-Podcast Sept. 2025) über WELT, Cicero, BILD und t-online belegt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Erklärt die Abwanderung traditioneller SPD-Wähler zur AfD mit Frust über die etablierte Politik, lehnt die AfD persönlich jedoch ausdrücklich ab.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.bild.de/politik/inland/essener-tafel-chef-vor-nrw-wahl-viele-spd-waehler-waehlen-aus-frust-afd-68c43d11f313976149c6d99b"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Verhängte 2018 als Tafel-Leiter vorübergehend einen Aufnahmestopp für Neukunden ohne deutschen Pass und kritisiert seither ungesteuerte Zuwanderung sowie aus seiner Sicht gescheiterte Integration im Ruhrgebiet.",
+    "quote": "Ja, aber nicht so.",
+    "date": "2019",
+    "source": "https://www.welt.de/politik/deutschland/article200080190/Tafel-Chef-Joerg-Sartor-Wir-schaffen-das-Ja-aber-nicht-so.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert das Bürgergeld als ungerecht gegenüber arbeitenden Geringverdienern und fordert stärkere Arbeitsanreize nach dem Prinzip 'Fordern und Fördern' bis hin zu gemeinnütziger Pflichtarbeit.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.bild.de/politik/inland/essener-tafel-chef-vor-nrw-wahl-viele-spd-waehler-waehlen-aus-frust-afd-68c43d11f313976149c6d99b"
+   }
+  ]
+ },
+ {
+  "person": "danial_ilkhanipour",
+  "name": "Danial Ilkhanipour",
+  "identity": "SPD-Abgeordneter der Hamburgischen Bürgerschaft (seit März 2015, wiedergewählt März 2025), Fachsprecher für Europa sowie Migration, Integration und Geflüchtete; Mitglied im Europäischen Ausschuss der Regionen; deutsch-iranischer Herkunft",
+  "affiliation": "SPD (seit 1998); MdHB seit März 2015 (wiedergewählt März 2025 für 2025–2029); Fachsprecher für Europa sowie Migration, Integration und Geflüchtete der SPD-Bürgerschaftsfraktion; Mitglied im Europäischen Ausschuss der Regionen seit 2020; Juso-Landesvorsitzender Hamburg 2007–2009; Mitgründer/Sprecher 'Kreis Liberaler Sozialdemokraten' Hamburg (2011); EU-Kandidatur 2024 (Listenplatz 44)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger, pragmatisch-reformerischer Hamburger SPD-Politiker (Parteimitglied seit 1998, ehem. Juso-Landesvorsitzender Hamburg, Mitgründer 'Kreis Liberaler Sozialdemokraten', MdHB seit 2015, wiedergewählt 2025). la […]: Vertritt als migrations- und integrationspolitischer Sprecher der Hamburger SPD-Fraktion eine klar bürgerrechts- und integrationsorientierte Linie – wandte sich 2023 gegen den CDU/Merz-Vorstoß zum Staatsbürgerschaftsentzug für Doppelstaatler ('Angriff auf die Gleichheit', t-online) und warnte vor einer polarisierten, wirtschaftsschädlichen Abschottungsrhetorik in der Migrationsdebatte (WELT). Zu Wirtschaftspolitik (ki) keine belastbaren neueren Eigenpositionen (Mitgründung des 'Kreises Liberaler Sozialdemokraten' 2011 reicht allein nicht). ip […] (Konfidenz mittel): Er befürwortet gezielte militärische Hilfe gegen das iranische Regime und sieht laut Hamburger Tagesjournal den US-israelischen Angriff von 2026 positiv. Das Regime statt Israel benennt er als eigentlichen Aggressor, die Gleichsetzung Irans mit Gaza lehnt er ab, und er verweist auf die Finanzierung von Hamas, Hisbollah und Huthi. Sein Schwerpunkt ist jedoch die Befreiung Irans; eigene ausführliche Aussagen zu Gaza, Westjordanland oder Zweistaatenlösung wurden nicht gefunden.",
+  "note": "R1-Angaben bestätigt und aktualisiert: Bei der Bürgerschaftswahl im März 2025 erneut in die Hamburgische Bürgerschaft gewählt (2025–2029); dort Fachsprecher der SPD-Fraktion für Europa sowie Migration, Integration und Geflüchtete. Außenpolitisch engagiert gegen das autoritäre iranische Regime (u. a. Forderung nach EU-Terrorlistung der Revolutionsgarden; fließt als rein außenpolitische Position nicht in Achsen ein). Korrektur R1: Laut Wikipedia in Elmshorn geboren und als Kind iranischer Einwanderer in Hamburg-Stellingen aufgewachsen (nicht im Iran geboren, wie die Folgenbeschreibung nahelegen könnte). Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Keine israelkritischen Aussagen gefunden. Einschränkend: Er lehnt einen Flächenkrieg ab und betont zivile Opfer; die Motivation ist primär iranisch-oppositionell, nicht israelpolitisch. Sein WELT-Beitrag vom 28.10.2023 war nicht abrufbar, der Bürgerschaftsantrag zur Solidarität mit Israel (2023) ebenfalls nicht.",
+  "verified": [
+   "R1-Angabe SPD-MdHB (wiedergewählt März 2025) und Fachsprecher-Rollen (Europa sowie Migration, Integration und Geflüchtete) bestätigt (Hamburgische Bürgerschaft, Wikipedia, Abgeordnetenwatch)",
+   "R1-Angabe 'Kreis Liberaler Sozialdemokraten' (2011) bestätigt (Wikipedia, WELT)",
+   "R1-Angabe zur Kritik am CDU-Vorstoß zu Doppelstaatlern (2023) und Iran-Engagement bestätigt; Geburtsort Elmshorn präzisiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Lehnt den CDU/Merz-Vorstoß ab, Doppelstaatlern bei antisemitischen Straftaten die deutsche Staatsbürgerschaft zu entziehen, und warnt vor Bürgern 'zweiter Klasse' und einem Angriff auf die Gleichheit",
+    "quote": null,
+    "date": "2023",
+    "source": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_100284330/spd-politiker-ilkhanipour-warnt-vor-merz-cdu-vorstoss-gegen-antisemitismus.html"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Verurteilt die Gewalt des autoritären iranischen Regimes gegen Demonstrierende scharf, unterstützt die iranische Freiheitsbewegung und fordert harte EU-Sanktionen einschließlich der Einstufung der Revolutionsgarden als Terrororganisation",
+    "quote": null,
+    "date": null,
+    "source": "https://elnet-deutschland.de/themen/politik/proteste-repression-parlamentarisches-fruehstueck-iran/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Warnt vor einer 'dramatischen Abwärtsspirale' für Wirtschaftsstandort und Gesundheitssystem durch eine verfehlte, polarisierte Migrationsdebatte und plädiert für pragmatische Integration und Offenheit für qualifizierte Zuwanderung",
+    "quote": "dramatischen Abwärtsspirale",
+    "date": null,
+    "source": "https://www.welt.de/regionales/hamburg/article255488192/Wahlkampf-Debatte-ueber-Migration-Ein-Totalversagen-der-Linken-wie-Rechten.html"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Für die Mehrheit der Iraner sei nicht Israel, sondern das Regime um Khamenei der eigentliche Aggressor; die Gleichsetzung mit Gaza sei falsch (indirekte Wiedergabe).",
+    "quote": null,
+    "date": "2025-06-27",
+    "source": "https://naffo.de/iran-und-israel-im-krieg-wie-weiter/"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "Er wünscht sich US-Militärhilfe in Form von Cyberattacken oder gezielten Schlägen gegen Regimekräfte, ähnlich wie im 12-Tage-Krieg.",
+    "quote": null,
+    "date": "2026-02-12",
+    "source": "https://taz.de/SPD-Politiker-zum-Schah-Sohn/!6153620"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er sieht die 'kriegerische Aktion' gegen Iran laut Hamburger Tagesjournal positiv.",
+    "quote": null,
+    "date": "2026-03-03",
+    "source": "https://tagesjournal.de/hamburg-und-der-krieg-kurzer-olaf-darf-wachsen-zeugen-mit-flugverbot-eisbaer-rasputin-ist-da/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "In einem Gastbeitrag argumentiert er, der Wegfall der iranischen Finanzierung von Hamas, Hisbollah und Huthi würde die Region stabilisieren; Krieg schade aber immer Unschuldigen.",
+    "quote": null,
+    "date": "2026-03-03",
+    "source": "https://au.news.yahoo.com/europe-must-prepare-now-tehran-104119949.html"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Er wirft dem Regime vor, Verhandlungen nur zum Zeitgewinn zu nutzen, um die Bombe zu bauen und Israel zu vernichten.",
+    "quote": null,
+    "date": "2026-09-04",
+    "source": "https://www.t-online.de/nachrichten/ausland/krisen/id_101417388/iran-krieg-machtkampf-spaltet-regime-experte-sieht-risse-im-system.html"
+   }
+  ]
+ },
+ {
+  "person": "omer_bartov",
+  "name": "Omer Bartov",
+  "identity": "Israelisch-US-amerikanischer Historiker (Holocaust- und Genozidforschung), Professor an der Brown University",
+  "affiliation": "Brown University (Samuel Pisar Professor of Holocaust and Genocide Studies, seit 2000)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Bartov äußert als ausgewiesener Genozidforscher starke menschen- und völkerrechtsbasierte Kritik an Israels Kriegsführung in Gaza, bezeichnete sie als Genozid/ethnische Säuberung und fordert Rechenschaft/Schutz von Zivilisten; das belegt eine universalistisch-bürgerrechtliche Normorientierung. lr/ki: keine belastbare Einordnung in nationales Parteienspektrum oder zu Wirtschafts-/Sozialordnung jenseits des Konflikt- und Rechtsrahmens; daher null.",
+  "note": "Primär als Wissenschaftler/Historiker mit normativen menschen- und völkerrechtlichen Positionen zum Israel-Gaza-Krieg eingeordnet; keine Partei-/Wirtschaftsachsen.",
+  "verified": [
+   "Israelisch-US-amerikanischer Historiker, Brown University (Holocaust and Genocide Studies)",
+   "Autor zahlreicher Werke zu Holocaust, Gewalt und Genozid",
+   "Öffentliche Stellungnahmen 2023–2025, die Israels Vorgehen in Gaza als Genozid einordnen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "israel_nahost",
+    "position": "Bewertet Israels Kriegsführung in Gaza als völkerrechtswidrige, genozidale Gewalt gegen Zivilist*innen und fordert internationale rechtliche und politische Konsequenzen.",
+    "quote": null,
+    "date": "2024-2025",
+    "source": "https://en.wikipedia.org/wiki/Omer_Bartov"
+   }
+  ]
+ },
+ {
+  "person": "hasnain_kazim",
+  "name": "Hasnain Kazim",
+  "identity": "Journalist, Buchautor und SPIEGEL-Kolumnist ('Post von Kazim'), langjähriger SPIEGEL-Auslandskorrespondent (u.a. Islamabad, Istanbul, Wien), seit Ende 2019 freier Autor",
+  "affiliation": "1998 FDP-Kandidat bei der Landtagswahl Niedersachsen (Wahlkreis 70; […] % Erststimmen), zwei Monate später Austritt aus der FDP; seither parteilos",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Langjähriges, konsistent dokumentiertes Engagement gegen Rassismus und Rechtspopulismus sowie für Pluralismus und demokratische Streitkultur (u.a. Leseshow 'Hate Poetry', 'Schule ohne Rassismus', Bücher 'Grünkohl und Curry' 2009, 'Auf sie mit Gebrüll!' 2020, 'Deutschlandtour' 2024); plädiert in seiner SPIEGEL-Kolumne (09/2026) für eine pragmatische Migrationspolitik ohne Generalverdacht gegen Bevölkerungsgruppen sowie für inhaltliche Auseinandersetzung statt AfD-Verbot. Keine belastbare wirtschafts-/sozialpolitische oder aktuelle parteipolitische Verortung (FDP-Austritt 1998).",
+  "note": "Lehnt sowohl bei Maybrit Illner (2024) als auch in seiner SPIEGEL-Kolumne (09/2026) ein AfD-Verbotsverfahren ab, da es Rechtsextremismus nicht stoppe. Übte im Ronzheimer-Podcast (09/2024) Selbstkritik an der Medienberichterstattung seit der Flüchtlingskrise 2015. Frühere Medienkontroversen: Ostdeutschland-Kommentar 2017, Tweet über Russlanddeutsche 2020 (entschuldigt); 'Tichys Einblick' bezeichnete ihn als 'radikalste Stimme' (Fremdeinschätzung eines rechten Mediums).",
+  "verified": [
+   "FDP-Kandidatur 1998 (Wahlkreis 70, […] % Erststimmen) und Austritt zwei Monate später über Wikipedia verifiziert",
+   "SPIEGEL-Kolumne 'Post von Kazim' (11.09.2026) zu AfD-Verbot und Migrationspolitik verifiziert",
+   "Buch 'Deutschlandtour' und Ronzheimer-Podcast-Auftritt (09/2024) zur Medienkritik seit 2015 verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt ein AfD-Verbotsverfahren und eine pauschale Anti-AfD-Koalition ab; fordert stattdessen mutige Sachpolitik und direkte argumentative Auseinandersetzung mit der AfD.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-im-aufwind-warum-ein-parteiverbot-den-rechtsextremismus-nicht-stoppt-meinung-a-f29710f9-587d-4a7f-93a7-ddb0fa8be9b5"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Engagiert sich langjährig gegen Rassismus und Hass im Netz sowie für eine offene, pluralistische Streitkultur (u.a. 'Hate Poetry', 'Schule ohne Rassismus', Buch 'Auf sie mit Gebrüll!').",
+    "quote": null,
+    "date": "2020",
+    "source": "https://de.wikipedia.org/wiki/Hasnain_Kazim"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Plädiert für eine sachliche, pragmatische Migrationspolitik, die Migration weder romantisiert noch pauschal für alle Probleme verantwortlich macht; fordert konsequente Kriminalitätsbekämpfung ohne Generalverdacht gegen ganze Bevölkerungsgruppen.",
+    "quote": "ohne ganze Bevölkerungsgruppen unter Generalverdacht zu stellen",
+    "date": "2026-09",
+    "source": "https://www.spiegel.de/politik/deutschland/afd-im-aufwind-warum-ein-parteiverbot-den-rechtsextremismus-nicht-stoppt-meinung-a-f29710f9-587d-4a7f-93a7-ddb0fa8be9b5"
+   },
+   {
+    "index": 3,
+    "topic": "sonstiges",
+    "position": "Übte im Ronzheimer-Podcast Selbstkritik an der deutschen Medienberichterstattung während der Flüchtlingskrise ab 2015, die teils nicht kritisch und differenziert genug gewesen sei.",
+    "quote": null,
+    "date": "2024-09",
+    "source": "https://www.youtube.com/watch?v=RhAr0M1Wji4"
+   }
+  ]
+ },
+ {
+  "person": "pascal_reddig",
+  "name": "Pascal Reddig",
+  "identity": "CDU-Bundestagsabgeordneter, Vorsitzender der Jungen Gruppe der Unionsfraktion, Mitglied der Rentenkommission",
+  "affiliation": "CDU; MdB seit 2021; Vorsitzender Junge Gruppe (Union) seit 2025",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: CDU-Bundestagsabgeordneter. ki […]: lehnte 2025 das Rentenpaket der Koalition als zu teuer und 'nicht zustimmungsfähig' ab, fordert Abschaffung der Rente mit 63 und mehr Generationengerechtigkeit/Ausgabendisziplin (ZDF 2025).",
+  "note": "Keine belegten Aussagen zu Migration/innerer Sicherheit gefunden, daher la null. R[…] übernommen.",
+  "verified": [
+   "R1-Identität/Ämter bestätigt",
+   "R1-lr[…]/ki[…] durch Rentenpaket-Kritik bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "sozialstaat",
+    "position": "Lehnt das Rentenpaket als zu teuer ab und fordert Abschaffung der Rente mit 63 sowie mehr Generationengerechtigkeit",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.zdfheute.de/politik/deutschland/rente-reform-union-junge-gruppe-kritik-100.html"
+   }
+  ]
+ }
+]

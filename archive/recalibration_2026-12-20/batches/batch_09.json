@@ -1,0 +1,492 @@
+[
+ {
+  "person": "julian_reichelt",
+  "name": "Julian Reichelt",
+  "identity": "Deutscher Journalist, ehemaliger Chefredakteur der Bild-Zeitung (2017–2021) und Chefredakteur des Online-Portals NIUS",
+  "affiliation": "NIUS (Chefredakteur)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Julian Reichelt prägt als Chefredakteur von NIUS und Host von „Achtung, Reichelt!“ das rechtskonservative bis rechtspopulistische Medienspektrum in Deutschland (u. a. Spiegel, Tagesspiegel, Übermedien). Er verfolgt eine scharf migrationskritische, anti-woke und ÖRR-feindliche Linie, greift die Brandmauer der Union zur AfD an (bei formaler Abgrenzung von den extremsten Teilen), vertritt eine marktorientierte, steuer-, regulierungs- und klimapolitikkritische Wirtschaftsagenda und positioniert sich außenpolitisch dezidiert pro-israelisch.",
+  "note": "Stark rechtskonservatives bis rechtspopulistisches Profil mit ausgeprägter Marktorientierung und restriktiver Migrations-/Ordnungspolitik; außenpolitisch klar pro-israelisch und westlich-wehrhaft.",
+  "verified": [
+   "Chefredakteur von NIUS, zuvor Bild-Chefredakteur",
+   "Mediale Einordnung im rechtskonservativen bis rechtspopulistischen Spektrum",
+   "Scharfe Kritik an Migration, Energiewende, NGOs, ÖRR und der Brandmauer zur AfD",
+   "Prononciert pro-israelische Haltung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Übt Druck auf die Union aus, die Brandmauer zur AfD einzureißen, bei formaler Abgrenzung von den radikalsten Teilen der Partei.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.tagesspiegel.de/politik/projekt-schwarz-blau-wer-in-der-union-die-brandmauer-einsturzen-lassen-will-14351117.html"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Führt regelmäßige Kampagnen gegen Woke-Kultur, Minderheitenpolitik (insbesondere Trans-Themen) und den öffentlich-rechtlichen Rundfunk.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/wirtschaft/julian-reichelt-nius-hetze-gegen-minderheiten-und-das-geld-des-multimillionaers-a-39397baf-018d-487d-84b4-207078b431b0"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Positioniert sich prononciert pro-israelisch und betont die Wehrhaftigkeit für jüdisches Leben.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://nius.de/nius-live/reichelt-wehrhaftigkeit-fuer-juedisches-leben-ist-unendlich-wichtiger-als-gedenken"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Fährt eine scharf migrationskritische Linie und prangert illegale Zuwanderung sowie Belastungen von Sicherheit und Sozialsystemen an.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.spiegel.de/wirtschaft/julian-reichelt-nius-hetze-gegen-minderheiten-und-das-geld-des-multimillionaers-a-39397baf-018d-487d-84b4-207078b431b0"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Vertritt einen marktorientierten Kurs gegen hohe Steuern, staatliche Regulierung, NGO-Subventionen und ökologische Transformation.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.gew-hessen.de/bildungsbereich/politische-bildung/details/die-rechte-meinungsmache-von-nius"
+   }
+  ]
+ },
+ {
+  "person": "stefan_homburg",
+  "name": "Stefan Homburg",
+  "identity": "Emeritierter Finanzwissenschaftler (ehem. Leibniz Universität Hannover), Publizist und von der AfD benannter Sachverständiger in der Corona-Enquete-Kommission des Bundestags",
+  "affiliation": "parteilos (Sachverständiger der AfD-Fraktion in der Corona-Enquete-Kommission)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Formal parteilos, wurde im September 2025 von der AfD-Fraktion als Sachverständiger in die Corona-Enquete-Kommission des Bundestags berufen und trat zuvor auf Corona-Demonstrationen auf. Vertritt seit der Eurokrise streng finanz- und wirtschaftsliberale Positionen (Schuldenbremse, Euro-Kritik, Sozialstaatsreformen, Ablehnung staatlicher Interventionen) sowie Skepsis gegenüber Klimaschutzregulierungen.",
+  "note": "Auf der Gesellschafts-/Bürgerrechtsachse (la) widersprüchliches Profil zwischen scharfer Grundrechtskritik an Corona-Lockdowns und nationalkonservativer/AfD-naher Systemkritik; la daher null.",
+  "verified": [
+   "Emeritierter Professor für Öffentliche Finanzen (Leibniz Universität Hannover)",
+   "AfD-benannter Sachverständiger in der Bundestags-Enquete-Kommission zu Corona (2025/2026)",
+   "Langjähriger Euro-, Schulden- und Corona-Maßnahmen-Kritiker"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Ließ sich im September 2025 von der AfD-Fraktion als Sachverständiger in die Corona-Enquete-Kommission des Bundestags berufen.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.thepioneer.de/originals/others/articles/corona-enquete-kommission-teilnehmerliste-steht-fest"
+   },
+   {
+    "index": 1,
+    "topic": "eu_integration",
+    "position": "Langjähriger scharfer Kritiker des Euro-Systems, des ESM und der EZB-Anleihekäufe.",
+    "quote": null,
+    "date": "2012-01",
+    "source": "https://www.tagesspiegel.de/wirtschaft/der-euro-wird-scheitern-6673882.html"
+   },
+   {
+    "index": 2,
+    "topic": "klima_energie",
+    "position": "Äußert sich skeptisch gegenüber dem wissenschaftlichen Konsens zum menschengemachten Klimawandel und lehnt klimapolitische Regulierungen als wirtschaftsfeindlich ab.",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://de.wikipedia.org/wiki/Stefan_Homburg"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Fordert strikte Einhaltung der Schuldenbremse, kritisiert verdeckte Bundeszuschüsse an Sozialversicherungen und hohe Staatsverschuldung.",
+    "quote": null,
+    "date": "2025-10",
+    "source": "https://www.bundestag.de/resource/blob/1223328/Prof-Dr-Stefan-Homburg.pdf"
+   }
+  ]
+ },
+ {
+  "person": "christian_rieck",
+  "name": "Christian Rieck",
+  "identity": "Deutscher Wirtschaftswissenschaftler, Professor für Finance an der Frankfurt University of Applied Sciences, Spieltheoretiker, Autor und YouTuber",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Prof. Dr. Christian Rieck ist seit 2016 Autor bei dem liberal-konservativen Magazin Tichys Einblick und betreibt einen reichweitenstarken YouTube-Kanal zu Spieltheorie, Finanz- und Gesellschaftspolitik. Medien (u. a. Süddeutsche Zeitung) ordnen ihn dem neoliberalen bis libertären Spektrum zu. Inhaltlich kritisiert er staatliche Eingriffe, Regulierung, Notenbank-/Fiatgeldpolitik, staatliche Energie- und Klimalenkung sowie Identitätspolitik, Wokeness, Cancel Culture und spieltheoretisch die Brandmauer-Strategie.",
+  "note": "Versteht sich als spieltheoretischer Analyst ohne Parteibindung; sein langjährig dokumentiertes publizistisches Profil ist klar wirtschaftsliberal und liberal-konservativ geprägt.",
+  "verified": [
+   "Professor an der Frankfurt University of Applied Sciences",
+   "Autor bei Tichys Einblick seit 2016",
+   "Mediale Einordnung im neoliberalen bis libertären Spektrum"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Analysiert die Brandmauer-Strategie spieltheoretisch kritisch als Quelle verzerrter Anreize und parlamentarischer Blockaden",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=MJXIBOqxuZE"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisiert Identitätspolitik, Wokeness und Cancel Culture an Universitäten und in Medien als Gefährdung des offenen Diskurses",
+    "quote": null,
+    "date": null,
+    "source": "https://www.podcast.de/episode/695776819/professor-christian-rieck-ueber-rechte-linke-meinungsmanipulation-afd-oder-gruene"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisiert staatliche Lenkung, Regulierung, Notenbank-/Fiatgeldpolitik und Fehlanreize staatlicher Systeme aus rational-ökonomischer Perspektive",
+    "quote": null,
+    "date": null,
+    "source": "https://www.youtube.com/watch?v=33IhBzbKBLA"
+   }
+  ]
+ },
+ {
+  "person": "sebastian_kurz",
+  "name": "Sebastian Kurz",
+  "identity": "Österreichischer Ex-Politiker (ÖVP) und Unternehmer/Investor (Mitgründer Dream Security; ab 2022 Global Strategist bei Thiel Capital, später Beratung über SK Management)",
+  "affiliation": "ÖVP; Integrationsstaatssekretär 2011–2013; Außenminister 2013–2017; ÖVP-Obmann 2017–2021; Bundeskanzler 12/2017–05/2019 (mit FPÖ) und 01/2020–10/2021 (mit Grünen)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Langjähriger ÖVP-Obmann und Bundeskanzler, christdemokratisch-konservativ. ki […]: Senkung der Einkommensteuer/Abschaffung der kalten Progression, Ablehnung von Vermögens- und Erbschaftsteuern, Einführung des 12-Stunden-Tags bzw. der Arbeitszeitflexibilisierung (2018) sowie Deckelung und strengere Auflagen bei der Mindestsicherung. la […]: Maßgeblich an der Schließung der Balkanroute (2015/2016) beteiligt, Asylverfahren außerhalb der EU, anhaltende Kritik an unzureichender EU-Grenzsicherung (auch 2025/2026), Kopftuchverbot-Forderungen und Koalition mit der FPÖ (2017–2019).",
+  "note": "In Migrationsfragen stark restriktiv (dort nahe +2). Strafverfahren geprüft: Am 26.05.2025 sprach das OLG Wien Kurz im Falschaussage-Verfahren (erstinstanzlicher Schuldspruch 02/2024) rechtskräftig frei (Ex-Kabinettschef Bonelli blieb verurteilt). In der getrennten Causa Beinschab/Inseratenaffäre laufen die WKStA-Ermittlungen gegen Kurz als Beschuldigten weiter; im Juli/August 2026 legte die WKStA einen über 1.400-seitigen ersten Auswertungsbericht vor, eine Anklage steht aus (Kurz bestreitet alle Vorwürfe). Geschäftlich Fokus auf Dream Security (KI/Cybersecurity) und internationale Beratung.",
+  "verified": [
+   "Rechtskräftiger Freispruch im Falschaussage-Verfahren durch OLG Wien am 26.05.2025 (justiz.gv.at, ZDFheute) bestätigt",
+   "Causa Beinschab/Inseratenaffäre: WKStA-Ermittlungen laufen 2026 weiter, erster Auswertungsbericht Sommer 2026, noch keine Anklage (Die Presse, Kurier)",
+   "Unternehmerrolle (Dream Security, Wechsel von Thiel-Capital-Anstellung zu Beratung über SK Management) verifiziert",
+   "Zentrale Regierungspositionen (Balkanroute, 12-Stunden-Tag, Mindestsicherung) über mehrere Leitmedien belegt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Trieb als Außenminister 2015/2016 maßgeblich die Schließung der westlichen Balkanroute voran und kritisiert auch 2025/2026 die europäische Migrations- und Grenzsicherungspolitik als unzureichend und als Treiber für den Aufstieg rechter Parteien.",
+    "quote": null,
+    "date": "2016",
+    "source": "https://www.deutschlandfunk.de/schliessung-der-westbalkanroute-es-war-die-richtige-und-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Setzte 2018/2019 eine Reform und Deckelung der Mindestsicherung mit strengeren Auflagen (u. a. Sprachkenntnisse) durch, um Anreize für „Zuwanderung ins Sozialsystem“ abzubauen.",
+    "quote": null,
+    "date": "2018",
+    "source": "https://www.spiegel.de/politik/ausland/sebastian-kurz-legt-sich-mit-wien-an-arbeitslose-als-langschlaefer-abgestempelt-a-1247734.html"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Führte 2018 als Bundeskanzler den 12-Stunden-Tag bzw. die 60-Stunden-Woche zur Arbeitszeitflexibilisierung und Stärkung der Eigenverantwortung ein.",
+    "quote": null,
+    "date": "2018",
+    "source": "https://www.diepresse.com/5454483/12-stunden-tag-kurz-ruft-zur-sachlichkeit-auf"
+   }
+  ]
+ },
+ {
+  "person": "anne_brorhilker",
+  "name": "Anne Brorhilker",
+  "identity": "Juristin, ehemalige Oberstaatsanwältin und Cum-Ex-Chefermittlerin (Köln), seit 2024 geschäftsführende Vorständin der Bürgerbewegung Finanzwende",
+  "affiliation": "Finanzwende (geschäftsführende Vorständin seit 2024); keine Parteimitgliedschaft gefunden",
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "ki […]: will als Finanzwende-Vorständin mehr Druck auf die Finanzlobby in den Bereichen Steuern und Verteilung machen und fordert konsequente Rückholung von durch Steuerbetrug verlorenen Geldern (taz/Freitag 2024); Finanzwende tritt für strengere Finanzmarktregulierung und steuerliche Gerechtigkeit ein.",
+  "note": "Schwerpunkt Rechtsdurchsetzung gegen Wirtschaftskriminalität; keine direkte Aussage zur Vermögensteuer gefunden. Finanzwende-Gründung durch Ex-Grünen-MdB Gerhard Schick nicht als eigene Parteizuordnung gewertet.",
+  "verified": [
+   "R1-Identität/Rolle bestätigt",
+   "R1-ki[…] als niedrige Konfidenz beibehalten"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Fordert härteres Vorgehen gegen Steuerbetrug/Finanzlobby und mehr steuerliche Gerechtigkeit",
+    "quote": null,
+    "date": "2024-07",
+    "source": "https://www.freitag.de/autoren/sebastianpuschner/anne-brorhilker-die-finanzlobby-und-ihre-teuren-anwaelte-kennen-alle-tricks"
+   }
+  ]
+ },
+ {
+  "person": "behzad_karim_khani",
+  "name": "Behzad Karim Khani",
+  "identity": "Deutsch-iranischer Schriftsteller, Journalist und Mitherausgeber der neu aufgelegten Wochenzeitung „Die Weltbühne“",
+  "affiliation": "Die Weltbühne (Mitherausgeber, parteilos)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "Behzad Karim Khani ist Schriftsteller („Hund, Wolf, Schakal“, „Als wir Schwäne waren“) und Mitherausgeber der wiedergegründeten Zeitschrift „Die Weltbühne“. In Essays und Interviews (u. a. taz, Berliner Zeitung, Spiegel) verortet er sich in einem linken, sozial- und machtkritischen Diskurs: Er kritisiert „Leitkultur“- und „Parallelgesellschafts“-Debatten als Ausdruck deutscher Kontrollangst, thematisiert Rassismus und Klassismus und attackiert die deutsche Nahostpolitik („Staatsräson-Fanatismus“) als Einschränkung der Meinungs- und Kunstfreiheit. ip […] (Konfidenz hoch): Karim Khani bezeichnet Israels Kriegsführung in Gaza seit spätestens Januar 2025 ausdrücklich als Genozid, wirft Israel vor, die IGH-Anordnungen zu missachten, und nennt den Einwand der Holocaust-Relativierung 'verlogen und zynisch'. Er kritisiert die deutsche Staatsräson und den Philosemitismus und schreibt, das vom Westen glorifizierte Israel existiere nicht mehr. Eine Gegenposition zugunsten Israels ließ sich nicht finden.",
+  "note": "Wirtschaftspolitische Achse (ki) mangels konkreter wirtschafts- oder finanzpolitischer Positionen auf null belassen; Nahostkritik separat als Stance erfasst. Blind-Audit Israel/Palästina, 18.12.2026: bisher -1.0. Einschränkend: Keine pro-israelischen Aussagen gefunden. Der Vorwurf, er nenne Israel einen 'Apartheidstaat', stammt aus einer feindlichen Quelle (reitschuster.de) und wurde nicht selbst geprüft.",
+  "verified": [
+   "Mitherausgeber der neu aufgelegten „Weltbühne“",
+   "Autor von „Hund, Wolf, Schakal“ und „Als wir Schwäne waren“",
+   "Kritik an Leitkultur-/Parallelgesellschafts-Debatten und deutscher Nahost-Staatsräson"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Kritisiert die deutsche Staatsräson-Debatte als Einschränkung von Meinungs- und Kunstfreiheit und wirft Leitmedien Konformismus vor.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.spiegel.de/kultur/neuauflage-der-weltbuehne-nachrichten-aus-dem-kellertheater-a-a104b878-0ed2-4aa7-8c6b-41136f99099b"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Übt scharfe Kritik an Israels Politik, der deutschen Staatsräson und regionaler Kriegseskalation im Nahen Osten.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.berliner-zeitung.de/article/behzad-karim-khani-das-israel-das-der-westen-glorifiziert-existiert-nicht-mehr-2310928"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Kritisiert Debatten über „Parallelgesellschaften“ und „Leitkultur“ als Projektion und verteidigt urbane Minderheitenkulturen.",
+    "quote": null,
+    "date": null,
+    "source": "https://taz.de/Behzad-K-Khani-ueber-deutsche-Angst/!vn5913741/"
+   },
+   {
+    "index": 3,
+    "topic": "israel_nahost",
+    "position": "Im Freitag-Interview verwendet er den Genozid-Begriff ('Er beschreibt die Realität'), verweist auf israelische Vernichtungsabsichten und die Missachtung der IGH-Maßnahmen und spricht alternativ von einem 'Vernichtungs- oder Rachefeldzug'.",
+    "quote": null,
+    "date": "2025-01-19",
+    "source": "https://www.freitag.de/autoren/elsa-koester/behzad-karim-khani-der-deutsche-abschiebungsreflex-ist-der-duemmste-von-allen"
+   },
+   {
+    "index": 4,
+    "topic": "israel_nahost",
+    "position": "In der Berliner Zeitung schreibt er, das Israel, das der Westen glorifiziere, existiere nicht mehr, und verweist auf die massive Bombardierung Gazas und Ben-Gvirs Vernichtungsrhetorik.",
+    "quote": null,
+    "date": "2025-03-30",
+    "source": "https://www.berliner-zeitung.de/kultur-vergnuegen/debatte/behzad-karim-khani-das-israel-das-der-westen-glorifiziert-existiert-nicht-mehr-li.2310928"
+   },
+   {
+    "index": 5,
+    "topic": "israel_nahost",
+    "position": "Er greift Maxim Billers Zeit-Kolumne als 'Hasbara-Bullshit-Stakkato' an und beschreibt die deutsche Blindheit gegenüber dem Leid der Palästinenser.",
+    "quote": null,
+    "date": "2025-06-29",
+    "source": "https://www.berliner-zeitung.de/article/behzad-karim-khani-ueber-die-zeit-kolumne-von-maxim-biller-und-ihre-depublizierung-so-viel-hass-2337342"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Im Freitag-Gespräch über die Weltbühne spricht er vom 'Leugnen der Schuld, die wir in Gaza auf uns laden'.",
+    "quote": null,
+    "date": null,
+    "source": "https://www.freitag.de/autoren/elsa-koester/behzad-karim-khani-ich-bin-antifaschist-die-weltbuehne-ist-es-auch"
+   }
+  ]
+ },
+ {
+  "person": "wolfgang_kaleck",
+  "name": "Wolfgang Kaleck",
+  "identity": "Deutscher Straf- und Menschenrechtsanwalt; Gründer und Generalsekretär des European Center for Constitutional and Human Rights (ECCHR)",
+  "affiliation": "European Center for Constitutional and Human Rights (ECCHR), Generalsekretär/Gründer",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […]: Kaleck ist Gründer und Generalsekretär des ECCHR und seit Jahrzehnten Anwalt gegen Folter, Straflosigkeit und Überwachung; er greift deutsche Rüstungsexporte nach Israel völkerrechtlich an. lr und ki bleiben null: keine Parteibindung, Unternehmensverantwortung ist hier juristische Rechenschaft, kein Wirtschaftsprogramm.",
+  "note": "Audit 2: lr ([…]) und ki ([…]) waren Schätzungen ohne Eigenbeleg; Konfidenz wegen zweier Quellen auf mittel.",
+  "verified": [
+   "Gründer und Generalsekretär des ECCHR",
+   "Straf- und Menschenrechtsanwalt, u.a. Fälle zu Folter, Unternehmensverantwortung, Kriegsverbrechen",
+   "Autor zu Menschenrechten und Recht gegen Macht"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Setzt sich juristisch für universelle Menschenrechte, gegen Folter, Massenüberwachung und Straflosigkeit staatlicher Macht ein.",
+    "quote": null,
+    "date": "2007-2026",
+    "source": "https://www.ecchr.eu/person/wolfgang-kaleck/"
+   },
+   {
+    "index": 1,
+    "topic": "wirtschaft_markt",
+    "position": "Unterstützt rechtliche Unternehmensverantwortung und Regulierung, wenn Konzerne an Menschenrechtsverletzungen beteiligt sind.",
+    "quote": null,
+    "date": "2010-2026",
+    "source": "https://de.wikipedia.org/wiki/Wolfgang_Kaleck"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt eine menschenrechtsbasierte Haltung zu Flucht, Asyl und Schutzpflichten gegenüber Geflüchteten.",
+    "quote": null,
+    "date": "2015-2026",
+    "source": "https://www.ecchr.eu/person/wolfgang-kaleck/"
+   }
+  ]
+ },
+ {
+  "person": "friedrich_merz",
+  "name": "Friedrich Merz",
+  "identity": "Bundeskanzler (seit 06.05.2025, Union-SPD-Koalition), CDU-Bundesvorsitzender (seit Jan. 2022)",
+  "affiliation": "CDU; Unionsfraktionsvorsitzender 2000–2002 und 2022–2025",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: CDU-Bundesvorsitzender und Bundeskanzler mit klassisch-konservativem Unionsprofil. ki […]: Wirtschaftsliberal-konservatives Profil; ersetzte zum 01.07.2026 das Bürgergeld durch die 'neue Grundsicherung' mit verschärften Sanktionen und brachte den Rechtskreiswechsel für ab 01.04.2025 neu ankommende ukrainische Geflüchtete auf den Weg (Leistungsrechtsanpassungsgesetz, Kabinettsbeschluss Nov. 2025, Stand Dez. 2026 noch im Gesetzgebungsverfahren); vollzog 2025 in der Finanzpolitik jedoch eine Kehrtwende bei der Schuldenbremse zugunsten hoher schuldenfinanzierter Mittel (Sondervermögen/Bereichsausnahmen) für Verteidigung und Infrastruktur. la […]: Restriktiver Migrationskurs mit Grenzkontrollen und Zurückweisungen trotz VG-Berlin-Eilbeschlüssen (Juni 2025), Abschaffung der Schnelleinbürgerung nach drei Jahren (2025), Wiederaufnahme von Abschiebungen nach Afghanistan (ab Sommer 2025) und Forcierung von Rückführungen nach Syrien (2025/2026).",
+  "note": "R1-Angaben im Wesentlichen bestätigt und bis Ende 2026 aktualisiert (u. a. Inkrafttreten der neuen Grundsicherung zum 01.07.2026 sowie Kehrtwende bei der Schuldenbremse 2025). Außenpolitisch klar pro-ukrainisch mit mehreren Kiew-Besuchen (u. a. 2025 und Herbst 2026).",
+  "verified": [
+   "R1-Ämter bestätigt: Bundeskanzler seit 06.05.2025 (Union-SPD-Koalition), CDU-Vorsitzender",
+   "R1-Migrationsangaben verifiziert: Zurückweisungen trotz VG-Berlin-Eilbeschlüssen (Juni 2025) weiterverfolgt; Schnelleinbürgerung 2025 abgeschafft; Abschiebungen nach Afghanistan ab Juli 2025 wiederaufgenommen und Rückführungen nach Syrien forciert",
+   "R1-Sozialpolitik aktualisiert: 'Neue Grundsicherung' mit strengeren Sanktionen trat am 01.07.2026 in Kraft; Rechtskreiswechsel für ukrainische Neuankömmlinge ab 01.04.2025 (Leistungsrechtsanpassungsgesetz, Kabinettsbeschluss Nov. 2025) Stand Dez. 2026 wegen Bund-Länder-Streits noch nicht beschlossen/in Kraft",
+   "Finanzpolitik ergänzt: Kehrtwende bei der Schuldenbremse 2025 (Sondervermögen/Bereichsausnahmen für Verteidigung und Infrastruktur)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Schaffte 2025 die beschleunigte Einbürgerung nach drei Jahren wieder ab und verschärfte die Anforderungen im Staatsangehörigkeitsrecht",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.welt.de/politik/deutschland/plus6b0ee63b886684c1f15f254e/migration-und-integration-schlage-vor-dass-bleiben-kann-wer-seinen-lebensunterhalt-ueberwiegend-selbst-verdient.html"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Hielt trotz Eilbeschlüssen des VG Berlin (Juni 2025) an Grenzkontrollen und Zurückweisungen fest und forciert Abschiebungen nach Afghanistan und Syrien",
+    "quote": null,
+    "date": "2025-06",
+    "source": "https://www.proasyl.de/news/schlappe-fuer-dobrindt-und-merz-verwaltungsgericht-berlin-haelt-zurueckweisungen-fuer-rechtswidrig/"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Ersetzte zum 01.07.2026 das Bürgergeld durch die 'neue Grundsicherung' mit strengerem 'Fördern und Fordern' sowie verschärften Sanktionen bei Termin- oder Arbeitsverweigerung",
+    "quote": null,
+    "date": "2026-07",
+    "source": "https://www.spiegel.de/wirtschaft/soziales/kabinett-beschliesst-neue-grundsicherung-buergergeld-wird-abgeschafft-a-ea2dd567-172d-4688-a6b2-d6e07b81b43e"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Kehrtwende bei der Schuldenbremse: Ermöglichte 2025 trotz vorheriger strikter Wahlkampf-Befürwortung hohe kreditfinanzierte Mittel (Sondervermögen/Bereichsausnahmen) für Verteidigung und Infrastruktur",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.nzz.ch/meinung/nach-dem-wortbruch-bei-der-schuldenbremse-merz-muss-bei-der-migration-liefern-ld.1876246"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Fährt einen klar pro-ukrainischen Kurs mit Milliardenhilfen für Verteidigung und Wiederaufbau, Kiew-Besuchen (u. a. 2025/2026) und dem Vorstoß für eine veto-sichere Verankerung der Ukraine-Hilfen im langfristigen EU-Haushalt",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.deutschlandfunk.de/regierungserklaerung-von-merz-kein-euro-der-in-die-ukraine-fliesse-fehle-bei-den-sozial-oder-den-bil-100.html"
+   }
+  ]
+ },
+ {
+  "person": "wolfgang_schmidt",
+  "name": "Wolfgang Schmidt",
+  "identity": "SPD-Politiker; Chef des Bundeskanzleramts und Bundesminister für besondere Aufgaben unter Olaf Scholz (Dez. 2021–Mai 2025); seit 2026 Senior Advisor bei Macro Advisory Partners (ab Mai 2026) und EY Deutschland (ab Okt. 2026)",
+  "affiliation": "SPD seit 1989; Staatsrat Hamburger Senatskanzlei 2011–2018; Staatssekretär im BMF 2018–2021; Kanzleramtsminister 2021–2025; Bundestagskandidat 2025 Hamburg-Eimsbüttel (Direktmandat verfehlt)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […]: langjähriges SPD-Mitglied (seit 1989), enger Vertrauter von Olaf Scholz und Spitzenamt als Chef des Bundeskanzleramts in einer SPD-geführten Bundesregierung (2021–2025). Eigene programmatische Einzelpositionen auf der Wirtschafts-/Sozial- oder Gesellschaftsachse jenseits kollektiver Regierungslinien sind nicht belastbar belegt.",
+  "note": "Gilt als zentraler Stratege der „Zeitenwende“ und enger außenpolitischer Koordinator von Olaf Scholz; Außen- und Sicherheitspolitik (Ukraine, hybride Bedrohungen, USA/Trump) ist als Stances ohne Achsenwertung erfasst. Wechsel in die Wirtschaft (MAP, EY, Drohnen-Start-up Perennial Autonomy) 2026 bestätigt.",
+  "verified": [
+   "Amtszeit als Chef des Bundeskanzleramts (Dez. 2021–Mai 2025) und verpasstes Direktmandat in Hamburg-Eimsbüttel bei der BTW 2025 bestätigt",
+   "Beratertätigkeiten 2026 als Senior Advisor bei Macro Advisory Partners (ab Mai 2026) und EY Deutschland (ab Okt. 2026, nach Kabinettsfreigabe im Juni 2026) sowie Mandat beim Drohnen-Start-up Perennial Autonomy bestätigt",
+   "Positionierungen zu Ukraine-Politik (eng abgestimmter Verbündeten-Kurs, Warnung vor „Wunderwaffen“-Narrativen), russischer hybrider Kriegführung und US-Politik unter Trump (2025/2026) verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Warnte nach seinem Ausscheiden aus dem Kanzleramt (2025/2026) vor hybrider Kriegführung, russischen Sabotageversuchen gegen Infrastruktur und nachrichtendienstlichen Herausforderungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://wolfgang-schmidt.eu/medien.html"
+   },
+   {
+    "index": 1,
+    "topic": "ukraine_russland",
+    "position": "Verteidigte den eng mit den USA abgestimmten, eskalationsbegrenzenden Unterstützungskurs der Scholz-Regierung für die Ukraine und warnte bei Waffendebatten vor vereinfachenden „Wunderwaffen“-Narrativen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.welt.de/politik/deutschland/article241602865/Ukraine-Krieg-Sehr-erschreckende-Aussagen-Union-kritisiert-Kanzleramtsminister.html"
+   },
+   {
+    "index": 2,
+    "topic": "usa_trump",
+    "position": "Analysierte 2025/2026 die Eskalations- und Druckstrategie von US-Präsident Donald Trump gegenüber Europa in Handels-, Zoll- und sicherheitspolitischen Fragen.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.youtube.com/watch?v=5pyO6tNNL6M"
+   }
+  ]
+ },
+ {
+  "person": "nora_seitz",
+  "name": "Nora Seitz",
+  "identity": "Deutsche Fleischermeisterin und Politikerin (CDU), MdB für Chemnitz",
+  "affiliation": "CDU; Mitglied des Deutschen Bundestages (seit 2025); Ausschuss Arbeit und Soziales / Gesundheitsausschuss",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Als direkt profilierte CDU-Bundestagsabgeordnete aus Chemnitz und Handwerksmeisterin vertritt Seitz einen klar mittelständisch-marktorientierten Kurs gegen Mindestlohnerhöhungen, hohe Sozialabgaben und Bürokratie (ki […]) sowie den restriktiven, ordnungsorientierten Unionskurs in der Asyl- und Migrationspolitik (GEAS-Verschärfung, Durchsetzungshaft bei Identitätstäuschung, la […]).",
+  "note": "Audit-Korrektur: Konfidenz als MdB mit klaren Ausschuss- und Plenarpositionen analog zu Anna Aeikens auf hoch harmonisiert; la an belegte Asyl-Ordnungsposition angepasst.",
+  "verified": [
+   "Fleischermeisterin aus Chemnitz; CDU-Politikerin",
+   "Mitglied des Deutschen Bundestages seit 2025 (Wahlkreis Chemnitz/Listenmandat Sachsen)",
+   "Mitglied im Ausschuss für Arbeit und Soziales und im Gesundheitsausschuss"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Unterstützt eine restriktivere, ordnungsorientierte Asylpolitik mit schnelleren Verfahren, Zuständigkeitsprinzip und konsequenter Durchsetzung von Regeln.",
+    "quote": "Damit bringen wir wieder Ordnung in unser Asylsystem. ... Der Rechtsstaat darf sich nicht austricksen lassen.",
+    "date": "2025",
+    "source": "https://nora-seitz-bundestag.de/bulletin-aus-berlin-3-2-2-2-2-2-2-2-2-2-2-2-2/"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Fordert eine Sozialstaatsreform mit Fokus auf Effizienz, sinkende Sozialabgaben und Beitragsstabilität statt weiterer Ausgabenexpansion.",
+    "quote": "Wir brauchen jetzt die große Reform im Sozialstaat. ... Wir müssen die Sozialabgaben runter bringen.",
+    "date": "2025-07-17",
+    "source": "https://www.agrarzeitung.de/nachrichten/politik/spitzengespraeche-lohnpolitik-nora-seitz-beim-mindestlohn-profitiert-vor-allem-der-staat-152069"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Stellt sich als Mittelstands- und Handwerkspolitikerin gegen zusätzliche Bürokratie und gegen eine politisierte Mindestlohnpolitik, weil sie Betriebe und Beschäftigung belastet sieht.",
+    "quote": "Wir haben den Mindestlohn völlig politisiert. Dieser Mindestlohn nützt niemandem, außer dem Staat.",
+    "date": "2025-07-17",
+    "source": "https://www.agrarzeitung.de/nachrichten/politik/spitzengespraeche-lohnpolitik-nora-seitz-beim-mindestlohn-profitiert-vor-allem-der-staat-152069"
+   }
+  ]
+ }
+]

@@ -1,0 +1,477 @@
+[
+ {
+  "person": "ulrike_guerot",
+  "name": "Ulrike Guérot",
+  "identity": "Deutsche Politikwissenschaftlerin, Publizistin und ehemalige Professorin für Europapolitik (u. a. Universität Bonn); Erstunterzeichnerin des 'Manifests für Frieden' und prominente Unterstützerin im Umfeld des BSW.",
+  "affiliation": "BSW-Umfeld (parteilos)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "Laut Deutschlandfunk, bpb, taz und Wikipedia kritisierte Guérot zunächst die neoliberale Ausrichtung und soziale Spaltung der EU ('Warum Europa eine Republik werden soll') und näherte sich ab 2023 stark dem Bündnis Sahra Wagenknecht (BSW) an, das sie öffentlich unterstützt und auf dessen Veranstaltungen sie auftritt. Sie lehnt Waffenlieferungen an die Ukraine ab, kritisiert NATO/USA-Dominanz sowie die Corona-Maßnahmen scharf und verbindet sozialstaatliche, globalisierungskritische Positionen mit Kritik an ungesteuerter Migration und 'Cancel Culture'.",
+  "note": "Wirtschafts- und sozialpolitisch klar links/sozialstaatlich (BSW-nah); auf der Liberal-Autoritär-Achse (la) wegen gegenläufiger Positionen (scharfe Grundrechtskritik an Corona-Maßnahmen einerseits, BSW-nahe Migrationskritik andererseits) nicht eindeutig skalierbar.",
+  "verified": [
+   "Ehemalige Professorin für Europapolitik (Universität Bonn)",
+   "Erstunterzeichnerin 'Manifest für Frieden' (2023)",
+   "Öffentliche Unterstützerin und Rednerin im BSW-Umfeld"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Scharfe Kritik an staatlichen Corona-Maßnahmen ('Wer schweigt, stimmt zu'), Einschränkungen von Grundrechten sowie an 'Cancel Culture' in Medien und Wissenschaft.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.deutschlandfunkkultur.de/ulrike-guerot-buch-corona-massnahmen-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert die neoliberale Ausrichtung der EU und der Globalisierung sowie den Abstieg der Mittelschicht; fordert stärkere soziale Grundrechte und Umverteilung.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://de.wikipedia.org/wiki/Ulrike_Gu%C3%A9rot"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Lehnt westliche Waffenlieferungen an die Ukraine ab, fordert sofortige Friedensverhandlungen und kritisiert eine Unterordnung Europas unter US-/NATO-Interessen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://bsw-vg.de/sahra-trifft-ulrike-guerot-kriegsvasall-oder-friedensmacht-europa-am-scheideweg/"
+   }
+  ]
+ },
+ {
+  "person": "jakob_augstein",
+  "name": "Jakob Augstein",
+  "identity": "Journalist, Publizist, Verleger (Eigentümer der Wochenzeitung „der Freitag“ seit 2008) und Miteigentümer des Spiegel-Verlags; ehemaliger Spiegel-Online-Kolumnist („Im Zweifel links“, 2011–2018), Podcaster (u. a. „Augstein & Blome“)",
+  "affiliation": "SPD-Mitglied seit 1992 (trotz scharfer Parteikritik laut Berichterstattung 12/2025 weiterhin Mitglied)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Langjähriges SPD-Mitglied (seit 1992), Verleger der linken Wochenzeitung „der Freitag“, jahrelanger Autor der Kolumne „Im Zweifel links“; gilt laut Folgenbeschreibung als „einer der bekanntesten Linken“ (Fremdeinschätzung). ki […]: Kapitalismuskritische Position in „Sabotage“ (2013), wonach entfesselter Finanzkapitalismus die Demokratie untergrabe, sowie Fokus auf die arbeitende Bevölkerung statt Identitätspolitik (12/2025). la null: Gesellschaftspolitisch klar gemischte Signale – skeptischer Corona-Podcast „The Curve“ mit Jan Fleischhauer (04–07/2020), scharfe Kritik an Identitätspolitik und „Wokeness“ (12/2025) bei zugleich links-kapitalismuskritischer Herkunft. ur […] (Konfidenz mittel): Augstein fordert seit 2022 einen sofortigen Waffenstillstand und Zugeständnisse beider Seiten und hält Waffenlieferungen für kriegsverlängernd. 2025 sagte er bei Maischberger, Putin verfolge ein 'realistisches politisches Ziel', ein Kriegsgrund sei die NATO, die ihm 'zu dicht auf den Pelz gerückt' sei. Die Vorstellung einer russischen Bedrohung für Deutschland nannte er 'märchenhaft'. Den Überfall verteidigt er nicht ausdrücklich; die Begründung mit der NATO und die Ablehnung der Aufrüstung sprechen aber für deutlich negativ. ip […] (Konfidenz mittel): Augstein ist seit Langem als scharfer Israel-Kritiker bekannt (Spiegel-Online-Kolumnen, u. a. Gaza als 'Lager', Platz 9 der Wiesenthal-Liste 2012). Auch 2025 zeigen Podcast und Freitag-Beiträge eine kritische Linie: Gaza als 'Zeitenwende' im Verhältnis zu Israel, Debatte um Waffenlieferungen und Staatsräson; laut Jüdischer Allgemeinen hielt er 'Free Palestine from German Guilt' nicht unbedingt für antisemitisch. Aktuelle Wortlaute sind teils nur über kritische Quellen belegt.",
+  "note": "Verifiziert: SPD-Mitgliedschaft seit 1992, Ronzheimer-Auftritt 12/2025 (scharfe Kritik an SPD, Identitätspolitik und Spiegel Online), Buch 'Sabotage' (2013), Corona-Podcast 'The Curve' (2020), G20-Kontroverse 2017, Simon-Wiesenthal-Center-Liste 2012 (Platz 9; von Augstein zurückgewiesen und u. a. vom DJV kritisiert) sowie frühe Verhandlungsforderungen im Ukraine-Krieg ab 2022. Blind-Audit Ukraine/Russland, 18.12.2026: bisher -0.8. Einschränkend: Er rechtfertigt den Überfall nicht ausdrücklich und lädt im Freitag-Salon auch pro-ukrainische Gesprächspartner wie Masala und Hofreiter ein. Eine eigene Aussage aus 2026 habe ich nicht gefunden. Blind-Audit Israel/Palästina, 18.12.2026: bisher -0.8. Einschränkend: Augstein betont, er kritisiere israelische Politik, nicht Juden; im Podcast widerspricht Blome. Keine eigenen aktuellen Volltexte geprüft, die Belege für 2025 stammen teils aus einer gegnerischen Quelle.",
+  "verified": [
+   "SPD-Mitgliedschaft seit 1992 und Fortbestand trotz scharfer Parteikritik im Ronzheimer-Podcast (21.12.2025) bestätigt",
+   "Kapitalismuskritik in 'Sabotage' (2013) bestätigt",
+   "Corona-Podcast 'The Curve – Leben in der Corona-Welt' (04–07/2020 mit Jan Fleischhauer) bestätigt",
+   "G20-Kontroverse 07/2017 (Tweets und Spiegel-Kolumne 'Das Tabu der Gewalt') bestätigt",
+   "Simon Wiesenthal Center Liste Ende 2012 (Platz 9) sowie Zurückweisung/Kritik u. a. durch DJV bestätigt",
+   "Frühe Forderungen nach Verhandlungen und Kompromissbereitschaft im Ukraine-Krieg ab 2022 bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Kritisierte im Dezember 2025 bei Ronzheimer eine Spaltung zwischen einer „urbanen, feministischen Gleichstellungslinken“ und der arbeitenden Bevölkerung und nannte Spiegel Online einen „Hort der Wokeness“.",
+    "quote": "Hort der Wokeness",
+    "date": "2025-12",
+    "source": "https://www.bild.de/politik/inland/spiegel-erbe-augstein-boehmermann-hat-verheerenden-einfluss-6947afba80c749ff7bfe3dc4"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Scharfe Israel-Kritik in Spiegel-Online-Kolumnen führte Ende 2012 zu Platz 9 der Antisemitismus-Jahresliste des Simon Wiesenthal Center; Augstein wies den Vorwurf zurück, auch DJV und Teile der deutschen Öffentlichkeit kritisierten das Ranking.",
+    "quote": null,
+    "date": "2012-12",
+    "source": "https://www.spiegel.de/spiegel/antisemitismus-vorwurf-gegen-jakob-augstein-a-875937.html"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Bezeichnete die SPD trotz eigener Mitgliedschaft seit 1992 im Dezember 2025 als „wandelnden Toten der Politik“, weil sie den Kontakt zur arbeitenden Bevölkerung verloren habe.",
+    "quote": "wandelnden Toten der Politik",
+    "date": "2025-12",
+    "source": "https://www.bild.de/politik/inland/spiegel-erbe-augstein-boehmermann-hat-verheerenden-einfluss-6947afba80c749ff7bfe3dc4"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Plädierte ab 2022 wiederholt frühzeitig für diplomatische Verhandlungen und Kompromissbereitschaft gegenüber Russland im Ukraine-Krieg.",
+    "quote": null,
+    "date": "2022",
+    "source": "https://www.deutschlandfunkkultur.de/sehnsucht-nach-frieden-aber-wie-offener-brief-fordert-waffenstillstand-dlf-kultur-f877fd43-100.html"
+   },
+   {
+    "index": 4,
+    "topic": "wirtschaft_markt",
+    "position": "Argumentiert in „Sabotage“ (2013) kapitalismuskritisch, dass der entfesselte Finanzkapitalismus und demokratische Prozesse unvereinbar geworden seien und die Politik vor den Märkten kapituliert habe.",
+    "quote": null,
+    "date": "2013",
+    "source": "https://www.deutschlandfunk.de/eiertanz-um-das-mass-politischen-engagements-100.html"
+   },
+   {
+    "index": 5,
+    "topic": "ukraine_russland",
+    "position": "Er forderte, die Waffen müssten sofort schweigen, und Zugeständnisse beider Seiten dürften kein Tabu sein; er stellt das Ziel eines ukrainischen Sieges infrage.",
+    "quote": null,
+    "date": "2022-06-10",
+    "source": "https://www.freitag.de/autoren/jaugstein/krieg-und-frieden-in-der-ukraine-tapferkeit-vor-dem-freund"
+   },
+   {
+    "index": 6,
+    "topic": "ukraine_russland",
+    "position": "Bei Maischberger sagte er, Putin sei kein verrückter Neoimperialist, sondern verfolge ein realistisches Ziel; ein Kriegsgrund sei die Nähe der NATO; eine russische Angriffsgefahr für Deutschland sei eine 'verrückte Idee'.",
+    "quote": null,
+    "date": "2025-05-19",
+    "source": "https://www.freitag.de/autoren/elsa-koester/jakob-augstein-bei-maischberger-putin-ist-kein-verrueckter-neoimperialist"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Laut Volker Beck (Jüdische Allgemeine, Gastkommentar) sagte er im Podcast mit Blome, die Parole 'Free Palestine from German Guilt' sei nicht unbedingt antisemitisch, die Demonstranten hätten womöglich recht.",
+    "quote": null,
+    "date": "2025-06-01",
+    "source": "https://www.juedische-allgemeine.de/meinung/im-wuergegriff-der-deutschen-geschichte/"
+   }
+  ]
+ },
+ {
+  "person": "juergen_kerner",
+  "name": "Jürgen Kerner",
+  "identity": "Gewerkschafter; seit Oktober 2023 Zweiter Vorsitzender der IG Metall (u. a. Industrie- und Branchenpolitik), zuvor ab 2013 geschäftsführendes Vorstandsmitglied und Hauptkassierer der IG Metall; stellvertretender Aufsichtsratsvorsitzender u. a. bei Siemens, Thyssenkrupp, MAN und Traton",
+  "affiliation": "SPD-Mitglied; Zweiter Vorsitzender der IG Metall (seit 10/2023)",
+  "had_value": [
+   "lr",
+   "ki"
+  ],
+  "evidence": "lr […]: Langjähriges SPD-Mitglied (im IG-Metall-Lebenslauf und in aktuellen IG-Metall-Profilen belegt; zudem Mitwirkung im Umfeld des Wirtschaftsforums der SPD, u. a. im überparteilichen Sammelband „Germanomics“ 2026) sowie Spitzenfunktionär der IG Metall. ki […]: Fordert aktive staatliche Industriepolitik, einen an Tarifbindung und Standortgarantien gekoppelten „Brückenstrompreis“ (5 ct/kWh), die staatliche Übernahme der Stromnetze sowie mehr Spielraum für öffentliche Investitionen; gleichzeitig pragmatisch bei Wettbewerbsfähigkeit, KI-Einsatz und tariflicher Flexibilität in Krisen (daher […], nicht weiter kollektivistisch). la null: Keine belastbare gesellschaftspolitische Positionierung jenseits der demokratischen Abgrenzung von der AfD.",
+  "note": "R1-Hinweis geklärt: SPD-Mitgliedschaft und Nähe zum SPD-Wirtschaftskosmos (Wirtschaftsforum der SPD, Sammelband „Germanomics“ 2026) sind aktuell bestätigt. Konfidenz bleibt „mittel“, da er kein politisches Parteiamt oder Mandat bekleidet. Befürwortet wehrtechnische Industriepolitik zur Standortsicherung, betont aber „Ein Panzer ersetzt keinen Porsche“ und lehnt ein Ausspielen von Sozialem gegen Sicherheit ab.",
+  "verified": [
+   "SPD-Mitgliedschaft sowie Mitwirkung im Wirtschaftsforum der SPD (u. a. Sammelband „Germanomics“, Sommer 2026) aktuell bestätigt",
+   "Amt als Zweiter Vorsitzender der IG Metall seit 10/2023 und zentrale Aufsichtsratsmandate bestätigt",
+   "Positionen zu Brückenstrompreis, Stromnetz-Verstaatlichung, Rüstungsindustriepolitik („Ein Panzer ersetzt keinen Porsche“) und AfD-Abgrenzung bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Lehnt eine Zusammenarbeit mit der AfD ab und setzt auf eine aktive, sozial gerechte Industriepolitik sowie einen starken Sozialstaat, um Abstiegsängsten und AfD-Zulauf in der Arbeiterschaft entgegenzuwirken.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.deutschlandfunk.de/interview-juergen-kerner-2-vors-ig-metall-zum-afd-ergebnis-in-der-industriear-100.html"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Fordert die Übernahme der Stromnetze durch den Staat sowie einen subventionierten Brückenstrompreis (5 ct/kWh) für tarifgebundene Unternehmen mit Standortgarantie.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.igmetall.de/presse/pressemitteilungen/fuer-bezahlbaren-strom-staat-muss-stromnetze-uebernehmen"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Befürwortet eine eigenständige wehrtechnische Industriepolitik zur Sicherung heimischer Arbeitsplätze (gemeinsames Papier mit SPD-Wirtschaftsforum und BDSV), betont aber, dass Rüstung die Autoindustrie nicht ersetzen kann („Ein Panzer ersetzt keinen Porsche“).",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.stuttgarter-zeitung.de/wirtschaft/ig-metall-vize-juergen-kerner-ein-panzer-ersetzt-keinen-porsche-78961731.html"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Tritt für eine aktive, staatlich gestützte Industriepolitik, Investitionsschutz und Zukunftsinvestitionen gegen Deindustrialisierung ein (u. a. als Mitautor von „Germanomics“ 2026).",
+    "quote": null,
+    "date": "2026",
+    "source": "https://dietz-verlag.de/isbn/9783801207281/Germanomics-Neue-Antworten-fuer-Wachstum-und-Wohlstand"
+   }
+  ]
+ },
+ {
+  "person": "tucker_carlson",
+  "name": "Tucker Carlson",
+  "identity": "US-Kommentator, früherer Fox-News-Moderator (2016–2023), Host von „The Tucker Carlson Show“, Mitgründer des „Daily Caller“",
+  "affiliation": "Laut Wählerregistrierung Demokrat (2006–2020), Republikaner (2020–2026); seit Mitte 2026 parteiunabhängig (Bruch mit Trump und GOP wegen des Iran-Kriegs)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] (US-Spektrum): rechtsnational-populistische Leitfigur, verbreitet laut Washington Post Narrative der „Great Replacement“-Theorie; auch nach dem Bruch mit Trump Mitte 2026 klar rechtsnational-isolationistisch positioniert. ki […]: seit 2019 ausgeprägter Wirtschaftspopulismus statt klassischem Marktfundamentalismus („market capitalism is not a religion“, Kritik an Wall Street und Konzernmacht, partielles Lob für Elizabeth Warrens Wirtschaftspläne) – gemischt zwischen Markt- und Protektionismus-/Populismus-Elementen. la […]: stark restriktive, identitär aufgeladene Migrationspositionen; zugleich scharfe Verteidigung der Meinungsfreiheit gegen staatliche „Hate Speech“-Verfolgung durch US-Justizministerin Pam Bondi (Sept. 2025) – daher […], nicht im äußersten autoritären Bereich. ip […] (Konfidenz hoch): Carlson wirft Israel die Tötung Tausender Kinder in Gaza vor, lehnt US-Militärhilfe ab und macht Israel für den Iran-Krieg 2026 verantwortlich. Die Linie ist seit 2025 konsistent und sehr scharf. Sie speist sich stark aus einer „America First“-Haltung und weniger aus ausdrücklicher Palästina-Solidarität, deshalb kein Maximalwert. ur […] (Konfidenz hoch): Carlson lehnt US-Hilfe für die Ukraine seit Jahren ab, rahmt den Krieg als NATO-Krieg gegen Russland, gibt den USA bzw. der NATO-Perspektive der Ukraine die Schuld und nennt Selenskyj einen Diktator. 2024 führte er ein weitgehend unkritisches Interview mit Putin in Moskau, 2025 sagte er, er sei 'definitely more sympathetic to Putin than Zelensky'. Das ist durchgängig und bis in die jüngste Zeit eine klar russlandnahe Haltung.",
+  "note": "Außenpolitisch strikt isolationistisch: Putin-Interview (Feb. 2024), Interview mit Irans Präsident Masoud Pezeshkian (Mitte 2025), scharfe Kritik an US-Unterstützung für Israel und am US-Iran-Krieg 2026, was zum offenen Bruch mit Trump und der Republikanischen Partei vor den Midterms 2026 führte. R1-Angaben im Wesentlichen bestätigt und durch mehrere nicht-Wikipedia-Quellen ergänzt. Blind-Audit der Achse Israel/Palästina, 17.12.2026. Einschränkend: Im Libanonkrieg 2006 äußerte er laut Wikipedia noch eine gewisse Unterstützung für die israelische Armee (https://en.wikipedia.org/wiki/Tucker_Carlson). Blind-Audit Ukraine/Russland, 18.12.2026: bisher -1.3. Einschränkend: Keine Gegenbelege gefunden. Mehrere Belege stammen aus Carlson-kritischen Medien; das Zitat von 2025 stammt aus einem eigenen Interview.",
+  "verified": [
+   "Wählerregistrierung Demokrat (2006–2020) und Republikaner (2020–2026) sowie Bruch mit Trump/GOP Mitte 2026 wegen Iran-Krieg bestätigt",
+   "Great-Replacement-Narrativ (Washington Post) bestätigt",
+   "Wirtschaftspopulismus-Monolog Jan. 2019 und Lob für Elizabeth Warren bestätigt",
+   "Kritik an Pam Bondi wegen Hate-Speech-Aussagen Sept. 2025 bestätigt",
+   "Interviews mit Wladimir Putin (Feb. 2024) und Masoud Pezeshkian (2025) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Verurteilte im September 2025 Äußerungen von US-Justizministerin Pam Bondi zur Verfolgung von „Hate Speech“ nach der Ermordung Charlie Kirks als gefährlichen staatlichen Angriff auf die Meinungsfreiheit.",
+    "quote": null,
+    "date": "2025-09",
+    "source": "https://www.newsweek.com/tucker-carlson-jimmy-kimmel-abc-trump-free-speech-2131881"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Kritisiert US-Militärinterventionen im Nahen Osten sowie israelische Einflussnahme auf Washington scharf; führte Mitte 2025 ein umstrittenes Interview mit Irans Präsident Masoud Pezeshkian.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.iranintl.com/en/202507084327"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Vertritt strikt restriktive Einwanderungspositionen und verbreitet Narrative der „Great Replacement“-Theorie, wonach politische Eliten die US-Demografie gezielt durch Migration veränderten.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.washingtonpost.com/politics/2022/05/18/tucker-carlson-plays-dumb-replacement-theory-and-then-espouses-it/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Führte im Februar 2024 als erster westlicher Medienvertreter seit Kriegsbeginn ein Interview mit Wladimir Putin in Moskau und lehnt US-Interventionismus im Ukraine-Konflikt ab.",
+    "quote": null,
+    "date": "2024-02",
+    "source": "https://carnegieendowment.org/russia-eurasia/politika/2024/02/why-putins-interview-with-tucker-carlson-didnt-go-to-plan"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Brach Mitte 2026 wegen des US-Krieges gegen den Iran offen mit Donald Trump und der Republikanischen Partei, warf Trump Verrat an „America First“ vor und lehnte eine Unterstützung der GOP für die Midterms 2026 ab.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.independent.co.uk/news/world/americas/us-politics/tucker-carlson-iran-war-donald-trump-b3001894.html"
+   },
+   {
+    "index": 5,
+    "topic": "wirtschaft_markt",
+    "position": "Kritisierte den traditionellen Marktfundamentalismus der Republikaner, wandte sich gegen Wall-Street- und Konzernmacht und lobte Teile von Elizabeth Warrens wirtschaftspopulistischem Programm.",
+    "quote": "Republican leaders will have to acknowledge that market capitalism is not a religion.",
+    "date": "2019-01",
+    "source": "https://www.patheos.com/blogs/geneveith/2019/01/tucker-carlson-conservatives-should-stop-idolizing-capitalism/"
+   },
+   {
+    "index": 6,
+    "topic": "israel_nahost",
+    "position": "Israel habe in Gaza Tausende Kinder „ermordet“, sei keine Demokratie und „wahrscheinlich“ das gewalttätigste Land der Welt; US-Geld für Israel lehnt er ab.",
+    "quote": null,
+    "date": "2026-05-20",
+    "source": "https://www.algemeiner.com/2026/05/20/tucker-carlson-israeli-tv-us-israel-not-democracies-israel-most-violent-country-world/"
+   },
+   {
+    "index": 7,
+    "topic": "israel_nahost",
+    "position": "Über den Iran-Krieg sagt er: „This is Israel's war. This is not the United States' war“; Israel wolle den Nahen Osten kontrollieren.",
+    "quote": null,
+    "date": "2026-03-03",
+    "source": "https://www.timesofisrael.com/isolationist-us-right-wing-commentators-decry-iran-war-trump-says-he-doesnt-care/amp/"
+   },
+   {
+    "index": 8,
+    "topic": "israel_nahost",
+    "position": "Der Krieg gegen den Iran sei der größte Fehler eines US-Präsidenten zu seinen Lebzeiten und auf Verlangen Israels geführt worden.",
+    "quote": null,
+    "date": "2026-04-12",
+    "source": "https://jpost.com/international/article-892721"
+   },
+   {
+    "index": 9,
+    "topic": "ukraine_russland",
+    "position": "Carlson sagte, er sei 'definitely more sympathetic to Putin than Zelensky', Russland gedeihe für ein Land im Krieg, und nannte Selenskyj wiederholt einen Diktator.",
+    "quote": null,
+    "date": "2025-03-07",
+    "source": "https://www.yahoo.com/news/tucker-carlson-says-definitely-more-171550463.html"
+   }
+  ]
+ },
+ {
+  "person": "michael_wolffsohn",
+  "name": "Michael Wolffsohn",
+  "identity": "Historiker und Publizist; emeritierter Professor für Neuere Geschichte an der Universität der Bundeswehr München (1981–2012)",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "la […]: bezeichnete im Mai 2004 bei Maischberger 'Folter oder die Androhung von Folter als eines der Mittel gegen Terroristen' als legitim (Welt, Spiegel); forderte 2014–2016 wiederholt die Wiedereinführung der Wehrpflicht sowie 2016 eine allgemeine Dienstpflicht (Welt, Tagesspiegel, DLF); kritisiert wiederholt eine Tabuisierung von migrationsbedingtem bzw. muslimischem Antisemitismus und fordert konsequenten staatlichen Schutz jüdischen Lebens (Jüdische Allgemeine). lr […]: wird publizistisch häufig dem konservativen Spektrum zugerechnet (Fremdeinschätzung); sprach sich 2023 gegen eine Entlassung Hubert Aiwangers in der Flugblattaffäre aus (Jüdische Allgemeine) und kritisiert regelmäßig die Partei Die Linke sowie linken Antisemitismus (Cicero, Tagesspiegel, Ronzheimer/ZEITREISE 12/2026). ki mangels belastbarer wirtschafts- oder sozialpolitischer Positionierung null.",
+  "note": "Keine Parteimitgliedschaft belegt. Korrektur R1: Seine Bewertung von Waffenruhe- und Friedensplänen für Gaza (2025) war nach Gegenprüfung differenzierter als in R1 verkürzt dargestellt (sah völkerrechtlich bedeutsame Schritte, warnte aber vor Illusionen gegenüber der Hamas und forderte Entmilitarisierung). Weitere R1-Angaben über Qualitätsmedien bestätigt: Folter-Debatte (2004), Wehrpflicht-Forderungen (2014–2016), Aiwanger-Stellungnahme (2023), Vorschlag zur Aufnahme von Gaza-Zivilisten in Ägypten (2023) sowie Debatte um sein Karajan-Buch ('Formalnazi', 2026).",
+  "verified": [
+   "Folter-Äußerung bei Maischberger (05/2004) und Distanzierung durch Verteidigungsminister Struck über Welt und Spiegel bestätigt",
+   "Forderungen nach Wiedereinführung der Wehrpflicht (2014–2016) und allgemeiner Dienstpflicht über Welt, Tagesspiegel und DLF bestätigt",
+   "Stellungnahme gegen eine Entlassung Hubert Aiwangers (2023) sowie Kritik an Felix Klein im Gaza-Kontext (05/2025) über Jüdische Allgemeine bestätigt",
+   "Korrektur R1: Bewertung der Gaza-Waffenruhe/Friedenspläne 2025 differenzierter als pauschale Kritik (sah bedeutsame Schritte bei gleichzeitiger Warnung vor der Hamas)",
+   "Karajan-Buch ('Genie und Gewissen', Begriff 'Formalnazi', 2026) über Perlentaucher sowie Podcast-Auftritt bei Ronzheimer/ZEITREISE zu linkem Antisemitismus (12/2026) über Apple Podcasts bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Sprach sich 2023 in der Flugblattaffäre gegen eine Entlassung Hubert Aiwangers aus, um ihn nicht zum Märtyrer der Rechten zu machen; kritisiert zudem wiederholt linken Antisemitismus und die Partei Die Linke.",
+    "quote": "Märtyrer der rechten Seite",
+    "date": "2023-09",
+    "source": "https://www.juedische-allgemeine.de/politik/prien-fall-aiwanger-ist-zaesur-fuer-erinnerungskultur/"
+   },
+   {
+    "index": 1,
+    "topic": "innere_sicherheit",
+    "position": "Erklärte im Mai 2004 in der TV-Sendung 'Maischberger', er halte Folter oder die Androhung von Folter als Mittel gegen Terroristen für legitim.",
+    "quote": "Folter oder die Androhung von Folter als eines der Mittel gegen Terroristen […] für legitim",
+    "date": "2004-05",
+    "source": "https://www.welt.de/print-welt/article313310/Wolffsohn-droht-der-Rauswurf.html"
+   },
+   {
+    "index": 2,
+    "topic": "israel_nahost",
+    "position": "Verteidigt das israelische Vorgehen im Gaza-Krieg, weist den Völkermordvorwurf zurück und sieht die Hauptverantwortung bei der Hamas (u. a. Kritik an Felix Klein 05/2025); bewertete Waffenruhe- und Friedenspläne 2025 differenziert bei Forderung nach Entmilitarisierung der Hamas.",
+    "quote": null,
+    "date": "2025-05",
+    "source": "https://www.juedische-allgemeine.de/politik/wolffsohn-kritisiert-aussage-von-antisemitismusbeauftragten-zu-gazakrieg/"
+   },
+   {
+    "index": 3,
+    "topic": "migration",
+    "position": "Kritisiert wiederholt, dass muslimischer bzw. im Zuge ungesteuerter Zuwanderung auftretender Antisemitismus tabuisiert oder verharmlost werde, und fordert wirksamen staatlichen Schutz jüdischen Lebens.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.juedische-allgemeine.de/politik/wolffsohn-antisemitismus-schadet-auch-judenhassern/"
+   },
+   {
+    "index": 4,
+    "topic": "nato_bundeswehr",
+    "position": "Forderte 2014 bis 2016 wiederholt die Wiedereinführung der Wehrpflicht sowie 2016 eine allgemeine Dienstpflicht, da eine reine Freiwilligenarmee überfordert sei.",
+    "quote": null,
+    "date": "2016",
+    "source": "https://www.tagesspiegel.de/politik/michael-wolffsohn-fur-wiedereinfuhrung-der-wehrpflicht-3684757.html"
+   }
+  ]
+ },
+ {
+  "person": "joerg_sprave",
+  "name": "Jörg Sprave",
+  "identity": "Deutscher YouTuber („The Slingshot Channel“), Waffensachverständiger, Autor und Geschäftsführer der GoGun GmbH",
+  "affiliation": "GoGun GmbH (Geschäftsführer)",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "Jörg Sprave ist kein Parteimitglied, agiert aber als reichweitenstarker Lobbyist für legalen Waffenbesitz (u. a. im Umfeld des VDB) und Kritiker von Waffengesetz-Verschärfungen. In seinen Videos attackiert er regelmäßig SPD, Grüne und staatliche Regulierung („Verbotskultur“) und betont das Recht auf private Selbstverteidigung; investigative Medienberichte (u. a. Report Mainz, RTL/Stern) werfen ihm vor, mit Krisen- und Sicherheitsängsten Geschäfte zu machen, während er sich von Extremismus distanziert.",
+  "note": "Ein-Themen-Fokus auf Waffenrecht, Selbstverteidigung und scharfe Kritik an rot-grüner Regulierungspolitik; wirtschafts- und gesellschaftspolitisch (ki/la) jenseits des Waffenrechts nicht eindeutig verortbar. Blind-Audit-Abgleich: lr von […] auf […] moderiert (parteiloser Ein-Themen-Lobbyist für liberales Waffenrecht/gegen Regulierung).",
+  "verified": [
+   "Geschäftsführer der GoGun GmbH und YouTuber ohne Parteibindung",
+   "Vehementer Gegner von Waffengesetz-Verschärfungen und Kritiker von SPD/Grünen",
+   "Medienkritik (u. a. RTL, Report Mainz) an Vermarktung erlaubnisfreier Waffen mit Krisen-Narrativen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Lehnt Verschärfungen des Waffenrechts entschieden ab, wirft insbesondere SPD und Grünen ideologische Bevormundung vor und plädiert für private Selbstverteidigung.",
+    "quote": null,
+    "date": null,
+    "source": "https://media.rtl.com/meldung/Neue-stern-Investigativ-Recherche-ueber-Waffen-aus-dem-3D-Drucker-YouTuber-Joerg-Sprave-und-das-Geschaeft-mit-erlaubnisfreien-Waffen/"
+   }
+  ]
+ },
+ {
+  "person": "christian_wolf",
+  "name": "Christian Wolf",
+  "identity": "Deutscher Unternehmer, Investor und Fitness-/Ernährungs-Influencer; Mitgründer von More Nutrition / The Quality Group und Co-Host des Beyond Business Cast",
+  "affiliation": null,
+  "had_value": [
+   "ki"
+  ],
+  "evidence": "Christian Wolf ordnet sich keiner Partei zu, äußert sich aber in Podcasts (Beyond Business Cast) und Interviews (u. a. rezipiert bei Forbes, Focus, NIUS) zunehmend wirtschafts- und steuerpolitisch. Er kritisiert die deutsche Bundesregierung, hohe Steuer- und Abgabenlasten (darunter die Wegzugsteuer), Bürokratie sowie klassische linke Umverteilungsmodelle, vertritt bei extremen Erbschaften aber vereinzelt differenzierte Positionen im Gegenzug zu niedrigerer Einkommensteuer.",
+  "note": "Primär Unternehmer und Influencer mit punktuellen, erst seit kurzem häufigeren wirtschafts- und steuerpolitischen Äußerungen; lr und la nicht belastbar belegbar.",
+  "verified": [
+   "Mitgründer von More Nutrition / The Quality Group",
+   "Keine Parteimitgliedschaft",
+   "Kritik an deutscher Steuer-/Abgabenlast und Bürokratie dokumentiert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert hohe deutsche Steuer- und Abgabenlasten sowie die Wegzugsteuer und Bürokratie; skeptisch gegenüber klassischen linken Umverteilungsmodellen",
+    "quote": null,
+    "date": "2026",
+    "source": "https://www.forbes.at/artikel/viele-interessante-personen-haben-widersprueche-in-sich-ch"
+   }
+  ]
+ },
+ {
+  "person": "sylvia_pantel",
+  "name": "Sylvia Pantel",
+  "identity": "Politikerin, stellvertretende Bundesvorsitzende und NRW-Landesvorsitzende der WerteUnion, ehem. CDU-Bundestagsabgeordnete (2013–2021)",
+  "affiliation": "WerteUnion (seit 2024; zuvor CDU 1996–2024)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "War von 2013 bis 2021 CDU-Bundestagsabgeordnete, trat im März 2024 aus der CDU aus und wechselte zur WerteUnion, wo sie als stellvertretende Bundesvorsitzende und NRW-Landesvorsitzende amtiert (auch 2026 aktiv, Direktkandidatin BTW 2025). Vertritt streng migrationskritische Positionen, ein klassisch-konservatives Familienbild (Ablehnung von Selbstbestimmungsgesetz und Wokeness) sowie wirtschaftskonservative Forderungen für Leistungsträger und Haushaltsdisziplin.",
+  "note": "War im Herbst 2025 in interne Führungskonflikte mit Hans-Georg Maaßen innerhalb der WerteUnion verwickelt, blieb aber in ihren Parteiämtern.",
+  "verified": [
+   "CDU-MdB 2013–2021, CDU-Austritt März 2024",
+   "Stellvertretende Bundesvorsitzende und NRW-Landesvorsitzende der WerteUnion (2024–2026)",
+   "WerteUnion-Direktkandidatin zur Bundestagswahl 2025"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt das traditionelle Familienbild (Vater, Mutter, Kinder) und lehnt das Selbstbestimmungsgesetz sowie woke Gesellschaftsreformen ab.",
+    "quote": null,
+    "date": "2024-04",
+    "source": "https://www.youtube.com/watch?v=YPUsuuiJjIA"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Fordert kompromisslosen Außengrenzschutz, Ablehnung ungesteuerter Zuwanderung und Schutz der Sozialsysteme vor Überforderung.",
+    "quote": null,
+    "date": "2026-06",
+    "source": "https://werteunion.de/sylvia-pantel-es-ist-zeit-fuer-klarheit-und-konsequenz/"
+   },
+   {
+    "index": 2,
+    "topic": "wirtschaft_markt",
+    "position": "Plädiert für Stärkung der Leistungsträger, Schutz des Privateigentums, solide Haushalte und Abkehr von strenger Energie- und Klimaregulierung.",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://werteunion.de/sylvia-pantel-es-ist-zeit-fuer-klarheit-und-konsequenz/"
+   }
+  ]
+ },
+ {
+  "person": "christian_lindner",
+  "name": "Christian Lindner",
+  "identity": "Deutscher Politiker (FDP); Bundesvorsitzender der FDP (2013–2025) und Bundesminister der Finanzen (2021–2024), seit 2025 in der Privatwirtschaft",
+  "affiliation": "FDP",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Christian Lindner führte die FDP von 2013 bis zu seinem Rücktritt nach dem Scheitern an der Fünf-Prozent-Hürde im Februar 2025 und war 2021–2024 Bundesfinanzminister. Sein Profil ist geprägt von unnachgiebiger Verteidigung der Schuldenbremse, Kritik an Neuverschuldung (auch an den Nachfolgeregierungen), Bürokratieabbau, Kritik an Bürgergeld-Fehlanreizen sowie der Forderung nach einem härteren Kurs bei irregulärer Migration und Rückführungen bei gleichzeitiger qualifizierter Arbeitsmigration.",
+  "note": "Langjähriger FDP-Parteichef und Bundesfinanzminister; klar marktorientiert-wirtschaftsliberal und in der Migrationspolitik deutlich ordnungsorientiert.",
+  "verified": [
+   "FDP-Bundesvorsitzender 2013–2025",
+   "Bundesminister der Finanzen 2021–2024",
+   "Rückzug aus der aktiven Politik nach der Bundestagswahl im Februar 2025"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Fordert härtere Gangart gegen irreguläre Migration, konsequente Rückführungen und Fokus auf qualifizierte Arbeitsmigration statt Sozialtransfers",
+    "quote": null,
+    "date": "2025-01",
+    "source": "https://www.diebrandenburger.de/politik/fdp-chef-christian-lindner-warnt-vor-neuen-schulden-und-fordert-schaerfere-migrati-2944590"
+   },
+   {
+    "index": 1,
+    "topic": "steuern_finanzen",
+    "position": "Unbeugsamer Verfechter der Schuldenbremse; lehnt Aufweichungen ab und kritisiert hohe Neuverschuldung der Nachfolgeregierung",
+    "quote": null,
+    "date": "2025-02",
+    "source": "https://www.welt.de/politik/deutschland/article6954dc6955a5fe26fed884db/ex-fdp-chef-wir-haben-merz-schulden-aber-keine-merz-reformen-lindner-rechnet-mit-regierung-ab.html"
+   }
+  ]
+ }
+]

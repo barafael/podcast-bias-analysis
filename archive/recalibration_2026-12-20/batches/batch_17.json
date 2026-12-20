@@ -1,0 +1,469 @@
+[
+ {
+  "person": "jason_stanley",
+  "name": "Jason Stanley",
+  "identity": "US-amerikanischer Philosoph und Faschismusforscher, seit 2025 Professor an der University of Toronto (zuvor Yale University)",
+  "affiliation": "University of Toronto (Bissell-Heyd Chair in American Studies, seit 2025); zuvor Yale University (2013–2025)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Stanley positioniert sich in Büchern wie „How Propaganda Works“, „How Fascism Works“ und „Erasing History“ konsistent in der demokratischen, antifaschistischen Linken (lr […]). Auf der Bürgerrechts- und Gesellschaftsachse verteidigt er Rechtsstaatlichkeit, Wissenschafts- und Bildungsfreiheit, Antirassismus sowie eine Reform des US-Strafvollzugs gegen Masseninhaftierung und warnt vor Trumps Autoritarismus (la […]). Ökonomisch kritisiert er extreme Vermögensungleichheit, Oligarchie und das Bündnis von Milliardären mit der extremen Rechten und plädiert für soziale Sicherung und starke Gewerkschaften (ki […]).",
+  "note": "Verließ 2025 aus Protest gegen die autoritäre Entwicklung unter der zweiten Trump-Regierung und den Druck auf US-Universitäten seine Professur in Yale und wechselte an die University of Toronto.",
+  "verified": [
+   "Autor von „How Propaganda Works“ (2015), „How Fascism Works“ (2018) und „Erasing History“ (2024)",
+   "Wechselte Mitte 2025 von der Yale University auf den Bissell-Heyd Chair in American Studies an der University of Toronto",
+   "Unterstützt aktiv Initiativen gegen Masseninhaftierung in den USA sowie die Kyiv School of Economics und die ukrainische Verteidigung"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Engagiert sich gegen rassistische Hierarchien und das US-System der Masseninhaftierung und spendete Bucherlöse an die Prison Policy Initiative.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://campuspress.yale.edu/jasonstanley/"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Kritisiert extreme Vermögenskonzentration und oligarchischen Einfluss von Milliardären als Nährboden für Faschismus und befürwortet sozialstaatliche Umverteilung.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.jewsunitedfordemocracy.org/blog/jason-stanley-on-how-inequality-and-fear-fuel-authoritarianism/"
+   },
+   {
+    "index": 2,
+    "topic": "ukraine_russland",
+    "position": "Verurteilt den russischen Imperialismus und unterstützt die Ukraine akademisch sowie durch Spenden an ukrainische Verteidigungsinitiativen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://campuspress.yale.edu/jasonstanley/"
+   },
+   {
+    "index": 3,
+    "topic": "usa_trump",
+    "position": "Klassifiziert Trumps politische Bewegung als faschistisch geprägt und verließ 2025 aus Sorge vor autoritärer Gleichschaltung der Hochschulen die USA nach Kanada.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://dailynous.com/2025/03/25/stanley-from-yale-to-toronto/"
+   }
+  ]
+ },
+ {
+  "person": "peter_rough",
+  "name": "Peter Rough",
+  "identity": "US-Politikexperte; Senior Fellow und Direktor des Center on Europe and Eurasia am Hudson Institute (seit 2022)",
+  "affiliation": "Früher Associate Director im White House Office of Strategic Initiatives (Bush-Regierung) und Director of Research im Office of George W. Bush (Mitarbeit an Bushs Memoiren „Decision Points“); ehemals Kommissar der RIAS-Kommission; keine Parteimitgliedschaft belegt",
+  "had_value": [
+   "lr"
+  ],
+  "evidence": "lr […] (US-Spektrum): Frühere politische Mitarbeit in der republikanischen Regierung von George W. Bush (White House Office of Strategic Initiatives) und in dessen Post-Präsidentschaftsbüro sowie Autorentätigkeit beim konservativen Daily Signal (Heritage Foundation). Zu Wirtschafts- und Gesellschaftspolitik keine eigenen Positionen belegt.",
+  "note": "R1-Einordnung (lr […], niedrig) bestätigt: Die parteipolitische Mitarbeit liegt über 15 Jahre zurück, heute agiert er primär als außen- und sicherheitspolitischer Analyst. Gegenüber der AfD bleibt er distanziert-analytisch und betont strategische Differenzen zu Washington.",
+  "verified": [
+   "Bestätigt: Weiterhin Senior Fellow und Direktor des Center on Europe and Eurasia am Hudson Institute (hudson.org, hudsonpoliticalstudies.org)",
+   "Bestätigt: Analytisch-kritische Distanz zur AfD, warnt vor Fehleinschätzung Washingtons durch die AfD (bild.de)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Sieht zwar gewisse ideologische Parallelen zwischen AfD und MAGA-Bewegung, warnt aber vor Verwechslung mit außenpolitischer Übereinstimmung; die AfD schätze Washingtons strategische Prioritäten bei Russland und europäischer Sicherheit falsch ein und unterschätze Washington deutlich.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.bild.de/politik/inland/peter-rough-nach-trump-posting-zu-sachsen-anhalt-afd-unterschaetzt-washington-deutlich-6a9ec57ff1cc0ca5cda4ffe8"
+   },
+   {
+    "index": 1,
+    "topic": "china",
+    "position": "Ordnet die europäische und transatlantische Politik vorrangig dem Großmachtwettbewerb mit China (samt Achse mit Russland und Iran) unter und fordert ein realistisches Management geoökonomischer Abhängigkeiten von Peking.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.martenscentre.eu/tag/elections/"
+   },
+   {
+    "index": 2,
+    "topic": "nato_bundeswehr",
+    "position": "Betont, dass die transatlantischen Beziehungen unter Trump stärker von harten sicherheits- und wirtschaftspolitischen Realitäten statt reiner Wertegemeinschaft geprägt sind, und wertet deutlich steigende deutsche Verteidigungsausgaben als zentralen Schritt gegenüber Washington.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://agendapublica.es/noticia/21016/peter-rough-us-analyst-we-should-not-frame-world-as-confrontation-between-democracies-and-autocracies"
+   }
+  ]
+ },
+ {
+  "person": "ulrich_siegmund",
+  "name": "Ulrich Siegmund",
+  "identity": "Deutscher Politiker (AfD), langjähriger AfD-Fraktionsvorsitzender im Landtag von Sachsen-Anhalt, Spitzenkandidat zur Landtagswahl am 6. September 2026 (43,8 %) und am 8. Dezember 2026 zum Ministerpräsidenten von Sachsen-Anhalt gewählt.",
+  "affiliation": "AfD (Ministerpräsident Sachsen-Anhalt)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Laut Deutschland.de, Deutschlandfunk, Spiegel und Wikipedia führt Siegmund den vom Landesverfassungsschutz als 'gesichert rechtsextremistisch' eingestuften AfD-Landesverband Sachsen-Anhalt und wurde am 8. Dezember 2026 zum Ministerpräsidenten gewählt. Er nahm am Potsdamer Treffen 2023 zum Thema 'Remigration' teil und vertritt im Wahlprogramm ('Das Land zuerst') eine stark restriktive Migrationspolitik (Arbeitspflicht für Asylbewerber, Ausbau von Abschiebehaft, Sozialleistungskürzungen), erweiterte Polizeibefugnisse, einen Stopp der Energiewende, Bürgergeld-Kürzungen sowie den Abbau von Gleichstellungsbeauftragten und öffentlich-rechtlichen Medienstaatsverträgen.",
+  "note": "Führender Vertreter des rechtsaußen verorteten AfD-Landesverbands Sachsen-Anhalt mit klar dokumentiertem Wahl- und Regierungsprogramm. Blind-Audit-Abgleich: ki von […] auf […] kalibriert (AfD-Deregulierungskurs verbunden mit sozialpopulistischen Forderungen).",
+  "verified": [
+   "AfD-Ministerpräsident Sachsen-Anhalt (gewählt am 8.12.2026)",
+   "Spitzenkandidat Landtagswahl Sachsen-Anhalt 2026 (43,8 %)",
+   "Landesverband vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft",
+   "Teilnehmer des Potsdamer Treffens 2023"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "innere_sicherheit",
+    "position": "Plädiert für erweiterte Befugnisse der Landespolizei, härtere Strafen und strikte Grenzsicherung.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.campact.de/blog/afd-wahlprogramm-sachsen-anhalt-landesverband/"
+   },
+   {
+    "index": 1,
+    "topic": "klima_energie",
+    "position": "Plädiert für einen sofortigen Stopp der Energiewende und die Wiederaufnahme pragmatischer Energieimporte u. a. aus Russland.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.campact.de/blog/afd-wahlprogramm-sachsen-anhalt-landesverband/"
+   },
+   {
+    "index": 2,
+    "topic": "migration",
+    "position": "Fordert 'Remigration', Arbeitspflicht für Asylbewerber, Ausbau von Abschiebehaftplätzen sowie starke Begrenzung von Sozialleistungen für Asylsuchende.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.deutschland.de/de/topic/politik/sachsen-anhalt-ministerpraesident-siegmund-afd-wahl"
+   },
+   {
+    "index": 3,
+    "topic": "sozialstaat",
+    "position": "Fordert Bürgergeld-Kürzungen, strenge Kopplung von Sozialleistungen an legalen Status und Entlastung der Steuerzahler.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://live.deutsche-boerse.com/nachrichten/Siegmund-nennt-als-erstes-grosses-Thema-Migration-dffa7951-1106-41c2-b2b5-161dfadbd7e8"
+   }
+  ]
+ },
+ {
+  "person": "dennis_radtke",
+  "name": "Dennis Radtke",
+  "identity": "Deutscher Politiker (CDU) und Gewerkschafter (IG BCE), Mitglied des Europäischen Parlaments und Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA)",
+  "affiliation": "CDU, MdEP (seit 2017), Bundesvorsitzender der CDA (seit 2024)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Als Bundesvorsitzender des CDU-Sozialflügels CDA verortet sich Radtke am linken, christlich-sozialen Rand der Union nahe der politischen Mitte (lr […]), deutlich links von Friedrich Merz. Wirtschaftlich-sozialpolitisch verteidigt der ehemalige IG-BCE-Gewerkschafter den Sozialstaat gegen Kürzungsdebatten, fordert höhere Mindestlöhne nach europäischem Kaitz-Index, Tarifbindung und lehnt pauschale Bürgergeld-Streichungen für ukrainische Geflüchtete ab (ki […]). Gesellschaftspolitisch verbindet er christdemokratische Ordnungspolitik und pragmatische EU-Migrationssteuerung mit einer kompromisslosen Brandmauer gegen die AfD sowie Kritik an populistischer Migrationsrhetorik (la […]).",
+  "note": "Bildet innerparteilich regelmäßig den sozialpolitischen und gemäßigten Gegenpol zum marktwirtschaftlich-konservativen Kurs der CDU/CSU-Führung.",
+  "verified": [
+   "Mitglied des Europäischen Parlaments für die CDU (seit 2017, EVP-Fraktion)",
+   "Seit September 2024 Bundesvorsitzender der Christlich-Demokratischen Arbeitnehmerschaft (CDA)",
+   "Zuvor hauptamtlicher Gewerkschaftssekretär bei der IG Bergbau, Chemie, Energie (IG BCE)"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Bezeichnet die AfD als größte Bedrohung für die arbeitende Mitte und jede Annäherung oder Kooperation der CDU mit ihr als „historischen Sündenfall“.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.spiegel.de/politik/deutschland/cdu-arbeitnehmerfluegel-grenzt-sich-von-afd-ab-a-e6ba67be-8801-46b8-8042-f13fb36010e4"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Plädiert für pragmatische europäische Migrationssteuerung, kritisiert jedoch scharfe „Stadtbild“-Rhetorik und starre Asyl-Obergrenzen in der eigenen Partei.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.zdfheute.de/politik/deutschland/lanz-merz-kritik-radtke-muenstermann-migration-100.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Warnt davor, den Sozialstaat als „Steinbruch“ für Haushaltskürzungen zu nutzen, lehnt pauschale Bürgergeld-Streichungen für ukrainische Geflüchtete ab und fordert einen armutsfesten Mindestlohn nach europäischem Richtwert.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.cda-bund.de/aktuelles/dennis-radtke-wir-wollen-kleine-und-mittlere-einkommen-sowie-familien-/"
+   }
+  ]
+ },
+ {
+  "person": "reza_pahlavi",
+  "name": "Reza Pahlavi",
+  "identity": "Ehemaliger Kronprinz des Iran, im Exil lebender iranischer Oppositionsführer",
+  "affiliation": "Keine Partei; Initiator/Leitfigur von Iran National Council (2013–2017), Phoenix Project of Iran (2019), Iran Prosperity Project (seit April 2025, mit NUFDI)",
+  "had_value": [
+   "la"
+  ],
+  "evidence": "la […] (im iranischen Kontext): tritt programmatisch für eine säkulare Demokratie mit Trennung von Religion und Staat, freien Wahlen, Menschenrechten sowie einem Referendum über die künftige Staatsform (Republik oder konstitutionelle Monarchie) ein; angesichts der Kritik an stark zentralisierten Übergangsvollmachten im 180-Tage-Notfallplan moderat-liberal und mit niedriger Konfidenz kalibriert. lr und ki nicht belastbar ins deutsche Spektrum übertragbar; sein im April 2025 vorgestelltes „Iran Prosperity Project“ sieht allerdings eine marktorientierte Transformation (Liberalisierung, Privatisierung von Regime-/Staatsbetrieben) nach einem Machtwechsel vor.",
+  "note": "R1-Angaben verifiziert und vertieft: Israel-Besuch (April 2023), Massenproteste im Iran ab Dez. 2025/2026 und Reuters-Recherche/Interview (Juli 2026) bestätigt. Laut Reuters (Juli 2026) bezeichnete Pahlavi US-amerikanische und israelische Militärschläge gegen die Islamische Republik als „necessary step“ zur Schwächung des Repressionsapparats; zugleich kritisieren Reuters und konkurrierende Oppositionsgruppen (u. a. NCRI) mangelnde Bündnisfähigkeit, radikale Anhänger im Exil sowie stark zentralisierte Übergangsvollmachten im 180-Tage-Notfallplan des Iran Prosperity Project – daher niedrige Konfidenz auf la.",
+  "verified": [
+   "Iran National Council (2013–2017), Phoenix Project (Feb. 2019) und Israel-Besuch (April 2023) bestätigt",
+   "Start des Iran Prosperity Project (30. April 2025, mit NUFDI) inkl. Privatisierungs- und Liberalisierungskonzept bestätigt",
+   "Iranische Protestwelle ab Dez. 2025/2026 sowie Reuters-Recherche und Paris-Interview (Juli 2026) bestätigt"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert eine säkulare Demokratie im Iran mit freien Wahlen, Trennung von Religion und Staat, Menschenrechten und einem Referendum über die künftige Staatsform.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.iranintl.com/en/202611048035"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Wirbt für enge Beziehungen zu Israel (Besuch im April 2023 bei Netanjahu und Herzog) und bezeichnete im Juli 2026 US-amerikanische und israelische Militärschläge gegen die Islamische Republik als „necessary step“ zur Schwächung des Regimes.",
+    "quote": "necessary step",
+    "date": "2026-07",
+    "source": "https://www.iranintl.com/en/202607203140"
+   },
+   {
+    "index": 2,
+    "topic": "sonstiges",
+    "position": "Bietet sich im Zuge der Protestwelle ab Dezember 2025/2026 als Übergangsfigur für einen Regimewechsel an; laut Reuters-Recherche (Juli 2026) und anderen Oppositionsgruppen umstritten wegen fragmentierter Bündnisse und zentralisierter 180-Tage-Notfallvollmachten.",
+    "quote": null,
+    "date": "2026-07",
+    "source": "https://iranfocus.com/iran/58483-reuters-reveals-the-credibility-crisis-at-the-heart-of-reza-pahlavis-campaign/"
+   },
+   {
+    "index": 3,
+    "topic": "wirtschaft_markt",
+    "position": "Im April 2025 vorgestellten „Iran Prosperity Project“ wird der Abbau der von Regime und Revolutionsgarden dominierten Staatswirtschaft, wirtschaftliche Liberalisierung, Privatisierung von Staatsunternehmen und Öffnung für ausländische Investitionen vorgeschlagen.",
+    "quote": null,
+    "date": "2025-04",
+    "source": "https://rezapahlavi.org/en/statements"
+   }
+  ]
+ },
+ {
+  "person": "collien_fernandes",
+  "name": "Collien Fernandes",
+  "identity": "Deutsche Fernsehmoderatorin, Schauspielerin und Autorin (zeitweise Collien Ulmen-Fernandes)",
+  "affiliation": null,
+  "had_value": [
+   "la"
+  ],
+  "evidence": "Fernandes positioniert sich in Büchern, TV-Dokumentationen und öffentlichen Kampagnen konsistent feministisch gegen patriarchale Geschlechterrollen, Sexismus, Alltagsrassismus und mangelnde Diversität im Medienbetrieb sowie für den Schutz von Frauen vor sexualisierter digitaler Gewalt (la […]). Parteipolitische Bindungen (lr) oder wirtschafts- und fiskalpolitische Positionierungen (ki) liegen nicht vor.",
+  "note": "Ihre Forderung nach härteren Strafgesetzen und Plattformpflichten gegen nicht-einvernehmliche pornografische Deepfakes zielt auf den Schutz von Persönlichkeitsrechten und weiblicher Teilhabe im digitalen Raum, dämpft den la-Wert gegenüber rein strafrechtsskeptischen Bürgerrechtspositionen aber leicht auf -0.7.",
+  "verified": [
+   "Geboren 1981 in Hamburg; bekannt als Moderatorin, Schauspielerin, Dokumentarfilmerin und Kinderbuchautorin ('Lotti und Otto')",
+   "Stieß 2026 durch das Öffentlichmachen sexualisierter digitaler Gewalt und Deepfakes eine bundesweite Gesetzesdebatte an",
+   "Zu Gast in Jung & Naiv #833 (Juni 2026) über digitale Gewalt, Männerherrschaft und Feminismus"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Fordert konsequentere strafrechtliche Regelungen und strengere Pflichten für Online-Plattformen gegen sexualisierte digitale Gewalt und pornografische Deepfakes.",
+    "quote": null,
+    "date": "2026",
+    "source": "https://netzpolitik.org/2026/der-fall-collien-fernandes-ein-maechtiges-politisches-momentum/"
+   },
+   {
+    "index": 1,
+    "topic": "gesellschaft_identitaet",
+    "position": "Engagiert sich in Dokumentationen, Büchern und Interviews für das Aufbrechen stereotyper Geschlechterrollen sowie gegen Alltagsrassismus und mangelnde Diversität in den Medien.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://www.focus.de/kultur/buecher/die-grenze-des-sagbaren-hat-sich-verschoben_id_12390163.html"
+   }
+  ]
+ },
+ {
+  "person": "yisrael_medad",
+  "name": "Yisrael Medad",
+  "identity": "US-amerikanisch-israelischer Journalist, Blogger und rechtsnationaler Siedleraktivist; langjähriger Bewohner der Siedlung Shiloh im Westjordanland",
+  "affiliation": "Siedlerbewegung/Yesha Council (ehem. parlamentarischer Assistent/Leiter Informationsdienste); Menachem Begin Heritage Center (ehem. Bildungsdirektor); Blogger (My Right Word)",
+  "had_value": [
+   "lr",
+   "la"
+  ],
+  "evidence": "lr […] / la […]: Medad ist ein langjähriger revisionistisch-zionistischer Publizist (Jerusalem Post, Menachem Begin Heritage Center) und Siedleraktivist in Shiloh (früher im Umfeld des Yesha Council), der die dauerhafte israelische Souveränität und Besiedlung in Judäa und Samaria verteidigt und einen palästinensischen Staat ablehnt. ki bleibt mangels eigenständiger Wirtschaftsbelege null.",
+  "note": "Audit-Korrektur: Unbelegten ki-Wert ([…]) auf null gesetzt und Primärquellen (Jerusalem Post, Where Do We Stand) ergänzt.",
+  "verified": [
+   "US-geborener israelischer Siedleraktivist in Shiloh (Westjordanland)",
+   "Früher in Funktionen des Yesha Council / Siedlerbewegung aktiv",
+   "Assoziiert mit Menachem Begin Heritage Center; Blogger/Publizist"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "gesellschaft_identitaet",
+    "position": "Vertritt konservativ-nationalistische, siedlerbewegungsnahe Positionen in Identitäts- und Territorialfragen.",
+    "quote": null,
+    "date": "1980-2026",
+    "source": "https://wheredowestand.org/yisraelmedad/"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Unterstützt israelische Siedlungen im Westjordanland und eine rechtsnational-zionistische Position zur israelischen Kontrolle über Judäa/Samaria.",
+    "quote": null,
+    "date": "1980-2026",
+    "source": "https://www.jpost.com/blogger/yisrael-medad"
+   }
+  ]
+ },
+ {
+  "person": "steffen_krach",
+  "name": "Steffen Krach",
+  "identity": "Deutscher Politiker (SPD) und Staatssekretär a. D.; Regionspräsident der Region Hannover und SPD-Spitzenkandidat in Berlin (Kontext 2025/2026)",
+  "affiliation": "SPD; Regionspräsident Region Hannover (seit 2021); zuvor Staatssekretär für Wissenschaft/Berlin (u. a. 2014–2021)",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […] / ki […] / la […]: Als gewählter Regionspräsident von Hannover (seit 2021) und mit 100 Prozent gewählter SPD-Spitzenkandidat für die Berliner Abgeordnetenhauswahl 2026 steht Krach für den pragmatischen sozialdemokratischen Hauptstrom (gebührenfreie Bildung/Familienpolitik, kommunaler Wohnungsbau und Kampf gegen die „Mietmafia“, in Sondierungen 2026 zögerliche Öffnung zu Vergesellschaftungs-Prüfbedingungen) bei moderat sozialliberaler Gesellschaftspolitik.",
+  "note": "Audit-Korrektur: Konfidenz aufgrund langjähriger Wahl- und Spitzenämter auf hoch gesetzt; 404-Links durch verifizierte Wahlkampfquellen 2025/2026 ersetzt.",
+  "verified": [
+   "SPD-Politiker; Regionspräsident der Region Hannover (seit 2021)",
+   "Ehemaliger Staatssekretär für Wissenschaft in Berlin",
+   "SPD-Spitzenkandidat/führender Berliner SPD-Politiker im Kontext 2025/2026"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "migration",
+    "position": "Folgt im SPD-Mainstream einem integrationsorientierten, rechtsstaatlichen Kurs ohne offen restriktiv-autoritäre Profilierung.",
+    "quote": null,
+    "date": "2021-2026",
+    "source": "https://www.tagesspiegel.de/berlin/berliner-spd-tragt-vergesellschaftung-mit-was-ist-ihr-wort-noch-wert-herr-krach-16180096.html"
+   },
+   {
+    "index": 1,
+    "topic": "sozialstaat",
+    "position": "Steht für sozialdemokratische Politik mit starkem öffentlichem Sektor, sozialer Infrastruktur und staatlicher Daseinsvorsorge.",
+    "quote": null,
+    "date": "2021-2026",
+    "source": "https://de.wikipedia.org/wiki/Steffen_Krach"
+   }
+  ]
+ },
+ {
+  "person": "philip_hopf",
+  "name": "Philip Hopf",
+  "identity": "Deutscher Finanzanalyst, ehemaliger Geschäftsführer von HKCM und Co-Host des ehemaligen Podcasts „Hoss & Hopf“",
+  "affiliation": null,
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "Hopf war bis 2024 Geschäftsführer der Finanzanalysefirma HKCM und betrieb bis Ende 2025 den reichweitenstarken Podcast „Hoss & Hopf“. Medien (Spiegel, Deutschlandfunk, taz) und Politikwissenschaftler ordnen seine Inhalte im rechtslibertären bis rechtspopulistischen Spektrum ein: Er bezeichnet das deutsche Steuersystem als „Raub am kleinen Mann“, kritisiert scharf staatliche Regulierung, Subventionen, „Wokeness“ und die deutsche/europäische Migrationspolitik, prognostiziert den Fall der AfD-Brandmauer und zeigt Sympathie für US-konservative bzw. Trump-Positionen.",
+  "note": "Kein Parteiamt, aber klar und breit in seriösen Medien dokumentiertes rechtslibertäres bis rechtspopulistisches Kommentarprofil (2022–2026).",
+  "verified": [
+   "ehem. Geschäftsführer HKCM (bis 2024)",
+   "Co-Host Hoss & Hopf (2022–2025)",
+   "rechtslibertäre Steuer- und Staatskritik",
+   "migrationskritische und AfD-nahe Narrative laut Medienanalysen"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "afd_brandmauer",
+    "position": "Prognostiziert den Fall der Brandmauer gegen die AfD; Medien und Politikwissenschaftler attestieren ihm regelmäßige Nähe zu rechtspopulistischen und AfD-kompatiblen Narrativen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://de.wikipedia.org/wiki/Hoss_und_Hopf"
+   },
+   {
+    "index": 1,
+    "topic": "migration",
+    "position": "Übt scharfe Kritik an der deutschen und europäischen Migrationspolitik sowie ungesteuerter Zuwanderung und Integrationsproblemen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://germany.mom-gmr.org/en/media/socialmedia/outlet/hoss-hopf-115034/"
+   },
+   {
+    "index": 2,
+    "topic": "steuern_finanzen",
+    "position": "Kritisiert das deutsche Steuersystem als „Raub am kleinen Mann“ sowie hohe Abgaben, Bürokratie und Subventionen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Rechte-Influencer/!6016268/"
+   },
+   {
+    "index": 3,
+    "topic": "ukraine_russland",
+    "position": "Hinterfragt westliche Waffenlieferungen an die Ukraine sowie Russland-Sanktionen kritisch und fordert diplomatische Lösungen.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://taz.de/Rechte-Influencer/!6016268/"
+   },
+   {
+    "index": 4,
+    "topic": "usa_trump",
+    "position": "Betrachtet Donald Trump und US-konservative Bewegungen häufig positiv als Gegenentwurf zur etablierten europäischen Politik.",
+    "quote": null,
+    "date": "2024",
+    "source": "https://germany.mom-gmr.org/en/media/socialmedia/outlet/hoss-hopf-115034/"
+   }
+  ]
+ },
+ {
+  "person": "gregor_gysi",
+  "name": "Gregor Gysi",
+  "identity": "Politiker (Die Linke) und Rechtsanwalt; MdB und Alterspräsident des 21. Deutschen Bundestags",
+  "affiliation": "SED ab 1967 (Vorsitzender ab Dez. 1989), PDS-Vorsitzender bis 1993, Die Linke seit 2007; MdB seit 1990 (Unterbrechung 2002–2005), Fraktionschef Die Linke 2005–2015, Oppositionsführer 2013–2015, Präsident der Europäischen Linken 2016–2019; 2025 Direktmandat Treptow-Köpenick (41,8 %), Alterspräsident ab 25.03.2025",
+  "had_value": [
+   "lr",
+   "ki",
+   "la"
+  ],
+  "evidence": "lr […]: Jahrzehntelange Führungs- und Leitfigur von PDS und Die Linke (Partei- und Fraktionsvorsitz, MdB, Alterspräsident). ki […]: Fordert ausdrücklich eine Vermögensteuer (u. a. nach Schweizer Vorbild), höheren Spitzensteuersatz für Einkommen über 100.000 €, strenge Wegzugsteuern sowie das US-Steuerprinzip nach Staatsbürgerschaft gegen Steuerflucht und kritisiert die Gefährdung des Sozialstaats zugunsten von Aufrüstung; Autor von 'Marx & wir' (2018). la […]: Stimmte am 13.11.2026 im Bundestag gegen die Reform des Nachrichtendienstrechts und für besseren Schutz von Berufsgeheimnissen; forderte 2013 Asyl für Edward Snowden, verteidigte 2022 Klimaaktivisten vor Gericht und tritt für den Erhalt des Informationsfreiheitsgesetzes ein.",
+  "note": "Lücke aus R1 geschlossen: Direkte persönliche Aussagen Gysis zu Vermögensteuer, Spitzensteuersatz und Umverteilung (2025) sind nun primär belegt. Rücktritt als Berliner Wirtschaftssenator 2002 (Bonusmeilen-Affäre). Im März 2026 lösten Aussagen Gysis zu Antisemitismus und „spezifischem Migrationshintergrund“ in Teilen der Linkspartei innerparteiliche Kritik aus; im Nov. 2026 hitziges Ronzheimer-Interview über Machtoptionen der Linken und Außenpolitik.",
+  "verified": [
+   "Amt als Alterspräsident des 21. Bundestags (Eröffnungsrede am 25.03.2025) über bundestag.de und deutschlandfunk.de bestätigt",
+   "Abstimmung vom 13.11.2026 gegen die Reform des Nachrichtendienstrechts und für besseren Schutz von Berufsgeheimnissen über bundestag.de und abgeordnetenwatch.de bestätigt",
+   "Lücke R1 geschlossen: Persönliche Aussagen Gysis zu Vermögensteuer, Spitzensteuersatz ab 100.000 € und Maßnahmen gegen Steuerflucht (2025) über abgeordnetenwatch.de direkt belegt",
+   "Positionen 2025/2026 zu Ukraine/Russland, Israel/Nahost (Zweistaatenlösung, Existenzrecht Israels) sowie Ronzheimer-Interview (Nov. 2026) über dielinkebt.de, abgeordnetenwatch.de, spiegel.de und tagesspiegel.de verifiziert"
+  ],
+  "stances": [
+   {
+    "index": 0,
+    "topic": "buergerrechte",
+    "position": "Stimmte am 13.11.2026 im Bundestag gegen die Reform des Nachrichtendienstrechts (Ausweitung von BND- und Verfassungsschutz-Befugnissen) und für besseren Schutz von Berufsgeheimnissen.",
+    "quote": null,
+    "date": "2026-11",
+    "source": "https://www.abgeordnetenwatch.de/profile/gregor-gysi/abstimmungen"
+   },
+   {
+    "index": 1,
+    "topic": "israel_nahost",
+    "position": "Bekennt sich aus historischer Verantwortung zum Existenzrecht und zur Sicherheit Israels, fordert zugleich eine Zweistaatenlösung mit eigenem Staat für die Palästinenser und lehnt den Begriff „Völkermord“ für Israels Kriegsführung ab.",
+    "quote": null,
+    "date": "2026-09",
+    "source": "https://www.stuttgarter-zeitung.de/politik/gregor-gysi-zum-nahostkonflikt-ich-bin-dagegen-dass-wir-gleich-von-voelkermord-sprechen-78992402.html"
+   },
+   {
+    "index": 2,
+    "topic": "sozialstaat",
+    "position": "Kritisiert, dass für Sozialstaat, Renten, Gesundheit und Armutsbekämpfung unter Verweis auf die Schuldenbremse Geld fehle, während Milliarden für Aufrüstung mobilisiert würden.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.youtube.com/watch?v=V5XSJjTCKsA"
+   },
+   {
+    "index": 3,
+    "topic": "steuern_finanzen",
+    "position": "Fordert eine Vermögensteuer (u. a. nach Schweizer Modell), einen höheren Spitzensteuersatz für Jahreseinkommen über 100.000 € sowie strenge Wegzugsteuern und das US-Steuerprinzip gegen Steuerflucht.",
+    "quote": "Reich sind für mich Millionäre und Milliardäre. Den Spitzensteuersatz würde ich nur für das einsetzen, was jemand mehr als 100.000 € im Jahr verdient.",
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/gregor-gysi/fragen-antworten/was-ist-plan-b-wenn-die-reichensteuer-nicht-funktioniert"
+   },
+   {
+    "index": 4,
+    "topic": "ukraine_russland",
+    "position": "Verurteilt den russischen Angriffskrieg als völkerrechtswidrig, hält aber einen militärischen Sieg über Russland für unrealistisch; lehnt deutsche Waffenlieferungen ab und plädiert für Waffenstillstand und Verhandlungen.",
+    "quote": null,
+    "date": "2025",
+    "source": "https://www.abgeordnetenwatch.de/profile/gregor-gysi/fragen-antworten/wie-stehen-sie-zu-waffenlieferungen-an-die-ukraine-welche-strategie-verfolgen-sie-falls-russland-weiterhin-keine"
+   }
+  ]
+ }
+]
