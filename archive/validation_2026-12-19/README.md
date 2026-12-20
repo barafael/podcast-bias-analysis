@@ -80,3 +80,17 @@ python3 ../../db.py query 'LET $cur = (SELECT VALUE fn::current_standing(id) FRO
 python3 consistency.py current.json > consistency_report.txt
 python3 match2.py && python3 ches_compare.py > ches_report.txt && python3 votes.py
 ```
+
+## Nach Runde r9 (20. Dezember 2026)
+
+Die Kernachsen wurden an den CHES-Parteiwerten neu ausgerichtet
+([`../recalibration_2026-12-20/`](../recalibration_2026-12-20/README.md)). Die Skripte auf dem neuen Stand
+(`current_r9.json`; `current.json` bleibt der Stand vor r9):
+
+- **CHES:** Steigung `lr` 1,02, `ki` 1,04, `la` 1,01 (vorher 1,19 / 1,11 / 0,90); CDU/CSU auf `lr` +0,66, FDP +0,44.
+  Weiter abweichend: FDP auf `la` −0,38 statt −0,71, SPD auf `la` −0,30 statt −0,56. Weil CHES jetzt in der Anleitung
+  steht, ist dieser Vergleich keine unabhängige Prüfung mehr, sondern zeigt nur, dass die Kalibrierung umgesetzt ist.
+- **Stances:** Sie wiederholen den Gesamtwert seltener (eine identische Stance: `ki` 39 statt 85, `la` 30 statt 63,
+  `lr` 2 statt 33), weil die Neueinordnung jede Position einzeln verortet hat. 66 Abweichungen, die meisten
+  „Stance ohne Gesamtwert“: eine einzelne Position wurde verortet, reicht aber nicht für einen Achsenwert. Unabhängig
+  sind die Stance-Werte trotzdem nicht; das leistet erst der [Fragenkatalog](../research/FRAGENKATALOG.md).

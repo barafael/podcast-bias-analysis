@@ -297,6 +297,10 @@ fn About() -> impl IntoView {
 
             <h2>"Die Achsen"</h2>
             <p>"Jede Achse läuft kontinuierlich von −2,0 bis +2,0 (auf eine Nachkommastelle kalibriert). 0,0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
+            <p>"Die drei Kernachsen sind seit Dezember 2026 an den Positionen der deutschen Parteien im "
+                <a href="https://www.chesdata.eu/" target="_blank" rel="noopener">"Chapel Hill Expert Survey 2024"</a>
+                " ausgerichtet: Die CDU liegt etwa bei +0,6 auf allen drei Achsen, die SPD bei −0,6, die Grünen bei −0,8 links–rechts und −1,4 liberal–autoritär, "
+                "die AfD bei +1,7 links–rechts und +1,8 liberal–autoritär. Alle Personen werden im deutschen Parteienspektrum verortet, auch wer nicht aus Deutschland kommt."</p>
             <ul class="axis-help wide">
                 <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
@@ -332,7 +336,10 @@ fn About() -> impl IntoView {
                 "Ein einzelner Wert ist deshalb als ungefähre Lage zu lesen, nicht als Messpunkt: Liegen zwei Personen weniger als etwa 0,5 auseinander, "
                 "ist der Unterschied nicht belastbar. Größere Abweichungen wurden übernommen, wenn die Belege der Prüfung stark genug waren "
                 "(„übernommen“ auf der Personenseite). Die Tabelle zeigt also, wie stark unabhängige Recherchen nach derselben Methode streuen, "
-                "nicht unmittelbar, wie genau die heutigen Werte sind. Ein Abgleich mit einem unabhängigen Maßstab, etwa Abstimmungsverhalten, fehlt bisher."
+                "nicht unmittelbar, wie genau die heutigen Werte sind. Ein Abgleich mit unabhängigen Daten (Dezember 2026) ergab für die Abgeordneten "
+                "dieselbe Reihenfolge der Parteien wie im Chapel Hill Expert Survey, aber eine um etwa 20 % gestreckte Skala und Union und FDP zu weit rechts; "
+                "daraufhin wurden alle Kernachsen neu an den Parteiwerten ausgerichtet. Namentliche Abstimmungen stützen die Werte auf liberal–autoritär und "
+                "kollektivistisch–individualistisch; für Ukraine/Russland taugen sie nicht, weil dort Regierung gegen Opposition stimmt."
             </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>
