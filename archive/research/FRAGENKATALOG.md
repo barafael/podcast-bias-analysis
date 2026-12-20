@@ -56,7 +56,7 @@ Die Spalte **Ja zeigt** sagt, in welche Richtung der Achse Zustimmung zählt. Be
   Abweichungen über 0,5 sind erlaubt, aber im Beleg zu begründen.
 
 Die Bezugspunkte je Frage sind die CHES-2024-Werte des passenden Themas, umgerechnet wie in `INSTRUCTIONS_R9.md`
-(`(x − 5) / 2,5`), in Richtung der Achse. Abkürzungen: Li = Die Linke, Gr = Grüne, FW = Freie Wähler.
+(`(x − 5) / 2,5`), in Richtung der Achse. Alle verwendeten Themen laufen laut CHES-Codebook von 0 = links bzw. liberal (für Umverteilung, für öffentliche Leistungen, gegen Deregulierung, liberale Migrationspolitik, Multikulturalismus, Bürgerrechte, LGBTQ- und Frauenrechte, Kosmopolitismus, Kontrolle der Regierung) bis 10 = rechts bzw. autoritär. Abkürzungen: Li = Die Linke, Gr = Grüne, FW = Freie Wähler.
 Quelle: [`../recalibration_2026-12-20/anchors.json`](../recalibration_2026-12-20/anchors.json). Die CHES-Werte gelten
 für das ganze Thema, nicht für die einzelne These; Parteiantworten auf die These selbst (Wahl-O-Mat 2025, wo die These
 dort vorkommt) sind eine mögliche Ergänzung.
@@ -137,7 +137,7 @@ CHES-Bezugspunkte:
 
 CHES-Bezugspunkt **EU-Sanktionen gegen Russland** (`eu_russia`, Richtung umgedreht, damit + pro-ukrainisch ist):
 Li −1,2 · Gr +1,0 · SPD +0,3 · BSW −1,7 · FDP +1,1 · CDU +1,3 · FW +0,4 · CSU +1,2 · AfD −1,4.
-(Die Richtung des Themas im CHES-Codebook bestätigen, bevor die Werte als Anker dienen.)
+Laut Codebook (1999–2024, S. 30) heißt 0 „Europa soll mehr in Verteidigung gegen russische Aggression investieren“, 10 „mehr in Handel und Diplomatie mit Russland“. Das Thema misst also Abwehr gegen Annäherung, nicht ausdrücklich Unterstützung der Ukraine; als grober Bezugspunkt taugt es, für einzelne Thesen nicht.
 
 Abstimmungen im Bundestag taugen für diese Achse nicht: Sie folgen Regierung gegen Opposition (Validierung, Abschnitt 3).
 
