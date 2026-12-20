@@ -1,0 +1,931 @@
+{
+ "Johannes Winkel": [
+  {
+   "wp": "WP21",
+   "mandate": 68980,
+   "politician": 182855,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Johann Wadephul": [
+  {
+   "wp": "WP21",
+   "mandate": 68956,
+   "politician": 78818,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 54082,
+   "politician": 78818,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 44070,
+   "politician": 78818,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38659,
+   "politician": 78818,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Johannes Volkmann": [
+  {
+   "wp": "WP21",
+   "mandate": 68951,
+   "politician": 182876,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Ralf Stegner": [
+  {
+   "wp": "WP21",
+   "mandate": 68911,
+   "politician": 139062,
+   "fraction": [
+    "SPD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 54051,
+   "politician": 139062,
+   "fraction": [
+    "SPD (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Jens Spahn": [
+  {
+   "wp": "WP21",
+   "mandate": 68903,
+   "politician": 78993,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53829,
+   "politician": 78993,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45409,
+   "politician": 78993,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38978,
+   "politician": 78993,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Nora Seitz": [
+  {
+   "wp": "WP21",
+   "mandate": 68896,
+   "politician": 182873,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Ines Schwerdtner": [
+  {
+   "wp": "WP21",
+   "mandate": 68887,
+   "politician": 180854,
+   "fraction": [
+    "Die Linke (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Olaf Scholz": [
+  {
+   "wp": "WP21",
+   "mandate": 68873,
+   "politician": 66924,
+   "fraction": [
+    "SPD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53766,
+   "politician": 66924,
+   "fraction": [
+    "SPD (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Norbert Röttgen": [
+  {
+   "wp": "WP21",
+   "mandate": 68839,
+   "politician": 79043,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53803,
+   "politician": 79043,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45380,
+   "politician": 79043,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39076,
+   "politician": 79043,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Claudia Roth": [
+  {
+   "wp": "WP21",
+   "mandate": 68829,
+   "politician": 79041,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53640,
+   "politician": 79041,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45378,
+   "politician": 79041,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39069,
+   "politician": 79041,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Pascal Reddig": [
+  {
+   "wp": "WP21",
+   "mandate": 68813,
+   "politician": 182879,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Bodo Ramelow": [
+  {
+   "wp": "WP21",
+   "mandate": 68810,
+   "politician": 31607,
+   "fraction": [
+    "Die Linke (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Paula Piechotta": [
+  {
+   "wp": "WP21",
+   "mandate": 68792,
+   "politician": 31707,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53534,
+   "politician": 31707,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Friedrich Merz": [
+  {
+   "wp": "WP21",
+   "mandate": 68737,
+   "politician": 118559,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53850,
+   "politician": 118559,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Steffi Lemke": [
+  {
+   "wp": "WP21",
+   "mandate": 68700,
+   "politician": 79199,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53508,
+   "politician": 79199,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45318,
+   "politician": 79199,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39292,
+   "politician": 79199,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Armin Laschet": [
+  {
+   "wp": "WP21",
+   "mandate": 68692,
+   "politician": 130072,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53404,
+   "politician": 130072,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Ricarda Lang": [
+  {
+   "wp": "WP21",
+   "mandate": 68690,
+   "politician": 164990,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53692,
+   "politician": 164990,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Maximilian Krah": [
+  {
+   "wp": "WP21",
+   "mandate": 68669,
+   "politician": 165152,
+   "fraction": [
+    "AfD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Julia Klöckner": [
+  {
+   "wp": "WP21",
+   "mandate": 68653,
+   "politician": 110066,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53571,
+   "politician": 110066,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Lars Klingbeil": [
+  {
+   "wp": "WP21",
+   "mandate": 68651,
+   "politician": 79241,
+   "fraction": [
+    "SPD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53740,
+   "politician": 79241,
+   "fraction": [
+    "SPD (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45296,
+   "politician": 79241,
+   "fraction": [
+    "SPD (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39387,
+   "politician": 79241,
+   "fraction": [
+    "SPD (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Roderich Kiesewetter": [
+  {
+   "wp": "WP21",
+   "mandate": 68645,
+   "politician": 79246,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53950,
+   "politician": 79246,
+   "fraction": [
+    "CDU/CSU (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45289,
+   "politician": 79246,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39395,
+   "politician": 79246,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Gregor Gysi": [
+  {
+   "wp": "WP21",
+   "mandate": 68562,
+   "politician": 79334,
+   "fraction": [
+    "Die Linke (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53789,
+   "politician": 79334,
+   "fraction": [
+    "Die Linke. (Gruppe) (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 44524,
+   "politician": 79334,
+   "fraction": [
+    "DIE LINKE (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39548,
+   "politician": 79334,
+   "fraction": [
+    "DIE LINKE (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Markus Frohnmaier": [
+  {
+   "wp": "WP21",
+   "mandate": 68530,
+   "politician": 108761,
+   "fraction": [
+    "AfD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 54124,
+   "politician": 108761,
+   "fraction": [
+    "AfD (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 40069,
+   "politician": 108761,
+   "fraction": [
+    "AfD (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Isabel Cademartori": [
+  {
+   "wp": "WP21",
+   "mandate": 68466,
+   "politician": 175436,
+   "fraction": [
+    "SPD (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53955,
+   "politician": 175436,
+   "fraction": [
+    "SPD (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Felix Banaszak": [
+  {
+   "wp": "WP21",
+   "mandate": 68403,
+   "politician": 145959,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP20",
+   "mandate": 53415,
+   "politician": 145959,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Jan van Aken": [
+  {
+   "wp": "WP21",
+   "mandate": 68382,
+   "politician": 78952,
+   "fraction": [
+    "Die Linke (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38904,
+   "politician": 78952,
+   "fraction": [
+    "DIE LINKE (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Anna Aeikens": [
+  {
+   "wp": "WP21",
+   "mandate": 68379,
+   "politician": 182845,
+   "fraction": [
+    "CDU/CSU (Bundestag 2025 - 2029)"
+   ],
+   "party": null
+  }
+ ],
+ "Robert Habeck": [
+  {
+   "wp": "WP20",
+   "mandate": 54125,
+   "politician": 139064,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  }
+ ],
+ "Bijan Djir-Sarai": [
+  {
+   "wp": "WP20",
+   "mandate": 54028,
+   "politician": 118195,
+   "fraction": [
+    "FDP (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 40553,
+   "politician": 118195,
+   "fraction": [
+    "FDP (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Christian Lindner": [
+  {
+   "wp": "WP20",
+   "mandate": 54023,
+   "politician": 119742,
+   "fraction": [
+    "FDP (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 46025,
+   "politician": 119742,
+   "fraction": [
+    "FDP (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Joana Cotar": [
+  {
+   "wp": "WP20",
+   "mandate": 53544,
+   "politician": 150292,
+   "fraction": [
+    "fraktionslos (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45502,
+   "politician": 150292,
+   "fraction": [
+    "AfD (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Annalena Baerbock": [
+  {
+   "wp": "WP20",
+   "mandate": 53498,
+   "politician": 79475,
+   "fraction": [
+    "BÜNDNIS 90/­DIE GRÜNEN (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 44808,
+   "politician": 79475,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39820,
+   "politician": 79475,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Christian Dürr": [
+  {
+   "wp": "WP20",
+   "mandate": 53454,
+   "politician": 135929,
+   "fraction": [
+    "FDP (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 45451,
+   "politician": 135929,
+   "fraction": [
+    "FDP (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Sahra Wagenknecht": [
+  {
+   "wp": "WP20",
+   "mandate": 53436,
+   "politician": 78934,
+   "fraction": [
+    "BSW (Gruppe) (Bundestag 2021 - 2025)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP19",
+   "mandate": 44584,
+   "politician": 78934,
+   "fraction": [
+    "DIE LINKE (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38873,
+   "politician": 78934,
+   "fraction": [
+    "DIE LINKE (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Sylvia Pantel": [
+  {
+   "wp": "WP19",
+   "mandate": 45355,
+   "politician": 79096,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 39167,
+   "politician": 79096,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Marie-Agnes Strack-Zimmermann": [
+  {
+   "wp": "WP19",
+   "mandate": 45232,
+   "politician": 137564,
+   "fraction": [
+    "FDP (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Jürgen Trittin": [
+  {
+   "wp": "WP19",
+   "mandate": 44621,
+   "politician": 78955,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38908,
+   "politician": 78955,
+   "fraction": [
+    "DIE GRÜNEN (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Peter Altmaier": [
+  {
+   "wp": "WP19",
+   "mandate": 44473,
+   "politician": 78815,
+   "fraction": [
+    "CDU/CSU (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  },
+  {
+   "wp": "WP18",
+   "mandate": 38653,
+   "politician": 78815,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Yasmin Fahimi": [
+  {
+   "wp": "WP19",
+   "mandate": 43917,
+   "politician": 147330,
+   "fraction": [
+    "SPD (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Frauke Petry": [
+  {
+   "wp": "WP19",
+   "mandate": 38267,
+   "politician": 31278,
+   "fraction": [
+    "fraktionslos (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Alexander Graf Lambsdorff": [
+  {
+   "wp": "WP19",
+   "mandate": 37798,
+   "politician": 28887,
+   "fraction": [
+    "FDP (Bundestag 2017 - 2021)"
+   ],
+   "party": null
+  }
+ ],
+ "Wolfgang Bosbach": [
+  {
+   "wp": "WP18",
+   "mandate": 39750,
+   "politician": 79439,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Sigmar Gabriel": [
+  {
+   "wp": "WP18",
+   "mandate": 39604,
+   "politician": 79361,
+   "fraction": [
+    "SPD (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Michael Kretschmer": [
+  {
+   "wp": "WP18",
+   "mandate": 39351,
+   "politician": 79225,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Kristina Schröder": [
+  {
+   "wp": "WP18",
+   "mandate": 39006,
+   "politician": 79010,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ],
+ "Peter Tauber": [
+  {
+   "wp": "WP18",
+   "mandate": 38936,
+   "politician": 78969,
+   "fraction": [
+    "CDU/CSU (Bundestag 2013-2017)"
+   ],
+   "party": null
+  }
+ ]
+}

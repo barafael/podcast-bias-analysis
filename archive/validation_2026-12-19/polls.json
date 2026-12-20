@@ -1,0 +1,8 @@
+{
+ "_doc": "Namentliche Abstimmungen (abgeordnetenwatch poll id) mit der Richtung, in die ein Ja auf der Achse zeigt. Nein zählt umgekehrt, Enthaltung und Nichtteilnahme zählen nicht. Bei Beschlussempfehlungen zur Ablehnung eines Antrags heißt Ja: Antrag ablehnen.",
+ "ur": {"4570": 1, "4773": -1, "5367": 1, "5368": 1, "5414": 1, "5459": -1, "6598": 1, "6360": -1, "6361": -1, "6838": -1},
+ "la": {"1507": 1, "1598": -1, "1639": -1, "1685": 1, "4539": 1, "5369": -1, "5418": -1, "5496": -1, "5779": 1,
+        "5861": 1, "5864": 1, "6155": 1, "6280": 1, "6353": -1, "6419": 1},
+ "ki": {"1354": -1, "4193": 1, "4637": -1, "4826": -1, "4830": -1, "5774": 1, "6356": -1, "6422": 1},
+ "ip": {"1656": 1, "1683": 1}
+}

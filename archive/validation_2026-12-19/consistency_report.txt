@@ -1,0 +1,20 @@
+lr: Werte 202, davon mit Stance 50, nur eine Stance identisch mit Wert 33, MAE 0.07, Bias -0.02
+ki: Werte 189, davon mit Stance 183, nur eine Stance identisch mit Wert 85, MAE 0.04, Bias -0.01
+la: Werte 222, davon mit Stance 217, nur eine Stance identisch mit Wert 63, MAE 0.10, Bias +0.01
+ip: Werte 71, davon mit Stance 52, nur eine Stance identisch mit Wert 51, MAE 0.00, Bias +0.00
+ur: Werte 91, davon mit Stance 90, nur eine Stance identisch mit Wert 83, MAE 0.00, Bias +0.00
+
+Auffällig (13):
+Anne-Marie Großmann | ki | 0.7 | [1.2] | niedrig
+Moritz Schularick | ki | 0.2 | [1.1, 0.2, 1.1] | mittel
+Christian Dürr | la | 0.0 | [0.7] | hoch
+Dennis Radtke | la | 0.1 | [-0.6, 0.2] | hoch
+Frauke Petry | la | 0.8 | [1.4] | hoch
+Hans-Georg Maaßen | la | 1.4 | [-0.4, 1.2, 1.6] | hoch
+Horst Lüning | la | 0.2 | [1.0] | mittel
+Joachim Steinhöfel | la | -0.4 | [-1.2] | mittel
+Joana Cotar | la | 0.5 | [-1.0] | hoch
+Radosław Sikorski | la | None | [-0.8, 0.9] | stance ohne Gesamtwert
+Raphael Bonelli | la | 1.0 | [-0.4, 1.2] | mittel
+Tucker Carlson | la | 1.2 | [-0.8, 1.8] | mittel
+Sahra Wagenknecht | lr | -0.7 | [0.4] | hoch

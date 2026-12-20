@@ -1,0 +1,13 @@
+AfD (2) | lr: CHES +1.71 / DB +1.90 (n=2) | ki: CHES +1.05 / DB +0.80 (n=2) | la: CHES +1.76 / DB +1.80 (n=2)
+BSW (1) | lr: CHES -0.55 / DB -0.70 (n=1) | ki: CHES -0.89 / DB -1.30 (n=1) | la: CHES +0.82 / DB +0.90 (n=1)
+CDU (18) | lr: CHES +0.63 / DB +0.97 (n=18) | ki: CHES +0.63 / DB +0.82 (n=14) | la: CHES +0.62 / DB +0.72 (n=15)
+    Sylvia Pantel: lr +1.5 (+0.9)
+DL (4) | lr: CHES -1.43 / DB -1.55 (n=4) | ki: CHES -1.45 / DB -1.65 (n=4) | la: CHES -1.08 / DB -1.20 (n=3)
+FDP (5) | lr: CHES +0.42 / DB +0.90 (n=5) | ki: CHES +1.03 / DB +1.10 (n=5) | la: CHES -0.71 / DB +0.05 (n=4)
+    Bijan Djir-Sarai: la +0.7 (+1.4)
+    Christian Lindner: la +0.4 (+1.1)
+Grunen (8) | lr: CHES -0.78 / DB -0.99 (n=8) | ki: CHES -0.65 / DB -0.94 (n=8) | la: CHES -1.36 / DB -1.04 (n=8)
+SPD (6) | lr: CHES -0.61 / DB -0.78 (n=6) | ki: CHES -0.61 / DB -0.68 (n=6) | la: CHES -0.56 / DB -0.10 (n=3)
+lr: r(CHES, DB-Parteimittel) = 0.99, Steigung 1.19, Parteien 7
+ki: r(CHES, DB-Parteimittel) = 0.99, Steigung 1.11, Parteien 7
+la: r(CHES, DB-Parteimittel) = 0.97, Steigung 0.90, Parteien 7

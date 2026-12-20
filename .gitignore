@@ -6,3 +6,6 @@ __pycache__/
 # web/crates/rzapp/public/data/ (python3 db.py export) und lässt sich daraus mit
 # python3 db.py restore wiederherstellen.
 db/ronzheimer.db/
+
+# Zwischenspeicher der abgeordnetenwatch-API (lässt sich mit den Skripten neu laden)
+archive/validation_2026-12-19/aw_cache/

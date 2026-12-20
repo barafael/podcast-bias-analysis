@@ -1,0 +1,446 @@
+161 6846 2026-12-18 Gesetzliche Rentenversicherung für Bundestagsabgeordnete (Antrag Grüne)
+161 6845 2026-12-18 Ablehnung eines Antrags der Linken zur Altersversorgung von Abgeordneten (Beschlussempfehlung)
+161 6844 2026-12-18 Ablehnung eines Antrags der Linken zur Altersteilzeit (Beschlussempfehlung)
+161 6843 2026-12-18 Ablehnung eines Antrags der Linken zur abschlagsfreien Rente (Beschlussempfehlung)
+161 6842 2026-12-18 Bessere Nutzung von Gesundheitsdaten aus Medizinregistern
+161 6841 2026-12-17 Neue Finanzierung der Autobahnen
+161 6839 2026-12-18 Ablehnung eines Antrags der Linken zur Regelaltersgrenze bei der Rente (Beschlussempfehlung)
+161 6838 2026-12-17 Keine Bekämpfung der russischen Schattenflotte (Beschlussempfehlung zu Antrag der Grünen)
+161 6826 2026-12-09 Einführung der Widerspruchslösung bei der Organspende (Zweite Lesung)
+161 6824 2026-12-10 Reform des Erneuerbare-Energien-Gesetzes (EEG)
+161 6822 2026-12-11 Reform der Pflegeversicherung 
+161 6820 2026-12-09 Einführung der Widerspruchslösung bei der Organspende
+161 6783 2026-11-27 Bundeshaushalt 2027
+161 6782 2026-11-25 Etat des Kanzleramtes für 2027
+161 6773 2026-11-13 Neue Befugnisse des Verfassungsschutzes begrenzen (Änderungsantrag)
+161 6772 2026-11-13 Besserer Schutz von Berufsgeheimnissen vor Nachrichtendiensten (Änderungsantrag)
+161 6771 2026-11-13 Reform des Nachrichtendienstrechts
+161 6770 2026-11-12 Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen
+161 6767 2026-11-12 Mehr Geld und bessere Bedingungen für Kitas (Entschließungsantrag)
+161 6766 2026-11-12 Reform des Erneuerbare-Energien-Gesetzes
+161 6756 2026-11-12 Verbesserung der Startchancen von Kindern und der Qualitätsentwicklung in Kitas
+161 6755 2026-11-12 Bundeswehr soll Einsatz im Mittelmeer (EUNAVFOR MED IRINI) verlängern
+161 6754 2026-11-13 Fortsetzung des Bundeswehreinsatzes SEA GUARDIAN im Mittelmeer
+161 6733 2026-10-16 Änderung des Brennstoffemissionshandelsgesetzes (CO₂-Preis)
+161 6731 2026-10-15 Verlängerung des Bundeswehreinsatzes im Südsudan (UNMISS)
+161 6730 2026-10-15 Verlängerung des Bundeswehreinsatzes im Roten Meer (EUNAVFOR ASPIDES)
+161 6728 2026-10-08 Neubau Bahnstrecke Hannover – Hamburg (Beschlussempfehlung)
+161 6727 2026-10-08 Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)
+161 6724 2026-10-08 Dritter Gesetzentwurf: Steuerfreiheit für Kryptogewinne nach einem Jahr abschaffen
+161 6723 2026-10-08 Zweiter Gesetzentwurf: Steuerfreiheit beim Verkauf vermieteter Immobilien nach zehn Jahren abschaffen
+161 6722 2026-10-08 Erster Gesetzentwurf: Steuervergünstigung für Immobiliengesellschaften abschaffen
+161 6721 2026-10-08 Beschlussempfehlung zu viertem Antrag: Steuervergünstigung für große Wohnungsbestände beibehalten
+161 6720 2026-10-08 Beschlussempfehlung zu drittem Antrag: Organisierte Steuerhinterziehung wie bisher bekämpfen
+161 6719 2026-10-08 Beschlussempfehlung zu zweitem Antrag: Sonderregel bei sehr großen Erbschaften beibehalten
+161 6717 2026-10-08 Beschlussempfehlung zu erstem Antrag: Steuervorteile bei großen Immobiliengeschäften beibehalten
+161 6715 2026-10-08 Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)
+161 6683 2026-09-25 Einführung einer Übergewinnsteuer
+161 6682 2026-09-25 Tankrabatt für Benzin und Diesel
+161 6664 2026-09-24 Klimaanpassung und Naturschutz im Grundgesetz verankern
+161 6662 2026-09-25 Modernisierung des Bundespolizeigesetzes
+161 6656 2026-07-10 Ablehnung des Antrags der Linken „Krankenversicherte entlasten, nicht belasten“
+161 6654 2026-07-10 Vierter Entschließungsantrag der Linken zur GKV-Reform
+161 6653 2026-07-10 Dritter Entschließungsantrag der Linken zur GKV-Reform
+161 6652 2026-07-10 Zweiter Entschließungsantrag der Linken zur GKV-Reform
+161 6651 2026-07-10 Erster Entschließungsantrag der Linken zur GKV-Reform
+161 6606 2026-07-10 Sportfördergesetz
+161 6605 2026-07-10 Gebäudemodernisierungsgesetz
+161 6601 2026-07-10 GKV-Reform
+161 6600 2026-07-09 Einführung eines allgemeinen Tempolimits
+161 6598 2026-07-08 Ukraine zusätzlich militärisch und humanitär unterstützen
+161 6575 2026-06-25 Letzte Verlängerung des Bundeswehreinsatzes im Libanon
+161 6566 2026-06-12 Strengere Regeln bei Vaterschaftsanerkennung
+161 6552 2026-06-11 Neue Emissionsobergrenzen für die Jahre 2031 bis 2040
+161 6551 2026-06-11 Ablehnung einer umfassenden BAföG-Reform (Beschlussempfehlung)
+161 6541 2026-06-11 Fortsetzung des Bundeswehreinsatzes KFOR im Kosovo
+161 6540 2026-06-11 Fortsetzung der Bundeswehrbeteiligung an EUFOR ALTHEA in Bosnien und Herzegowina
+161 6528 2026-05-22 Vorstoß zur Zukunft der Apothekenversorgung abgelehnt (Beschlussempfehlung)
+161 6511 2026-05-08 Keine stärkere Absicherung des EU-Förderprogramms LEADER (Beschlussempfehlung)
+161 6498 2026-04-24 Änderung des Stromsteuergesetzes und weiterer Vorschriften
+161 6497 2026-04-24 Ablehnung eines Antrags zur Erhöhung der Pendlerpauschale (Beschlussempfehlung)
+161 6496 2026-04-24 Ablehnung eines Antrag gegen eine Übergewinnsteuer (Beschlussempfehlung)
+161 6495 2026-04-24 Temporäre Absenkung der Energiesteuer für Kraftstoffe
+161 6455 2026-03-26 Anhebung des Schwellenwerts in Betrieben für die Bestellung von Sicherheitsbeauftragten
+161 6452 2026-03-25 Keine weitere Reform des Staatsbürgerschaftsrechts (Beschlussempfehlung)
+161 6451 2026-03-26 Antrag zu Energiepreisschocks aufgrund des Irankriegs (Beschlussempfehlung)
+161 6422 2026-03-05 Umge­staltung des Bürgergelds zur neuen Grundsicherung (SGB II)
+161 6419 2026-02-27 Anpassung des nationalen Rechts an die Reform des Gemeinsamen Europäischen Asylsystems (GEAS-Anpassungsgesetz)
+161 6391 2026-01-29 Streichung des Straftatbestandes der Politikerbeleidigung
+161 6388 2026-01-29 Verlängerung des Bundeswehreinsatzes im Irak (Beschlussempfehlung)
+161 6373 2025-12-19 Stärkung von Verbraucherrechten im digitalen Vertragsabschluss
+161 6372 2025-12-19 Ablehnung der Streichung von Steuerprivilegien für höchste Erbschaften (Beschlussempfehlung)
+161 6371 2025-12-18 Zurückweisung von Einsprüchen gegen die Bundestagswahl 2025 (Beschlussempfehlung)
+161 6361 2025-12-05 Russische Atomgeschäfte in Deutschland nicht unterbinden (Beschlussempfehlung)
+161 6360 2025-12-05 Eingefrorenes russisches Staatsvermögen nicht der Ukraine zur Verfügung stellen (Beschlussempfehlung)
+161 6359 2025-12-05 Modernisierung des Wehrdienstes
+161 6357 2025-12-05 Neuregelung zu sicheren Herkunftsstaaten und Abschaffung anwaltlicher Vertretung bei Abschiebehaft
+161 6356 2025-12-05 Stabilisierung des Rentenniveaus und Gleichstellung der Kindererziehungszeiten
+161 6355 2025-12-04 Keine Abschaffung der CO2-Bepreisung (Beschlussempfehlung)
+161 6354 2025-12-04 Besteuerung von Luxusflügen
+161 6353 2025-12-03 Visa für afghanische Staatsangehörige mit Aufnahmezusage erteilen
+161 6351 2025-11-28 Schlussabstimmung zum Haushaltsgesetz 2026
+161 6346 2025-11-26 Etat von Bundeskanzler und Bundeskanzleramt 2026
+161 6330 2025-11-13 Änderung des Tierarzneimittelgesetzes und des Apothekengesetzes
+161 6329 2025-11-13 Zuschuss zu den Übertragungsnetzkosten für das Jahr 2026
+161 6327 2025-11-13 Änderung des Grundgesetzes zur Klimaschutzfolgenbereinigung
+161 6326 2025-11-13 Gesetz zur Beseitigung der Klimaschutzfolgen und Wiederherstellung der Energieinfrastruktur
+161 6324 2025-11-13 Energiesteuer- und Stromsteuergesetz (Änderungsantrag)
+161 6323 2025-11-13 Modernisierung und Digitalisierung der Bekämpfung von Schwarzarbeit
+161 6319 2025-11-13 Weitere Bundes­wehrbeteiligung an der EU-Mission EUNAVFOR MED IRINI im Mittelmeer
+161 6318 2025-11-13 Beteiligung der Bundeswehr an der Operation SEA GUARDIAN im Mittelmeer verlängern
+161 6316 2025-11-06 Keine Einschränkung der medizinischen Versorgung von Ausländer:innen (Beschlussempfehlung)
+161 6315 2025-11-06 Änderung der internationalen Gesundheitsvorschriften
+161 6311 2025-11-06 Mietwuchergesetz
+161 6286 2025-10-16 Keine Abschaffung des Verbrenner-Verbots (Beschlussempfehlung)
+161 6285 2025-10-16 Verlängerung des Bundeswehreinsatzes im Südsudan (UNMISS)
+161 6284 2025-10-16 Fortsetzung des Bundeswehreinsatzes im Roten Meer (EUNAVFOR ASPIDES)
+161 6280 2025-10-08 Änderung des Staatsangehörigkeitsgesetzes
+161 6278 2025-11-06 Keine Wiedereinführung der Agrardieselrückerstattung (Beschlussempfehlung)
+161 6251 2025-09-18 Haushaltsgesetz 2025
+161 6250 2025-09-17 Etat von Bundeskanzler und Bundeskanzleramt
+161 6249 2025-09-11 Kein Stopp des Rückbaus abgeschalteter Kernkraftwerke (Beschlussempfehlung)
+161 6170 2025-07-10 Keinen Untersuchungsausschuss zur Aufarbeitung der Corona-Pandemie einsetzen (Beschlussempfehlung)
+161 6165 2025-06-25 Ablehnung des Grünen-Antrags gegen die Weiterführung der Nord-Stream-Pipelines
+161 6155 2025-06-27 Aussetzung des Familiennachzugs für subsidiär Schutzberechtigte
+161 6151 2025-06-26 Änderung des Allgemeinen Eisenbahngesetzes
+161 6148 2025-06-26 Weitere Beteiligung der Bundeswehr im Kosovo (KFOR)
+161 6147 2025-06-25 Fortsetzung des Bundeswehreinsatzes in Bosnien und Herzegowina (EUFOR ALTHEA)
+161 6146 2025-06-26 Fortsetzung des Bundeswehreinsatzes vor der libanesischen Küste (UNIFIL)
+132 5957 2025-03-18 Lockerung der Schuldenbremse
+132 5871 2025-01-31 Verlässliches Hilfesystem bei geschlechtsspezifischer und häuslicher Gewalt 
+132 5868 2025-01-30 Verlängerung des Bundeswehreinsatzes EUNAVFOR MED IRINI im Mittelmeer
+132 5867 2025-01-30 Verlängerung des Bundeswehreinsatzes UNMISS im Südsudan
+132 5865 2025-01-29 Entschließungsantrag "27 Maßnahmen zur Stärkung innerer Sicherheit"
+132 5864 2025-01-31 Zustrombegrenzungsgesetz
+132 5861 2025-01-29 Entschließungsantrag "Fünf-Punkte-Plan" zur Migrationspolitik
+132 5860 2025-01-30 Verlängerung des Bundeswehreinsatzes EUNAVFOR ASPIDES im Roten Meer
+132 5859 2025-01-30 Verlängerung des Bundeswehreinsatzes SEA GUARDIAN im Mittelmeer
+132 5841 2024-12-19 Regelungen zum Bundesverfassungsgericht ins Grundgesetz
+132 5829 2024-12-16 Vertrauensfrage des Bundeskanzlers
+132 5779 2024-10-18 Abstimmungen zum Sicherheitspaket
+132 5777 2024-10-17 Gesetzentwurf zum Krankenhausversorgungsverbesserungsgesetz
+132 5774 2024-10-17 Aufhebung des Lieferkettensorgfaltspflichtengesetzes
+132 5773 2024-10-17 Fortsetzung des Einsatzes bewaffneter deutscher Streitkräfte im Irak
+132 5628 2024-07-05 Änderung des Schwangerschaftskonfliktgesetzes
+132 5604 2024-06-27 Verlängerung der Bundeswehrbeteiligung im Libanon (UNIFIL)
+132 5603 2024-06-27 Weitere Beteiligung der Bundeswehr an der EU-geführten Sicherheitsoperation in Bosnien und Herzegowina (EUFOR ALTHEA)
+132 5602 2024-06-27 Verlängerung des Bundeswehreinsatzes im Kosovo (KFOR 2024/2025)
+132 5593 2024-06-13 Zweite Beratung zur Aufhebung des Lieferkettengesetzes ohne Beratung in den Ausschüssen
+132 5592 2024-06-13 Ablehnung eines Antrags zum Verbot des Vereins "Muslim Interaktiv"
+132 5591 2024-06-13 Konsequenzen aus der tödlichen Messerattacke in Mannheim
+132 5570 2024-06-06 Ablehnung eines Antrags zur Bekämpfung der Gefahr durch den politischen Islam 
+132 5569 2024-06-06 Verbesserung des Klimaschutzes beim Immissionsschutz
+132 5568 2024-06-05 Keine Ab­schaf­fung des Solidaritäts­zuschlags
+132 5540 2024-05-16 Keine Ablehnung des WHO-Pandemievertrags
+132 5522 2024-04-26 Änderung des Erneuerbare-Energien-Gesetzes
+132 5507 2024-04-25 Verlängerung des Bundeswehreinsatzes im Mittelmeer (EUNAVFOR MED IRINI)
+132 5496 2024-04-12 Selbstbestimmungsgesetz
+132 5489 2024-04-12 Änderung des Energiewirtschaftsgesetzes
+132 5469 2024-03-20 Forderung nach Steuervergünstigung für Agrardiesel ablehnen
+132 5466 2024-03-22 Verlängerung des Bundeswehreinsatzes SEA GUARDIAN im Mittelmeer
+132 5465 2024-03-22 Verlängerung des Bundes­wehreinsatzes in Südsudan (UNMISS)
+132 5459 2024-03-14 Keine Lieferung von Taurus-Marschflugkörpern an die Ukraine (Beschlussempfehlung)
+132 5421 2024-02-23 Vermittlungs­ergebnis zum Wachstums­chancengesetz
+132 5418 2024-02-23 Cannabisgesetz
+132 5414 2024-02-22 Militärische Unterstützung für die Ukraine
+132 5413 2024-02-22 Veränderungen in der deutschen Außen- und Sicherheitspolitik erforderlich
+132 5397 2024-02-23 Einsatz der Bundeswehr im Roten Meer 
+132 5384 2024-02-02 Haushaltsgesetz 2024
+132 5382 2024-01-31 Haushalt 2024 - Etat des Bundeskanzlers
+132 5381 2024-02-01 Änderung des Bundeswahlgesetzes 
+132 5370 2024-01-18 Entlastung der Landwirtschaft
+132 5369 2024-01-19 Modernisierung des Staatsangehörigkeitsrechts
+132 5368 2024-01-18 Friedensinitiative für die Ukraine und Russland (Beschlussempfehlung zur Ablehnung des Antrags)
+132 5367 2024-01-17 Lieferung von TAURUS-Marschflugkörpern an die Ukraine
+132 5324 2023-12-15 Änderung des Parteiengesetzes
+132 5323 2023-12-15 Artikel 115 II GG - Aussetzen der Schuldenbremse für 2023
+132 5319 2023-12-15 Änderung des Erneuerbare-Energien-Gesetzes
+132 5315 2023-12-15 Nachtragshaushaltsgesetz 2023
+132 5302 2023-12-01 Erweiterter Tätigkeitsbereich der Europäischen Bank für Wiederaufbau und Entwicklung
+132 5295 2023-11-30 Keine Streichung von Erbschaftssteuervergünstigungen (Beschlussempfehlung)
+132 5289 2023-11-30 Kein Stopp der EU-Gebäuderichtlinie (Beschlussempfehlung)
+132 5263 2023-11-16 Reform des Nachrichtendienstrechts
+132 5252 2023-11-17 Videokonferenzen in der Zivil- und Fachgerichtsbarkeit
+132 5251 2023-11-16 Moldau und Georgien als sichere Herkunftsstaaten (Entschließungsantrag)
+132 5243 2023-11-10 Änderung des Atomgesetzes
+132 5242 2023-11-10 Stiftungsfinanzierungsgesetz
+132 5230 2023-10-20 Änderung des Straßenverkehrsgesetzes
+132 5217 2023-10-18 Fortsetzung des Bundeswehreinsatzes im Irak
+132 5190 2023-09-28 Ablehnung des Elf-Punkte-Plans zum Schutz der Grenzen (Beschlussempfehlung)
+132 5182 2023-09-21 Umsatzsteuergesetz
+132 5181 2023-09-21 Änderungsantrag zum Energieeffizienzgesetz 
+132 5180 2023-09-20 Rücktritt von Bundesinnenministerin Nancy Faeser
+132 5162 2023-09-08 Gebäudeenergiegesetz
+132 5100 2023-07-06 Bundeswehreinsatz in Mali (MINUSMA) beenden
+132 5099 2023-07-06 Suizidprävention stärken
+132 5098 2023-07-06 Suizidhilfegesetz
+132 5096 2023-07-07 Ausbau der LNG-Gas-Infrastruktur
+132 5091 2023-07-06 Förderung der geschäftsmäßigen Sterbehilfe grundsätzlich verbieten
+132 5069 2023-06-23 Keine rückwirkende Besteuerung der Energiepreispauschale
+132 5064 2023-06-23 Verlängerung des Bundeswehreinsatzes vor der libanesischen Küste (UNIFIL)
+132 5063 2023-06-23 Beteiligung der Bundeswehr an der EU-geführten Sicherheitsoperation in Bosnien und Herzegowina (EUFOR ALTHEA)
+132 5061 2023-06-23 Fachkräfteeinwanderung
+132 5059 2023-06-15 Grenzüberschreitendes Entsenderecht im Straßenverkehr 
+132 5058 2023-06-15 2-Prozent-Hürde zur Europawahl
+132 5057 2023-06-15 LINKEN-Antrag ablehnen: Europäische Asylrechtsreform durchsetzen
+132 5047 2023-05-26 Pflegereform
+132 5044 2023-05-26 Letztmalige Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA)
+132 5043 2023-05-26 Verlängerung des Bundeswehreinsatzes im Kosovo (KFOR)
+132 5033 2023-05-12 Stärkung und Reform der Weltgesundheitsorganisation
+132 5032 2023-05-11 Keine sofortige Einleitung der Rückführungsoffensive 
+132 5031 2023-05-10 Einführung von bundesweiten Volksentscheiden
+132 5030 2023-05-10 Einsetzung des Bürgerrats "Ernährung im Wandel"
+132 5011 2023-04-28 Neuregelung der deutschen Asyl- und Flüchtlingspolitik
+132 5007 2023-04-28 Beteiligung der Bundeswehr in Niger (EUMPM Niger)
+132 5006 2023-04-26 Keine Bejagung von Wölfen
+132 5005 2023-04-26 Bewaffneter Streitkräfteeinsatz im Sudan
+132 4999 2023-04-26 Bundeswehreinsatz im Mittelmeer verlängern (EUNAVFOR MED IRINI)
+132 4992 2023-04-20 Änderung des Energiesicherungsgesetzes
+132 4991 2023-04-19 Untersuchungsausschuss "Bekämpfung des Corona-Virus" nicht einsetzen
+132 4967 2023-03-31 Laufzeitverlängerung der Kernkraftwerke 
+132 4965 2023-03-30 Verlängerung des Bundeswehreinsatzes in Südsudan (UNMISS)
+132 4961 2023-03-29 Verlängerung des Bundeswehreinsatzes SEA GUARDIAN im Mittelmeer
+132 4936 2023-03-17 Wahlrechtsreform zur Verkleinerung des Bundestages 
+132 4890 2022-12-15 Einführung einer Strompreisbremse
+132 4889 2022-12-15 Preisbremsen für leitungsgebundenes Erdgas und Wärme
+132 4877 2022-12-02 Jahressteuergesetz 2022
+132 4876 2022-12-02 Chancen-Aufenthaltsrecht
+132 4872 2022-12-01 Ratifizierung des CETA-Abkommens
+132 4871 2022-12-01 Vor­gezogener Braunkohle­ausstieg im Rheinischen Revier
+132 4866 2022-12-01 Digitale Verkündung von Bundesgesetzen und Verordnungen
+132 4864 2022-11-25 Einigungsvorschlag zum Bürgergeld-Gesetz
+132 4863 2022-11-23 Etat des Bundeskanzlers und des Bundeskanzleramtes 2023
+132 4862 2022-11-25 Der Bundeshaushalt 2023
+132 4861 2022-11-24 Änderung des Energiesicherungsgesetzes
+132 4832 2022-11-10 Änderung des Infektionsschutzgesetzes (Triage-Entscheidungen)
+132 4831 2022-11-10 Inflationsausgleichsgesetz
+132 4830 2022-11-10 Vermögensabgabe für Milliardär:innen und Multimillionär:innen (Antrag)
+132 4828 2022-11-11 Weiterbetrieb deutscher Atomkraftwerke bis zum 15. April 2023
+132 4827 2022-11-11 Wahlwiederholung der Bundestagswahl in 431 Berliner Wahlbezirken
+132 4826 2022-11-10 Einführung des Bürgergeldes
+132 4808 2022-10-20 Änderung des Bundeszentralregistergesetzes
+132 4805 2022-10-20 Entschließungsantrag DIE LINKE: Finanz­reform der gesetzlichen Krankenversicherung
+132 4804 2022-10-21 Verlängerung des Bundeswehreinsatzes im Irak (2023)
+132 4803 2022-10-21 Abwehrschirm gegen gestiegene Strom- und Gaspreise
+132 4798 2022-10-13 Verbot von Strom- und Gassperren
+132 4776 2022-09-30 Wiedereinsetzung des Stabilitäts- und Wachstumspaktes auf EU-Ebene
+132 4773 2022-09-28 Beschlussempfehlung gegen Entschließungsantrag zu Waffenlieferungen an die Ukraine
+132 4770 2022-09-22 Aufhebung der Gaspreisanpassungsverordnung (Entschließungsantrag)
+132 4768 2022-09-22 Entschließungsantrag gegen Abschöpfung von Krisengewinnen
+132 4767 2022-09-22 Weiterbetrieb von Kernkraftwerken (Änderungsantrag)
+132 4719 2022-09-08 Stärkung des Schutzes der Bevölkerung vor COVID-19
+132 4674 2022-07-07 Beschleunigter Ausbau erneuerbarer Energien (Beschlussempfehlung)
+132 4673 2022-07-07 Änderung des Windenergie-auf-See-Gesetzes
+132 4668 2022-07-07 Ausbau von Windenergieanlagen an Land erhöhen und beschleunigen
+132 4667 2022-07-07 Bereithaltung von Ersatzkraftwerken (Änderungsantrag CDU/CSU-Fraktion)
+132 4666 2022-07-07 Änderung des Bundesnaturschutzgesetzes
+132 4663 2022-07-07 Schnellerer Ausbau erneuerbarer Energien
+132 4661 2022-07-07 Bundeswehrbeschaffungsbeschleunigungsgesetz (Entschließungsantrag CDU/CSU-Fraktion)
+132 4657 2022-07-08 Beteiligung der Bundeswehr an der EU-geführten Sicherheitsoperation in Bosnien und Herzegowina (EUFOR ALTHEA)
+132 4655 2022-07-08 Verlängerung des Bundeswehreinsatzes im Kosovo (KFOR 2022/2023)
+132 4649 2022-06-23 Beteiligung deutscher Streitkräfte an UNIFIL
+132 4646 2022-06-03 Sondervermögen Bundeswehr
+132 4645 2022-06-03 Grundgesetzänderung (Artikel 87a)
+132 4643 2022-06-03 AfD-Antrag zum "Sondervermögen Bundeswehr"
+132 4637 2022-06-03 Anhebung des Mindestlohns für Minijobs 
+132 4614 2022-06-03 Schuldentilgung der Haushaltsjahre 2020-2022
+132 4613 2022-06-03  Bundeshaushaltsplan für das Haushaltsjahr 2022 (Haushaltsgesetz)
+132 4612 2022-06-01 Etat des Bundeskanzlers und des Bundeskanzleramtes 2022
+132 4596 2022-05-19 AfD-Antrag: Einrichtungsbezogene Impfpflicht abschaffen
+132 4595 2022-05-19 CDU/CSU-Antrag: Sicherung der Nahrungsmittelversorgung der Ukraine
+132 4594 2022-05-20 CDU/CSU-Antrag: Förderung der energie­effizienten Gebäude­sanierung 
+132 4593 2022-05-20 Fortsetzung des Bundeswehreinsatzes im Sahel mit Schwerpunkt Niger (EUTM Mali 2022/2023)
+132 4592 2022-05-20 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA 2022/2023)
+132 4570 2022-04-28 Umfassende Unterstützung für die Ukraine 
+132 4568 2022-04-29 Verlängerung des Bundeswehreinsatzes im Mittelmeer (Operation EUNAVFOR MED IRINI)
+132 4542 2022-04-07 AfD-Antrag: Keine Impfpflicht gegen COVID-19
+132 4541 2022-04-07 Impfbereitschaft ohne allgemeine Impfpflicht erhöhen
+132 4540 2022-04-07 CDU/CSU-Antrag: Impfvorsorgegesetz
+132 4539 2022-04-07 Impfpflicht ab 60
+132 4517 2022-03-18 Verlängerung der Bundeswehrbeteiligung an NATO-Operation SEA GUARDIAN im Mittelmeer (2022/23)
+132 4516 2022-03-18 Verlängerung des Bundeswehreinsatzes im Südsudan (UNMISS 2022/23)
+132 4515 2022-03-18 Änderung des Infektionsschutzgesetzes (Ende weitreichender Corona-Maßnahmen)
+132 4514 2022-03-17 CDU/CSU-Antrag: Sicherung einer bezahlbaren und souveränen Energieversorgung
+132 4449 2022-01-27 Ausnahme von der „Schuldenbremse“
+132 4447 2022-01-28 Fortsetzung des Einsatzes der Bundeswehr im Irak
+132 4446 2022-01-27 Zweiter Nachtrag zum Bundeshaushalt 2021
+132 4388 2021-12-10 DIE LINKE-Antrag: Prämie für Beschäftigte im Gesundheits- und Pflegesystem
+132 4386 2021-12-10 Impfpflicht für bestimmte Berufsgruppen und weitere Änderungen im Infektionsschutzgesetz
+132 4372 2021-11-18 CDU/CSU-Antrag: Verlängerung der epidemischen Lage nationaler Tragweite
+132 4370 2021-11-18 Änderung des Infektionsschutzgesetzes (Ende der epidemischen Lage)
+111 4293 2021-09-07 Änderung des Infektionsschutzgesetzes und Grundrechtseinschränkungen
+111 4284 2021-08-25 Fortbestand der epidemischen Lage von nationaler Tragweite
+111 4283 2021-08-25 Einsatz deutscher Streitkräfte zur militärischen Evakuierung aus Afghanistan
+111 4217 2021-06-24 Änderung im Infektions­schutz­gesetz
+111 4215 2021-06-24 Keine Verwendung von geschlechtergerechter Sprache
+111 4214 2021-06-24 Verlängerung des Bundeswehreinsatzes vor der libanesischen Küste (UNIFIL 2021/2022)
+111 4213 2021-06-24 Änderungen des Bundes­naturschutzgesetzes
+111 4212 2021-06-24 Verlängerung des Bundeswehreinsatzes im Kosovo (KFOR 2021/2022)
+111 4209 2021-06-24 Änderung des Klimaschutzgesetzes
+111 4201 2021-06-11 Epidemische Lage von nationaler Tragweite bleibt weiter bestehen
+111 4199 2021-06-11 Unternehmerische Sorgfaltspflichten in Lieferketten
+111 4198 2021-06-10 Änderung des Atomgesetzes
+111 4197 2021-06-10 Mehr Rechte für den Verfassungsschutz
+111 4193 2021-06-10 Auf­hebung des Vermögen­steuergesetzes
+111 4146 2021-05-19 Aufhebung des Transsexuellengesetzes und Einführung des Selbstbestimmungsgesetzes
+111 4142 2021-05-19 Verlängerung des Bundeswehreinsatzes in Mali (EUTM Mali 2021/2022)
+111 4140 2021-05-19 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA 2021/2022)
+111 4126 2021-05-07 Mobilisierung von Bauland
+111 4124 2021-05-06 COVID-19-Schutzmaßnahmen-Ausnahmenverordnung 
+111 4123 2021-05-06 Patente für Impfstoffe freigeben
+111 4122 2021-05-06 Bevölkerungsschutzgesetz – Normenkontrolle
+111 4119 2021-05-06 Ab­lösung der Staats­leistun­gen an die Kirchen
+111 4099 2021-04-23 Nachtragshaushalt 2021
+111 4098 2021-04-21 Änderung des Infektionsschutzgesetzes
+111 4097 2021-04-21 Verlängerung der Beteiligung der Bundeswehr an der EU-Mission "IRINI" im Mittelmeer
+111 4096 2021-04-21 Verlängerung des Bundeswehreinsatzes in Somalia (Atalanta 2021/2022)
+111 4093 2021-04-14 Energieversorgung in Deutschland
+111 4088 2021-03-26 Transparenzregelungen für Abgeordnete
+111 4085 2021-03-25 Fortsetzung des Bundeswehreinsatzes in Afghanistan
+111 4083 2021-03-25 Änderung des BND-Gesetzes
+111 4082 2021-03-25 Bundesgesetz zum Eigenmittelsystem der Europäischen Union 
+111 4034 2021-03-03 Verlängerung des Bundeswehreinsatzes in Südsudan (Friedensmission UNMISS) 
+111 4027 2021-03-03 Fortsetzung des Bundeswehreinsatzes im Rahmen der NATO-Operation "SEA GUARDIAN" im Mittelmeer
+111 4018 2021-02-25 Internetportal Indymedia verbieten
+111 3973 2020-12-16 Arbeitsschutzkontrollgesetz
+111 3972 2020-12-17 Erneuerbare-Energien-Gesetz (EEG)
+111 3965 2020-12-11 Bundeshaushalt 2021
+111 3959 2020-11-25 Übereinkommen über ein europäisches Patentgericht
+111 3957 2020-11-26 Europäische Bank für nachhaltige Entwicklung und internationalen Klimaschutz
+111 3950 2020-11-18 Änderung des Infektionsschutzgesetzes
+111 3948 2020-10-29 Weiterführung des Bundeswehreinsatzes im Irak
+111 3947 2020-10-09 Änderung der Abgabenordnung
+111 3942 2020-10-08 Änderung des Bundeswahlgesetzes
+111 3936 2020-09-18 Geflüchtete aus Moria in Deutschland aufnehmen
+111 3914 2020-09-17 Grundgesetzänderung zur stärkeren Entlastung der Kommunen in der COVID-19-Pandemie
+111 3769 2020-07-03 Wahlrechtsreform: Verkleinerung des Bundestages
+111 3760 2020-07-03 Änderungsantrag zum Kohleausstieggesetz: keine neue Inbetriebnahme ohne Rechtssicherheit
+111 3749 2020-07-02 Nachtragshaushalt 2020: Corona Konjunktur- und Krisenbewältigungspaket
+111 3714 2020-06-18 Umsetzung der EU-Richtlinie: mehr Rechte für Arbeitnehmer:innen aus dem EU-Ausland
+111 3710 2020-06-17 Verlängerung des Bundeswehreinsatzes vor der libanesischen Küste (UNIFIL 2020/2021)
+111 3669 2020-05-29 Verlängerung des Bundeswehreinsatzes in Mali (EUTM Mali 2020/2021)
+111 3668 2020-05-29 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA 2020/2021)
+111 3667 2020-05-27 Verlängerung des Bundeswehreinsatzes in Somalia (Atalanta 2020/2021)
+111 3631 2020-05-14 Beteiligung am Europäischen Corona-Stabilitätsmechanismus
+111 3629 2020-05-14 Regelsatz der Grundsicherung erhöhen
+111 3602 2020-05-14 Corona-Maßnahmen zum Schutz der Bevölkerung
+111 3599 2020-05-07 Beteiligung der Bundeswehr an der EU-Mission "IRINI" im Mittelmeer
+111 3572 2020-03-25 Corona-Maßnahmen: Aussetzung der Schuldenbremse - erster Nachtragshaushalt
+111 3571 2020-03-13 Fortsetzung des Bundeswehreinsatzes in Afghanistan
+111 3568 2020-03-13 Fortsetzung des Bundeswehreinsatzes im Rahmen der NATO-Operation "SEA GUARDIAN" im Mittelmeer
+111 3558 2020-03-04 Aufnahme besonders schutzbedürftiger Geflüchteter aus den griechischen Lagern
+111 1769 2020-01-30 Einführung einer Stiftung für Engagment und Ehrenamt
+111 1762 2020-01-17 EU-Freisetzungsrichtlinie von genetisch veränderten Organismen stärken
+111 1761 2020-01-16 Organspenden-Reform: Zustimmungslösung
+111 1758 2020-01-16 Organspenden-Reform: Widerspruchslösung
+111 1754 2019-12-19 Abschuss von Wölfen erleichtern
+111 1753 2019-12-19 Einsetzung einer Kommission zur Reform der förderalen Sicherheitsarchitektur
+111 1752 2019-12-19 Umsetzung des Klimaschutzprogramms 2030
+111 1745 2019-11-29 Bundeshaushalt 2020
+111 1743 2019-11-27 Haushalt für die Bundeskanzlerin und das Bundeskanzleramt
+111 1739 2019-11-15 Erhöhung der Luftverkehrssteuer
+111 1738 2019-11-14 Masernimpfpflicht in Gemeinschaftseinrichtungen
+111 1737 2019-11-14 Gewerbesteuer abschaffen und Körperschaftssteuer senken
+111 1736 2019-11-14 Erhöhung der Freigrenze beim Solidaritätszuschlag
+111 1735 2019-11-13 Höhere Förderung biologischer und umweltgerechter Landwirtschaft
+111 1734 2019-11-07 Änderungsantrag der FDP zur Erhöhung der GWG-Grenze
+111 1728 2019-10-24 Europäisch einheitliche Rahmenbedingungen für die Landwirtschaft
+111 1727 2019-10-24 Verlängerung des Anti-IS-Einsatzes der Bundeswehr im Irak und Syrien
+111 1726 2019-10-18 Mehr Länderkompetenz bezüglich der Grundsteuer
+111 1725 2019-10-17 Aufnahme von Flüchtlingen von den Ägäischen Inseln
+111 1724 2019-10-17 Tempolimit auf deutschen Autobahnen
+111 1717 2019-09-26 Aufnahme von EU-Beitrittsverhandlungen mit Albanien
+111 1716 2019-09-26 Aufnahme von EU-Beitrittsverhandlungen mit Nordmazedonien
+111 1715 2019-09-26 Stärkung der deutsch-französischen Zusammenarbeit
+111 1713 2019-09-26 Intensivierung der Maßnahmen zur Aufforstung und zur nachhaltigen Holzgewinnung (Antrag der FDP-Fraktion)
+111 1692 2019-06-28 Klimanotstand ausrufen (Antrag der Linksfraktion)
+111 1690 2019-06-28 Betrieb von Kohlekraftwerken zur Stromerzeugung beenden
+111 1689 2019-06-28 Verlängerung des Bundeswehreinsatzes im Libanon (2019-2020)
+111 1688 2019-06-28 Verlängerung des Bundeswehreinsatzes im Kosovo (2019-2020)
+111 1687 2019-06-06 Erreichung der Klimaziele
+111 1686 2019-06-07 Gezielte Einwanderung in den deutschen Arbeitsmarkt
+111 1685 2019-06-07 Asyl- und Aufenthaltsrecht: Durchsetzung der Ausreisepflicht 
+111 1684 2019-06-06 Bekämpfung illegaler Beschäftigung verstärken
+111 1683 2019-05-17 BDS-Bewegung entgegentreten - Antisemitismus bekämpfen
+111 1681 2019-05-16 Erhöhung des BAföGs
+111 1680 2019-05-09 Konzerntransparenz gegen Steuerflucht einführen
+111 1679 2019-05-09 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA) 2019/2020
+111 1678 2019-05-09 Verlängerung des Bundeswehreinsatzes in Somalia (Atalanta) 2019/2020
+111 1677 2019-05-09 Verlängerung des Bundeswehreinsatzes in Mali (EUTM Mali) 2019/2020
+111 1671 2019-04-11 Zugang zum Sozialschutz für Arbeitnehmer und Selbstständige verbessern
+111 1669 2019-03-21 Friedensprozess in Afghanistan unterstützen - Antrag der FDP-Fraktion
+111 1667 2019-03-20 Verstärkte deutsch-französische parlamentarische Zusammenarbeit
+111 1665 2019-03-21 Änderung des Marktorganisationsgesetzes
+111 1663 2019-03-21 Verlängerung des Bundeswehreinsatzes in Südsudan ("Unmiss")
+111 1662 2019-03-21 Fortsetzung des Bundeswehreinsatzes in Darfur
+111 1661 2019-02-21 Verlängerung des Bundeswehreinsatzes im Mittelmeer ("Sea Guardian")
+111 1660 2019-03-21 Einsatz der Bundeswehr in Afghanistan verlängern
+111 1659 2019-03-15 Einführung eines inklusiveren Wahlrechts
+111 1658 2019-03-15 Wahlrecht für benachteiligte Personengruppen durchsetzen (Gesetzentwurf der Fraktionen B90/Grüne und Die Linke)
+111 1657 2019-03-15 Wahlrecht für benachteiligte Personengruppen durchsetzen (Gesetzentwurf der FDP-Fraktion)
+111 1656 2019-03-14 Verstärkte Unterstützung Israels bei Abstimmungen im Rahmen der UN
+111 1655 2019-03-14 Fahrverbote für Dieselfahrzeuge einschränken (Antrag der AfD-Fraktion)
+111 1654 2019-03-14 Fahrverbote für Dieselfahrzeuge einschränken
+111 1641 2019-02-21 Wölfe - Unkontrollierte Population stoppen?
+111 1640 2019-02-21 Aufhebung des Werbeverbots für Schwangerschaftsabbrüche
+111 1639 2019-02-21 Aufhebung von § 219a StGB
+111 1638 2019-02-21 Reform des §219a - Informationen zum Schwangerschaftsabbruch 
+111 1637 2019-02-21 Kostenloser Zugang zu Verhütungsmitteln für Menschen mit geringem Einkommen
+111 1636 2019-02-21 Digitalpakt - Änderung des Grundgesetzes
+111 1627 2019-01-18 Einstufung als sichere Herkunftsstaaten: Maghreb-Staaten und Georgien
+111 1604 2018-11-23 Bundeshaushalt 2019 - Einzelplan 60
+111 1603 2018-12-13 Abschaffung des Solidaritätszuschlags
+111 1601 2018-11-30 UN-Migrationspakt (Antrag der AfD-Fraktion)
+111 1600 2018-11-29 Änderungsantrag zum Gesetzentwurf zur steuerlichen Förderung des Mietwohnungsneubaus
+111 1599 2018-11-29 Mietrechtsanpassungsgesetz
+111 1598 2018-11-29 Globaler Pakt für Migration
+111 1597 2018-11-29 Verlängerung der Ferkelkastration ohne Betäubung
+111 1596 2018-11-29 Änderung des Grundgesetzes - Bildung, Bau und Verkehr
+111 1593 2018-11-23 Bundeshaushalt 2019
+111 1592 2018-11-08 Familienentlastungsgesetz - Änderungsantrag der FDP-Fraktion
+111 1591 2018-11-21 Bundeshaushalt 2019: Etat des Bundeskanzleramtes
+111 1587 2018-11-08 Vermeidung von Umsatzsteuerausfällen - Änderungsantrag der FDP
+111 1586 2018-11-08 Zwei-Prozent-Rüstungsziel der NATO (Antrag der Fraktion DIE LINKE)
+111 1585 2018-11-08 Familienentlastungsgesetz - Änderungsantrag der AfD-Fraktion
+111 1584 2018-11-08 Leistungsverbesserungen und Stabilisierung in der gesetzlichen Rentenversicherung 
+111 1572 2018-10-18 Verlängerung des Anti-IS-Einsatzes der Bundeswehr im Irak
+111 1571 2018-10-18 Anpassung des Kindergeldes für im Ausland lebende Kinder
+111 1570 2018-10-18 Änderungsantrag zur Brückenteilzeit
+111 1569 2018-10-19 Überprüfung des Jahresmittelgrenzwerts für Stickoxid
+111 1568 2018-10-19 Stärkung des Menschenrechts auf Religionsfreiheit
+111 1565 2018-10-18 Erweiterung der sicheren Herkunftsländer
+111 1541 2018-07-04 Haushalt 2018 - Geschäftsbereich des Verteidigungsministeriums
+111 1540 2018-07-04 Haushalt 2018 - Geschäftsbereich der Bundeskanzlerin und des Bundeskanzleramtes
+111 1532 2018-07-05 Bundeshaushalt 2018
+111 1530 2018-06-28 Weidetierprämie einführen
+111 1525 2018-06-29 Abschließende Finanzhilfen für Griechenland
+111 1524 2018-06-28 Abschaffung der Sanktionen bei Hartz IV und Sozialhilfe
+111 1510 2018-06-15  Änderung des Parteiengesetzes (PartG)
+111 1509 2018-06-14  Verlängerung des Bundeswehreinsatzes im Libanon (UNIFIL) (2018)
+111 1508 2018-06-14  Verlängerung des Bundeswehreinsatzes im Mittelmeer (EUNAVFOR MED) (2018)
+111 1507 2018-06-15 Neuregelung des Familiennachzugs zu subsidiär Schutzberechtigten
+111 1506 2018-06-14 Verlängerung des Bundeswehreinsatzes im Kosovo (KFOR)
+111 1354 2018-06-07 Verschärfung der Mietpreisbremse
+111 1333 2018-05-17 Einspruch gegen den an Alice Weidel erteilten Ordnungsruf
+111 1308 2018-04-26  Verlängerung des Bundeswehreinsatzes in Mali (EUTM) (2018/2019)
+111 1307 2018-04-26 Verlängerung des Bundeswehreinsatzes in Somalia (Atalanta 2018/2019)
+111 1306 2018-04-26 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA 2018/2019)
+111 1305 2018-04-26 Ausschluss der NPD von der Parteienfinanzierung
+111 1287 2018-03-22 Verlängerung des Bundeswehreinsatzes im Südsudan (UNMISS 2018/19)
+111 1286 2018-03-22 Verlängerung des Bundeswehreinsatzes in Darfur (UNAMID 2018/19)
+111 1285 2018-03-22 Verlängerung des Bundeswehreinsatzes im Mittelmeer (SEA GUARDIAN 2018/2019)
+111 1284 2018-03-22 Ausweitung des Ausbildungseinsatzes der Bundeswehr in Afghanistan
+111 1283 2018-03-22 Anti-IS-Einsatz der Bundeswehr im Irak
+111 1282 2018-03-16 Verstärkung der Grenzkontrollen
+111 1279 2018-02-22 Antrag auf inhaltliche Distanzierung des Bundestages von Deniz Yücel
+111 1263 2018-02-01 Gesetzesentwurf der AfD zum Familiennachzug
+111 1262 2018-02-01 Gesetzesentwurf der Linksfraktion zum Familiennachzug
+111 1261 2018-02-01 Gesetzesentwurf der Union zum Familiennachzug
+111 1246 2017-12-13 Diätenanpassung der Abgeordneten
+111 1245 2017-12-12  Verlängerung des Bundeswehreinsatzes in Afghanistan (2017)
+111 1244 2017-12-12 Einsatz deutscher Streitkräfte gegen den IS in Syrien (2017)
+111 1241 2017-12-12 Verlängerung der Bundeswehrbeteiligung an NATO-Operation SEA GUARDIAN (2017)
+111 1240 2017-12-12 Verlängerung des Bundeswehreinsatzes in Mali (MINUSMA 2017/2018)
+111 1239 2017-12-13 Verlängerung des Darfur-Einsatzes (UNAMID 2017)
+111 1238 2017-12-13 Verlängerung des Bundeswehreinsatzes im Südsudan (UNMISS 2017)
+111 1237 2017-12-12 Verlängerung Ausbildungsfortsetzung Irak

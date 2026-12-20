@@ -1,0 +1,108 @@
+## Abstimmungswert gegen Datenbankwert
+
+ur: NICHT DEUTBAR. Alle Ukraine-Abstimmungen folgen Regierung gegen Opposition (z. B. Taurus 01/2024: SPD, Grüne, FDP geschlossen Nein; Grünen-Antrag 07/2026: Union und SPD geschlossen Nein).
+    Markus Frohnmaier                Abst. -1.00 (6)  DB -1.6
+    Ralf Stegner                     Abst. -0.50 (8)  DB -0.6
+    Gregor Gysi                      Abst. -0.43 (7)  DB -0.8
+    Lars Klingbeil                   Abst. -0.40 (10)  DB +1.5
+    Sahra Wagenknecht                Abst. -0.33 (3)  DB -1.6
+    Bijan Djir-Sarai                 Abst. +0.00 (6)  DB +1.2
+    Annalena Baerbock                Abst. +0.00 (4)  DB +1.6
+    Norbert Röttgen                  Abst. +0.00 (10)  DB +1.8
+    Jan van Aken                     Abst. +0.00 (2)  DB -0.5
+    Johann Wadephul                  Abst. +0.11 (9)  DB +1.5
+    Friedrich Merz                   Abst. +0.11 (9)  DB +1.6
+    Roderich Kiesewetter             Abst. +0.25 (8)  DB +2.0
+    Armin Laschet                    Abst. +0.33 (6)  DB +0.8
+    ohne DB-Wert, aber ur-Abstimmungen: Anna Aeikens, Bodo Ramelow, Christian Dürr, Christian Lindner, Claudia Roth, Felix Banaszak, Ines Schwerdtner, Isabel Cademartori, Jens Spahn, Joana Cotar, Johannes Volkmann, Johannes Winkel, Julia Klöckner, Maximilian Krah, Nora Seitz, Olaf Scholz, Pascal Reddig, Paula Piechotta, Ricarda Lang, Robert Habeck, Steffi Lemke
+la: n=34, Spearman-artig r=0.81
+    Gregor Gysi                      Abst. -1.00 (7)  DB -1.0
+    Jan van Aken                     Abst. -1.00 (3)  DB -1.3
+    Ines Schwerdtner                 Abst. -1.00 (3)  DB -1.3
+    Jürgen Trittin                   Abst. -1.00 (2)  DB -1.2
+    Alexander Graf Lambsdorff        Abst. -1.00 (1)  DB -0.9
+    Claudia Roth                     Abst. -0.67 (12)  DB -1.4
+    Steffi Lemke                     Abst. -0.67 (12)  DB -0.9
+    Paula Piechotta                  Abst. -0.64 (11)  DB -0.9
+    Ricarda Lang                     Abst. -0.64 (11)  DB -0.9
+    Felix Banaszak                   Abst. -0.60 (10)  DB -1.2
+    Annalena Baerbock                Abst. -0.56 (9)  DB -1.0
+    Robert Habeck                    Abst. -0.43 (7)  DB -0.8
+    Christian Dürr                   Abst. -0.33 (9)  DB +0.0
+    Bijan Djir-Sarai                 Abst. -0.25 (8)  DB +0.7
+    Sahra Wagenknecht                Abst. +0.00 (6)  DB +0.9
+    Frauke Petry                     Abst. +0.00 (2)  DB +0.8
+    Peter Altmaier                   Abst. +0.00 (2)  DB +0.0
+    Isabel Cademartori               Abst. +0.09 (11)  DB -0.6
+    Christian Lindner                Abst. +0.20 (5)  DB +0.4
+    Joana Cotar                      Abst. +0.25 (8)  DB +0.5
+    Markus Frohnmaier                Abst. +0.27 (11)  DB +1.8
+    Olaf Scholz                      Abst. +0.33 (9)  DB +0.1
+    Maximilian Krah                  Abst. +0.33 (3)  DB +1.8
+    Sylvia Pantel                    Abst. +0.50 (4)  DB +1.3
+    Norbert Röttgen                  Abst. +0.54 (13)  DB +0.3
+    Armin Laschet                    Abst. +0.60 (10)  DB +0.0
+    Friedrich Merz                   Abst. +0.64 (11)  DB +1.1
+    Roderich Kiesewetter             Abst. +0.64 (11)  DB +0.1
+    Jens Spahn                       Abst. +0.71 (14)  DB +1.0
+    Julia Klöckner                   Abst. +0.80 (10)  DB +0.9
+    Johannes Winkel                  Abst. +1.00 (4)  DB +1.0
+    Johannes Volkmann                Abst. +1.00 (4)  DB +0.8
+    Nora Seitz                       Abst. +1.00 (4)  DB +0.7
+    Anna Aeikens                     Abst. +1.00 (4)  DB +0.8
+    ohne DB-Wert, aber la-Abstimmungen: Bodo Ramelow, Johann Wadephul, Lars Klingbeil, Marie-Agnes Strack-Zimmermann, Pascal Reddig, Ralf Stegner, Yasmin Fahimi
+ki: n=38, Spearman-artig r=0.83
+    Jan van Aken                     Abst. -1.00 (1)  DB -1.7
+    Ines Schwerdtner                 Abst. -1.00 (1)  DB -1.8
+    Bodo Ramelow                     Abst. -1.00 (1)  DB -1.5
+    Jürgen Trittin                   Abst. -1.00 (2)  DB -1.1
+    Claudia Roth                     Abst. -0.71 (7)  DB -1.0
+    Gregor Gysi                      Abst. -0.60 (5)  DB -1.6
+    Robert Habeck                    Abst. -0.50 (4)  DB -0.8
+    Annalena Baerbock                Abst. -0.50 (4)  DB -0.9
+    Paula Piechotta                  Abst. -0.33 (6)  DB -0.8
+    Steffi Lemke                     Abst. -0.33 (6)  DB -0.7
+    Ricarda Lang                     Abst. -0.33 (6)  DB -1.1
+    Felix Banaszak                   Abst. -0.33 (6)  DB -1.1
+    Ralf Stegner                     Abst. -0.33 (6)  DB -1.2
+    Isabel Cademartori               Abst. -0.33 (6)  DB -0.5
+    Sahra Wagenknecht                Abst. -0.33 (3)  DB -1.3
+    Lars Klingbeil                   Abst. -0.25 (8)  DB -0.6
+    Olaf Scholz                      Abst. -0.20 (5)  DB -0.4
+    Christian Lindner                Abst. +0.00 (4)  DB +1.3
+    Christian Dürr                   Abst. +0.00 (6)  DB +1.2
+    Bijan Djir-Sarai                 Abst. +0.00 (6)  DB +1.0
+    Nora Seitz                       Abst. +0.00 (2)  DB +0.8
+    Maximilian Krah                  Abst. +0.00 (2)  DB +0.7
+    Anna Aeikens                     Abst. +0.00 (2)  DB +0.8
+    Sylvia Pantel                    Abst. +0.00 (2)  DB +1.0
+    Yasmin Fahimi                    Abst. +0.00 (2)  DB -1.3
+    Norbert Röttgen                  Abst. +0.43 (7)  DB +0.6
+    Armin Laschet                    Abst. +0.50 (4)  DB +0.6
+    Friedrich Merz                   Abst. +0.60 (5)  DB +0.9
+    Julia Klöckner                   Abst. +0.60 (5)  DB +0.9
+    Markus Frohnmaier                Abst. +1.00 (7)  DB +0.9
+    Joana Cotar                      Abst. +1.00 (4)  DB +1.5
+    Johannes Winkel                  Abst. +1.00 (2)  DB +1.1
+    Johannes Volkmann                Abst. +1.00 (2)  DB +1.0
+    Pascal Reddig                    Abst. +1.00 (2)  DB +1.1
+    Marie-Agnes Strack-Zimmermann    Abst. +1.00 (2)  DB +1.1
+    Frauke Petry                     Abst. +1.00 (1)  DB +1.8
+    Peter Altmaier                   Abst. +1.00 (1)  DB +0.2
+    Alexander Graf Lambsdorff        Abst. +1.00 (2)  DB +0.9
+    ohne DB-Wert, aber ki-Abstimmungen: Jens Spahn, Johann Wadephul, Roderich Kiesewetter
+ip: n=4, Spearman-artig r=0.48
+    Johann Wadephul                  Abst. -1.00 (1)  DB +0.6
+    Norbert Röttgen                  Abst. -1.00 (1)  DB +1.0
+    Gregor Gysi                      Abst. -1.00 (1)  DB -0.1
+    Bijan Djir-Sarai                 Abst. +0.00 (2)  DB +1.0
+    ohne DB-Wert, aber ip-Abstimmungen: Christian Dürr, Christian Lindner, Claudia Roth, Frauke Petry, Joana Cotar, Jürgen Trittin, Lars Klingbeil, Marie-Agnes Strack-Zimmermann, Markus Frohnmaier, Peter Altmaier, Roderich Kiesewetter, Steffi Lemke, Sylvia Pantel, Yasmin Fahimi
+
+## Gegen die eigene Fraktion gestimmt (Nichtteilnahme nicht gezählt)
+
+Gregor Gysi | la | Modernisierung des Staatsangehörigkeitsrechts | stimmte yes, Fraktion abstain | Ja zeigt -
+Johannes Volkmann | ki | Stabilisierung des Rentenniveaus und Gleichstellung der Kindererziehungszeiten | stimmte no, Fraktion yes | Ja zeigt -
+Johannes Winkel | ki | Stabilisierung des Rentenniveaus und Gleichstellung der Kindererziehungszeiten | stimmte no, Fraktion yes | Ja zeigt -
+Markus Frohnmaier | ki | Anhebung des Mindestlohns für Minijobs  | stimmte no, Fraktion abstain | Ja zeigt -
+Pascal Reddig | ki | Stabilisierung des Rentenniveaus und Gleichstellung der Kindererziehungszeiten | stimmte no, Fraktion yes | Ja zeigt -
+Roderich Kiesewetter | ur | Keine Bekämpfung der russischen Schattenflotte (Beschlussempfehlung zu Antrag der Grünen) | stimmte abstain, Fraktion yes | Ja zeigt -
