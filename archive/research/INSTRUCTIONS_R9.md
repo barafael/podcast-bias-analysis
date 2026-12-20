@@ -83,7 +83,7 @@ Frühere Zahlenwerte sind daraus entfernt (`[…]`). `had_value` sagt, auf welch
 Ausgabe, eine Zeile je Person in der Reihenfolge der Eingabe, nach jeder Person anhängen:
 
 ```json
-{"person": "schlüssel", "name": "…", "lr": -0.6, "ki": null, "la": -0.4, "confidence": "mittel",
+{"name": "Name genau wie in der Eingabe", "lr": -0.6, "ki": null, "la": -0.4, "confidence": "mittel",
  "reasoning": {"lr": "1–2 Sätze", "ki": "warum null", "la": "1–2 Sätze"},
  "stance_values": [{"index": 0, "axis": "la", "value": -0.5}], "thin": false}
 ```

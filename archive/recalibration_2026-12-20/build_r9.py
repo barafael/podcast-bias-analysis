@@ -22,12 +22,9 @@ CORE = ("lr", "ki", "la")
 DATE = "20.12.2026"
 fmt = lambda v: "–" if v is None else f"{v:+.1f}".replace("-", "−").replace("+0.0", "0.0")
 
-results = {}
-for f in sorted(glob.glob(os.path.join(HERE, "results", "batch_*.jsonl"))):
-    for line in open(f, encoding="utf-8"):
-        if line.strip():
-            g = json.loads(line)
-            results[g["person"]] = g
+records = [json.loads(line) for f in sorted(glob.glob(os.path.join(HERE, "results", "batch_*.jsonl")))
+           for line in open(f, encoding="utf-8") if line.strip()]
+results = dict(zip(db.person_keys(records), records))
 decisions = json.load(open(os.path.join(HERE, "decisions.json"), encoding="utf-8"))
 
 for key in sorted(results):

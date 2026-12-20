@@ -37,7 +37,6 @@ for p in rows:
     s = p["s"]
     stances = db.query(f"SELECT topic, position, quote, date, source FROM stance WHERE standing = {db.rid(s['id'])} ORDER BY id;")[0]
     people.append({
-        "person": db.key_of(p["id"]) if hasattr(db, "key_of") else str(p["id"]).split(":", 1)[1],
         "name": p["name"],
         "identity": blind(p.get("identity")),
         "affiliation": blind(p.get("affiliation")),
@@ -55,5 +54,5 @@ n = 0
 for i in range(0, len(people), 10):
     n += 1
     json.dump(people[i:i + 10], open(os.path.join(HERE, "batches", f"batch_{n:02d}.json"), "w"), ensure_ascii=False, indent=1)
-json.dump([p["person"] for p in people], open(os.path.join(HERE, "people.json"), "w"), ensure_ascii=False)
+json.dump([p["name"] for p in people], open(os.path.join(HERE, "people.json"), "w"), ensure_ascii=False)
 print(f"{len(people)} Personen, {n} Batches, {hits} Zahlen entfernt")

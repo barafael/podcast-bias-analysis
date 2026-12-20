@@ -2,11 +2,11 @@
 """New (r9 results) vs. old (current standing) per axis: shift, slope, lost and new values, flagged cases."""
 import glob, json, os, statistics as S, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+import db  # noqa: E402
 old = {r["id"].split(":")[1].rsplit("__", 1)[0]: r for r in json.load(open(os.path.join(HERE, "..", "validation_2026-12-19", "current.json")))[-1]}
-new = {}
-for f in sorted(glob.glob(os.path.join(HERE, "results", "batch_*.jsonl"))):
-    for l in open(f):
-        if l.strip(): g = json.loads(l); new[g["person"]] = g
+records = [json.loads(l) for f in sorted(glob.glob(os.path.join(HERE, "results", "batch_*.jsonl"))) for l in open(f) if l.strip()]
+new = dict(zip(db.person_keys(records), records))
 print(f"{len(new)} Personen neu eingeordnet")
 flags = []
 for ax in ("lr", "ki", "la"):

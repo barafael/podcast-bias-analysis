@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Second, independent re-placement of 40 people (results/sample_*.jsonl) vs. the main pass: how much does
 re-placing from the same evidence vary?"""
-import glob, json, os, statistics as S
+import glob, json, os, statistics as S, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-load = lambda pat: {g["person"]: g for f in sorted(glob.glob(os.path.join(HERE, "results", pat)))
-                    for g in map(json.loads, filter(str.strip, open(f)))}
+sys.path.insert(0, os.path.dirname(os.path.dirname(HERE)))
+import db  # noqa: E402
+KNOWN = db.people_by_slug()
+
+def load(pat):
+    records = [json.loads(l) for f in sorted(glob.glob(os.path.join(HERE, "results", pat))) for l in open(f) if l.strip()]
+    return dict(zip(db.person_keys(records, KNOWN), records))
 main, second = load("batch_*.jsonl"), load("sample_*.jsonl")
 print(f"{len(second)} Personen doppelt eingeordnet")
 for ax in ("lr", "ki", "la"):

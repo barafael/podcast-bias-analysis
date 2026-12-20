@@ -459,6 +459,29 @@ def people_by_slug():
     return out
 
 
+def person_keys(records, known=None):
+    """The database key of each record, found by its `name` (or an alias). Files written before
+    December 2026 also carry the key as `person`; it is still accepted and must agree with the name.
+    Exits on an unknown person or one that occurs twice."""
+    known = known if known is not None else people_by_slug()
+    keys, errors = [], []
+    for n, r in enumerate(records, 1):
+        by_name = known.get(slug(r["name"])) if r.get("name") else None
+        by_key = known.get(r["person"]) if r.get("person") else None
+        if r.get("person") and by_name and by_name != by_key:
+            errors.append(f"Datensatz {n}: name {r['name']!r} passt nicht zu person {r['person']!r}")
+        key = by_name or by_key
+        if key is None:
+            errors.append(f"Datensatz {n}: unbekannte Person {r.get('name') or r.get('person')!r}")
+        keys.append(key)
+    doubled = sorted({k for k in keys if k and keys.count(k) > 1})
+    if doubled:
+        errors.append(f"Person mehrfach: {', '.join(doubled)}")
+    if errors:
+        sys.exit("\n".join(errors))
+    return keys
+
+
 def cmd_import(args):
     if not re.fullmatch(r"[a-z0-9]+", args.round):
         sys.exit("--round: nur Kleinbuchstaben und Ziffern, z. B. r4")
@@ -689,9 +712,8 @@ OUTCOMES = ("übernommen", "bestätigt", "nicht übernommen", "offen")
 
 
 def audit_rows(axis, records, round_, audited_at, adopted, rejected):
-    """`audit` rows for one blind check of `axis`, from the auditors' JSONL records."""
-    for r in records:
-        key = r["person"]
+    """`audit` rows for one blind check of `axis`, from (key, record) pairs of the auditors' JSONL records."""
+    for key, r in records:
         previous = r.get("bisher")
         if "bisher" not in r:
             s = query(f"RETURN fn::current_standing(person:{key});")[0]
@@ -747,9 +769,7 @@ def cmd_audit(args):
         for line in open(path, encoding="utf-8")
         if line.strip()
     ]
-    keys = [r["person"] for r in records]
-    if len(keys) != len(set(keys)):
-        sys.exit("Person mehrfach in den Auditdateien")
+    keys = person_keys(records)
     round_ = (
         args.round
         or 1
@@ -764,7 +784,7 @@ def cmd_audit(args):
     rows = list(
         audit_rows(
             args.axis,
-            records,
+            list(zip(keys, records)),
             round_,
             args.date,
             split(args.adopted),
