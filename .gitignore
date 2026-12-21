@@ -9,3 +9,4 @@ db/ronzheimer.db/
 
 # Zwischenspeicher der abgeordnetenwatch-API (lässt sich mit den Skripten neu laden)
 archive/validation_2026-12-19/aw_cache/
+archive/source_check_2026-12/cache/
