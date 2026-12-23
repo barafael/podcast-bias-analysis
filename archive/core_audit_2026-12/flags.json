@@ -1,0 +1,90 @@
+[
+ {
+  "name": "Micky Beisenherz",
+  "axis": "lr",
+  "db": 0.0,
+  "audit": -0.5,
+  "confidence": "mittel",
+  "reasoning": "Beisenherz kommentiert die Bundespolitik in seinen Kolumnen und Podcasts ohne Parteibuch konsistent aus einer pragmatischen sozialdemokratischen bis linksliberalen Mitte-Links-Perspektive nahe der SPD."
+ },
+ {
+  "name": "Benjamin Düsberg",
+  "axis": "lr",
+  "db": -1.0,
+  "audit": -1.5,
+  "confidence": "mittel",
+  "reasoning": "Benjamin Düsberg agiert als Strafverteidiger und Bürgerrechtsaktivist im Umfeld des Republikanischen Anwältinnen- und Anwältevereins (RAV) aus einer dezidiert linken, herrschafts- und kapitalismuskritischen Perspektive. Im deutschen Parteienspektrum liegt sein Gesamtprofil auf Höhe bzw. leicht links von Die Linke (-1.4)."
+ },
+ {
+  "name": "Gilda Sahebi",
+  "axis": "lr",
+  "db": -0.6,
+  "audit": -1.1,
+  "confidence": "hoch",
+  "reasoning": "Gilda Sahebi war ab 2009 rund fünf Jahre SPD-Mitglied, trat jedoch wieder aus und kritisiert heute sowohl Konservative als auch Parteien der linken Mitte von einer klar progressiven, menschenrechtsorientierten Warte aus. In der Gesamtschau aus konsequentem Antirassismus und sozialstaatlicher Ungleichheitskritik steht sie im deutschen Parteienspektrum zwischen Grünen und Linken."
+ },
+ {
+  "name": "Kayvan Soufi-Siavash",
+  "axis": "lr",
+  "db": 1.5,
+  "audit": 0.7,
+  "confidence": "niedrig",
+  "reasoning": "Kayvan Soufi-Siavash verbindet historisch linke, antikapitalistische Elitenkritik mit verschwörungsideologischer Systemopposition im Querdenken-Milieu und sprach sich zuletzt taktisch dafür aus, der AfD bei Wahlen eine Chance als Druckmittel zu geben, was insgesamt ein synkretistisches, nach rechts verschobenes Profil ergibt."
+ },
+ {
+  "name": "Yonatan Zeigen",
+  "axis": "ki",
+  "db": -0.6,
+  "audit": -1.1,
+  "confidence": "mittel",
+  "reasoning": "Seine Partei Makom Lekulanu wendet sich explizit gegen neoliberale Wirtschaftspolitik, Armut und Wohnungsnot und fordert faire Löhne, höhere Sozial- und Behindertenleistungen sowie Vorrang für öffentliche Investitionen gegenüber Konzerninteressen."
+ },
+ {
+  "name": "Moritz Schularick",
+  "axis": "ki",
+  "db": 0.4,
+  "audit": -0.2,
+  "confidence": "hoch",
+  "reasoning": "Schularick kritisiert neoliberale Sparpolitik, die starre Schuldenbremse und die hohe Vermögenskonzentration in Deutschland, setzt zur Entlastung von Arbeitseinkommen aber marktorientiert auf eine höhere Mehrwertsteuer („Vermögensteuer durch die Hintertür“) und lehnt Erhaltungssubventionen ab."
+ },
+ {
+  "name": "Jens van Scherpenberg",
+  "axis": "ki",
+  "db": -1.3,
+  "audit": -0.5,
+  "confidence": "niedrig",
+  "reasoning": "Die Evidenz auf der Wirtschafts- und Sozialachse ist dünn und speist sich vor allem aus seiner Kritik an der haushaltspolitischen Priorisierung von Aufrüstung gegenüber dem Sozialstaat und ziviler Infrastruktur. Er warnt vor Sozialkürzungen und ungleicher Lastenverteilung zugunsten militärischer Sondervermögen, ohne ein breiteres Steuer- oder Wirtschaftsprogramm zu formulieren."
+ },
+ {
+  "name": "Stephan Lessenich",
+  "axis": "la",
+  "db": -0.9,
+  "audit": -1.6,
+  "confidence": "hoch",
+  "reasoning": "Er verurteilt die europäische und deutsche Grenz- und Asylpolitik scharf als menschenrechtswidrige „Migrationsabwehr“ und vertritt programmatisch offene, global solidarische Teilhabe- und Bleiberechte."
+ },
+ {
+  "name": "Gilda Sahebi",
+  "axis": "la",
+  "db": -1.0,
+  "audit": -1.5,
+  "confidence": "hoch",
+  "reasoning": "Sahebi vertritt ein durchgängiges Programm universeller Menschen- und Bürgerrechte, des Feminismus, des Antirassismus und der Verteidigung des individuellen Asylrechts. Sie wirft auch SPD, Grünen, FDP und Union vor, durch Asylverschärfungen rassistische Ausgrenzungsnarrative zu normalisieren."
+ },
+ {
+  "name": "Kayvan Soufi-Siavash",
+  "axis": "la",
+  "db": 1.6,
+  "audit": 1.0,
+  "confidence": "mittel",
+  "reasoning": "Obwohl er sich rhetorisch auf Meinungsfreiheit und Grundrechte gegen staatliche Infektionsschutzmaßnahmen beruft, bedient er massiv demokratie- und institutionenfeindliche Delegitimierungsnarrative, Krisenrhetorik zur Migration und eine strategische Öffnung zur AfD."
+ },
+ {
+  "name": "Kai Ambos",
+  "axis": "la",
+  "db": -1.2,
+  "audit": -0.5,
+  "confidence": "niedrig",
+  "reasoning": "Obwohl er primär juristisch-dogmatisch argumentiert, vertritt Ambos in rechtspolitischen Debatten wiederkehrend rechtsstaatlich-liberale Positionen gegen erweiterte Überwachungsbefugnisse, gegen Verschärfungen des Meinungsstrafrechts und gegen völkerrechtswidrige Pushbacks an den EU-Außengrenzen."
+ }
+]
