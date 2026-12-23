@@ -1,0 +1,158 @@
+{
+ "ki-01": {
+  "thesis": "Die Vermögensteuer soll wieder erhoben werden.",
+  "yes": "−"
+ },
+ "ki-02": {
+  "thesis": "Große Erbschaften und Betriebsvermögen sollen höher besteuert, Ausnahmen gestrichen werden.",
+  "yes": "−"
+ },
+ "ki-03": {
+  "thesis": "Die Einkommensteuer soll auch für hohe Einkommen sinken.",
+  "yes": "+"
+ },
+ "ki-04": {
+  "thesis": "Unternehmensteuern sollen sinken.",
+  "yes": "+"
+ },
+ "ki-05": {
+  "thesis": "Die Schuldenbremse soll unverändert gelten (keine Lockerung, keine Sondervermögen).",
+  "yes": "+"
+ },
+ "ki-06": {
+  "thesis": "Der Staat soll mehr über Kredite investieren (Infrastruktur, Klima, Bildung).",
+  "yes": "−"
+ },
+ "ki-07": {
+  "thesis": "Der Mindestlohn soll per Gesetz deutlich steigen.",
+  "yes": "−"
+ },
+ "ki-08": {
+  "thesis": "Grundsicherung bzw. Bürgergeld: strengere Pflichten und Sanktionen, geringere Leistungen.",
+  "yes": "+"
+ },
+ "ki-09": {
+  "thesis": "Das Rentenniveau soll gesetzlich garantiert werden, auch wenn Beiträge oder Zuschüsse steigen.",
+  "yes": "−"
+ },
+ "ki-10": {
+  "thesis": "Das Rentenalter soll steigen bzw. an die Lebenserwartung gekoppelt werden.",
+  "yes": "+"
+ },
+ "ki-11": {
+  "thesis": "Eine Krankenversicherung für alle (Bürgerversicherung) statt privater und gesetzlicher.",
+  "yes": "−"
+ },
+ "ki-12": {
+  "thesis": "Große Wohnungskonzerne sollen vergesellschaftet werden.",
+  "yes": "−"
+ },
+ "ki-13": {
+  "thesis": "Mieten sollen stärker begrenzt werden (Mietpreisbremse, Mietendeckel).",
+  "yes": "−"
+ },
+ "ki-14": {
+  "thesis": "Vorgaben für Unternehmen sollen abgebaut werden, auch Sozial- und Umweltpflichten (z. B. Lieferkettengesetz).",
+  "yes": "+"
+ },
+ "la-01": {
+  "thesis": "Asylsuchende sollen an deutschen Grenzen zurückgewiesen werden.",
+  "yes": "+"
+ },
+ "la-02": {
+  "thesis": "Der Familiennachzug für subsidiär Schutzberechtigte soll ausgesetzt bleiben.",
+  "yes": "+"
+ },
+ "la-03": {
+  "thesis": "Abschiebungen auch nach Afghanistan und Syrien.",
+  "yes": "+"
+ },
+ "la-04": {
+  "thesis": "Einbürgerung soll leichter sein (kürzere Fristen, doppelte Staatsbürgerschaft).",
+  "yes": "−"
+ },
+ "la-05": {
+  "thesis": "Zugewanderte sollen sich einer Leitkultur anpassen, statt dass Vielfalt gefördert wird.",
+  "yes": "+"
+ },
+ "la-06": {
+  "thesis": "Verbindungsdaten bzw. IP-Adressen sollen ohne Anlass gespeichert werden (Vorratsdatenspeicherung).",
+  "yes": "+"
+ },
+ "la-07": {
+  "thesis": "Polizei und Dienste sollen mehr Befugnisse bekommen (Gesichtserkennung, Staatstrojaner, Chatkontrolle).",
+  "yes": "+"
+ },
+ "la-08": {
+  "thesis": "Strafen sollen härter werden, die Strafmündigkeit sinken.",
+  "yes": "+"
+ },
+ "la-09": {
+  "thesis": "Die legale Abgabe von Cannabis soll bleiben.",
+  "yes": "−"
+ },
+ "la-10": {
+  "thesis": "Wehrpflicht oder allgemeine Dienstpflicht soll verpflichtend kommen.",
+  "yes": "+"
+ },
+ "la-11": {
+  "thesis": "Trans Personen sollen ihren Geschlechtseintrag selbst bestimmen können (Selbstbestimmungsgesetz).",
+  "yes": "−"
+ },
+ "la-12": {
+  "thesis": "Schwangerschaftsabbruch soll außerhalb des Strafrechts geregelt werden (§ 218).",
+  "yes": "−"
+ },
+ "la-13": {
+  "thesis": "Nationale Interessen sollen vor internationalen Bindungen stehen (Flüchtlingskonvention, EMRK, EU-Recht).",
+  "yes": "+"
+ },
+ "la-14": {
+  "thesis": "Eine gewählte Mehrheit soll Gerichte, öffentlich-rechtliche Medien und Kontrollinstanzen stärker bestimmen dürfen.",
+  "yes": "+"
+ },
+ "lr-01": {
+  "thesis": "Die Person verortet sich öffentlich selbst als links (−) bzw. konservativ oder rechts (+).",
+  "yes": "±"
+ },
+ "lr-02": {
+  "thesis": "Die Person wirbt öffentlich für eine Partei oder ein Bündnis (Wahlaufruf, Kandidatur, Unterstützung).",
+  "yes": "Partei-Wert"
+ },
+ "lr-03": {
+  "thesis": "Die Person befürwortet eine Zusammenarbeit der Union mit der AfD (Brandmauer aufheben).",
+  "yes": "+"
+ },
+ "ur-01": {
+  "thesis": "Deutschland soll der Ukraine weitere Waffen liefern, auch weitreichende (Taurus).",
+  "yes": "+"
+ },
+ "ur-02": {
+  "thesis": "Die Sanktionen gegen Russland sollen bleiben oder verschärft werden.",
+  "yes": "+"
+ },
+ "ur-03": {
+  "thesis": "Eingefrorenes russisches Staatsvermögen soll der Ukraine zugutekommen.",
+  "yes": "+"
+ },
+ "ur-04": {
+  "thesis": "Es soll sofort verhandelt werden, auch wenn die Ukraine dafür Gebiete abgibt.",
+  "yes": "−"
+ },
+ "ur-05": {
+  "thesis": "Die Ukraine soll eine Perspektive auf NATO- bzw. EU-Mitgliedschaft bekommen.",
+  "yes": "+"
+ },
+ "ur-06": {
+  "thesis": "Die Hauptverantwortung für den Krieg trägt Russland, nicht NATO-Erweiterung oder der Westen.",
+  "yes": "+"
+ },
+ "ur-07": {
+  "thesis": "Russisches Gas soll wieder bezogen werden (Nord Stream).",
+  "yes": "−"
+ },
+ "ur-08": {
+  "thesis": "Europäische Truppen sollen einen Waffenstillstand absichern.",
+  "yes": "+"
+ }
+}

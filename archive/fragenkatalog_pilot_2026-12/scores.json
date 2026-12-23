@@ -1,0 +1,722 @@
+[
+ {
+  "name": "Hans Jessen",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": -0.8,
+   "la": -0.8,
+   "ur": null
+  },
+  "searches": 17
+ },
+ {
+  "name": "Bijan Djir-Sarai",
+  "group": "Lücke",
+  "pilot": {
+   "ki": 1.7,
+   "ki_n": 3,
+   "ki_conf": "niedrig",
+   "la": 1,
+   "la_n": 3,
+   "la_conf": "niedrig",
+   "ur": 1.3,
+   "ur_n": 3,
+   "ur_conf": "niedrig",
+   "lr": 1.6,
+   "party": "FDP"
+  },
+  "r9": {
+   "lr": 0.5,
+   "ki": 1.1,
+   "la": -0.2,
+   "ur": 1.2
+  },
+  "searches": 15
+ },
+ {
+  "name": "Nikolaus Blome",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 1,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 1,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": 0.6,
+   "ki": 0.7,
+   "la": 0.5,
+   "ur": null
+  },
+  "searches": 13
+ },
+ {
+  "name": "Werner Plumpe",
+  "group": "dünn",
+  "pilot": {
+   "ki": 1,
+   "ki_n": 4,
+   "ki_conf": "mittel",
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 1,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": 0.8,
+   "la": null,
+   "ur": null
+  },
+  "searches": 13
+ },
+ {
+  "name": "Birgit Mahnkopf",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 2,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": -1.5,
+   "ki": -1.7,
+   "la": -1.3,
+   "ur": -1.0
+  },
+  "searches": 12
+ },
+ {
+  "name": "Christian Wolf",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 2,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": 0.8,
+   "la": null,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Johann Wadephul",
+  "group": "Lücke",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": 1,
+   "la_n": 3,
+   "la_conf": "niedrig",
+   "ur": 1.4,
+   "ur_n": 8,
+   "ur_conf": "hoch",
+   "lr": 0.6,
+   "party": "CDU"
+  },
+  "r9": {
+   "lr": 0.6,
+   "ki": null,
+   "la": 0.4,
+   "ur": 1.5
+  },
+  "searches": 12
+ },
+ {
+  "name": "Eugen Drewermann",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": -1.6,
+   "ur_n": 5,
+   "ur_conf": "mittel",
+   "lr": -1.4,
+   "party": "Die Linke"
+  },
+  "r9": {
+   "lr": -1.3,
+   "ki": -1.6,
+   "la": -0.8,
+   "ur": -1.6
+  },
+  "searches": 12
+ },
+ {
+  "name": "Sophie-Marie Schulz",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": 1.0,
+   "ki": null,
+   "la": null,
+   "ur": null
+  },
+  "searches": 10
+ },
+ {
+  "name": "Jack Nasher",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 1,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": 1.0,
+   "la": null,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Gerhard Schindler",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 2,
+   "la_conf": null,
+   "ur": 0.7,
+   "ur_n": 3,
+   "ur_conf": "niedrig",
+   "lr": 0.4,
+   "party": "FDP"
+  },
+  "r9": {
+   "lr": 0.6,
+   "ki": null,
+   "la": 0.7,
+   "ur": null
+  },
+  "searches": 15
+ },
+ {
+  "name": "Kimberlé Crenshaw",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 2,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": -1.2,
+   "ki": -1.0,
+   "la": -1.6,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Isabel Cademartori",
+  "group": "Lücke",
+  "pilot": {
+   "ki": null,
+   "ki_n": 1,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 1,
+   "ur_conf": null,
+   "lr": -0.6,
+   "party": "SPD"
+  },
+  "r9": {
+   "lr": -0.5,
+   "ki": -0.5,
+   "la": -0.6,
+   "ur": null
+  },
+  "searches": 14
+ },
+ {
+  "name": "Olaf Scholz",
+  "group": "Lücke",
+  "pilot": {
+   "ki": -0.9,
+   "ki_n": 7,
+   "ki_conf": "mittel",
+   "la": -1,
+   "la_n": 6,
+   "la_conf": "hoch",
+   "ur": 1,
+   "ur_n": 7,
+   "ur_conf": "mittel",
+   "lr": -1.3,
+   "party": "SPD"
+  },
+  "r9": {
+   "lr": -0.5,
+   "ki": -0.5,
+   "la": 0.0,
+   "ur": null
+  },
+  "searches": 28
+ },
+ {
+  "name": "Erik Ahrens",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": 1.3,
+   "ki": null,
+   "la": 1.5,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Christian Lindner",
+  "group": "Lücke",
+  "pilot": {
+   "ki": 1.6,
+   "ki_n": 12,
+   "ki_conf": "mittel",
+   "la": -0.3,
+   "la_n": 3,
+   "la_conf": "niedrig",
+   "ur": null,
+   "ur_n": 2,
+   "ur_conf": null,
+   "lr": 0.8,
+   "party": "FDP"
+  },
+  "r9": {
+   "lr": 0.5,
+   "ki": 1.1,
+   "la": -0.3,
+   "ur": null
+  },
+  "searches": 22
+ },
+ {
+  "name": "Rainer Zitelmann",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 2,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": 0.4,
+   "party": "FDP"
+  },
+  "r9": {
+   "lr": 1.0,
+   "ki": 1.7,
+   "la": 0.6,
+   "ur": null
+  },
+  "searches": 13
+ },
+ {
+  "name": "Peter Tschentscher",
+  "group": "Lücke",
+  "pilot": {
+   "ki": null,
+   "ki_n": 1,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": -0.6,
+   "party": "SPD"
+  },
+  "r9": {
+   "lr": -0.5,
+   "ki": -0.5,
+   "la": -0.2,
+   "ur": null
+  },
+  "searches": 14
+ },
+ {
+  "name": "René Pfister",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": null,
+   "la": -0.2,
+   "ur": null
+  },
+  "searches": 10
+ },
+ {
+  "name": "Pierre Vogel",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": null,
+   "la": 1.8,
+   "ur": null
+  },
+  "searches": 8
+ },
+ {
+  "name": "Christoph Heuermann",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": 1,
+   "ki_n": 4,
+   "ki_conf": "mittel",
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": 0.9,
+   "ki": 2.0,
+   "la": -0.8,
+   "ur": null
+  },
+  "searches": 14
+ },
+ {
+  "name": "Aya Jaff",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": null,
+   "ki": -0.9,
+   "la": -0.8,
+   "ur": null
+  },
+  "searches": 14
+ },
+ {
+  "name": "Roderich Kiesewetter",
+  "group": "Lücke",
+  "pilot": {
+   "ki": null,
+   "ki_n": 1,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": 1.9,
+   "ur_n": 8,
+   "ur_conf": "hoch",
+   "lr": 0.6,
+   "party": "CDU"
+  },
+  "r9": {
+   "lr": 0.5,
+   "ki": null,
+   "la": 0.4,
+   "ur": 2.0
+  },
+  "searches": 15
+ },
+ {
+  "name": "Matthias Beerbaum",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": 1.7,
+   "party": "AfD"
+  },
+  "r9": {
+   "lr": 1.3,
+   "ki": null,
+   "la": null,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Christian Dürr",
+  "group": "Lücke",
+  "pilot": {
+   "ki": 1.9,
+   "ki_n": 7,
+   "ki_conf": "hoch",
+   "la": null,
+   "la_n": 1,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 1,
+   "ur_conf": null,
+   "lr": 0.4,
+   "party": "FDP"
+  },
+  "r9": {
+   "lr": 0.5,
+   "ki": 1.1,
+   "la": -0.2,
+   "ur": null
+  },
+  "searches": 16
+ },
+ {
+  "name": "Jens Spahn",
+  "group": "Lücke",
+  "pilot": {
+   "ki": 1.2,
+   "ki_n": 4,
+   "ki_conf": "mittel",
+   "la": 1.4,
+   "la_n": 5,
+   "la_conf": "mittel",
+   "ur": null,
+   "ur_n": 2,
+   "ur_conf": null,
+   "lr": 1.2,
+   "party": "CDU"
+  },
+  "r9": {
+   "lr": 0.7,
+   "ki": null,
+   "la": 0.8,
+   "ur": null
+  },
+  "searches": 13
+ },
+ {
+  "name": "Uwe Boll",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": 1,
+   "ki_n": 6,
+   "ki_conf": "hoch",
+   "la": 1,
+   "la_n": 3,
+   "la_conf": "niedrig",
+   "ur": -1.7,
+   "ur_n": 3,
+   "ur_conf": "niedrig",
+   "lr": 1.6,
+   "party": "AfD"
+  },
+  "r9": {
+   "lr": 1.0,
+   "ki": 0.8,
+   "la": 1.1,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Rosa Burç",
+  "group": "dünn",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": -1.0,
+   "ki": null,
+   "la": -1.5,
+   "ur": null
+  },
+  "searches": 12
+ },
+ {
+  "name": "Robert Habeck",
+  "group": "Lücke",
+  "pilot": {
+   "ki": -1.3,
+   "ki_n": 6,
+   "ki_conf": "hoch",
+   "la": null,
+   "la_n": 2,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 2,
+   "ur_conf": null,
+   "lr": -0.8,
+   "party": "Grüne"
+  },
+  "r9": {
+   "lr": -0.7,
+   "ki": -0.7,
+   "la": -1.1,
+   "ur": null
+  },
+  "searches": 13
+ },
+ {
+  "name": "Vince Ebert",
+  "group": "gut belegt",
+  "pilot": {
+   "ki": null,
+   "ki_n": 0,
+   "ki_conf": null,
+   "la": null,
+   "la_n": 0,
+   "la_conf": null,
+   "ur": null,
+   "ur_n": 0,
+   "ur_conf": null,
+   "lr": null,
+   "party": null
+  },
+  "r9": {
+   "lr": 0.8,
+   "ki": 1.3,
+   "la": 0.4,
+   "ur": null
+  },
+  "searches": 12
+ }
+]
