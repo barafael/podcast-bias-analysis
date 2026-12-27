@@ -180,15 +180,19 @@ fn AgreementTable() -> impl IntoView {
         }
     };
     let axis_name = |a: &str| match a {
+        "la" => "Liberal–autoritär",
+        "ki" => "Kollektiv–individualistisch",
+        "hd" => "Taube–Falke",
+        "lr" => "Links–rechts (bis r9)",
         "ip" => "Israel/Palästina",
         "ur" => "Ukraine/Russland",
-        _ => "?",
+        _ => crate::data::axis(a).name,
     };
     // Per axis, the check that found the most values: the full one.
     let summary = move || {
         let rows = rows.get().and_then(Result::ok).unwrap_or_default();
         let mut parts = Vec::new();
-        for axis in queries::OPTIONAL_AXES {
+        for axis in ["la", "ki", "lr", "ip", "ur"] {
             if let Some(r) = rows
                 .iter()
                 .filter(|r| r.axis == axis)
@@ -333,7 +337,7 @@ fn About() -> impl IntoView {
             </p>
             <h3>"Wie genau ist ein einzelner Wert?"</h3>
             <p>
-                "Für Israel/Palästina und Ukraine/Russland steht jede Blind-Prüfung mit ihren Quellen in der Tabelle "<code>"audit"</code>". "
+                "Für die Kernachsen (150 Personen durch ein Modell einer anderen Familie) sowie für Israel/Palästina und Ukraine/Russland steht jede Blind-Prüfung mit ihren Quellen in der Tabelle "<code>"audit"</code>". "
                 "Die Tabelle vergleicht das Ergebnis jeder Prüfung mit dem Wert, der zu diesem Zeitpunkt in der Datenbank stand; "
                 "die Prüfenden kannten ihn nicht."
             </p>

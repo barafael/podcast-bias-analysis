@@ -730,7 +730,9 @@ def audit_rows(axis, records, round_, audited_at, adopted, rejected):
         if key in adopted:
             outcome = "übernommen"
         elif (
-            value is not None and previous is not None and abs(value - previous) <= 0.4
+            value is not None
+            and previous is not None
+            and round(abs(value - previous), 2) <= 0.4
         ):
             outcome = "bestätigt"
         elif key in rejected:

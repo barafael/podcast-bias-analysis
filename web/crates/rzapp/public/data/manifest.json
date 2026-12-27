@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "fbbaafac519e1926",
+ "version": "072a539abb81b278",
  "as_of": "2026-12-27",
  "podcasts": [
   {
@@ -54,8 +54,8 @@
   },
   {
    "path": "data/audit.surql",
-   "bytes": 492760,
-   "records": 248
+   "bytes": 1070278,
+   "records": 698
   },
   {
    "path": "data/appeared_in.surql",

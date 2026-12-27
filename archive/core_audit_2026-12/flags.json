@@ -64,6 +64,14 @@
   "reasoning": "Er verurteilt die europäische und deutsche Grenz- und Asylpolitik scharf als menschenrechtswidrige „Migrationsabwehr“ und vertritt programmatisch offene, global solidarische Teilhabe- und Bleiberechte."
  },
  {
+  "name": "Yisrael Medad",
+  "axis": "la",
+  "db": 0.9,
+  "audit": 1.4,
+  "confidence": "hoch",
+  "reasoning": "Unabhängig vom Nahostkonflikt vertritt Medad innen- und verfassungspolitisch einen stark nationalreligiös-autoritären und minderheitenrestriktiven Kurs, indem er die Entmachtung des Obersten Gerichts verteidigt, religiös-nationale Vorrangrechte einfordert und gleiche nationale Wahlrechte für arabische Bewohner unter israelischer Souveränität ablehnt. Von offen antidemokratischen Extremen grenzt ihn ab, dass er sich auf parlamentarische Mehrheitsentscheidungen beruft und Vertreibungen ablehnt."
+ },
+ {
   "name": "Gilda Sahebi",
   "axis": "la",
   "db": -1.0,
@@ -86,5 +94,21 @@
   "audit": -0.5,
   "confidence": "niedrig",
   "reasoning": "Obwohl er primär juristisch-dogmatisch argumentiert, vertritt Ambos in rechtspolitischen Debatten wiederkehrend rechtsstaatlich-liberale Positionen gegen erweiterte Überwachungsbefugnisse, gegen Verschärfungen des Meinungsstrafrechts und gegen völkerrechtswidrige Pushbacks an den EU-Außengrenzen."
+ },
+ {
+  "name": "Anita Engels",
+  "axis": "la",
+  "db": -0.5,
+  "audit": -1.0,
+  "confidence": "mittel",
+  "reasoning": "Im taz-Interview von August 2026 fordert Engels die aktive Verteidigung demokratischer Beteiligungsrechte und des Verbandsklagerechts von Nichtregierungsorganisationen gegen politische Einschränkungsversuche. Zudem befürwortet sie Klimaklagen sowie zivilgesellschaftliche Allianzen mit Klimabewegungen und Gruppen wie den Omas gegen Rechts."
+ },
+ {
+  "name": "Nadia Zaboura",
+  "axis": "la",
+  "db": -0.7,
+  "audit": -1.2,
+  "confidence": "hoch",
+  "reasoning": "Zaboura vertritt in innen- und medienpolitischen Debatten konsistent ein linksliberales, antirassistisches und bürgerrechtliches Profil: Sie kritisiert strukturellen Rassismus in der Migrationsberichterstattung, verteidigt Versammlungsfreiheit sowie digitale Grundrechte gegen Überwachung und fordert eine wehrhafte Haltung gegen die Normalisierung der AfD."
  }
 ]

@@ -172,8 +172,10 @@ veröffentlicht über GitHub Pages. Eine Datenbank braucht der Build nicht.
   übernommen: [`archive/topic_audit_2026-12-18/`](archive/topic_audit_2026-12-18/README.md). Die 13 Fälle ohne
   Prüfwert wurden danach gründlicher nachgeprüft; 6 Werte kamen als Runde `r8` hinzu, 2 Fälle blieben ohne Beleg.
   Jede Prüfung steht mit allen Belegen in der Tabelle `audit` und auf der Personenseite unter „Gegenprüfungen“.
-- Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias).
-  Dokumentation: die Audits unter `archive/research/`.
+- Alle eingeordneten Gäste wurden unabhängig geprüft/gegengelesen (Blind-Audit bzw. Qualitätsabgleich; `r = 0,95–0,99`, kaum Bias;
+  zusätzlich 150 Personen verblindet durch ein Modell einer anderen Familie geprüft, `r = 0,97–0,98`, in `audit`:
+  [`archive/core_audit_2026-12/`](archive/core_audit_2026-12/README.md)).
+  Weitere Dokumentation: die Audits unter `archive/research/`.
 - Werke stammen nur aus den Texten der Recherche; die Listen sind nicht vollständig.
 
 ## Lizenzen
