@@ -1,0 +1,152 @@
+[
+ {
+  "person": "karl_theodor_zu_guttenberg",
+  "name": "Karl-Theodor zu Guttenberg",
+  "identity": "CSU-Politiker (ohne Amt), Ex-Bundesverteidigungsminister (2009–2011) und Ex-Bundeswirtschaftsminister (2009); heute Unternehmer, Berater, Publizist und Podcaster ('Gysi gegen Guttenberg')"
+ },
+ {
+  "person": "claudia_roth",
+  "name": "Claudia Roth",
+  "identity": "Deutsche Politikerin (Bündnis 90/Die Grünen), Bundestagsabgeordnete und frühere Staatsministerin für Kultur und Medien"
+ },
+ {
+  "person": "tucker_carlson",
+  "name": "Tucker Carlson",
+  "identity": "US-Kommentator, früherer Fox-News-Moderator (2016–2023), Host von „The Tucker Carlson Show“, Mitgründer des „Daily Caller“"
+ },
+ {
+  "person": "roger_koeppel",
+  "name": "Roger Köppel",
+  "identity": "Schweizer Journalist, Verleger und Chefredaktor der 'Weltwoche' sowie ehemaliger SVP-Nationalrat (2015–2023)."
+ },
+ {
+  "person": "ines_schwerdtner",
+  "name": "Ines Schwerdtner",
+  "identity": "Deutsche Publizistin und Politikerin (Die Linke), seit Oktober 2024 Co-Bundesvorsitzende von Die Linke und seit 2025 Bundestagsabgeordnete"
+ },
+ {
+  "person": "erich_vad",
+  "name": "Erich Vad",
+  "identity": "Brigadegeneral a. D., 2006–2013 militärpolitischer Berater von Bundeskanzlerin Angela Merkel im Kanzleramt; selbstständiger Berater und Publizist"
+ },
+ {
+  "person": "olaf_scholz",
+  "name": "Olaf Scholz",
+  "identity": "Deutscher Politiker (SPD), neunter Bundeskanzler der Bundesrepublik Deutschland (2021–2025)"
+ },
+ {
+  "person": "johann_wadephul",
+  "name": "Johann Wadephul",
+  "identity": "Deutscher Politiker (CDU); seit 6. Mai 2025 Bundesminister des Auswärtigen im Kabinett Merz; seit 2009 Mitglied des Deutschen Bundestages"
+ },
+ {
+  "person": "norbert_roettgen",
+  "name": "Norbert Röttgen",
+  "identity": "CDU-Politiker, MdB seit 1994, stellvertretender Vorsitzender der CDU/CSU-Bundestagsfraktion (seit Mai 2025, u.a. für Auswärtiges und Verteidigung), ehem. Bundesumweltminister (2009–2012)"
+ },
+ {
+  "person": "juergen_trittin",
+  "name": "Jürgen Trittin",
+  "identity": "Grünen-Politiker und Publizist; Bundesumweltminister 1998–2005, Fraktionsvorsitzender 2009–2013, MdB 1998–01/2024; seither Autor und Kommentator"
+ },
+ {
+  "person": "lars_klingbeil",
+  "name": "Lars Klingbeil",
+  "identity": "SPD-Vorsitzender (seit Dez. 2021; nach Rücktritt von Co-Chefin Bärbel Bas am 12.10.2026 Neuwahl der Parteispitze für den Parteitag Jan. 2027 angesetzt), Vizekanzler und Bundesfinanzminister (seit 06.05.2025)"
+ },
+ {
+  "person": "maximilian_krah",
+  "name": "Maximilian Krah",
+  "identity": "Deutscher Rechtsanwalt und AfD-Politiker; seit 2025 Mitglied des Deutschen Bundestages, zuvor 2019–2025 MdEP und AfD-Spitzenkandidat zur Europawahl 2024"
+ },
+ {
+  "person": "wolfgang_m_schmitt",
+  "name": "Wolfgang M. Schmitt",
+  "identity": "Deutscher Film- und Kulturkritiker, Publizist, Autor und Podcaster (Die Filmanalyse, Wohlstand für Alle, Die Neuen Zwanziger)."
+ },
+ {
+  "person": "maurice_hoefgen",
+  "name": "Maurice Höfgen",
+  "identity": "Ökonom, Publizist und YouTuber (\"Geld für die Welt\"), geb. 1996; Kolumnist der Berliner Zeitung, seit 2025 Mitherausgeber/Betreiber des Wirtschaftsmagazins Surplus"
+ },
+ {
+  "person": "frank_thelen",
+  "name": "Frank Thelen",
+  "identity": "Deutscher Tech-Investor, Unternehmer, Autor und ehemaliger Juror von „Die Höhle der Löwen“"
+ },
+ {
+  "person": "bjoern_hoecke",
+  "name": "Björn Höcke",
+  "identity": "AfD-Politiker, Landes- und Fraktionsvorsitzender der AfD Thüringen"
+ },
+ {
+  "person": "markus_frohnmaier",
+  "name": "Markus Frohnmaier",
+  "identity": "AfD-Politiker, MdB, stellv. Vorsitzender der AfD-Bundestagsfraktion, Co-Landesvorsitzender AfD Baden-Württemberg, Spitzenkandidat zur Landtagswahl BW 2026"
+ },
+ {
+  "person": "luisa_neubauer",
+  "name": "Luisa Neubauer",
+  "identity": "Klimaaktivistin und Publizistin, bekanntestes Gesicht von Fridays for Future Deutschland"
+ },
+ {
+  "person": "gregor_gysi",
+  "name": "Gregor Gysi",
+  "identity": "Politiker (Die Linke) und Rechtsanwalt; MdB und Alterspräsident des 21. Deutschen Bundestags"
+ },
+ {
+  "person": "ralf_fuecks",
+  "name": "Ralf Fücks",
+  "identity": "Grünen-Politiker, Publizist sowie Gründer und geschäftsführender Gesellschafter des Thinktanks Zentrum Liberale Moderne (seit 11/2017, mit Marieluise Beck)"
+ },
+ {
+  "person": "christian_lindner",
+  "name": "Christian Lindner",
+  "identity": "Deutscher Politiker (FDP); Bundesvorsitzender der FDP (2013–2025) und Bundesminister der Finanzen (2021–2024), seit 2025 in der Privatwirtschaft"
+ },
+ {
+  "person": "annalena_baerbock",
+  "name": "Annalena Baerbock",
+  "identity": "Grünen-Politikerin; Bundesaußenministerin 2021–2025, Präsidentin der 80. UN-Generalversammlung (Sept. 2025–Sept. 2026); seit Herbst 2026 Professorin für Global Leadership an der Columbia University in New York"
+ },
+ {
+  "person": "joerg_sprave",
+  "name": "Jörg Sprave",
+  "identity": "Deutscher YouTuber („The Slingshot Channel“), Waffensachverständiger, Autor und Geschäftsführer der GoGun GmbH"
+ },
+ {
+  "person": "julia_ruhs",
+  "name": "Julia Ruhs",
+  "identity": "Journalistin, Moderatorin (BR, ehem. NDR-Ausgaben von „Klar“ bis Sept. 2025), Kolumnistin (u. a. Bild ab 2026) und Autorin („Links-grüne Meinungsmacht“, 2025)"
+ },
+ {
+  "person": "michael_lueders",
+  "name": "Michael Lüders",
+  "identity": "Deutscher Politik- und Islamwissenschaftler, Publizist, Nahost-Experte und BSW-Politiker (stellvertretender Bundesvorsitzender)"
+ },
+ {
+  "person": "ralf_stegner",
+  "name": "Ralf Stegner",
+  "identity": "SPD-Bundestagsabgeordneter (seit 2021, 2025 über Landesliste wiedergewählt), Außenpolitiker, Ko-Vorsitzender des Erhard-Eppler-Kreises; ehem. Landesminister (Finanzen 2003–2005, Inneres 2005–2008) und SPD-Landesvorsitzender Schleswig-Holstein (2007–2019)"
+ },
+ {
+  "person": "ole_nymoen",
+  "name": "Ole Nymoen",
+  "identity": "Journalist, Autor und Podcaster (geb. 1998), Co-Host des Podcasts \"Wohlstand für Alle\" (mit Wolfgang M. Schmitt), Autor für Jacobin; Buch \"Warum ich niemals für mein Land kämpfen würde\" (Rowohlt, 2025)"
+ },
+ {
+  "person": "nico_lange",
+  "name": "Nico Lange",
+  "identity": "Sicherheits- und Militärexperte; Gründer und Direktor des Instituts für Risikoanalyse und Internationale Sicherheit (IRIS), Nonresident Senior Fellow bei CEPA; 2022–2026 Senior Fellow der Münchner Sicherheitskonferenz (MSC); 2019–2022 Leiter des Leitungsstabs im BMVg unter Kramp-Karrenbauer"
+ },
+ {
+  "person": "eugen_drewermann",
+  "name": "Eugen Drewermann",
+  "identity": "Deutscher Theologe, Tiefenpsychologe, Kirchenkritiker, Autor und Friedensaktivist (ehemaliger katholischer Priester)."
+ },
+ {
+  "person": "michael_kretschmer",
+  "name": "Michael Kretschmer",
+  "identity": "Deutscher Politiker (CDU), seit Dezember 2017 Ministerpräsident des Freistaates Sachsen und stellvertretender CDU-Bundesvorsitzender"
+ }
+]

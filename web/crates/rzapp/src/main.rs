@@ -297,25 +297,30 @@ fn About() -> impl IntoView {
 
             <h2>"Die Achsen"</h2>
             <p>"Jede Achse läuft kontinuierlich von −2,0 bis +2,0 (auf eine Nachkommastelle kalibriert). 0,0 ist die Mitte; "<code>"NONE"</code>" heißt, dass sich die Position nicht belegen ließ."</p>
-            <p>"Die drei Kernachsen sind seit Dezember 2026 an den Positionen der deutschen Parteien im "
+            <p>"Liberal–autoritär und kollektivistisch–individualistisch sind seit Dezember 2026 an den Positionen der deutschen Parteien im "
                 <a href="https://www.chesdata.eu/" target="_blank" rel="noopener">"Chapel Hill Expert Survey 2024"</a>
-                " ausgerichtet: Die CDU liegt etwa bei +0,6 auf allen drei Achsen, die SPD bei −0,6, die Grünen bei −0,8 links–rechts und −1,4 liberal–autoritär, "
-                "die AfD bei +1,7 links–rechts und +1,8 liberal–autoritär. Alle Personen werden im deutschen Parteienspektrum verortet, auch wer nicht aus Deutschland kommt."</p>
+                " ausgerichtet: Die CDU liegt etwa bei +0,6, die SPD bei −0,6, die Grünen bei −1,4 und die AfD bei +1,8 liberal–autoritär. "
+                "Alle Personen werden im deutschen Parteienspektrum verortet, auch wer nicht aus Deutschland kommt. "
+                "Die Achse Taube–Falke ersetzt seit Dezember 2026 links–rechts: Links–rechts ergab sich fast vollständig aus den beiden anderen Kernachsen "
+                "(R² = 0,95) und sagte über die Personen kaum etwas Eigenes."</p>
             <ul class="axis-help wide">
-                <li><b>"Links ↔ Rechts"</b>" — wirtschafts- und gesellschaftspolitische Gesamtposition, −2,0 links, +2,0 rechts."</li>
                 <li><b>"Liberal ↔ Autoritär"</b>" — −2,0 liberal, +2,0 autoritär bzw. ordnungsorientiert (+1,0 heißt ordnungsorientiert, nicht demokratiefeindlich)."</li>
                 <li><b>"Kollektivistisch ↔ Individualistisch"</b>" — −2,0 kollektivistisch, +2,0 individualistisch, vor allem Wirtschaft und Soziales."</li>
+                <li><b>"Taube ↔ Falke"</b>" — Haltung zu militärischer Gewalt und Abschreckung, gleich welcher Konflikt: −2,0 Taube, +2,0 Falke. "
+                    "Berechnet als Mittel aus fünf Fragen (Verteidigungsausgaben, Wehrdienst, Waffenlieferungen und -exporte, NATO-Abschreckung, Auslandseinsätze), "
+                    "von denen mindestens zwei belegt sein müssen; jede beantwortete Frage steht als Position im Dossier."</li>
                 <li><b>"Israel / Palästina (optional)"</b>" — −2,0 klar palästinensisch-solidarisch bzw. scharf israel-kritisch, 0,0 ausgewogen, +2,0 klar pro-israelisch. Nur gesetzt, wo eine öffentliche Position erfasst ist; bei den meisten Personen offen."</li>
                 <li><b>"Ukraine / Russland (optional)"</b>" — Haltung zu Russlands Krieg gegen die Ukraine: −2,0 klar russlandnah (Kreml-Narrative, gegen Sanktionen und Hilfe), −1,0 gegen Waffenlieferungen und für sofortige Verhandlungen, 0,0 ausgewogen, +1,0 für Unterstützung der Ukraine, +2,0 klar pro-ukrainisch. Ebenfalls nur gesetzt, wo eine Position erfasst ist."</li>
             </ul>
             <p class="small muted">
-                "Status und Konfidenz beziehen sich auf die drei Kernachsen. Die Israel/Palästina-Werte stammen aus einer "
+                "Die Konfidenz bezieht sich auf die drei Kernachsen, der Status vorerst nur auf kollektiv–individualistisch und liberal–autoritär: Zu militärischen Fragen haben sich viele Gäste nie öffentlich geäußert. Die Israel/Palästina-Werte stammen aus einer "
                 "eigenen, späteren Durchsicht der erfassten Positionen und wurden blind gegengeprüft, teils nur mit begrenzter Suche; einige sind vorläufig. "
                 "Die Ukraine/Russland-Werte stammen ebenso aus den erfassten Positionen. Beide Achsen wurden im Dezember 2026 vollständig blind gegengeprüft (Ergebnis unten); "
                 "jede Prüfung steht mit ihren Quellen auf der Personenseite unter „Gegenprüfungen“. "
-                "Auf der Karte lassen sich unter „Fläche“ zwei beliebige Achsen gegeneinander stellen, unter „Eine Achse“ jede allein. Sonstige Außen- und "
-                "Sicherheitspolitik fließt in die Kernachsen ein, wo sie für die Einordnung aussagekräftig ist; weitere "
-                "Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
+                "Auf der Karte lassen sich unter „Fläche“ zwei beliebige Achsen gegeneinander stellen, unter „Eine Achse“ jede allein. "
+                "Taube–Falke und Ukraine/Russland hängen eng zusammen (r = 0,92 in der Erprobung): Wer in Deutschland 2022–2026 für militärische Mittel eintritt, "
+                "unterstützt meist auch die Ukraine. Ukraine/Russland sagt, auf welcher Seite jemand steht, Taube–Falke, welche Mittel er oder sie für richtig hält. "
+                "Weitere Aussagen stehen als belegte Einzelpositionen (Stances) im jeweiligen Dossier."
             </p>
 
             <h2>"Qualitätssicherung & Audit"</h2>
@@ -323,7 +328,8 @@ fn About() -> impl IntoView {
                 "Die drei Kernachsen wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
                 "Prüfer ohne Einsicht in bestehende Werte/Belege, wo anwendbar). Die Übereinstimmung lag über die Achsen bei "
                 "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); größere Abweichungen wurden "
-                "anhand von Primärquellen abgeglichen. Diese Prüfungen sind nur in den Audit-Dateien im Repository dokumentiert, nicht in der Datenbank."
+                "anhand von Primärquellen abgeglichen. Diese Prüfungen sind nur in den Audit-Dateien im Repository dokumentiert, nicht in der Datenbank. "
+                "Für Taube–Falke wurden in der Erprobung 30 Personen zweimal unabhängig recherchiert: r = 0,98, mittlere Abweichung 0,20."
             </p>
             <h3>"Wie genau ist ein einzelner Wert?"</h3>
             <p>
@@ -339,7 +345,8 @@ fn About() -> impl IntoView {
                 "nicht unmittelbar, wie genau die heutigen Werte sind. Ein Abgleich mit unabhängigen Daten (Dezember 2026) ergab für die Abgeordneten "
                 "dieselbe Reihenfolge der Parteien wie im Chapel Hill Expert Survey, aber eine um etwa 20 % gestreckte Skala und Union und FDP zu weit rechts; "
                 "daraufhin wurden alle Kernachsen neu an den Parteiwerten ausgerichtet. Namentliche Abstimmungen stützen die Werte auf liberal–autoritär und "
-                "kollektivistisch–individualistisch; für Ukraine/Russland taugen sie nicht, weil dort Regierung gegen Opposition stimmt."
+                "kollektivistisch–individualistisch; für Ukraine/Russland und Waffenlieferungen taugen sie nicht, weil dort Regierung gegen Opposition stimmt. "
+                "Die Abstimmungen über Auslandseinsätze der Bundeswehr passen zu Taube–Falke (r = 0,70)."
             </p>
 
             <h2>"Wie die Einordnung entsteht"</h2>

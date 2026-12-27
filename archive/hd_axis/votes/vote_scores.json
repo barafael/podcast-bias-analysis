@@ -1,0 +1,584 @@
+{
+ "Alexander Graf Lambsdorff": {
+  "deployment": [
+   0.95,
+   37
+  ]
+ },
+ "Anna Aeikens": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   1,
+   14
+  ],
+  "service": [
+   1,
+   1
+  ]
+ },
+ "Annalena Baerbock": {
+  "arms": [
+   -1,
+   2
+  ],
+  "deployment": [
+   0.58,
+   52
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Armin Laschet": {
+  "arms": [
+   0.33,
+   3
+  ],
+  "deployment": [
+   0.88,
+   32
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   1
+  ]
+ },
+ "Bijan Djir-Sarai": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   0.94,
+   63
+  ],
+  "spending": [
+   0.33,
+   3
+  ]
+ },
+ "Bodo Ramelow": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   -1,
+   14
+  ],
+  "service": [
+   -1,
+   1
+  ]
+ },
+ "Christian Dürr": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   0.94,
+   63
+  ],
+  "spending": [
+   0.33,
+   3
+  ]
+ },
+ "Christian Lindner": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   0.92,
+   53
+  ],
+  "spending": [
+   0,
+   2
+  ]
+ },
+ "Claudia Roth": {
+  "arms": [
+   -0.2,
+   5
+  ],
+  "deployment": [
+   0.53,
+   64
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Felix Banaszak": {
+  "arms": [
+   0,
+   4
+  ],
+  "deployment": [
+   0.94,
+   34
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   1,
+   2
+  ]
+ },
+ "Frauke Petry": {
+  "deployment": [
+   -0.56,
+   18
+  ]
+ },
+ "Friedrich Merz": {
+  "arms": [
+   0.5,
+   4
+  ],
+  "deployment": [
+   0.86,
+   28
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Gregor Gysi": {
+  "arms": [
+   -1,
+   5
+  ],
+  "deployment": [
+   -0.96,
+   57
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   -1,
+   2
+  ]
+ },
+ "Ines Schwerdtner": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   -1,
+   10
+  ],
+  "service": [
+   -1,
+   1
+  ]
+ },
+ "Isabel Cademartori": {
+  "arms": [
+   -0.6,
+   5
+  ],
+  "deployment": [
+   1,
+   42
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Jan van Aken": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   -1,
+   10
+  ],
+  "service": [
+   -1,
+   1
+  ]
+ },
+ "Jens Spahn": {
+  "arms": [
+   0,
+   4
+  ],
+  "deployment": [
+   0.97,
+   65
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Joana Cotar": {
+  "arms": [
+   1,
+   2
+  ],
+  "deployment": [
+   -0.4,
+   57
+  ],
+  "spending": [
+   0.33,
+   3
+  ]
+ },
+ "Johann Wadephul": {
+  "arms": [
+   0.5,
+   4
+  ],
+  "deployment": [
+   0.97,
+   79
+  ],
+  "spending": [
+   1,
+   2
+  ]
+ },
+ "Johannes Volkmann": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   1,
+   14
+  ],
+  "service": [
+   1,
+   1
+  ]
+ },
+ "Johannes Winkel": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   1,
+   10
+  ],
+  "service": [
+   1,
+   1
+  ]
+ },
+ "Julia Klöckner": {
+  "arms": [
+   0.2,
+   5
+  ],
+  "deployment": [
+   0.95,
+   37
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   1
+  ]
+ },
+ "Jürgen Trittin": {
+  "deployment": [
+   0.13,
+   30
+  ]
+ },
+ "Lars Klingbeil": {
+  "arms": [
+   -0.6,
+   5
+  ],
+  "deployment": [
+   1,
+   82
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Marie-Agnes Strack-Zimmermann": {
+  "deployment": [
+   0.89,
+   35
+  ]
+ },
+ "Markus Frohnmaier": {
+  "arms": [
+   -1,
+   3
+  ],
+  "deployment": [
+   -0.46,
+   70
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   -1,
+   2
+  ]
+ },
+ "Maximilian Krah": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   0.25,
+   8
+  ],
+  "service": [
+   -1,
+   1
+  ]
+ },
+ "Nora Seitz": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   1,
+   14
+  ],
+  "service": [
+   1,
+   1
+  ]
+ },
+ "Norbert Röttgen": {
+  "arms": [
+   0.2,
+   5
+  ],
+  "deployment": [
+   0.98,
+   85
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Olaf Scholz": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   1,
+   18
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Pascal Reddig": {
+  "arms": [
+   -1,
+   1
+  ],
+  "deployment": [
+   1,
+   14
+  ],
+  "service": [
+   1,
+   1
+  ]
+ },
+ "Paula Piechotta": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   0.95,
+   42
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Peter Altmaier": {
+  "deployment": [
+   1,
+   12
+  ]
+ },
+ "Ralf Stegner": {
+  "arms": [
+   -0.5,
+   4
+  ],
+  "deployment": [
+   1,
+   41
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Ricarda Lang": {
+  "arms": [
+   -0.2,
+   5
+  ],
+  "deployment": [
+   0.94,
+   35
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Robert Habeck": {
+  "arms": [
+   -0.33,
+   3
+  ],
+  "deployment": [
+   1,
+   25
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Roderich Kiesewetter": {
+  "arms": [
+   0.5,
+   4
+  ],
+  "deployment": [
+   0.95,
+   84
+  ],
+  "service": [
+   1,
+   1
+  ],
+  "spending": [
+   1,
+   3
+  ]
+ },
+ "Sahra Wagenknecht": {
+  "arms": [
+   -1,
+   2
+  ],
+  "deployment": [
+   -1,
+   30
+  ],
+  "spending": [
+   -1,
+   3
+  ]
+ },
+ "Steffi Lemke": {
+  "arms": [
+   -0.33,
+   3
+  ],
+  "deployment": [
+   0.45,
+   62
+  ],
+  "service": [
+   -1,
+   1
+  ],
+  "spending": [
+   1,
+   1
+  ]
+ },
+ "Sylvia Pantel": {
+  "deployment": [
+   1,
+   45
+  ]
+ },
+ "Yasmin Fahimi": {
+  "deployment": [
+   1,
+   44
+  ]
+ }
+}

@@ -3,28 +3,28 @@
 
 pub const GALLERY: &[(&str, &str)] = &[
     (
-        "Wie viele Personen sind auf allen drei Kernachsen eingeordnet?",
+        "Wie viele Personen sind eingeordnet (kollektiv–individualistisch und liberal–autoritär belegt)?",
         "SELECT count() AS n\nFROM person\nWHERE fn::current_standing(id).status = \"eingeordnet\"\nGROUP ALL;",
     ),
     (
-        "Wer steht am rechten Rand (lr ≥ 1.5)?",
-        "SELECT name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.lr >= 1.5\nORDER BY lr DESC, name;",
+        "Die deutlichsten Falken (hd ≥ 1.5)",
+        "SELECT name, s.hd AS hd, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.hd >= 1.5\nORDER BY hd DESC, name;",
     ),
     (
-        "Verteilung der Links-Rechts-Achse (gerundet)",
-        "SELECT math::round(s.lr) AS lr_band, count() AS personen\nFROM (SELECT fn::current_standing(id) AS s FROM person)\nWHERE s.lr != NONE\nGROUP BY lr_band\nORDER BY lr_band;",
+        "Verteilung der Achse Taube–Falke (gerundet)",
+        "SELECT math::round(s.hd) AS hd_band, count() AS personen\nFROM (SELECT fn::current_standing(id) AS s FROM person)\nWHERE s.hd != NONE\nGROUP BY hd_band\nORDER BY hd_band;",
     ),
     (
         "Vollständig eingeordnet, nach Autoritarismus",
-        "SELECT name, s.lr AS lr, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.status = \"eingeordnet\"\nORDER BY la DESC, lr DESC;",
+        "SELECT name, s.hd AS hd, s.la AS la, s.ki AS ki, s.confidence AS confidence\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.status = \"eingeordnet\"\nORDER BY la DESC, hd DESC;",
     ),
     (
         "Wer hat eine belegte Position zu Israel/Palästina?",
-        "SELECT name, s.ip AS ip, s.lr AS lr, s.la AS la,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"israel_nahost\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ip != NONE\nORDER BY ip DESC, name;",
+        "SELECT name, s.ip AS ip, s.hd AS hd, s.la AS la,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"israel_nahost\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ip != NONE\nORDER BY ip DESC, name;",
     ),
     (
-        "Ukraine/Russland gegen Links–Rechts",
-        "SELECT name, s.ur AS ur, s.lr AS lr, s.ip AS ip,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"ukraine_russland\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ur != NONE\nORDER BY ur, name;",
+        "Ukraine/Russland gegen Taube–Falke",
+        "SELECT name, s.ur AS ur, s.hd AS hd, s.ip AS ip,\n  (SELECT VALUE position FROM stance WHERE standing = $parent.s.id AND topic = \"ukraine_russland\") AS positionen\nFROM (SELECT name, fn::current_standing(id) AS s FROM person)\nWHERE s.ur != NONE\nORDER BY ur, name;",
     ),
     (
         "Gegenprüfungen: wie weit lagen die Blind-Prüfungen daneben?",
@@ -39,8 +39,8 @@ pub const GALLERY: &[(&str, &str)] = &[
         "SELECT name, identity, affiliation,\n  fn::current_standing(id) AS einordnung,\n  ->wrote->publication.title AS werke,\n  ->hosts->podcast.name AS eigene_podcasts,\n  ->appeared_in->episode.title AS folgen\nFROM person:jana_hensel;",
     ),
     (
-        "Wessen Einordnung hat sich zwischen den Runden am stärksten verschoben?",
-        "SELECT person.name AS name, lr AS lr_r3, alt AS lr_r1, math::abs(lr - alt) AS verschiebung\nFROM (SELECT person, lr, type::record(\"standing\", string::concat(record::id(person), \"__r1\")).lr AS alt\n  FROM standing WHERE round = \"r3\")\nWHERE lr != NONE AND alt != NONE\nORDER BY verschiebung DESC, name\nLIMIT 20;",
+        "Wessen Einordnung hat sich zwischen den Runden am stärksten verschoben (liberal–autoritär, r3 gegen r1)?",
+        "SELECT person.name AS name, la AS la_r3, alt AS la_r1, math::abs(la - alt) AS verschiebung\nFROM (SELECT person, la, type::record(\"standing\", string::concat(record::id(person), \"__r1\")).la AS alt\n  FROM standing WHERE round = \"r3\")\nWHERE la != NONE AND alt != NONE\nORDER BY verschiebung DESC, name\nLIMIT 20;",
     ),
     (
         "Hosts und ihre Podcasts",
@@ -68,7 +68,7 @@ pub const GALLERY: &[(&str, &str)] = &[
     ),
     (
         "Achsen-Mittelwerte je Podcast",
-        "SELECT podcast, count() AS gaeste, math::mean(s.lr) AS lr, math::mean(s.la) AS la, math::mean(s.ki) AS ki\nFROM (SELECT podcast.name AS podcast, fn::current_standing(gast) AS s\n  FROM array::distinct(SELECT in AS gast, out.podcast AS podcast FROM appeared_in))\nWHERE s.status = \"eingeordnet\"\nGROUP BY podcast;",
+        "SELECT podcast, count() AS gaeste, math::mean(s.hd) AS hd, math::mean(s.la) AS la, math::mean(s.ki) AS ki\nFROM (SELECT podcast.name AS podcast, fn::current_standing(gast) AS s\n  FROM array::distinct(SELECT in AS gast, out.podcast AS podcast FROM appeared_in))\nWHERE s.status = \"eingeordnet\"\nGROUP BY podcast;",
     ),
     (
         "Folgen pro Podcast",

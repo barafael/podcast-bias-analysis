@@ -106,7 +106,7 @@ pub fn map_points(f: &Filter) -> String {
     let (lets, mut conds) = conditions(f);
     conds.insert(0, on_map(&f.axes, f.optional_only));
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur, s.confidence AS confidence
+        "{}{lets}SELECT record::id(id) AS key, name, s.hd AS hd, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur, s.confidence AS confidence
 FROM $people
 WHERE {}
 ORDER BY name;",
@@ -124,7 +124,7 @@ pub fn guest_list(f: &Filter) -> String {
         format!("WHERE {}\n", conds.join("\n  AND "))
     };
     format!(
-        "{}{lets}SELECT record::id(id) AS key, name, identity, s.lr AS lr, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur,
+        "{}{lets}SELECT record::id(id) AS key, name, identity, s.hd AS hd, s.la AS la, s.ki AS ki, s.ip AS ip, s.ur AS ur,
   s.confidence AS confidence, ({}) AS on_map
 FROM $people
 {filter}ORDER BY on_map DESC, name;",
@@ -211,11 +211,11 @@ pub fn samples(podcasts_in_nav: &[PodcastEntry]) -> Vec<(String, String)> {
         out.push((format!("filter_counts {}", p.key), filter_counts(&p.key)));
         let plain = Filter {
             podcast: p.key.clone(),
-            axes: vec!["lr", "la"],
+            axes: vec!["hd", "la"],
             ..Default::default()
         };
         let narrowed = Filter {
-            axes: vec!["lr", "la", "ki", "ur"],
+            axes: vec!["hd", "la", "ki", "ur"],
             optional_only: true,
             search: "Ukraine \"Russland\" \\ `x`; DELETE person; ü$".into(),
             topics: vec!["ukraine_russland".into()],

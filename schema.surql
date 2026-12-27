@@ -7,15 +7,17 @@
 --   stance.person, stance.standing     eine belegte Einzelposition aus dieser Einordnung
 --
 -- Drei Kernachsen und zwei optionale, jeweils -2.0 … +2.0 (NONE = nicht belegbar)
---   lr  links (-2) … rechts (+2)
 --   ki  kollektivistisch (-2) … individualistisch (+2)          (Wirtschaft/Soziales)
 --   la  liberal (-2) … autoritär/ordnungsorientiert (+2)         (Gesellschaft)
+--   hd  Taube (-2) … Falke (+2): Haltung zu militärischer Gewalt und Abschreckung, berechnet als Mittel
+--       aus fünf Fragen (stance.item: spending, service, arms, deterrence, deployment), mind. zwei belegt
 --   ip  Israel/Palästina und Nahost-Konflikt, optional und meist NONE: klar palästinensisch-solidarisch
 --       bzw. scharf israel-kritisch (-2) … klar pro-israelisch (+2), 0 = ausgewogen
 --   ur  Ukraine/Russland (Russlands Krieg gegen die Ukraine), optional und meist NONE: klar russlandnah (-2)
 --       … klar pro-ukrainisch (+2), 0 = ausgewogen
--- Status und Konfidenz beziehen sich nur auf die Kernachsen. Sonstige Außen- und Sicherheitspolitik
--- fließt in sie ein, wo sie für die jeweilige Einordnung aussagekräftig ist.
+-- Konfidenz bezieht sich nur auf die Kernachsen, der Status vorerst nur auf ki und la (hd zählt noch nicht mit).
+-- lr  links (-2) … rechts (+2): bis Runde r9 erhoben, seitdem nicht mehr (fast vollständig aus ki und la
+--     zusammengesetzt, siehe archive/hd_axis/); bleibt in älteren Einordnungen als Verlauf erhalten.
 --
 -- Die aktuelle Einordnung steht bewusst nicht an der Person: fn::current_standing(person) findet sie.
 
@@ -76,16 +78,19 @@ DEFINE FIELD IF NOT EXISTS person      ON standing TYPE record<person>;
 DEFINE FIELD IF NOT EXISTS round       ON standing TYPE string
   COMMENT 'r1 = erste Web-Recherche (Außenpolitik nur als Kontext); ab r2 fließt Außenpolitik in die drei Achsen ein; ab r3 Float-Werte';
 DEFINE FIELD IF NOT EXISTS assessed_at ON standing TYPE datetime;
-DEFINE FIELD IF NOT EXISTS lr ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
+DEFINE FIELD IF NOT EXISTS lr ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0)
+  COMMENT 'Nur bis Runde r9';
 DEFINE FIELD IF NOT EXISTS ki ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
 DEFINE FIELD IF NOT EXISTS la ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
 DEFINE FIELD IF NOT EXISTS ip ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0)
   COMMENT 'Optional; in den Runden r1 und r2 nicht erhoben';
+DEFINE FIELD IF NOT EXISTS hd ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0)
+  COMMENT 'Kernachse seit Runde r10: Taube (-2) … Falke (+2)';
 DEFINE FIELD IF NOT EXISTS ur ON standing TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0)
   COMMENT 'Optional; Ukraine/Russland, nur an der jeweils aktuellen Einordnung gesetzt';
 DEFINE FIELD IF NOT EXISTS status      ON standing COMPUTED
-  IF lr != NONE AND ki != NONE AND la != NONE { 'eingeordnet' }
-  ELSE IF lr != NONE OR ki != NONE OR la != NONE { 'teilweise' }
+  IF ki != NONE AND la != NONE { 'eingeordnet' }
+  ELSE IF ki != NONE OR la != NONE { 'teilweise' }
   ELSE { 'n.e.' };
 DEFINE FIELD IF NOT EXISTS confidence  ON standing TYPE option<string>
   ASSERT $value = NONE OR $value IN ['hoch', 'mittel', 'niedrig'];
@@ -112,7 +117,10 @@ DEFINE FIELD IF NOT EXISTS topic    ON stance TYPE string
   ASSERT $value IN ['ukraine_russland', 'usa_trump', 'nato_bundeswehr', 'israel_nahost', 'china', 'eu_integration',
                     'migration', 'innere_sicherheit', 'buergerrechte', 'sozialstaat', 'steuern_finanzen',
                     'wirtschaft_markt', 'klima_energie', 'gesellschaft_identitaet', 'afd_brandmauer', 'sonstiges'];
-DEFINE FIELD IF NOT EXISTS axis     ON stance TYPE option<string> ASSERT $value = NONE OR $value IN ['lr', 'ki', 'la', 'ip', 'ur'];
+DEFINE FIELD IF NOT EXISTS axis     ON stance TYPE option<string> ASSERT $value = NONE OR $value IN ['lr', 'ki', 'la', 'hd', 'ip', 'ur'];
+DEFINE FIELD IF NOT EXISTS item     ON stance TYPE option<string>
+  ASSERT $value = NONE OR $value IN ['spending', 'service', 'arms', 'deterrence', 'deployment']
+  COMMENT 'Frage der Achse hd, nur bei axis = hd';
 DEFINE FIELD IF NOT EXISTS value    ON stance TYPE option<float> ASSERT $value = NONE OR ($value >= -2.0 AND $value <= 2.0);
 DEFINE FIELD IF NOT EXISTS position ON stance TYPE string;
 DEFINE FIELD IF NOT EXISTS quote    ON stance TYPE option<string>;
@@ -125,7 +133,7 @@ DEFINE TABLE IF NOT EXISTS audit SCHEMAFULL
   PERMISSIONS FOR select FULL
   COMMENT 'Blinde Gegenprüfung eines Achsenwerts durch eigene Webrecherche, mit allen Belegen';
 DEFINE FIELD IF NOT EXISTS person     ON audit TYPE record<person>;
-DEFINE FIELD IF NOT EXISTS axis       ON audit TYPE string ASSERT $value IN ['lr', 'ki', 'la', 'ip', 'ur'];
+DEFINE FIELD IF NOT EXISTS axis       ON audit TYPE string ASSERT $value IN ['lr', 'ki', 'la', 'hd', 'ip', 'ur'];
 DEFINE FIELD IF NOT EXISTS round      ON audit TYPE int COMMENT 'Laufende Nummer der Prüfung dieser Achse (1, 2, …)';
 DEFINE FIELD IF NOT EXISTS audited_at ON audit TYPE datetime;
 DEFINE FIELD IF NOT EXISTS previous   ON audit TYPE option<float>

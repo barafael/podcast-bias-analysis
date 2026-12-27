@@ -4,9 +4,11 @@ Eine Datenbank von **Personen** aus deutschen Politik- und Gesellschaftspodcasts
 politischen Einordnungen mit Begründung und Quellen, belegte Einzelpositionen, Werke, eigene Podcasts und die Folgen,
 in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}** und **Jung & Naiv** im Zeitraum 2025/2026.
 
-Eingeordnet wird auf drei kontinuierlichen Kernachsen (`−2.0 … +2.0`): **links–rechts**, **liberal–autoritär** und
-**kollektivistisch–individualistisch**. Dazu kommen, wo eine Position erfasst ist, zwei optionale Achsen:
-**Israel/Palästina** (`ip`) und **Ukraine/Russland** (`ur`).
+Eingeordnet wird auf drei kontinuierlichen Kernachsen (`−2.0 … +2.0`): **kollektivistisch–individualistisch**,
+**liberal–autoritär** und **Taube–Falke** (Haltung zu militärischer Gewalt und Abschreckung, seit Runde r10; ersetzt
+links–rechts, das sich fast vollständig aus den beiden anderen ergab, siehe `archive/hd_axis/`). Dazu kommen, wo eine
+Position erfasst ist, zwei optionale Achsen: **Israel/Palästina** (`ip`) und **Ukraine/Russland** (`ur`). Der Status
+(„eingeordnet“, „teilweise“) richtet sich vorerst nur nach kollektivistisch–individualistisch und liberal–autoritär.
 
 **Website:** <https://barafael.github.io/podcast-bias-analysis/>
 
@@ -74,7 +76,7 @@ Person ist ihr Name klein, ohne Umlaute, mit Unterstrichen: `person:jana_hensel`
 
 ```bash
 # Person suchen, mit aktueller Einordnung
-python3 db.py query 'SELECT id, name, fn::current_standing(id).{lr, la, ki, ip, status, confidence} AS s
+python3 db.py query 'SELECT id, name, fn::current_standing(id).{ki, la, hd, ip, ur, status, confidence} AS s
                      FROM person WHERE string::lowercase(name) CONTAINS "gysi";'
 
 # Alle Einordnungen einer Person, neueste zuerst, und ihre belegten Einzelpositionen
@@ -92,16 +94,16 @@ Weitere Beispiele stehen in `web/crates/rzcore/src/gallery.rs`, die Abfragen der
 
 ### Einordnungen ergänzen oder ändern
 
-Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip`, `ur` und `identity_uncertain` sind Pflicht:
+Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip`, `ur` und `identity_uncertain` sind Pflicht (`lr` wird seit r10 nicht mehr erhoben):
 
 ```json
 {
   "name": "…",
   "identity": "…",
   "affiliation": null,
-  "lr": -1.2,
   "ki": null,
   "la": -0.8,
+  "hd": -1.2,
   "ip": null,
   "confidence": "mittel",
   "evidence": "Begründung der Werte",
@@ -129,8 +131,9 @@ python3 db.py export
 ```
 
 - Immer den vollständigen Datensatz angeben; die neue Runde ersetzt die bisherige als aktuelle Einordnung.
-- `null` heißt „nicht belegbar“, `0.0` heißt „belegt in der Mitte“. `confidence` ist genau dann gesetzt, wenn `lr`, `ki` oder
-  `la` gesetzt ist. Jede `source` einer Position muss auch in `sources` stehen.
+- `null` heißt „nicht belegbar“, `0.0` heißt „belegt in der Mitte“. `confidence` ist genau dann gesetzt, wenn `ki`, `la` oder
+  `hd` gesetzt ist. Positionen mit `axis` `hd` brauchen ein `item` (`spending`, `service`, `arms`, `deterrence`,
+  `deployment`), andere keins. Jede `source` einer Position muss auch in `sources` stehen.
 - Fehlt `ip` oder `ur`, bleibt der bisherige Wert stehen; `null` entfernt ihn.
 - Der Import prüft alles und lädt entweder die ganze Datei oder nichts. Eine Person kann je Runde nur einmal vorkommen.
 

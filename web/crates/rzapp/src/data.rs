@@ -6,6 +6,9 @@ use serde::Deserialize;
 pub struct Stance {
     pub topic: String,
     pub axis: Option<String>,
+    /// Which of the five hawk-dove questions, only with axis `hd`.
+    #[serde(default)]
+    pub item: Option<String>,
     pub value: Option<f64>,
     pub position: String,
     pub quote: Option<String>,
@@ -18,7 +21,7 @@ pub struct Stance {
 pub struct Standing {
     pub round: String,
     pub assessed_at: String,
-    pub lr: Option<f64>,
+    pub hd: Option<f64>,
     pub ki: Option<f64>,
     pub la: Option<f64>,
     /// Israel/Palestine; optional and not part of `status` or `confidence`.
@@ -111,7 +114,7 @@ pub struct AuditEvidence {
 pub struct MapPoint {
     pub key: String,
     pub name: String,
-    pub lr: Option<f64>,
+    pub hd: Option<f64>,
     pub la: Option<f64>,
     pub ki: Option<f64>,
     pub ip: Option<f64>,
@@ -125,7 +128,7 @@ pub struct Guest {
     pub key: String,
     pub name: String,
     pub identity: Option<String>,
-    pub lr: Option<f64>,
+    pub hd: Option<f64>,
     pub la: Option<f64>,
     pub ki: Option<f64>,
     pub ip: Option<f64>,
@@ -239,6 +242,18 @@ pub fn topics_matching(search: &str) -> Vec<String> {
         .collect()
 }
 
+/// The hawk-dove question a stance answers.
+pub fn item_label(item: &str) -> &'static str {
+    match item {
+        "spending" => "Verteidigungsausgaben",
+        "service" => "Wehrdienst",
+        "arms" => "Waffenlieferungen",
+        "deterrence" => "Abschreckung",
+        "deployment" => "Auslandseinsätze",
+        _ => "",
+    }
+}
+
 pub fn topic_label(topic: &str) -> &'static str {
     match topic {
         "ukraine_russland" => "Ukraine & Russland",
@@ -272,10 +287,10 @@ pub struct Axis {
 
 pub const AXES: [Axis; 5] = [
     Axis {
-        key: "lr",
-        name: "Links ↔ Rechts",
-        low: "links",
-        high: "rechts",
+        key: "hd",
+        name: "Taube ↔ Falke",
+        low: "Taube",
+        high: "Falke",
         optional: false,
     },
     Axis {
@@ -308,11 +323,23 @@ pub const AXES: [Axis; 5] = [
     },
 ];
 
+/// Left-right, collected up to round r9 and no longer shown on the maps; only older audits refer to it.
+pub const LEGACY_LR: Axis = Axis {
+    key: "lr",
+    name: "Links ↔ Rechts (bis r9)",
+    low: "links",
+    high: "rechts",
+    optional: false,
+};
+
 pub fn axis(key: &str) -> &'static Axis {
+    if key == "lr" {
+        return &LEGACY_LR;
+    }
     AXES.iter().find(|a| a.key == key).unwrap_or(&AXES[0])
 }
 
-/// A value with the end it leans to, e.g. `rechts +0.9`, for pills.
+/// A value with the end it leans to, e.g. `Falke +0.9`, for pills.
 pub fn axis_pill(key: &str, v: f64) -> String {
     let a = axis(key);
     let end = if v.abs() < 0.05 {
@@ -343,6 +370,11 @@ pub fn axis_word(axis: &str, v: f64) -> &'static str {
         ("lr", 0) => "Mitte",
         ("lr", 1) => "eher rechts",
         ("lr", _) => "rechts",
+        ("hd", -2) => "Taube",
+        ("hd", -1) => "eher Taube",
+        ("hd", 0) => "Mitte",
+        ("hd", 1) => "eher Falke",
+        ("hd", _) => "Falke",
         ("la", -2) => "liberal",
         ("la", -1) => "eher liberal",
         ("la", 0) => "Mitte",

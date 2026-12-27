@@ -83,7 +83,7 @@ fn share_params(v: &Shared) -> Vec<(&'static str, String)> {
         (v.kind != "2d").then(|| slug.unwrap_or("flaeche").to_string()),
     );
     if v.kind == "2d" {
-        put("x", (v.x != "lr").then(|| v.x.to_string()));
+        put("x", (v.x != "hd").then(|| v.x.to_string()));
         put("y", (v.y != "la").then(|| v.y.to_string()));
         put("unbekannte", off(v.unknown));
     }
@@ -187,7 +187,7 @@ impl MapView {
     pub fn new() -> Self {
         Self {
             kind: RwSignal::new("2d"),
-            x_axis: RwSignal::new("lr"),
+            x_axis: RwSignal::new("hd"),
             y_axis: RwSignal::new("la"),
             one_axis: RwSignal::new("ip"),
             jitter: RwSignal::new(true),
@@ -229,14 +229,14 @@ struct Opts {
 /// The axes a guest must have a value on to appear in a view.
 fn axes_of(mode: &str) -> Vec<&'static str> {
     if mode == "3d" {
-        return vec!["lr", "la", "ki"];
+        return vec!["hd", "la", "ki"];
     }
     mode.split('_').map(|k| axis(k).key).collect()
 }
 
 fn values(p: &MapPoint) -> [(&'static str, Option<f64>); 5] {
     [
-        ("lr", p.lr),
+        ("hd", p.hd),
         ("la", p.la),
         ("ki", p.ki),
         ("ip", p.ip),
@@ -269,7 +269,7 @@ fn plot_point(p: &MapPoint, shown: &[&str]) -> PlotPoint {
     PlotPoint {
         id: p.key.clone(),
         name: p.name.clone(),
-        x: p.lr.unwrap_or(0.0),
+        x: p.hd.unwrap_or(0.0),
         y: p.la.unwrap_or(0.0),
         z: p.ki.unwrap_or(0.0),
         v: known.into_iter().collect(),
@@ -340,7 +340,7 @@ fn guest_row(g: Guest, selection: RwSignal<Option<String>>, mode: Memo<String>) 
     let pill = move |key: &'static str, v: Option<f64>| {
         v.map(|v| view! { <span class="ax-pill" title=axis(key).name>{axis_pill(key, v)}</span> })
     };
-    let rated = g.lr.or(g.la).or(g.ki).is_some();
+    let rated = g.hd.or(g.la).or(g.ki).is_some();
     let key = g.key;
     view! {
         <button class="guest-row" class:on-map=g.on_map on:click=move |_| selection.set(Some(key.clone()))>
@@ -348,7 +348,7 @@ fn guest_row(g: Guest, selection: RwSignal<Option<String>>, mode: Memo<String>) 
                 <span class=format!("dot dot-{}", conf_label(g.confidence.as_deref()))></span>
                 <span class="guest-name">{g.name}</span>
                 <span class="guest-axes">
-                    {pill("lr", g.lr)}
+                    {pill("hd", g.hd)}
                     {pill("la", g.la)}
                     {pill("ki", g.ki)}
                     {move || mode.with(|m| axes_of(m).contains(&"ip")).then(|| pill("ip", g.ip))}
@@ -625,7 +625,7 @@ pub fn Viewer(
                                     {axis_select("senkrecht", y_axis, set_y)}
                                 }.into_any(),
                                 "1d" => axis_select("Achse", one_axis, move |k| one_axis.set(k)).into_any(),
-                                _ => view! { <span class="small muted">"Links–Rechts · Liberal–Autoritär · Kollektiv–Individualistisch"</span> }.into_any(),
+                                _ => view! { <span class="small muted">"Taube–Falke · Liberal–Autoritär · Kollektiv–Individualistisch"</span> }.into_any(),
                             }}
                         </div>
                         <div class="chart-controls">

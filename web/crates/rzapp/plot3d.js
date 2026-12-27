@@ -9,7 +9,7 @@
   };
 
   const AXIS_META = {
-    lr: { title: "Links ↔ Rechts", low: "links", high: "rechts" },
+    hd: { title: "Taube ↔ Falke", low: "Taube", high: "Falke" },
     la: { title: "Liberal ↔ Autoritär", low: "liberal", high: "autoritär" },
     ki: {
       title: "Kollektiv ↔ Individualistisch",
@@ -35,12 +35,12 @@
   // `lr_la`: two axes on a plane; `ip`: one axis alone, where the height only keeps the names apart.
   function modeConfig(mode) {
     const [a, b] = String(mode).split("_");
-    const xKey = AXIS_META[a] ? a : "lr";
+    const xKey = AXIS_META[a] ? a : "hd";
     const xAxis = AXIS_META[xKey];
     if (!b) {
       return { xKey, xAxis, color: xAxis.color, strip: true, quadrants: [] };
     }
-    const yKey = AXIS_META[b] && b !== xKey ? b : xKey === "la" ? "lr" : "la";
+    const yKey = AXIS_META[b] && b !== xKey ? b : xKey === "la" ? "hd" : "la";
     const yAxis = AXIS_META[yKey];
     const corner = (x, y) => ({
       x: x < 0 ? -2.52 : 2.52,
@@ -576,7 +576,7 @@
         font: { color: "#e2e8f0", size: 12 },
       },
       scene: {
-        xaxis: axis3D(AXIS_META.lr),
+        xaxis: axis3D(AXIS_META.hd),
         yaxis: axis3D(AXIS_META.la),
         zaxis: axis3D(AXIS_META.ki),
         camera,

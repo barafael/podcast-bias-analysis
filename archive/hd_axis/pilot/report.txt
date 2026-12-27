@@ -1,0 +1,61 @@
+Personen 30, Ergebnisse A 30, B 30, fehlend []
+
+Übereinstimmung A gegen B
+  hd (Mittel der Items, mind. 2): (24, 0.98)
+  hd_overall:                     (26, 0.99)
+  spending    (20, 0.95)
+  service     (12, 0.95)
+  arms        (22, 0.98)
+  deterrence  (15, 0.96)
+  deployment  (7, 0.91)
+  Items gegen eigenes hd_overall: A (25, 0.99) B (25, 0.99)
+  mittlere Abweichung 0.20, größte 0.62
+
+Abdeckung (hd berechenbar)
+  A: 25/30 = 83%
+  B: 25/30 = 83%
+  beide: 24/30
+  spending    A 22  B 22
+  service     A 15  B 17
+  arms        A 23  B 24
+  deterrence  A 18  B 18
+  deployment  A 12  B 11
+
+hd (Konsens) gegen bestehende Achsen
+  lr: (26, 0.18)
+  ki: (23, 0.44)
+  la: (18, -0.15)
+  ur: (17, 0.92)
+  ip: (8, 0.83)
+
+Je Person: hd_A hd_B overall_A overall_B | lr ki la ur
+  Eugen Drewermann           -2.00 -1.88 -2.00 -2.00 | -1.20 -1.50 -0.60 -1.60
+  Ole Nymoen                 -1.75 -1.67 -1.80 -1.90 | -1.80 -1.90   -     -  
+  Wolfgang M. Schmitt        -1.90 -1.50 -1.80 -1.50 | -1.60 -1.70 -0.90 -0.80
+  Tucker Carlson             -1.55 -1.62 -1.60 -1.60 | +1.70 +0.00 +1.20 -2.00
+  Ines Schwerdtner           -1.62 -1.50 -1.70 -1.60 | -1.60 -1.80 -1.30   -  
+  Michael Lüders             -1.25 -1.25 -1.50 -1.50 | -0.70 -1.10 +0.60 -1.60
+  Björn Höcke                -1.17 -1.00 -1.00 -0.80 | +2.00 +0.00 +2.00   -  
+  Gregor Gysi                -1.12 -1.00 -1.20 -1.30 | -1.60 -1.60 -1.00 -0.80
+  Roger Köppel               -0.77 -1.25 -0.70 -1.20 | +1.60 +1.30 +1.30 -1.40
+  Ralf Stegner               -1.00 -1.00 -1.00 -1.00 | -1.20 -1.20   -   -0.60
+  Maximilian Krah            -1.25 -0.67 -1.00 -0.70 | +1.90 +0.70 +1.80   -  
+  Markus Frohnmaier          -0.50 -0.67 -0.50 -0.60 | +1.90 +0.90 +1.80 -1.60
+  Claudia Roth               -0.35   -   -0.40 +0.00 | -1.10 -1.00 -1.40   -  
+  Erich Vad                  -0.25 -0.25 -0.30 -0.30 | +0.90   -     -   -1.20
+  Luisa Neubauer               -   +0.25   -   +0.00 | -1.10 -1.10   -     -  
+  Michael Kretschmer         +0.00 +0.62 +0.00 +0.30 | +1.00 +0.60 +1.00 -0.80
+  Jürgen Trittin             +0.40 +0.25 +0.20 +0.30 | -1.20 -1.10 -1.20   -  
+  Olaf Scholz                +0.48 +0.50 +0.70 +0.70 | -0.60 -0.40 +0.10   -  
+  Lars Klingbeil             +0.68 +0.88 +1.00 +1.00 | -0.70 -0.60   -   +1.50
+  Christian Lindner          +0.62 +0.95 +0.80 +1.20 | +1.10 +1.30 +0.40   -  
+  Karl-Theodor zu Guttenberg +1.20 +1.00 +1.40 +1.00 | +0.90 +1.10   -   +1.60
+  Norbert Röttgen            +1.06 +1.20 +1.40 +1.50 | +0.70 +0.60 +0.30 +1.80
+  Annalena Baerbock          +1.38 +1.45 +1.40 +1.50 | -0.90 -0.90 -1.00 +1.60
+  Johann Wadephul            +1.55 +1.30 +1.60 +1.50 | +0.80   -     -   +1.50
+  Nico Lange                 +1.50 +1.67 +1.70 +1.80 | +0.80   -     -   +2.00
+  Ralf Fücks                 +1.83 +1.57 +1.80 +1.70 | -0.50 +0.10 -0.60 +2.00
+  Maurice Höfgen               -     -   -0.20 -0.30 | -1.30 -1.80   -     -  
+  Frank Thelen                 -     -     -     -   | +1.10 +1.50 +0.60   -  
+  Jörg Sprave                  -     -     -     -   | +0.80   -     -     -  
+  Julia Ruhs                   -     -   -0.50   -   | +1.00 +0.80 +1.10   -  

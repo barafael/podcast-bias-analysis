@@ -8,7 +8,7 @@ use rzcore::queries;
 
 use crate::data::{
     Appearance, Audit, Person, Publication, Stance, Standing, axis, axis_pill, axis_word,
-    conf_label, german_date, signed, topic_label,
+    conf_label, german_date, item_label, signed, topic_label,
 };
 use crate::kb::{Kb, Live};
 use crate::loading::LoadSteps;
@@ -109,7 +109,7 @@ fn standing_view(s: &Standing) -> impl IntoView + use<> {
             </span>
         </div>
         <div class="axes">
-            {axis_row("Links ↔ Rechts", "links (−2)", "rechts (+2)", "lr", s.lr)}
+            {axis_row("Taube ↔ Falke", "Taube (−2)", "Falke (+2)", "hd", s.hd)}
             {axis_row("Liberal ↔ Autoritär", "liberal (−2)", "autoritär (+2)", "la", s.la)}
             {axis_row("Kollektiv ↔ Individualistisch", "kollektiv (−2)", "individualistisch (+2)", "ki", s.ki)}
             {axis_row("Israel / Palästina", "pro-palästinensisch (−2)", "pro-israelisch (+2)", "ip", s.ip)}
@@ -127,7 +127,7 @@ fn stance_item(st: Stance) -> impl IntoView {
     view! {
         <li class="stance-item">
             <div class="stance-meta">
-                <span class="topic-tag">{topic_label(&st.topic)}</span>
+                <span class="topic-tag">{st.item.as_deref().map(item_label).unwrap_or_else(|| topic_label(&st.topic))}</span>
                 {badge.map(|b| view! { <span class="ax-pill">{b}</span> })}
                 {st.date.map(|d| view! { <span class="stance-date">{d}</span> })}
                 {st.source.filter(|u| is_link(u)).map(|u| view! {
@@ -262,13 +262,13 @@ fn history_view(standings: &[Standing]) -> impl IntoView + use<> {
     let cell = |v: Option<f64>| v.map(signed).unwrap_or_else(|| "—".into());
     view! {
         <div class="table-wrap"><table class="result history">
-            <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"links/rechts"</th><th>"liberal/autoritär"</th><th>"kollektiv/individ."</th><th>"Israel/Palästina"</th><th>"Ukraine/Russland"</th><th>"Konfidenz"</th></tr></thead>
+            <thead><tr><th>"Runde"</th><th>"Stand"</th><th>"Taube/Falke"</th><th>"liberal/autoritär"</th><th>"kollektiv/individ."</th><th>"Israel/Palästina"</th><th>"Ukraine/Russland"</th><th>"Konfidenz"</th></tr></thead>
             <tbody>
                 {standings.iter().map(|s| view! {
                     <tr>
                         <td>{s.round.trim_start_matches('r').to_string()}</td>
                         <td>{german_date(&s.assessed_at)}</td>
-                        <td class="num">{cell(s.lr)}</td>
+                        <td class="num">{cell(s.hd)}</td>
                         <td class="num">{cell(s.la)}</td>
                         <td class="num">{cell(s.ki)}</td>
                         <td class="num">{cell(s.ip)}</td>

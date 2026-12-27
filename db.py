@@ -48,9 +48,11 @@ LINKS = {"person", "podcast", "standing", "mentioned_in", "in", "out"}
 DATETIMES = {("episode", "date"), ("standing", "assessed_at"), ("audit", "audited_at")}
 COMPUTED = {("standing", "status")}
 
-CORE_AXES = ("lr", "ki", "la")  # status and confidence are about these
+CORE_AXES = ("ki", "la", "hd")  # confidence is about these; status (schema) only about ki and la for now
 OPTIONAL_AXES = ("ip", "ur")  # mostly NONE
-AXES = (*CORE_AXES, *OPTIONAL_AXES)
+LEGACY_AXES = ("lr",)  # only in rounds up to r9; no longer collected
+AXES = (*CORE_AXES, *OPTIONAL_AXES, *LEGACY_AXES)
+HD_ITEMS = {"spending", "service", "arms", "deterrence", "deployment"}  # stance.item, only with axis hd
 CONFIDENCES = {"hoch", "mittel", "niedrig"}
 TOPICS = {
     "ukraine_russland",
@@ -364,6 +366,10 @@ def validate_guest(r):
                 errors.append(f"Stance {i}: value ohne axis")
         elif s["axis"] not in AXES or s.get("value") is None or not is_axis(s["value"]):
             errors.append(f"Stance {i}: axis={s['axis']!r}, value={s.get('value')!r}")
+        if (s.get("axis") == "hd") != (s.get("item") is not None):
+            errors.append(f"Stance {i}: item genau dann, wenn axis hd ist")
+        elif s.get("item") is not None and s["item"] not in HD_ITEMS:
+            errors.append(f"Stance {i}: item={s['item']!r}")
         if s.get("source") is not None and s["source"] not in sources:
             errors.append(f"Stance {i}: source fehlt in sources")
     return errors
@@ -396,7 +402,7 @@ def standing_rows(person, round_, assessed_at, r):
                 "standing": sid,
                 **{
                     k: s.get(k)
-                    for k in ("topic", "axis", "position", "quote", "source")
+                    for k in ("topic", "axis", "item", "position", "quote", "source")
                 },
                 "value": None if value is None else round(float(value), 2),
                 "date": str(s["date"]) if s.get("date") else None,
@@ -416,7 +422,7 @@ def comparable(r):
             json.dumps(
                 [
                     clean(s.get(k))
-                    for k in ("topic", "axis", "value", "position", "quote", "source")
+                    for k in ("topic", "axis", "item", "value", "position", "quote", "source")
                 ]
                 + [str(s.get("date") or "")],
                 ensure_ascii=False,

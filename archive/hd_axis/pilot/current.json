@@ -1,0 +1,6806 @@
+[
+ [
+  {
+   "id": "person:ahmad_mansour",
+   "name": "Ahmad Mansour",
+   "s": {
+    "ip": 1.2,
+    "ki": null,
+    "la": 0.8,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ahmed_kayed",
+   "name": "Ahmed Kayed",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ahmed_sharif",
+   "name": "Ahmed Sharif",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ai_weiwei",
+   "name": "Ai Weiwei",
+   "s": {
+    "ip": -0.8,
+    "ki": null,
+    "la": -1.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:aladin_el_mafaalani",
+   "name": "Aladin El-Mafaalani",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alastair_campbell",
+   "name": "Alastair Campbell",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:albrecht_von_lucke",
+   "name": "Albrecht von Lucke",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -1.0,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alena_buyx",
+   "name": "Alena Buyx",
+   "s": {
+    "ip": null,
+    "ki": -0.6,
+    "la": -0.4,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alex_fischer",
+   "name": "Alex Fischer",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alexander_graf_lambsdorff",
+   "name": "Alexander Graf Lambsdorff",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": -0.9,
+    "lr": 0.8,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:alexander_novak",
+   "name": "Alexander Novak",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alexander_schweitzer",
+   "name": "Alexander Schweitzer",
+   "s": {
+    "ip": null,
+    "ki": -0.7,
+    "la": -0.1,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alexander_stubb",
+   "name": "Alexander Stubb",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": -0.9,
+    "lr": 0.7,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:alexander_teske",
+   "name": "Alexander Teske",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alexander_von_schoenburg",
+   "name": "Alexander von Schönburg",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alina_schwermer",
+   "name": "Alina Schwermer",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -1.2,
+    "lr": -1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:aline_jost",
+   "name": "Aline Jost",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:alisha_mendgen",
+   "name": "Alisha Mendgen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ami_ayalon",
+   "name": "Ami Ayalon",
+   "s": {
+    "ip": -0.4,
+    "ki": -0.6,
+    "la": -0.8,
+    "lr": -0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anat_saragusti",
+   "name": "Anat Saragusti",
+   "s": {
+    "ip": -0.8,
+    "ki": -0.9,
+    "la": -1.3,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andre_kohn",
+   "name": "André Kohn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andrea_maurer",
+   "name": "Andrea Maurer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andreas_peichl",
+   "name": "Andreas Peichl",
+   "s": {
+    "ip": null,
+    "ki": 0.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andreas_roedder",
+   "name": "Andreas Rödder",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 1.1,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andreas_zeeck",
+   "name": "Andreas Zeeck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:andrey_gurkov",
+   "name": "Andrey Gurkov",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.3
+   }
+  },
+  {
+   "id": "person:andrij_melnyk",
+   "name": "Andrij Melnyk",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:andy_yen",
+   "name": "Andy Yen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.2,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:angela_koeckritz",
+   "name": "Angela Köckritz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:angelika_hellemann",
+   "name": "Angelika Hellemann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anita_engels",
+   "name": "Anita Engels",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anke_myrrhe",
+   "name": "Anke Myrrhe",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anna_aeikens",
+   "name": "Anna Aeikens",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": 0.8,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anna_clauss",
+   "name": "Anna Clauß",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anna_lehmann",
+   "name": "Anna Lehmann",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.0,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anna_sauerbrey",
+   "name": "Anna Sauerbrey",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anna_thalhammer",
+   "name": "Anna Thalhammer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annalena_baerbock",
+   "name": "Annalena Baerbock",
+   "s": {
+    "ip": -0.2,
+    "ki": -0.9,
+    "la": -1.0,
+    "lr": -0.9,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:anne_brorhilker",
+   "name": "Anne Brorhilker",
+   "s": {
+    "ip": null,
+    "ki": -0.8,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anne_lemcke",
+   "name": "Anne Lemcke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anne_marie_grossmann",
+   "name": "Anne-Marie Großmann",
+   "s": {
+    "ip": null,
+    "ki": 0.7,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anne_mcelvoy",
+   "name": "Anne McElvoy",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annett_meiritz",
+   "name": "Annett Meiritz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annette_dittert",
+   "name": "Annette Dittert",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annette_mueller",
+   "name": "Annette Müller",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annika_joeres",
+   "name": "Annika Joeres",
+   "s": {
+    "ip": null,
+    "ki": -0.8,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:annika_leister",
+   "name": "Annika Leister",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:anton_waletzki",
+   "name": "Anton Waletzki",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:arafat_abou_chaker",
+   "name": "Arafat Abou-Chaker",
+   "s": {
+    "ip": -1.8,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ardalan_ibrahim",
+   "name": "Ardalan Ibrahim",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:armin_laschet",
+   "name": "Armin Laschet",
+   "s": {
+    "ip": null,
+    "ki": 0.6,
+    "la": 0.0,
+    "lr": 0.7,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:armin_petschner_multari",
+   "name": "Armin Petschner-Multari",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.2,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:arndt_freytag_von_loringhoven",
+   "name": "Arndt Freytag von Loringhoven",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.4
+   }
+  },
+  {
+   "id": "person:aron_pielka",
+   "name": "Aron Pielka",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.7,
+    "lr": 1.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:axel_lier",
+   "name": "Axel Lier",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:aya_jaff",
+   "name": "Aya Jaff",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:azadeh_zamirirad",
+   "name": "Azadeh Zamirirad",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:barbara_stollberg_rilinger",
+   "name": "Barbara Stollberg-Rilinger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bastian_brauns",
+   "name": "Bastian Brauns",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bea_merscher",
+   "name": "Bea Merscher",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:behzad_karim_khani",
+   "name": "Behzad Karim Khani",
+   "s": {
+    "ip": -1.7,
+    "ki": null,
+    "la": -1.1,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bela_anda",
+   "name": "Béla Anda",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.4,
+    "ur": 0.5
+   }
+  },
+  {
+   "id": "person:ben_berndt",
+   "name": "Ben Berndt",
+   "s": null
+  },
+  {
+   "id": "person:benedikt_franke",
+   "name": "Benedikt Franke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:benedikt_held",
+   "name": "Benedikt Held",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:benjamin_duesberg",
+   "name": "Benjamin Düsberg",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": -1.3,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bernd_siggelkow",
+   "name": "Bernd Siggelkow",
+   "s": {
+    "ip": null,
+    "ki": -0.3,
+    "la": 0.9,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bert_hoffmann",
+   "name": "Bert Hoffmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bert_wollersheim",
+   "name": "Bert Wollersheim",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bianca_heinicke",
+   "name": "Bianca Heinicke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bijan_djir_sarai",
+   "name": "Bijan Djir-Sarai",
+   "s": {
+    "ip": 1.0,
+    "ki": 1.0,
+    "la": 0.7,
+    "lr": 0.9,
+    "ur": 1.2
+   }
+  },
+  {
+   "id": "person:birgit_fischer",
+   "name": "Birgit Fischer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:birgit_mahnkopf",
+   "name": "Birgit Mahnkopf",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -1.2,
+    "lr": -1.5,
+    "ur": -1.0
+   }
+  },
+  {
+   "id": "person:bjoern_duphorn",
+   "name": "Björn Duphorn",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bjoern_hoecke",
+   "name": "Björn Höcke",
+   "s": {
+    "ip": null,
+    "ki": 0.0,
+    "la": 2.0,
+    "lr": 2.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bodo_ramelow",
+   "name": "Bodo Ramelow",
+   "s": {
+    "ip": 0.9,
+    "ki": -1.5,
+    "la": null,
+    "lr": -1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:bojan_pancevski",
+   "name": "Bojan Pancevski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:boris_von_jutrzenka_trzebiatowski",
+   "name": "Boris von Jutrzenka-Trzebiatowski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.6,
+    "lr": 1.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:britta_renner",
+   "name": "Britta Renner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:carlo_masala",
+   "name": "Carlo Masala",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.8
+   }
+  },
+  {
+   "id": "person:caroline_lodemann",
+   "name": "Caroline Lodemann",
+   "s": {
+    "ip": null,
+    "ki": -0.5,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:carsten_borgmeier",
+   "name": "Carsten Borgmeier",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:catherine_royle",
+   "name": "Catherine Royle",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:cathryn_cluever_ashbrook",
+   "name": "Cathryn Clüver Ashbrook",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:catrin_misselhorn",
+   "name": "Catrin Misselhorn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:cetin_gueltekin",
+   "name": "Çetin Gültekin",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:charlotte_becker",
+   "name": "Charlotte Becker",
+   "s": {
+    "ip": null,
+    "ki": -1.5,
+    "la": -1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_angermayer",
+   "name": "Christian Angermayer",
+   "s": {
+    "ip": null,
+    "ki": 1.5,
+    "la": null,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_bischoff",
+   "name": "Christian Bischoff",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_drosten",
+   "name": "Christian Drosten",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_duerr",
+   "name": "Christian Dürr",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": 0.0,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_huberts",
+   "name": "Christian Huberts",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_jungwirth",
+   "name": "Christian Jungwirth",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_lindner",
+   "name": "Christian Lindner",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": 0.4,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_neuhaeuser",
+   "name": "Christian Neuhäuser",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -1.0,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_odendahl",
+   "name": "Christian Odendahl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_putsch",
+   "name": "Christian Putsch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_rieck",
+   "name": "Christian Rieck",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": 0.2,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_wolf",
+   "name": "Christian Wolf",
+   "s": {
+    "ip": null,
+    "ki": 0.7,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christian_zippel",
+   "name": "Christian Zippel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christina_morina",
+   "name": "Christina Morina",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_heuermann",
+   "name": "Christoph Heuermann",
+   "s": {
+    "ip": null,
+    "ki": 2.0,
+    "la": -1.2,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_hickmann",
+   "name": "Christoph Hickmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_huber",
+   "name": "Christoph Huber",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_juhn",
+   "name": "Christoph Juhn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_kneidinger",
+   "name": "Christoph Kneidinger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_safferling",
+   "name": "Christoph Safferling",
+   "s": {
+    "ip": -0.4,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:christoph_wanner",
+   "name": "Christoph Wanner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:christoph_werner",
+   "name": "Christoph Werner",
+   "s": {
+    "ip": null,
+    "ki": 0.1,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:clara_mattei",
+   "name": "Clara Mattei",
+   "s": {
+    "ip": null,
+    "ki": -1.9,
+    "la": -1.1,
+    "lr": -1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:claudia_major",
+   "name": "Claudia Major",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.4
+   }
+  },
+  {
+   "id": "person:claudia_roth",
+   "name": "Claudia Roth",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -1.4,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:claudia_weber",
+   "name": "Claudia Weber",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:collien_fernandes",
+   "name": "Collien Fernandes",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:constantin_buschmann",
+   "name": "Constantin Buschmann",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:constanze_janda",
+   "name": "Constanze Janda",
+   "s": {
+    "ip": null,
+    "ki": -0.5,
+    "la": -0.5,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:constanze_kurz",
+   "name": "Constanze Kurz",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.5,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:constanze_stelzenmueller",
+   "name": "Constanze Stelzenmüller",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dagmar_rosenfeld",
+   "name": "Dagmar Rosenfeld",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dan_savage",
+   "name": "Dan Savage",
+   "s": {
+    "ip": null,
+    "ki": -0.6,
+    "la": -1.5,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:danial_ilkhanipour",
+   "name": "Danial Ilkhanipour",
+   "s": {
+    "ip": 1.0,
+    "ki": null,
+    "la": -0.8,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_abt",
+   "name": "Daniel Abt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_gerlach",
+   "name": "Daniel Gerlach",
+   "s": {
+    "ip": -1.0,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_hegedues",
+   "name": "Daniel Hegedüs",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_stelter",
+   "name": "Daniel Stelter",
+   "s": {
+    "ip": null,
+    "ki": 1.6,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_sturm",
+   "name": "Daniel Sturm",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniel_thym",
+   "name": "Daniel Thym",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:daniele_ganser",
+   "name": "Daniele Ganser",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -1.8
+   }
+  },
+  {
+   "id": "person:david_matei",
+   "name": "David Matei",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:denis_trubetskoy",
+   "name": "Denis Trubetskoy",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:deniz_yuecel",
+   "name": "Deniz Yücel",
+   "s": {
+    "ip": 0.4,
+    "ki": null,
+    "la": -1.3,
+    "lr": null,
+    "ur": 1.8
+   }
+  },
+  {
+   "id": "person:dennis_radtke",
+   "name": "Dennis Radtke",
+   "s": {
+    "ip": null,
+    "ki": -0.5,
+    "la": 0.1,
+    "lr": 0.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:desiree_schrade",
+   "name": "Désirée Schrade",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:diba_mirzaei",
+   "name": "Diba Mirzaei",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dieter_lange",
+   "name": "Dieter Lange",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dmytro_kuleba",
+   "name": "Dmytro Kuleba",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:dominic_von_proeck",
+   "name": "Dominic von Proeck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dominik_geppert",
+   "name": "Dominik Geppert",
+   "s": {
+    "ip": null,
+    "ki": 0.6,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dorothea_schupelius",
+   "name": "Dorothea Schupelius",
+   "s": {
+    "ip": 1.0,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:dror_etkes",
+   "name": "Dror Etkes",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": -1.4,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:duezen_tekkal",
+   "name": "Düzen Tekkal",
+   "s": {
+    "ip": 0.8,
+    "ki": null,
+    "la": null,
+    "lr": 0.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:eckart_lohse",
+   "name": "Eckart Lohse",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:elias_gudwis",
+   "name": "Elias Gudwis",
+   "s": {
+    "ip": null,
+    "ki": 1.4,
+    "la": null,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:elif_eralp",
+   "name": "Elif Eralp",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -1.4,
+    "lr": -1.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:elina_novak",
+   "name": "Elina Novak",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:eloy_quent",
+   "name": "Eloy Quent",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:emilia",
+   "name": "Emilia",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:erich_vad",
+   "name": "Erich Vad",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.9,
+    "ur": -1.2
+   }
+  },
+  {
+   "id": "person:erik_ahrens",
+   "name": "Erik Ahrens",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.9,
+    "lr": 2.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:eugen_drewermann",
+   "name": "Eugen Drewermann",
+   "s": {
+    "ip": null,
+    "ki": -1.5,
+    "la": -0.6,
+    "lr": -1.2,
+    "ur": -1.6
+   }
+  },
+  {
+   "id": "person:eva_quadbeck",
+   "name": "Eva Quadbeck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:eva_von_redecker",
+   "name": "Eva von Redecker",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -1.6,
+    "lr": -1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:evan_gershkovich",
+   "name": "Evan Gershkovich",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:evan_osnos",
+   "name": "Evan Osnos",
+   "s": {
+    "ip": null,
+    "ki": -0.7,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fabio_perlungo",
+   "name": "Fabio Perlungo",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fabio_schaefer",
+   "name": "Fabio Schäfer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fedor_holz",
+   "name": "Fedor Holz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:felix_banaszak",
+   "name": "Felix Banaszak",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -1.2,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:felix_zimmermann",
+   "name": "Felix Zimmermann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ferdinand_gehringer",
+   "name": "Ferdinand Gehringer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ferdinand_von_schirach",
+   "name": "Ferdinand von Schirach",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fernando_schiffer",
+   "name": "Fernando Schiffer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:filipp_piatov",
+   "name": "Filipp Piatov",
+   "s": null
+  },
+  {
+   "id": "person:florence_gaub",
+   "name": "Florence Gaub",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:florian_flade",
+   "name": "Florian Flade",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:florian_hager",
+   "name": "Florian Hager",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:florian_hansemann",
+   "name": "Florian Hansemann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:florian_schroeder",
+   "name": "Florian Schroeder",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:frank_thelen",
+   "name": "Frank Thelen",
+   "s": {
+    "ip": null,
+    "ki": 1.5,
+    "la": 0.6,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:frank_urbaniok",
+   "name": "Frank Urbaniok",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.2,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:franz_josef_wagner",
+   "name": "Franz Josef Wagner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:franz_stefan_gady",
+   "name": "Franz-Stefan Gady",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.4
+   }
+  },
+  {
+   "id": "person:frauke_petry",
+   "name": "Frauke Petry",
+   "s": {
+    "ip": null,
+    "ki": 1.8,
+    "la": 0.8,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fred_goecken",
+   "name": "Fred Göcken",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:fred_pleitgen",
+   "name": "Fred Pleitgen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:frederik_schindler",
+   "name": "Frederik Schindler",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:friedrich_merz",
+   "name": "Friedrich Merz",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 1.1,
+    "lr": 1.1,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:fritz_espenlaub",
+   "name": "Fritz Espenlaub",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gabor_steingart",
+   "name": "Gabor Steingart",
+   "s": {
+    "ip": -0.8,
+    "ki": 1.4,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gabriel_zucman",
+   "name": "Gabriel Zucman",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -0.8,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:georg_diez",
+   "name": "Georg Diez",
+   "s": {
+    "ip": null,
+    "ki": -1.2,
+    "la": -1.3,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:georg_ismar",
+   "name": "Georg Ismar",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:georg_mascolo",
+   "name": "Georg Mascolo",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:georg_restle",
+   "name": "Georg Restle",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerald_huether",
+   "name": "Gerald Hüther",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerald_knaus",
+   "name": "Gerald Knaus",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.0,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:geraldine_rauch",
+   "name": "Geraldine Rauch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerd_gantefoer",
+   "name": "Gerd Ganteför",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": 0.4,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerd_kommer",
+   "name": "Gerd Kommer",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerhard_conrad",
+   "name": "Gerhard Conrad",
+   "s": {
+    "ip": 0.7,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:gerhard_schindler",
+   "name": "Gerhard Schindler",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.1,
+    "lr": 0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gerrit_seebald",
+   "name": "Gerrit Seebald",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gesine_dornblueth",
+   "name": "Gesine Dornblüth",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gideon_sa_ar",
+   "name": "Gideon Sa'ar",
+   "s": {
+    "ip": 2.0,
+    "ki": null,
+    "la": 1.1,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gilda_sahebi",
+   "name": "Gilda Sahebi",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.2,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:giovanni_di_lorenzo",
+   "name": "Giovanni di Lorenzo",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:giuseppe_fusaro",
+   "name": "Giuseppe Fusaro",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:goetz_aly",
+   "name": "Götz Aly",
+   "s": {
+    "ip": 0.6,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:golineh_atai",
+   "name": "Golineh Atai",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:gopal_norbert_klein",
+   "name": "Gopal Norbert Klein",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gordon_repinski",
+   "name": "Gordon Repinski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gregor_gysi",
+   "name": "Gregor Gysi",
+   "s": {
+    "ip": -0.1,
+    "ki": -1.6,
+    "la": -1.0,
+    "lr": -1.6,
+    "ur": -0.8
+   }
+  },
+  {
+   "id": "person:gregor_peter_schmitz",
+   "name": "Gregor Peter Schmitz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gudrun_engel",
+   "name": "Gudrun Engel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:guener_balci",
+   "name": "Güner Balci",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:gustav_gressel",
+   "name": "Gustav Gressel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.9
+   }
+  },
+  {
+   "id": "person:hamed_abdel_samad",
+   "name": "Hamed Abdel-Samad",
+   "s": {
+    "ip": -1.3,
+    "ki": null,
+    "la": 0.5,
+    "lr": 0.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hamid_mossadegh",
+   "name": "Hamid Mossadegh",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hanna_notte",
+   "name": "Hanna Notte",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.6
+   }
+  },
+  {
+   "id": "person:hans_georg_maassen",
+   "name": "Hans-Georg Maaßen",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": 1.4,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hans_jessen",
+   "name": "Hans Jessen",
+   "s": {
+    "ip": null,
+    "ki": -0.8,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hans_joachim_watzke",
+   "name": "Hans-Joachim Watzke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hans_von_der_burchard",
+   "name": "Hans von der Burchard",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hans_werner_sinn",
+   "name": "Hans-Werner Sinn",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:harald_martenstein",
+   "name": "Harald Martenstein",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": 0.7,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hardy_ostry",
+   "name": "Hardy Ostry",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hasnain_kazim",
+   "name": "Hasnain Kazim",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hazim_lulu",
+   "name": "Hazim Lulu",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:helene_bubrowski",
+   "name": "Helene Bubrowski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:helge_fuhst",
+   "name": "Helge Fuhst",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:helmut_sterz",
+   "name": "Helmut Sterz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hendrik_wieduwilt",
+   "name": "Hendrik Wieduwilt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:herman_johan_xennt",
+   "name": "Herman-Johan Xennt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:holger_friedrich",
+   "name": "Holger Friedrich",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -1.5
+   }
+  },
+  {
+   "id": "person:holger_schaefer",
+   "name": "Holger Schäfer",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:holger_stark",
+   "name": "Holger Stark",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:horst_luening",
+   "name": "Horst Lüning",
+   "s": {
+    "ip": null,
+    "ki": 1.6,
+    "la": 0.2,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:hueseyin_dogru",
+   "name": "Hüseyin Doğru",
+   "s": {
+    "ip": -1.8,
+    "ki": -1.5,
+    "la": -0.9,
+    "lr": -1.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ibrahim_naber",
+   "name": "Ibrahim Naber",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:ilan_stephani",
+   "name": "Ilan Stephani",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ines_schwerdtner",
+   "name": "Ines Schwerdtner",
+   "s": {
+    "ip": null,
+    "ki": -1.8,
+    "la": -1.3,
+    "lr": -1.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:irene_khan",
+   "name": "Irene Khan",
+   "s": {
+    "ip": -0.8,
+    "ki": -0.8,
+    "la": -1.5,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:irina_scherbakowa",
+   "name": "Irina Scherbakowa",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:isabel_cademartori",
+   "name": "Isabel Cademartori",
+   "s": {
+    "ip": -1.3,
+    "ki": -0.5,
+    "la": -0.6,
+    "lr": -0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:isabel_guelck",
+   "name": "Isabel Gülck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:isabella_weber",
+   "name": "Isabella Weber",
+   "s": {
+    "ip": null,
+    "ki": -1.4,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:isabelle_daniel",
+   "name": "Isabelle Daniel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jack_nasher",
+   "name": "Jack Nasher",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jakob_augstein",
+   "name": "Jakob Augstein",
+   "s": {
+    "ip": -1.5,
+    "ki": -1.3,
+    "la": null,
+    "lr": -1.1,
+    "ur": -1.5
+   }
+  },
+  {
+   "id": "person:jan_beckers",
+   "name": "Jan Beckers",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_fleischhauer",
+   "name": "Jan Fleischhauer",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": 0.9,
+    "lr": 1.1,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:jan_henrik_dobers",
+   "name": "Jan-Henrik Dobers",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_josef_liefers",
+   "name": "Jan Josef Liefers",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_leyk",
+   "name": "Jan Leyk",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_monchi_gorkow",
+   "name": "Jan „Monchi“ Gorkow",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_philipp_burgard",
+   "name": "Jan Philipp Burgard",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_solwyn",
+   "name": "Jan Solwyn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jan_van_aken",
+   "name": "Jan van Aken",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -1.3,
+    "lr": -1.6,
+    "ur": -0.5
+   }
+  },
+  {
+   "id": "person:jana_hensel",
+   "name": "Jana Hensel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jana_puglierin",
+   "name": "Jana Puglierin",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.2
+   }
+  },
+  {
+   "id": "person:janina_muetze",
+   "name": "Janina Mütze",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:janka_oertel",
+   "name": "Janka Oertel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jasmin_friesen",
+   "name": "Jasmin Friesen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.4,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jasmin_riedl",
+   "name": "Jasmin Riedl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jason_stanley",
+   "name": "Jason Stanley",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.4,
+    "lr": -1.1,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:jean_asselborn",
+   "name": "Jean Asselborn",
+   "s": {
+    "ip": -0.6,
+    "ki": -0.8,
+    "la": -1.2,
+    "lr": -0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jeff_rathke",
+   "name": "Jeff Rathke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jekaterina_schulmann",
+   "name": "Jekaterina Schulmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:jens_brodersen",
+   "name": "Jens Brodersen",
+   "s": {
+    "ip": null,
+    "ki": -0.7,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jens_christian_wagner",
+   "name": "Jens-Christian Wagner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jens_lehrich",
+   "name": "Jens Lehrich",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jens_soering",
+   "name": "Jens Söring",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jens_spahn",
+   "name": "Jens Spahn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.0,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jens_van_scherpenberg",
+   "name": "Jens van Scherpenberg",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jerome_evans",
+   "name": "Jerome Evans",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jette_nietzard",
+   "name": "Jette Nietzard",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -1.5,
+    "lr": -1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jimmy_wales",
+   "name": "Jimmy Wales",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": -1.3,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joachim_gerlach",
+   "name": "Joachim Gerlach",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joachim_steinhoefel",
+   "name": "Joachim Steinhöfel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.4,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joana_cotar",
+   "name": "Joana Cotar",
+   "s": {
+    "ip": null,
+    "ki": 1.5,
+    "la": 0.5,
+    "lr": 1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jochen_bittner",
+   "name": "Jochen Bittner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jochen_sengpiehl",
+   "name": "Jochen Sengpiehl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joerg_baberowski",
+   "name": "Jörg Baberowski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.9,
+    "lr": 0.9,
+    "ur": 0.2
+   }
+  },
+  {
+   "id": "person:joerg_dahlmann",
+   "name": "Jörg Dahlmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joerg_kachelmann",
+   "name": "Jörg Kachelmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joerg_sartor",
+   "name": "Jörg Sartor",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joerg_sprave",
+   "name": "Jörg Sprave",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joerg_wagner",
+   "name": "Jörg Wagner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johann_wadephul",
+   "name": "Johann Wadephul",
+   "s": {
+    "ip": 0.6,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:johanna_baehr",
+   "name": "Johanna Baehr",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johannes_hano",
+   "name": "Johannes Hano",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johannes_hartl",
+   "name": "Johannes Hartl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johannes_hillje",
+   "name": "Johannes Hillje",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johannes_varwick",
+   "name": "Johannes Varwick",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -1.5
+   }
+  },
+  {
+   "id": "person:johannes_volkmann",
+   "name": "Johannes Volkmann",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": 0.8,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:johannes_winkel",
+   "name": "Johannes Winkel",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": 1.0,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:john_leake",
+   "name": "John Leake",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:jonathan_laufer",
+   "name": "Jonathan Laufer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:josef_braml",
+   "name": "Josef Braml",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:joyce_ilg",
+   "name": "Joyce Ilg",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:judith_beyer",
+   "name": "Judith Beyer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:judith_scheytt",
+   "name": "Judith Scheytt",
+   "s": {
+    "ip": -1.8,
+    "ki": null,
+    "la": -1.3,
+    "lr": -1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:juergen_angelow",
+   "name": "Jürgen Angelow",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -1.2
+   }
+  },
+  {
+   "id": "person:juergen_hoeller",
+   "name": "Jürgen Höller",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:juergen_kaube",
+   "name": "Jürgen Kaube",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:juergen_kerner",
+   "name": "Jürgen Kerner",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": null,
+    "lr": -0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:juergen_kornmeier",
+   "name": "Jürgen Kornmeier",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:juergen_trittin",
+   "name": "Jürgen Trittin",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -1.2,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_becker",
+   "name": "Julia Becker",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_friedrichs",
+   "name": "Julia Friedrichs",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_jaekel",
+   "name": "Julia Jäkel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_kloeckner",
+   "name": "Julia Klöckner",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 0.9,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_loehr",
+   "name": "Julia Löhr",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_ruhs",
+   "name": "Julia Ruhs",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": 1.1,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julia_wilke",
+   "name": "Julia Wilke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julian_reichelt",
+   "name": "Julian Reichelt",
+   "s": {
+    "ip": 1.6,
+    "ki": 1.3,
+    "la": 1.3,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julian_roepcke",
+   "name": "Julian Röpcke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:juliane_schaeuble",
+   "name": "Juliane Schäuble",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julie_kurz",
+   "name": "Julie Kurz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:julius_van_de_laar",
+   "name": "Julius van de Laar",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:justus_bender",
+   "name": "Justus Bender",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kai_ambos",
+   "name": "Kai Ambos",
+   "s": {
+    "ip": -1.0,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:kai_diekmann",
+   "name": "Kai Diekmann",
+   "s": {
+    "ip": 1.2,
+    "ki": null,
+    "la": null,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kai_uwe_steck",
+   "name": "Kai-Uwe Steck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:karim_el_gawhary",
+   "name": "Karim El-Gawhary",
+   "s": {
+    "ip": -1.0,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:karina_moessbauer",
+   "name": "Karina Mößbauer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:karl_ess",
+   "name": "Karl Ess",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:karl_theodor_zu_guttenberg",
+   "name": "Karl-Theodor zu Guttenberg",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": null,
+    "lr": 0.9,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:karol_nawrocki",
+   "name": "Karol Nawrocki",
+   "s": {
+    "ip": null,
+    "ki": 0.0,
+    "la": 1.6,
+    "lr": 1.6,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:kassra_zargaran",
+   "name": "Kassra Zargaran",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:katherina_reiche",
+   "name": "Katherina Reiche",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": 0.7,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:katja_gloger",
+   "name": "Katja Gloger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:katja_hoyer",
+   "name": "Katja Hoyer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:katrin_eigendorf",
+   "name": "Katrin Eigendorf",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.3
+   }
+  },
+  {
+   "id": "person:kaya_yanar",
+   "name": "Kaya Yanar",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kayvan_soufi_siavash",
+   "name": "Kayvan Soufi-Siavash",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.5,
+    "lr": 1.7,
+    "ur": -1.9
+   }
+  },
+  {
+   "id": "person:kemal_ueres",
+   "name": "Kemal Üres",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ken_weinstein",
+   "name": "Ken Weinstein",
+   "s": {
+    "ip": 0.2,
+    "ki": null,
+    "la": null,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kerstin_muenstermann",
+   "name": "Kerstin Münstermann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kevin_tewe",
+   "name": "Kevin Tewe",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:khesrau_behroz",
+   "name": "Khesrau Behroz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kimberle_crenshaw",
+   "name": "Kimberlé Crenshaw",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -1.6,
+    "lr": -1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:klaus_brinkbaeumer",
+   "name": "Klaus Brinkbäumer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:klaus_doerre",
+   "name": "Klaus Dörre",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -1.1,
+    "lr": -1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:korbinian_frenzel",
+   "name": "Korbinian Frenzel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kristina_kausch",
+   "name": "Kristina Kausch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kristina_schroeder",
+   "name": "Kristina Schröder",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 0.6,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:kuni",
+   "name": "Kuni",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:lars_hendrik_roeller",
+   "name": "Lars-Hendrik Röller",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:lars_klingbeil",
+   "name": "Lars Klingbeil",
+   "s": {
+    "ip": null,
+    "ki": -0.6,
+    "la": null,
+    "lr": -0.7,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:lars_petersen",
+   "name": "Lars Petersen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:lars_winkelsdorf",
+   "name": "Lars Winkelsdorf",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:lea_ypi",
+   "name": "Lea Ypi",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -1.3,
+    "lr": -1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:leonhard_horowski",
+   "name": "Leonhard Horowski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:leonid_wolkow",
+   "name": "Leonid Wolkow",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": null,
+    "ur": 1.2
+   }
+  },
+  {
+   "id": "person:liana_fix",
+   "name": "Liana Fix",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:linda_breitlauch",
+   "name": "Linda Breitlauch",
+   "s": {
+    "ip": null,
+    "ki": -0.7,
+    "la": -1.0,
+    "lr": -0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:linda_von_keyserlingk",
+   "name": "Linda von Keyserlingk",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:luisa_neubauer",
+   "name": "Luisa Neubauer",
+   "s": {
+    "ip": -0.3,
+    "ki": -1.1,
+    "la": null,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:maja_goepel",
+   "name": "Maja Göpel",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": null,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:manfred_luetz",
+   "name": "Manfred Lütz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:manon_garcia",
+   "name": "Manon Garcia",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -1.4,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:manuel_ostermann",
+   "name": "Manuel Ostermann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.4,
+    "lr": 1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:maral_koohestanian",
+   "name": "Maral Koohestanian",
+   "s": {
+    "ip": null,
+    "ki": -0.5,
+    "la": -1.1,
+    "lr": -0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marc_friedrich",
+   "name": "Marc Friedrich",
+   "s": {
+    "ip": null,
+    "ki": 1.6,
+    "la": null,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marcel_fratzscher",
+   "name": "Marcel Fratzscher",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marcel_miserius",
+   "name": "Marcel Miserius",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marcin_zabinski",
+   "name": "Marcin Zabinski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.8,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marco_scheel",
+   "name": "Marco Scheel",
+   "s": {
+    "ip": null,
+    "ki": 0.7,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marcus_prinz_von_anhalt",
+   "name": "Marcus Prinz von Anhalt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:margarete_klein",
+   "name": "Margarete Klein",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mariam_lau",
+   "name": "Mariam Lau",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.5,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marie_agnes_strack_zimmermann",
+   "name": "Marie-Agnes Strack-Zimmermann",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": null,
+    "lr": 0.8,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:marie_astrid_langer",
+   "name": "Marie-Astrid Langer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marie_christine_heinze",
+   "name": "Marie-Christine Heinze",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marie_hoffmann",
+   "name": "Marie Hoffmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:marina_kormbaki",
+   "name": "Marina Kormbaki",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.3,
+    "lr": null,
+    "ur": 1.2
+   }
+  },
+  {
+   "id": "person:marina_rudyak",
+   "name": "Marina Rudyak",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:markus_frohnmaier",
+   "name": "Markus Frohnmaier",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 1.8,
+    "lr": 1.9,
+    "ur": -1.6
+   }
+  },
+  {
+   "id": "person:markus_krall",
+   "name": "Markus Krall",
+   "s": {
+    "ip": null,
+    "ki": 2.0,
+    "la": 1.4,
+    "lr": 1.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:markus_lanz",
+   "name": "Markus Lanz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:markus_ruehl",
+   "name": "Markus Rühl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:martin_debes",
+   "name": "Martin Debes",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:martin_greive",
+   "name": "Martin Greive",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:martin_schmidt",
+   "name": "Martin Schmidt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:martin_schulze_wessel",
+   "name": "Martin Schulze Wessel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.4
+   }
+  },
+  {
+   "id": "person:martin_wehrle",
+   "name": "Martin Wehrle",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -1.5
+   }
+  },
+  {
+   "id": "person:martyna_linartas",
+   "name": "Martyna Linartas",
+   "s": {
+    "ip": null,
+    "ki": -1.6,
+    "la": -0.9,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mathias_doepfner",
+   "name": "Mathias Döpfner",
+   "s": {
+    "ip": 1.8,
+    "ki": 1.2,
+    "la": 0.4,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mathilda_huss",
+   "name": "Mathilda Huss",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.8,
+    "lr": 1.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:matthias_a_narr",
+   "name": "Matthias A. Narr",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:matthias_beerbaum",
+   "name": "Matthias Beerbaum",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:matthias_gebauer",
+   "name": "Matthias Gebauer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:matthias_strohn",
+   "name": "Matthias Strohn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:maurice_hoefgen",
+   "name": "Maurice Höfgen",
+   "s": {
+    "ip": null,
+    "ki": -1.8,
+    "la": null,
+    "lr": -1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:max_mannhart",
+   "name": "Max Mannhart",
+   "s": {
+    "ip": null,
+    "ki": 1.4,
+    "la": 1.0,
+    "lr": 1.4,
+    "ur": 1.3
+   }
+  },
+  {
+   "id": "person:maxim_biller",
+   "name": "Maxim Biller",
+   "s": {
+    "ip": 1.3,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:maximilian_krah",
+   "name": "Maximilian Krah",
+   "s": {
+    "ip": null,
+    "ki": 0.7,
+    "la": 1.8,
+    "lr": 1.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:maximilian_millmann",
+   "name": "Maximilian Millmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mazen_el_danaf",
+   "name": "Mazen El-Danaf",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:melanie_amann",
+   "name": "Melanie Amann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:melanie_schneppershoff",
+   "name": "Melanie Schneppershoff",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:metin_tolan",
+   "name": "Metin Tolan",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_broecker",
+   "name": "Michael Bröcker",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_gritzbach",
+   "name": "Michael Gritzbach",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_hampe",
+   "name": "Michael Hampe",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.0,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_kretschmer",
+   "name": "Michael Kretschmer",
+   "s": {
+    "ip": null,
+    "ki": 0.6,
+    "la": 1.0,
+    "lr": 1.0,
+    "ur": -0.8
+   }
+  },
+  {
+   "id": "person:michael_kyrath",
+   "name": "Michael Kyrath",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_lueders",
+   "name": "Michael Lüders",
+   "s": {
+    "ip": -2.0,
+    "ki": -1.1,
+    "la": 0.6,
+    "lr": -0.7,
+    "ur": -1.6
+   }
+  },
+  {
+   "id": "person:michael_nehls",
+   "name": "Michael Nehls",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_schmidt_salomon",
+   "name": "Michael Schmidt-Salomon",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.2,
+    "lr": -0.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_schoellhorn",
+   "name": "Michael Schöllhorn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.5
+   }
+  },
+  {
+   "id": "person:michael_spitzbart",
+   "name": "Michael Spitzbart",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_steiner",
+   "name": "Michael Steiner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_thumann",
+   "name": "Michael Thumann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michael_wolffsohn",
+   "name": "Michael Wolffsohn",
+   "s": {
+    "ip": 1.2,
+    "ki": null,
+    "la": 1.2,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michaela_wiegel",
+   "name": "Michaela Wiegel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michal_halev",
+   "name": "Michal Halev",
+   "s": {
+    "ip": -0.8,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michel_abdollahi",
+   "name": "Michel Abdollahi",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michel_friedman",
+   "name": "Michel Friedman",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": -0.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:michelle_gollan",
+   "name": "Michelle Gollan",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.2,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:micky_beisenherz",
+   "name": "Micky Beisenherz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mike_wappler",
+   "name": "Mike Wappler",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:miriam_rehm",
+   "name": "Miriam Rehm",
+   "s": {
+    "ip": null,
+    "ki": -1.3,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mirko_drotschmann",
+   "name": "Mirko Drotschmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mohammad_abuajwa",
+   "name": "Mohammad Abuajwa",
+   "s": {
+    "ip": -0.8,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:mojib_latif",
+   "name": "Mojib Latif",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:moritz_schularick",
+   "name": "Moritz Schularick",
+   "s": {
+    "ip": null,
+    "ki": 0.2,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nadia_zaboura",
+   "name": "Nadia Zaboura",
+   "s": {
+    "ip": -0.8,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:naomi_seibt",
+   "name": "Naomi Seibt",
+   "s": {
+    "ip": null,
+    "ki": 1.8,
+    "la": null,
+    "lr": 1.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:natalie_amiri",
+   "name": "Natalie Amiri",
+   "s": {
+    "ip": -0.6,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nicholas_potter",
+   "name": "Nicholas Potter",
+   "s": {
+    "ip": 0.8,
+    "ki": null,
+    "la": -0.9,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nick_maynard",
+   "name": "Nick Maynard",
+   "s": {
+    "ip": -1.2,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nico_lange",
+   "name": "Nico Lange",
+   "s": {
+    "ip": 0.7,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:nikita_udovichenko",
+   "name": "Nikita Udovichenko",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:niko_rittenau",
+   "name": "Niko Rittenau",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nikolaus_blome",
+   "name": "Nikolaus Blome",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 0.8,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nina_maleika",
+   "name": "Nina Maleika",
+   "s": {
+    "ip": -2.0,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:noam_petri",
+   "name": "Noam Petri",
+   "s": {
+    "ip": 1.2,
+    "ki": null,
+    "la": null,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:nora_seitz",
+   "name": "Nora Seitz",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": 0.7,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:norbert_frei",
+   "name": "Norbert Frei",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:norbert_roettgen",
+   "name": "Norbert Röttgen",
+   "s": {
+    "ip": 1.0,
+    "ki": 0.6,
+    "la": 0.3,
+    "lr": 0.7,
+    "ur": 1.8
+   }
+  },
+  {
+   "id": "person:noy_katsman",
+   "name": "Noy Katsman",
+   "s": {
+    "ip": -1.3,
+    "ki": null,
+    "la": -1.3,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:olaf_scholz",
+   "name": "Olaf Scholz",
+   "s": {
+    "ip": null,
+    "ki": -0.4,
+    "la": 0.1,
+    "lr": -0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ole_nymoen",
+   "name": "Ole Nymoen",
+   "s": {
+    "ip": null,
+    "ki": -1.9,
+    "la": null,
+    "lr": -1.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:oliver_munz",
+   "name": "Oliver Munz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:oliver_pocher",
+   "name": "Oliver Pocher",
+   "s": {
+    "ip": 0.6,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:oliver_ruppel",
+   "name": "Oliver Ruppel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:oliver_schroem",
+   "name": "Oliver Schröm",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:olivia_kortas",
+   "name": "Olivia Kortas",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:omer_bartov",
+   "name": "Omer Bartov",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:oskar_lafontaine",
+   "name": "Oskar Lafontaine",
+   "s": {
+    "ip": null,
+    "ki": -1.3,
+    "la": 0.7,
+    "lr": -0.8,
+    "ur": -1.8
+   }
+  },
+  {
+   "id": "person:ottogerd_karasch",
+   "name": "Ottogerd Karasch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:paola_maria_ingoglia",
+   "name": "Paola Maria Ingoglia",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:pascal_reddig",
+   "name": "Pascal Reddig",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": null,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:paul_ronzheimer",
+   "name": "Paul Ronzheimer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:paula_piechotta",
+   "name": "Paula Piechotta",
+   "s": {
+    "ip": null,
+    "ki": -0.8,
+    "la": -0.9,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:pauline_von_pezold",
+   "name": "Pauline von Pezold",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:pavel_saper",
+   "name": "Pavel Saper",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peer_steinbrueck",
+   "name": "Peer Steinbrück",
+   "s": {
+    "ip": null,
+    "ki": 0.1,
+    "la": null,
+    "lr": -0.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_altmaier",
+   "name": "Peter Altmaier",
+   "s": {
+    "ip": null,
+    "ki": 0.2,
+    "la": 0.0,
+    "lr": 0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_hahne",
+   "name": "Peter Hahne",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.4,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_matuschek",
+   "name": "Peter Matuschek",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_neumann",
+   "name": "Peter Neumann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.7,
+    "lr": 0.6,
+    "ur": 1.5
+   }
+  },
+  {
+   "id": "person:peter_rough",
+   "name": "Peter Rough",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_tauber",
+   "name": "Peter Tauber",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:peter_tschentscher",
+   "name": "Peter Tschentscher",
+   "s": {
+    "ip": null,
+    "ki": -0.5,
+    "la": 0.1,
+    "lr": -0.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:petr_pavel",
+   "name": "Petr Pavel",
+   "s": {
+    "ip": null,
+    "ki": 0.0,
+    "la": -0.9,
+    "lr": 0.1,
+    "ur": 1.7
+   }
+  },
+  {
+   "id": "person:petra_bracht",
+   "name": "Petra Bracht",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philip_hopf",
+   "name": "Philip Hopf",
+   "s": {
+    "ip": null,
+    "ki": 1.4,
+    "la": 1.0,
+    "lr": 1.3,
+    "ur": -0.8
+   }
+  },
+  {
+   "id": "person:philip_manow",
+   "name": "Philip Manow",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philip_mollenkott",
+   "name": "Philip Mollenkott",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philipp_burger",
+   "name": "Philipp Burger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.8,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philipp_peyman_engel",
+   "name": "Philipp Peyman Engel",
+   "s": {
+    "ip": 1.8,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philipp_raasch",
+   "name": "Philipp Raasch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philipp_rafetseder",
+   "name": "Philipp Rafetseder",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philipp_ruch",
+   "name": "Philipp Ruch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.1,
+    "lr": -1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:philippa_sigl_gloeckner",
+   "name": "Philippa Sigl-Glöckner",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": null,
+    "lr": -0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:pierre_vogel",
+   "name": "Pierre Vogel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:quinn_slobodian",
+   "name": "Quinn Slobodian",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:radosaw_sikorski",
+   "name": "Radosław Sikorski",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 0.9,
+    "ur": 1.8
+   }
+  },
+  {
+   "id": "person:raffaela_raab",
+   "name": "Raffaela Raab",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rainer_esser",
+   "name": "Rainer Esser",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rainer_langhans",
+   "name": "Rainer Langhans",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rainer_muehlhoff",
+   "name": "Rainer Mühlhoff",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.1,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rainer_schanz",
+   "name": "Rainer Schanz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.2,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rainer_zitelmann",
+   "name": "Rainer Zitelmann",
+   "s": {
+    "ip": null,
+    "ki": 1.8,
+    "la": 0.8,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ralf_fuecks",
+   "name": "Ralf Fücks",
+   "s": {
+    "ip": null,
+    "ki": 0.1,
+    "la": -0.6,
+    "lr": -0.5,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:ralf_schuler",
+   "name": "Ralf Schuler",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 0.8,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ralf_stegner",
+   "name": "Ralf Stegner",
+   "s": {
+    "ip": null,
+    "ki": -1.2,
+    "la": null,
+    "lr": -1.2,
+    "ur": -0.6
+   }
+  },
+  {
+   "id": "person:randolf_jorberg",
+   "name": "Randolf Jorberg",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:raphael_bonelli",
+   "name": "Raphael Bonelli",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.0,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rebecca_barth",
+   "name": "Rebecca Barth",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:reiner_holznagel",
+   "name": "Reiner Holznagel",
+   "s": {
+    "ip": null,
+    "ki": 1.7,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rene_pfister",
+   "name": "René Pfister",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.2,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rewert_hoffer",
+   "name": "Rewert Hoffer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:reza_pahlavi",
+   "name": "Reza Pahlavi",
+   "s": {
+    "ip": 1.5,
+    "ki": null,
+    "la": -0.7,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ricarda_lang",
+   "name": "Ricarda Lang",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": -0.9,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:richard_david_precht",
+   "name": "Richard David Precht",
+   "s": {
+    "ip": null,
+    "ki": -1.1,
+    "la": null,
+    "lr": null,
+    "ur": -1.0
+   }
+  },
+  {
+   "id": "person:rick_azas",
+   "name": "Rick Azas",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:robert_fleischer",
+   "name": "Robert Fleischer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:robert_habeck",
+   "name": "Robert Habeck",
+   "s": {
+    "ip": null,
+    "ki": -0.8,
+    "la": -0.8,
+    "lr": -0.8,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:robin_alexander",
+   "name": "Robin Alexander",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:robin_celikates",
+   "name": "Robin Celikates",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": -1.2,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:roderich_kiesewetter",
+   "name": "Roderich Kiesewetter",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 0.1,
+    "lr": 0.8,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:roger_koeppel",
+   "name": "Roger Köppel",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": 1.3,
+    "lr": 1.6,
+    "ur": -1.4
+   }
+  },
+  {
+   "id": "person:roland_koch",
+   "name": "Roland Koch",
+   "s": {
+    "ip": null,
+    "ki": 1.2,
+    "la": 1.2,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:roland_liebscher_bracht",
+   "name": "Roland Liebscher-Bracht",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rolf_schumann",
+   "name": "Rolf Schumann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:roman_lehberger",
+   "name": "Roman Lehberger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:roman_reher",
+   "name": "Roman Reher",
+   "s": {
+    "ip": null,
+    "ki": 1.7,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ronen_steinke",
+   "name": "Ronen Steinke",
+   "s": {
+    "ip": 0.3,
+    "ki": -0.7,
+    "la": -0.9,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:rosa_burc",
+   "name": "Rosa Burç",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": -1.0,
+    "lr": -1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ruben_mawick",
+   "name": "Ruben Mawick",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:rudi_bachmann",
+   "name": "Rudi Bachmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.8
+   }
+  },
+  {
+   "id": "person:ruediger_von_fritsch",
+   "name": "Rüdiger von Fritsch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.2
+   }
+  },
+  {
+   "id": "person:ruud_koopmans",
+   "name": "Ruud Koopmans",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": 1.1,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sabine_adler",
+   "name": "Sabine Adler",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.7
+   }
+  },
+  {
+   "id": "person:sabine_mertens",
+   "name": "Sabine Mertens",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sabine_nuss",
+   "name": "Sabine Nuss",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -0.8,
+    "lr": -1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sahra_wagenknecht",
+   "name": "Sahra Wagenknecht",
+   "s": {
+    "ip": null,
+    "ki": -1.3,
+    "la": 0.9,
+    "lr": -0.7,
+    "ur": -1.6
+   }
+  },
+  {
+   "id": "person:salim_samatou",
+   "name": "Salim Samatou",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sander_tordoir",
+   "name": "Sander Tordoir",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sandra_maischberger",
+   "name": "Sandra Maischberger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sandra_navidi",
+   "name": "Sandra Navidi",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sarah_cohen_fantl",
+   "name": "Sarah Cohen Fantl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sarah_manseck",
+   "name": "Sarah Manseck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sarah_tacke",
+   "name": "Sarah Tacke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sari_nusseibeh",
+   "name": "Sari Nusseibeh",
+   "s": {
+    "ip": -0.5,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sascha_chaimowicz",
+   "name": "Sascha Chaimowicz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sascha_drache",
+   "name": "Sascha Drache",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sascha_lobo",
+   "name": "Sascha Lobo",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sebastian_diemer",
+   "name": "Sebastian Diemer",
+   "s": {
+    "ip": null,
+    "ki": 1.3,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sebastian_huhnholz",
+   "name": "Sebastian Huhnholz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sebastian_kurz",
+   "name": "Sebastian Kurz",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": 1.3,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sepehr_bahadori",
+   "name": "Sepehr Bahadori",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:serdar_karabiyik",
+   "name": "Serdar Karabiyik",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:serdar_somuncu",
+   "name": "Serdar Somuncu",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.9,
+    "lr": -0.6,
+    "ur": -0.5
+   }
+  },
+  {
+   "id": "person:sergei_netschajew",
+   "name": "Sergei Netschajew",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": -2.0
+   }
+  },
+  {
+   "id": "person:shayan_garcia",
+   "name": "Shayan Garcia",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:shi_heng_yi",
+   "name": "Shi Heng Yi",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:shi_heng_zuan",
+   "name": "Shi Heng Zuan",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sigmar_gabriel",
+   "name": "Sigmar Gabriel",
+   "s": {
+    "ip": null,
+    "ki": -0.1,
+    "la": 0.2,
+    "lr": -0.5,
+    "ur": 0.6
+   }
+  },
+  {
+   "id": "person:simon_bergmann",
+   "name": "Simon Bergmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:simon_jaeger",
+   "name": "Simon Jäger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:soenke_iwersen",
+   "name": "Sönke Iwersen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:soenke_neitzel",
+   "name": "Sönke Neitzel",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.6
+   }
+  },
+  {
+   "id": "person:sonja_alvarez",
+   "name": "Sonja Álvarez",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sophie_marie_schulz",
+   "name": "Sophie-Marie Schulz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": 1.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stefan_homburg",
+   "name": "Stefan Homburg",
+   "s": {
+    "ip": null,
+    "ki": 1.5,
+    "la": null,
+    "lr": 1.6,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stefan_kuehl",
+   "name": "Stefan Kühl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stefan_lemcke",
+   "name": "Stefan Lemcke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stefan_thumann",
+   "name": "Stefan Thumann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.6
+   }
+  },
+  {
+   "id": "person:stefan_weissgerber",
+   "name": "Stefan Weissgerber",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stefanie_bolzen",
+   "name": "Stefanie Bolzen",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:steffen_henssler",
+   "name": "Steffen Henssler",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:steffen_kampeter",
+   "name": "Steffen Kampeter",
+   "s": {
+    "ip": null,
+    "ki": 1.1,
+    "la": null,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:steffen_krach",
+   "name": "Steffen Krach",
+   "s": {
+    "ip": null,
+    "ki": -0.6,
+    "la": -0.3,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:steffen_schwarzkopf",
+   "name": "Steffen Schwarzkopf",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:steffi_lemke",
+   "name": "Steffi Lemke",
+   "s": {
+    "ip": null,
+    "ki": -0.7,
+    "la": -0.9,
+    "lr": -0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stephan_detjen",
+   "name": "Stephan Detjen",
+   "s": {
+    "ip": -1.2,
+    "ki": null,
+    "la": -0.4,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stephan_gruenewald",
+   "name": "Stephan Grünewald",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stephan_lessenich",
+   "name": "Stephan Lessenich",
+   "s": {
+    "ip": null,
+    "ki": -1.3,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:stephan_puetz",
+   "name": "Stephan Pütz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:susanne_kaess",
+   "name": "Susanne Käss",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:susanne_petersohn",
+   "name": "Susanne Petersohn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:susanne_wiegand",
+   "name": "Susanne Wiegand",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 0.5
+   }
+  },
+  {
+   "id": "person:sven_beckert",
+   "name": "Sven Beckert",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:sylvia_pantel",
+   "name": "Sylvia Pantel",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": 1.3,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tahir_chaudhry",
+   "name": "Tahir Chaudhry",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tankred_stoebe",
+   "name": "Tankred Stöbe",
+   "s": {
+    "ip": -0.8,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tarek_bae",
+   "name": "Tarek Baé",
+   "s": {
+    "ip": -1.8,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thilo_mischke",
+   "name": "Thilo Mischke",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_biebricher",
+   "name": "Thomas Biebricher",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.5,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_jaeger",
+   "name": "Thomas Jäger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_kehl",
+   "name": "Thomas Kehl",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_kemmerich",
+   "name": "Thomas Kemmerich",
+   "s": {
+    "ip": null,
+    "ki": 1.9,
+    "la": 0.8,
+    "lr": 1.5,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_schueller",
+   "name": "Thomas Schüller",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_stein",
+   "name": "Thomas Stein",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_steinmann",
+   "name": "Thomas Steinmann",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:thomas_wiegold",
+   "name": "Thomas Wiegold",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tilman_reitz",
+   "name": "Tilman Reitz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tilo_jung",
+   "name": "Tilo Jung",
+   "s": null
+  },
+  {
+   "id": "person:tilo_wesche",
+   "name": "Tilo Wesche",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tim_heldt",
+   "name": "Tim Heldt",
+   "s": {
+    "ip": null,
+    "ki": 0.8,
+    "la": null,
+    "lr": 0.7,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tim_kruithoff",
+   "name": "Tim Kruithoff",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tim_roehn",
+   "name": "Tim Röhn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tobias_huch",
+   "name": "Tobias Huch",
+   "s": {
+    "ip": 1.8,
+    "ki": 1.1,
+    "la": 0.2,
+    "lr": 0.9,
+    "ur": 1.0
+   }
+  },
+  {
+   "id": "person:tobias_kaeufer",
+   "name": "Tobias Käufer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tobias_scholz",
+   "name": "Tobias Scholz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tom_hyem",
+   "name": "Tom Høyem",
+   "s": {
+    "ip": null,
+    "ki": 0.3,
+    "la": null,
+    "lr": 0.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tom_krebs",
+   "name": "Tom Krebs",
+   "s": {
+    "ip": null,
+    "ki": -0.9,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tom_oliver_regenauer",
+   "name": "Tom-Oliver Regenauer",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:tomislav_primorac",
+   "name": "Tomislav Primorac",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:torsten_heinrich",
+   "name": "Torsten Heinrich",
+   "s": {
+    "ip": 1.0,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.4
+   }
+  },
+  {
+   "id": "person:tucker_carlson",
+   "name": "Tucker Carlson",
+   "s": {
+    "ip": -1.7,
+    "ki": 0.0,
+    "la": 1.2,
+    "lr": 1.7,
+    "ur": -2.0
+   }
+  },
+  {
+   "id": "person:tugay_sarac",
+   "name": "Tugay Saraç",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.8,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ulf_poschardt",
+   "name": "Ulf Poschardt",
+   "s": {
+    "ip": 2.0,
+    "ki": 1.8,
+    "la": null,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ulrich_siegmund",
+   "name": "Ulrich Siegmund",
+   "s": {
+    "ip": null,
+    "ki": 0.6,
+    "la": 1.8,
+    "lr": 1.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ulrich_wickert",
+   "name": "Ulrich Wickert",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ulrike_doepfner",
+   "name": "Ulrike Döpfner",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ulrike_guerot",
+   "name": "Ulrike Guérot",
+   "s": {
+    "ip": null,
+    "ki": -1.0,
+    "la": null,
+    "lr": -0.6,
+    "ur": -1.5
+   }
+  },
+  {
+   "id": "person:ulrike_herrmann",
+   "name": "Ulrike Herrmann",
+   "s": {
+    "ip": null,
+    "ki": -1.4,
+    "la": -0.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ursula_ehrhorn",
+   "name": "Ursula Ehrhorn",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:ussama_makdisi",
+   "name": "Ussama Makdisi",
+   "s": {
+    "ip": -1.2,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:uwe_boll",
+   "name": "Uwe Boll",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": 1.2,
+    "lr": 1.3,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:vassili_golod",
+   "name": "Vassili Golod",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:veit_medick",
+   "name": "Veit Medick",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:veronika_grimm",
+   "name": "Veronika Grimm",
+   "s": {
+    "ip": null,
+    "ki": 1.5,
+    "la": null,
+    "lr": 0.9,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:viktor_krieger",
+   "name": "Viktor Krieger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:vince_ebert",
+   "name": "Vince Ebert",
+   "s": {
+    "ip": null,
+    "ki": 1.4,
+    "la": 0.3,
+    "lr": 1.0,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:werner_graf",
+   "name": "Werner Graf",
+   "s": {
+    "ip": null,
+    "ki": -1.2,
+    "la": -1.2,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:werner_plumpe",
+   "name": "Werner Plumpe",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wilhelmine_stenglin",
+   "name": "Wilhelmine Stenglin",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wladimir_klitschko",
+   "name": "Wladimir Klitschko",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": 1.8
+   }
+  },
+  {
+   "id": "person:wolfgang_benz",
+   "name": "Wolfgang Benz",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -0.9,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolfgang_bosbach",
+   "name": "Wolfgang Bosbach",
+   "s": {
+    "ip": null,
+    "ki": 1.0,
+    "la": 1.2,
+    "lr": 1.2,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolfgang_ischinger",
+   "name": "Wolfgang Ischinger",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolfgang_kaleck",
+   "name": "Wolfgang Kaleck",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": -1.0,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolfgang_m_schmitt",
+   "name": "Wolfgang M. Schmitt",
+   "s": {
+    "ip": null,
+    "ki": -1.7,
+    "la": -0.9,
+    "lr": -1.6,
+    "ur": -0.8
+   }
+  },
+  {
+   "id": "person:wolfgang_schmidt",
+   "name": "Wolfgang Schmidt",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": -0.7,
+    "ur": 0.7
+   }
+  },
+  {
+   "id": "person:wolfram_jarosch",
+   "name": "Wolfram Jarosch",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolfram_weimer",
+   "name": "Wolfram Weimer",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": 1.1,
+    "lr": 1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:wolodymyr_selenskyj",
+   "name": "Wolodymyr Selenskyj",
+   "s": {
+    "ip": null,
+    "ki": 0.9,
+    "la": null,
+    "lr": null,
+    "ur": 2.0
+   }
+  },
+  {
+   "id": "person:xavier_abu_eid",
+   "name": "Xavier Abu Eid",
+   "s": {
+    "ip": -1.8,
+    "ki": null,
+    "la": -0.6,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:yasmin_fahimi",
+   "name": "Yasmin Fahimi",
+   "s": {
+    "ip": null,
+    "ki": -1.3,
+    "la": null,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:yisrael_medad",
+   "name": "Yisrael Medad",
+   "s": {
+    "ip": 2.0,
+    "ki": null,
+    "la": 1.2,
+    "lr": 1.4,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:yonatan_zeigen",
+   "name": "Yonatan Zeigen",
+   "s": {
+    "ip": -1.2,
+    "ki": -0.6,
+    "la": -1.3,
+    "lr": -1.1,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:yousefali_bidarian_nejad",
+   "name": "Yousefali Bidarian Nejad",
+   "s": {
+    "ip": null,
+    "ki": null,
+    "la": null,
+    "lr": null,
+    "ur": null
+   }
+  },
+  {
+   "id": "person:yuli_novak",
+   "name": "Yuli Novak",
+   "s": {
+    "ip": -1.5,
+    "ki": null,
+    "la": -1.4,
+    "lr": -1.2,
+    "ur": null
+   }
+  }
+ ]
+]
