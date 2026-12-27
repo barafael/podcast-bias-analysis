@@ -1,5 +1,7 @@
 # Recherche-Anleitung: „Jung & Naiv“ (Tilo Jung, 2025/2026) — Kontinuierliche Float-Achsen (Runde-3-Standard)
 
+> **Abgelöst** durch [`INSTRUCTIONS_R10.md`](../INSTRUCTIONS_R10.md): links–rechts wird seit Runde r10 nicht mehr erhoben, Taube–Falke ist dritte Kernachse.
+
 Du recherchierst und bewertest Gäste des deutschen Politik-Podcasts **„Jung & Naiv“** (Folgen aus 2025 und 2026) nach exakt demselben Maßstab wie den bestehenden Runde-3-Korpus von _RONZHEIMER._ und _{ungeskriptet}_. Heute ist der 14. Dezember 2026.
 
 ## 1. Drei kontinuierliche Float-Achsen (`-2.0` bis `+2.0`, auf 1 Nachkommastelle bzw. `0.05` genau, oder `null`)

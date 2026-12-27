@@ -1,5 +1,7 @@
 # Fragenkatalog für die Achsen (Vorschlag, Dezember 2026)
 
+> **Abgelöst** durch [`INSTRUCTIONS_R10.md`](INSTRUCTIONS_R10.md): links–rechts wird seit Runde r10 nicht mehr erhoben, Taube–Falke ist dritte Kernachse.
+
 **Status:** Vorschlag zur Diskussion, noch keine Anleitung. Die Recherche läuft bis auf Weiteres nach
 [`INSTRUCTIONS_R9.md`](INSTRUCTIONS_R9.md).
 

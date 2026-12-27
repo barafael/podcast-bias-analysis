@@ -192,7 +192,7 @@ fn AgreementTable() -> impl IntoView {
     let summary = move || {
         let rows = rows.get().and_then(Result::ok).unwrap_or_default();
         let mut parts = Vec::new();
-        for axis in ["la", "ki", "lr", "ip", "ur"] {
+        for axis in ["la", "ki", "ip", "ur"] {
             if let Some(r) = rows
                 .iter()
                 .filter(|r| r.axis == axis)
@@ -244,7 +244,8 @@ fn AgreementTable() -> impl IntoView {
                     "Anteil an den Werten mit Ergebnis. ± gewechselt: Ergebnis und damaliger Wert auf verschiedenen Seiten der Mitte. Ø: mittlere Abweichung."
                 </p>
                 <p>
-                    "Anteil der Werte, die um 0,5 oder mehr abwichen, in der jeweils vollständigen Prüfung: " {summary} ". "
+                    "Anteil der Werte, die um 0,5 oder mehr abwichen, in der jeweils vollständigen Prüfung: " {summary} ". Taube–Falke hat noch keine gespeicherte Prüfung; in der Erprobung stimmten zwei unabhängige Recherchen zu 30 Personen "
+                    "mit r = 0,98 überein (mittlere Abweichung 0,20). Links–rechts steht in der Tabelle nur noch als Verlauf. "
                     <a href=href(&Route::Notebook(Some(queries::agreement())))>"Abfrage ansehen"</a>
                 </p>
             }.into_any(),
@@ -304,7 +305,8 @@ fn About() -> impl IntoView {
             <p>"Liberal–autoritär und kollektivistisch–individualistisch sind seit Dezember 2026 an den Positionen der deutschen Parteien im "
                 <a href="https://www.chesdata.eu/" target="_blank" rel="noopener">"Chapel Hill Expert Survey 2024"</a>
                 " ausgerichtet: Die CDU liegt etwa bei +0,6, die SPD bei −0,6, die Grünen bei −1,4 und die AfD bei +1,8 liberal–autoritär. "
-                "Alle Personen werden im deutschen Parteienspektrum verortet, auch wer nicht aus Deutschland kommt. "
+                "Auf diesen beiden Achsen wird jede Person im deutschen Parteienspektrum verortet, auch wer nicht aus Deutschland kommt. "
+                "Taube–Falke ist nicht an Parteien verankert, sondern beruht nur auf den eigenen Aussagen der Person. "
                 "Die Achse Taube–Falke ersetzt seit Dezember 2026 links–rechts: Links–rechts ergab sich fast vollständig aus den beiden anderen Kernachsen "
                 "(R² = 0,95) und sagte über die Personen kaum etwas Eigenes."</p>
             <ul class="axis-help wide">
@@ -329,7 +331,7 @@ fn About() -> impl IntoView {
 
             <h2>"Qualitätssicherung & Audit"</h2>
             <p>
-                "Die drei Kernachsen wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
+                "Liberal–autoritär, kollektivistisch–individualistisch und bis Runde r9 links–rechts wurden nach der Recherche unabhängig geprüft (Blind-Audit bzw. systematischer Qualitätsabgleich: "
                 "Prüfer ohne Einsicht in bestehende Werte/Belege, wo anwendbar). Die Übereinstimmung lag über die Achsen bei "
                 "r = 0,95–0,99 (mittlere Abweichung 0,11–0,20 Punkte, ohne systematischen Bias); größere Abweichungen wurden "
                 "anhand von Primärquellen abgeglichen. Diese Prüfungen sind nur in den Audit-Dateien im Repository dokumentiert, nicht in der Datenbank. "
@@ -347,8 +349,8 @@ fn About() -> impl IntoView {
                 "ist der Unterschied nicht belastbar. Größere Abweichungen wurden übernommen, wenn die Belege der Prüfung stark genug waren "
                 "(„übernommen“ auf der Personenseite). Die Tabelle zeigt also, wie stark unabhängige Recherchen nach derselben Methode streuen, "
                 "nicht unmittelbar, wie genau die heutigen Werte sind. Ein Abgleich mit unabhängigen Daten (Dezember 2026) ergab für die Abgeordneten "
-                "dieselbe Reihenfolge der Parteien wie im Chapel Hill Expert Survey, aber eine um etwa 20 % gestreckte Skala und Union und FDP zu weit rechts; "
-                "daraufhin wurden alle Kernachsen neu an den Parteiwerten ausgerichtet. Namentliche Abstimmungen stützen die Werte auf liberal–autoritär und "
+                "dieselbe Reihenfolge der Parteien wie im Chapel Hill Expert Survey, aber eine um etwa 20 % gestreckte Skala und Union und FDP auf dem damaligen links–rechts zu weit rechts; "
+                "daraufhin wurden die Kernachsen in Runde r9 neu an den Parteiwerten ausgerichtet. Namentliche Abstimmungen stützen die Werte auf liberal–autoritär und "
                 "kollektivistisch–individualistisch; für Ukraine/Russland und Waffenlieferungen taugen sie nicht, weil dort Regierung gegen Opposition stimmt. "
                 "Die Abstimmungen über Auslandseinsätze der Bundeswehr passen zu Taube–Falke (r = 0,70)."
             </p>

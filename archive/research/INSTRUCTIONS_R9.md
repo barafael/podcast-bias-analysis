@@ -1,5 +1,7 @@
 # Anleitung zur Einordnung auf den Kernachsen (ab Runde r9, Dezember 2026)
 
+> **Abgelöst** durch [`INSTRUCTIONS_R10.md`](INSTRUCTIONS_R10.md): links–rechts wird seit Runde r10 nicht mehr erhoben, Taube–Falke ist dritte Kernachse.
+
 Diese Anleitung ersetzt die Kalibrierung aus [`jungundnaiv/INSTRUCTIONS_JN.md`](jungundnaiv/INSTRUCTIONS_JN.md). Neu ist
 nur der Maßstab: Bezugspunkte sind jetzt die Positionen der deutschen Parteien im **Chapel Hill Expert Survey 2024**
 (CHES), nicht mehr einzelne Personen aus früheren Runden. Warum: Der Abgleich in
