@@ -164,6 +164,7 @@ async fn add(
     description: Option<String>,
 ) -> Result<Report, String> {
     check_key(key)?;
+    let has_feed = feed.is_some();
     let store = Store::open(ws).await?;
     if !store
         .select(&format!("SELECT VALUE id FROM podcast:`{key}`;"))
@@ -203,8 +204,9 @@ async fn add(
     let (version, _) = store.export(ws).await?;
     Ok(Report::new(
         format!(
-            "Podcast {name} ({key}) mit {} Host(s) angelegt. Export {version}.\nWeiter: cargo xtask podcast fetch {key} --url FEED",
-            hosts.len()
+            "Podcast {name} ({key}) mit {} Host(s) angelegt. Export {version}.\nWeiter: cargo xtask podcast fetch {key}{}",
+            hosts.len(),
+            if has_feed { "" } else { " --url FEED" }
         ),
         json!({"podcast": key, "created": true, "next": format!("cargo xtask podcast fetch {key}")}),
     ))
@@ -669,7 +671,12 @@ async fn guest_names(
                     let close = if known_key.is_none() && surname.len() > 2 {
                         people
                             .iter()
-                            .filter(|(k, _)| k.rsplit('_').next() == Some(surname.as_str()))
+                            // Same surname and same first letter of the first name: „Joschka Fischer“ is
+                            // not close to „Birgit Fischer“, but „J. Fischer“ or „Joshka Fischer“ would be.
+                            .filter(|(k, _)| {
+                                k.rsplit('_').next() == Some(surname.as_str())
+                                    && k.chars().next() == s.chars().next()
+                            })
                             .map(|(k, n)| format!("{n} ({k})"))
                             .collect()
                     } else {
@@ -890,7 +897,7 @@ async fn guest_apply(
                 d["by"].as_str().unwrap_or("human").to_string(),
                 d["reason"].as_str().unwrap_or("").to_string(),
             ),
-            None => ("accept".into(), "agent".into(), n.why.clone()),
+            None => ("accept".into(), "worker".into(), n.why.clone()),
         };
         if action == "reject" {
             rejected += 1;

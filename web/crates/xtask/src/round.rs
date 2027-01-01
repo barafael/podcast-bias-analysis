@@ -140,6 +140,10 @@ impl Round {
         self.dir.join(p)
     }
 
+    fn dropped(&self) -> Option<Value> {
+        serde_json::from_str(&std::fs::read_to_string(self.path("dropped.json")).ok()?).ok()
+    }
+
     fn log(&self, event: &str, data: Value) -> Result<(), String> {
         append_jsonl(
             &self.path("log.jsonl"),
@@ -197,6 +201,7 @@ pub struct NewArgs {
     pub batch_size: usize,
     pub date: Option<String>,
     pub method: Option<PathBuf>,
+    pub extra: Option<PathBuf>,
 }
 
 pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
@@ -311,8 +316,18 @@ pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
     std::fs::create_dir_all(dir.join("batches")).map_err(|e| e.to_string())?;
     std::fs::create_dir_all(dir.join("results")).map_err(|e| e.to_string())?;
     write(&dir.join("round.toml"), &toml::to_string(&cfg).unwrap())?;
+    let extra = match &a.extra {
+        Some(p) => {
+            std::fs::read_to_string(p)
+                .map_err(|e| format!("{}: {e}", p.display()))?
+                .trim()
+                .to_string()
+                + "\n\n"
+        }
+        None => String::new(),
+    };
     let instructions = format!(
-        "# Runde {} ({}): Anleitung\n\n**Ziel:** {}\n\n{}",
+        "# Runde {} ({}): Anleitung\n\n**Ziel:** {}\n\n{extra}{}",
         cfg.name,
         cfg.kind.as_str(),
         cfg.goal,
@@ -343,10 +358,12 @@ pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
     ))
 }
 
+/// FNV-1a of the name, kept below 2^63 because TOML integers are signed.
 fn seed_of(name: &str) -> u64 {
-    name.bytes().fold(0xcbf2_9ce4_8422_2325u64, |h, b| {
-        (h ^ b as u64).wrapping_mul(0x100_0000_01b3)
-    })
+    0x7fff_ffff_ffff_ffff
+        & name.bytes().fold(0xcbf2_9ce4_8422_2325u64, |h, b| {
+            (h ^ b as u64).wrapping_mul(0x100_0000_01b3)
+        })
 }
 
 fn default_method(kind: Kind) -> &'static str {
@@ -423,10 +440,19 @@ pub async fn batches(ws: &Workspace, name: &str, force: bool) -> Result<Report, 
     let mut appearances: BTreeMap<String, Vec<String>> = BTreeMap::new();
     if round.cfg.kind == Kind::Research {
         for a in store
-            .select("SELECT record::id(in) AS key, out.podcast.name AS podcast, out.title AS title, out.date AS date FROM appeared_in ORDER BY date;")
+            .select("SELECT record::id(in) AS key, out.podcast.name AS podcast, out.title AS title, out.date AS date, out.description AS description FROM appeared_in ORDER BY date;")
             .await?
         {
-            let line = format!("{} ({}, {})", a["title"].as_str().unwrap_or(""), a["podcast"].as_str().unwrap_or(""), &a["date"].as_str().unwrap_or("")[..10.min(a["date"].as_str().unwrap_or("").len())]);
+            let date = a["date"].as_str().unwrap_or("");
+            // The start of the description names job and background: what tells namesakes apart.
+            let about: String = a["description"].as_str().unwrap_or("").chars().take(400).collect();
+            let line = format!(
+                "{} ({}, {}){}",
+                a["title"].as_str().unwrap_or(""),
+                a["podcast"].as_str().unwrap_or(""),
+                &date[..10.min(date.len())],
+                if about.is_empty() { String::new() } else { format!(": {about} …") }
+            );
             appearances.entry(a["key"].as_str().unwrap_or_default().to_string()).or_default().push(line);
         }
     }
@@ -628,6 +654,18 @@ fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
                     _ => errors.push(format!("{at}: {f} fehlt (Liste, auch leer)")),
                 }
             }
+            // Form of the stances, so a broken record shows up here and not only in the review.
+            if let Some(Value::Array(st)) = r.get("stances") {
+                for (i, x) in st.iter().enumerate() {
+                    if !x["axis"].is_null() && x["value"].is_null() {
+                        errors.push(format!(
+                            "{at}: Position {}: axis={} ohne value (ohne Wert: axis null setzen)",
+                            i + 1,
+                            x["axis"].as_str().unwrap_or("?")
+                        ));
+                    }
+                }
+            }
             if let Some(k) = by_name.get(&slug(who)) {
                 results.insert(k.clone(), r.clone());
             }
@@ -800,6 +838,7 @@ struct Review {
 
 fn review_data(round: &Round) -> Result<Review, String> {
     let base = round.base()?;
+    let rebased: BTreeSet<String> = rebased_at(round).into_keys().collect();
     let c = check_results(round, &base)?;
     let kind = round.cfg.kind;
     let mut items = vec![];
@@ -837,11 +876,18 @@ fn review_data(round: &Round) -> Result<Review, String> {
             } else {
                 flags(f, before, after)
             };
-            if before != after && why.is_empty() {
+            // In research and rescore the evidence fields are the reason for the values; only
+            // a text round changes them as its subject, and there they need their own why.
+            let self_explaining = kind != Kind::Text
+                && ["evidence", "note", "verified", "sources", "stances"].contains(f);
+            if before != after && why.is_empty() && !self_explaining {
                 fl.push("Änderung ohne Begründung".into());
             }
             if !unsure.is_empty() {
                 fl.push("Bearbeiter unsicher".into());
+            }
+            if rebased.contains(&key) && before != after {
+                fl.push("Stand hat sich während der Runde geändert".into());
             }
             if let Some(errs) = Some(record::validate(&strip_private(&m))).filter(|e| !e.is_empty())
                 && f == &kind.fields()[0]
@@ -900,10 +946,28 @@ fn strip_private(r: &Value) -> Value {
     r
 }
 
+/// Person key → time of the last rebase that changed their base.
+fn rebased_at(round: &Round) -> BTreeMap<String, String> {
+    std::fs::read_to_string(round.path("rebased.json"))
+        .ok()
+        .and_then(|t| serde_json::from_str(&t).ok())
+        .unwrap_or_default()
+}
+
+/// The last decision per change. A decision made before a rebase of that person was made against
+/// a base that is gone, so it no longer counts.
 fn latest_decisions(round: &Round) -> Result<BTreeMap<String, Value>, String> {
+    let rebased = rebased_at(round);
     Ok(round
         .decisions()?
         .into_iter()
+        .filter(|d| {
+            let item = d["item"].as_str().unwrap_or_default();
+            let key = item.split('.').next().unwrap_or_default();
+            rebased
+                .get(key)
+                .is_none_or(|t| d["at"].as_str().unwrap_or_default() > t.as_str())
+        })
         .map(|d| (d["item"].as_str().unwrap_or_default().to_string(), d))
         .collect())
 }
@@ -937,14 +1001,21 @@ pub fn review(ws: &Workspace, name: &str) -> Result<Report, String> {
         .filter(|i| !decided.contains_key(&i.id))
         .collect();
     let mut md = format!(
-        "# Durchsicht Runde {name}\n\n{} Änderungen, davon {} mit Markierung ({} noch offen). {} Änderungen durch Regeln ({}).\n\n\
+        "# Durchsicht Runde {name}\n\n{} Änderungen, davon {} mit Markierung ({} noch offen).{}\n\n\
          Ohne Markierung wird die Änderung mit der Begründung des Bearbeiters übernommen. Entscheiden:\n\n    \
          cargo xtask round decide {name} ID --accept|--reject|--edit WERT --reason \"…\"\n\n",
         r.items.len(),
         flagged.len(),
         pending.len(),
-        r.rule_changes.len(),
-        round.cfg.rules.join(", "),
+        if round.cfg.rules.is_empty() {
+            String::new()
+        } else {
+            format!(
+                " {} Änderungen durch Regeln ({}).",
+                r.rule_changes.len(),
+                round.cfg.rules.join(", ")
+            )
+        },
     );
     for i in &flagged {
         let state = match decided.get(&i.id) {
@@ -1065,7 +1136,29 @@ pub fn decide(
             .map(|i| i.id.clone())
             .collect()
     } else {
-        ids.to_vec()
+        // A pattern with * (key.*, *.sources) stands for every change of this round it matches.
+        let mut out = vec![];
+        for id in ids {
+            if id.contains('*') {
+                let re =
+                    regex::Regex::new(&format!("^{}$", regex::escape(id).replace("\\*", "[^.]*")))
+                        .map_err(|e| e.to_string())?;
+                let m: Vec<String> = r
+                    .items
+                    .iter()
+                    .filter(|i| re.is_match(&i.id))
+                    .map(|i| i.id.clone())
+                    .collect();
+                if m.is_empty() {
+                    return Err(format!("{id}: passt auf keine Änderung dieser Runde"));
+                }
+                out.extend(m);
+            } else {
+                out.push(id.clone());
+            }
+        }
+        out.dedup();
+        out
     };
     for id in &ids {
         if !known.contains_key(id.as_str()) {
@@ -1082,6 +1175,22 @@ pub fn decide(
     if matches!(action, Action::Edit(_)) && ids.len() != 1 {
         return Err("--edit gilt für genau eine Änderung".into());
     }
+    let earlier = latest_decisions(&round)?;
+    let replaced: Vec<String> = ids
+        .iter()
+        .filter(|id| {
+            earlier
+                .get(id.as_str())
+                .is_some_and(|d| d["action"].as_str() != Some(act))
+        })
+        .map(|id| {
+            let a = earlier[id.as_str()]["action"]
+                .as_str()
+                .unwrap_or("")
+                .to_string();
+            format!("{id} (war {a})")
+        })
+        .collect();
     for id in &ids {
         let mut d =
             json!({"item": id, "action": act, "reason": reason.trim(), "by": by, "at": now()});
@@ -1092,7 +1201,19 @@ pub fn decide(
     }
     round.log("decide", json!({"items": ids, "action": act}))?;
     Ok(Report::new(
-        format!("{} Entscheidung(en) festgehalten: {act}.", ids.len()),
+        format!(
+            "{} Entscheidung(en) festgehalten: {act}.{}",
+            ids.len(),
+            if replaced.is_empty() {
+                String::new()
+            } else {
+                format!(
+                    "\nDavon ersetzen {} eine frühere Entscheidung: {}",
+                    replaced.len(),
+                    replaced.join(", ")
+                )
+            }
+        ),
         json!({"decided": ids}),
     ))
 }
@@ -1151,7 +1272,15 @@ fn build_data(round: &Round) -> Result<Built, String> {
                 d["reason"].as_str().unwrap_or("").to_string(),
             ),
             None if i.before == i.after => continue,
-            None => ("accept".into(), "agent".into(), i.why.join(" ")),
+            None => (
+                "accept".into(),
+                "worker".into(),
+                if i.why.is_empty() {
+                    "Beleg der neuen Einordnung, mit ihren Werten übernommen".to_string()
+                } else {
+                    i.why.join(" ")
+                },
+            ),
         };
         match action.as_str() {
             "accept" => rec[&i.field] = i.after.clone(),
@@ -1159,7 +1288,7 @@ fn build_data(round: &Round) -> Result<Built, String> {
             _ => {}
         }
         let mut row = json!({"person": i.key, "field": i.field, "action": action, "by": by, "reason": reason, "flags": i.flags});
-        if by != "agent" && !i.why.is_empty() {
+        if by != "worker" && !i.why.is_empty() {
             row["agent_reason"] = json!(i.why.join(" "));
         }
         decisions.push(row);
@@ -1233,6 +1362,12 @@ pub fn build(ws: &Workspace, name: &str) -> Result<Report, String> {
 
 pub async fn apply(ws: &Workspace, name: &str, dry_run: bool) -> Result<Report, String> {
     let round = Round::open(ws, name)?;
+    if let Some(d) = round.dropped() {
+        return Err(format!(
+            "Runde {name} ist verworfen: {}",
+            d["reason"].as_str().unwrap_or("")
+        ));
+    }
     let b = build_data(&round)?;
     if !b.errors.is_empty() {
         return Err(format!(
@@ -1421,6 +1556,11 @@ pub async fn state(
     let name = &round.cfg.name;
     let (step, next) = if applied.contains(name) {
         ("eingespielt".to_string(), "cargo xtask publish".to_string())
+    } else if let Some(d) = round.dropped() {
+        (
+            format!("verworfen: {}", d["reason"].as_str().unwrap_or("")),
+            String::new(),
+        )
     } else if round.batch_files("batches").is_empty() {
         (
             "angelegt".into(),
@@ -1494,4 +1634,194 @@ pub fn all(ws: &Workspace) -> Vec<String> {
         .collect();
     v.sort();
     v
+}
+
+// ------------------------------------------------------------------ prompts, compare, rebase
+
+pub fn write_prompts(ws: &Workspace, name: &str) -> Result<Report, String> {
+    let round = Round::open(ws, name)?;
+    let n = round.batch_files("batches").len();
+    if n == 0 {
+        return Err(format!("keine Pakete (cargo xtask round batches {name})"));
+    }
+    let mut paths = vec![];
+    for i in 1..=n {
+        let r = prompt(ws, name, i)?;
+        let p = round.path(&format!("prompts/batch_{i:02}.md"));
+        write(&p, &r.text)?;
+        paths.push(p);
+    }
+    let order = "Dein vollständiger Auftrag steht in der Datei DATEI. Lies sie zuerst ganz und führe den Auftrag genau so aus. \
+                 Die Datei ist deine einzige Anleitung; lies und schreibe nur die Dateien, die sie nennt.";
+    Ok(Report::new(
+        format!(
+            "{n} Aufträge geschrieben:\n{}\nJe Paket einen Subagenten starten mit:\n  {order}",
+            paths
+                .iter()
+                .map(|p| format!("  {}", p.display()))
+                .collect::<Vec<_>>()
+                .join("\n")
+        ),
+        json!({"prompts": paths, "order": order}),
+    ))
+}
+
+pub fn compare(ws: &Workspace, name: &str) -> Result<Report, String> {
+    let round = Round::open(ws, name)?;
+    let r = review_data(&round)?;
+    let axes = ["ki", "la", "hd", "ip", "ur"];
+    let mut rows = vec![];
+    let mut per_axis: BTreeMap<&str, Vec<(f64, f64)>> = BTreeMap::new();
+    let mut counts: BTreeMap<String, usize> = BTreeMap::new();
+    let mut text = String::new();
+    for (key, (base, _, m)) in &r.records {
+        if base.get("_round").is_none_or(Value::is_null) {
+            continue;
+        }
+        let mut cells = vec![];
+        for a in axes {
+            let (o, n) = (base[a].as_f64(), m[a].as_f64());
+            match (o, n) {
+                (Some(o), Some(n)) => {
+                    per_axis.entry(a).or_default().push((o, n));
+                    if o * n < 0.0 {
+                        *counts.entry(format!("{a} Vorzeichenwechsel")).or_default() += 1;
+                    }
+                }
+                (Some(_), None) => *counts.entry(format!("{a} entfällt")).or_default() += 1,
+                (None, Some(_)) => *counts.entry(format!("{a} neu")).or_default() += 1,
+                _ => {}
+            }
+            let f = |v: Option<f64>| v.map(|x| format!("{x:+.1}")).unwrap_or_else(|| "–".into());
+            if o.is_some() || n.is_some() {
+                cells.push(format!("{a} {} → {}", f(o), f(n)));
+            }
+        }
+        let conf = format!(
+            "{} → {}",
+            show_value(&base["confidence"]),
+            show_value(&m["confidence"])
+        );
+        text.push_str(&format!(
+            "{:<28} {}  (Konfidenz {conf})\n",
+            base["name"].as_str().unwrap_or(key),
+            cells.join(", ")
+        ));
+        rows.push(json!({"key": key, "before": axes.iter().map(|a| (a.to_string(), base[*a].clone())).collect::<Map<_, _>>(),
+            "after": axes.iter().map(|a| (a.to_string(), m[*a].clone())).collect::<Map<_, _>>()}));
+    }
+    if rows.is_empty() {
+        return Ok(Report::new(
+            "Niemand in dieser Runde hatte schon eine Einordnung.",
+            json!({"people": []}),
+        ));
+    }
+    let mut summary = json!({});
+    text.push_str("\nJe Achse (beide mit Wert):\n");
+    for (a, pairs) in &per_axis {
+        let n = pairs.len() as f64;
+        let mad = pairs.iter().map(|(o, x)| (o - x).abs()).sum::<f64>() / n;
+        let shift = pairs.iter().map(|(o, x)| x - o).sum::<f64>() / n;
+        let r = corr(pairs);
+        text.push_str(&format!(
+            "  {a}: n = {}, mittlere Abweichung {mad:.2}, Verschiebung {shift:+.2}, r = {}\n",
+            pairs.len(),
+            r.map(|r| format!("{r:.2}")).unwrap_or_else(|| "–".into())
+        ));
+        summary[*a] = json!({"n": pairs.len(), "mean_abs_diff": mad, "shift": shift, "r": r});
+    }
+    for (k, n) in &counts {
+        text.push_str(&format!("  {k}: {n}\n"));
+    }
+    write(&round.path("compare.txt"), &text)?;
+    Ok(Report::new(
+        text.trim_end().to_string(),
+        json!({"people": rows, "axes": summary, "counts": counts}),
+    ))
+}
+
+fn corr(p: &[(f64, f64)]) -> Option<f64> {
+    if p.len() < 3 {
+        return None;
+    }
+    let n = p.len() as f64;
+    let (mx, my) = (
+        p.iter().map(|x| x.0).sum::<f64>() / n,
+        p.iter().map(|x| x.1).sum::<f64>() / n,
+    );
+    let cov: f64 = p.iter().map(|(x, y)| (x - mx) * (y - my)).sum();
+    let (vx, vy): (f64, f64) = (
+        p.iter().map(|(x, _)| (x - mx).powi(2)).sum(),
+        p.iter().map(|(_, y)| (y - my).powi(2)).sum(),
+    );
+    if vx == 0.0 || vy == 0.0 {
+        None
+    } else {
+        Some(cov / (vx * vy).sqrt())
+    }
+}
+
+pub async fn rebase(ws: &Workspace, name: &str) -> Result<Report, String> {
+    let round = Round::open(ws, name)?;
+    let store = Store::open(ws).await?;
+    let current = record::current(&store).await?;
+    let mut base = round.base()?;
+    let mut changed = rebased_at(&round);
+    let at = now();
+    let mut now_changed = vec![];
+    for b in base.iter_mut() {
+        let key = b["key"].as_str().unwrap_or_default().to_string();
+        if let Some(c) = current.get(&key)
+            && (!record::same(c, b) || c["_round"] != b["_round"])
+        {
+            now_changed.push(format!(
+                "{key} ({} → {})",
+                show_value(&b["_round"]),
+                show_value(&c["_round"])
+            ));
+            *b = c.clone();
+            changed.insert(key, at.clone());
+        }
+    }
+    if now_changed.is_empty() {
+        return Ok(Report::new(
+            "Der Stand ist unverändert; nichts zu tun.",
+            json!({"rebased": []}),
+        ));
+    }
+    write_jsonl(&round.path("base.jsonl"), &base)?;
+    write(
+        &round.path("rebased.json"),
+        &serde_json::to_string(&changed).unwrap(),
+    )?;
+    let _ = std::fs::remove_file(round.path("build.jsonl"));
+    round.log("rebase", json!({"people": now_changed}))?;
+    Ok(Report::new(
+        format!(
+            "Neuer Stand für {} Personen: {}.\nIhre Änderungen sind markiert und brauchen eine Entscheidung.\nWeiter: cargo xtask round review {name}",
+            now_changed.len(),
+            now_changed.join(", ")
+        ),
+        json!({"rebased": now_changed, "next": format!("cargo xtask round review {name}")}),
+    ))
+}
+
+pub fn drop_round(ws: &Workspace, name: &str, reason: &str) -> Result<Report, String> {
+    let round = Round::open(ws, name)?;
+    if reason.trim().is_empty() {
+        return Err("--reason darf nicht leer sein".into());
+    }
+    let d = json!({"at": now(), "reason": reason});
+    write(
+        &round.path("dropped.json"),
+        &serde_json::to_string_pretty(&d).unwrap(),
+    )?;
+    round.log("drop", d.clone())?;
+    Ok(Report::new(
+        format!(
+            "Runde {name} verworfen: {reason}\nDie Dateien bleiben in {}.",
+            ws.show(&round.dir)
+        ),
+        json!({"dropped": d}),
+    ))
 }

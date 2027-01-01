@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "988a0915381a9085",
+ "version": "5fab914bf437a3df",
  "as_of": "2027-01-01",
  "podcasts": [
   {
@@ -19,7 +19,7 @@
  "files": [
   {
    "path": "schema.surql",
-   "bytes": 13220,
+   "bytes": 13327,
    "records": 0
   },
   {

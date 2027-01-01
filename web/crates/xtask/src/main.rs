@@ -50,9 +50,12 @@ enum Cmd {
     /// A new, empty workspace (e.g. for a test run in isolation).
     Init {
         dir: PathBuf,
-        /// Start from this workspace's schema and methods, without its data.
+        /// Start from this workspace's schema and methods.
         #[arg(long)]
         from: Option<PathBuf>,
+        /// Also copy its data (the export), to try changes on a copy of the real data.
+        #[arg(long)]
+        with_data: bool,
     },
     /// Run SurrealQL against the loaded data (changes are discarded unless --write).
     Query {
@@ -116,6 +119,9 @@ enum RoundCmd {
         /// Instructions to copy in; default: the workspace's method for this kind.
         #[arg(long)]
         method: Option<PathBuf>,
+        /// Extra instructions for this round only, placed before the method (e.g. how deep to research).
+        #[arg(long)]
+        extra: Option<PathBuf>,
     },
     /// Write the batches the agents work on.
     Batches {
@@ -124,7 +130,20 @@ enum RoundCmd {
         force: bool,
     },
     /// The complete prompt for the agent of batch N (print and pass it on).
-    Prompt { name: String, n: usize },
+    Prompt {
+        name: String,
+        /// Batch number; with --write all batches.
+        n: Option<usize>,
+        /// Write the prompts to rounds/NAME/prompts/batch_NN.md and print their paths: an agent
+        /// then only needs "read this file and do what it says".
+        #[arg(long)]
+        write: bool,
+    },
+    /// Old against new values of the people who had a standing: per person and per axis.
+    Compare { name: String },
+    /// After a conflict at apply: take the current standings as the new base. Changes of the
+    /// people whose standing changed are flagged, so someone looks at them again.
+    Rebase { name: String },
     /// Are the results complete and well-formed?
     Check { name: String },
     /// Sort the changes: accepted with the agent's reason, or flagged for a decision (review.md).
@@ -158,6 +177,12 @@ enum RoundCmd {
         #[arg(long)]
         dry_run: bool,
     },
+    /// Close a round without applying it, e.g. when its method turned out to be flawed. The files stay.
+    Drop {
+        name: String,
+        #[arg(long)]
+        reason: String,
+    },
 }
 
 /// What a command reports: text for people, the same as JSON for agents.
@@ -176,8 +201,13 @@ impl Report {
 }
 
 async fn run(cli: Cli) -> Result<Report, String> {
-    if let Cmd::Init { dir, from } = &cli.cmd {
-        return init(dir, from.as_deref()).await;
+    if let Cmd::Init {
+        dir,
+        from,
+        with_data,
+    } = &cli.cmd
+    {
+        return init(dir, from.as_deref(), *with_data).await;
     }
     let ws = Workspace::find(cli.workspace.as_deref())?;
     match cli.cmd {
@@ -279,6 +309,7 @@ async fn round_cmd(ws: &Workspace, c: RoundCmd) -> Result<Report, String> {
             batch_size,
             date,
             method,
+            extra,
         } => {
             if let Some(f) = people_file {
                 let t = std::fs::read_to_string(&f).map_err(|e| format!("{}: {e}", f.display()))?;
@@ -301,12 +332,19 @@ async fn round_cmd(ws: &Workspace, c: RoundCmd) -> Result<Report, String> {
                     batch_size,
                     date,
                     method,
+                    extra,
                 },
             )
             .await
         }
         RoundCmd::Batches { name, force } => round::batches(ws, &name, force).await,
-        RoundCmd::Prompt { name, n } => round::prompt(ws, &name, n),
+        RoundCmd::Prompt { name, n, write } => match (n, write) {
+            (_, true) => round::write_prompts(ws, &name),
+            (Some(n), false) => round::prompt(ws, &name, n),
+            (None, false) => Err("Paketnummer N oder --write".into()),
+        },
+        RoundCmd::Compare { name } => round::compare(ws, &name),
+        RoundCmd::Rebase { name } => round::rebase(ws, &name).await,
         RoundCmd::Check { name } => round::check(ws, &name),
         RoundCmd::Review { name } => round::review(ws, &name),
         RoundCmd::Pending { name } => round::pending(ws, &name),
@@ -331,6 +369,7 @@ async fn round_cmd(ws: &Workspace, c: RoundCmd) -> Result<Report, String> {
         }
         RoundCmd::Build { name } => round::build(ws, &name),
         RoundCmd::Apply { name, dry_run } => round::apply(ws, &name, dry_run).await,
+        RoundCmd::Drop { name, reason } => round::drop_round(ws, &name, &reason),
     }
 }
 
@@ -398,11 +437,14 @@ async fn status(ws: &Workspace) -> Result<Report, String> {
             stale.join(", ")
         ));
     }
-    let open: Vec<&round::State> = rounds.iter().filter(|s| s.step != "eingespielt").collect();
+    let open: Vec<&round::State> = rounds
+        .iter()
+        .filter(|s| s.step != "eingespielt" && !s.step.starts_with("verworfen"))
+        .collect();
     if open.is_empty() {
         text.push_str("Keine offene Runde.");
         if !unrated.is_empty() {
-            text.push_str(&"\nVorschlag: cargo xtask round new research rNN --goal \"Neue Gäste einordnen\" --select \"SELECT VALUE record::id(id) FROM person WHERE fn::current_standing(id) = NONE AND count(->appeared_in) > 0\"".to_string());
+            text.push_str("\nVorschlag: cargo xtask round new research rNN --goal \"Neue Gäste einordnen\" --select \"SELECT VALUE record::id(id) FROM person WHERE fn::current_standing(id) = NONE AND count(->appeared_in) > 0\"");
         }
     } else {
         for s in &open {
@@ -418,7 +460,11 @@ async fn status(ws: &Workspace) -> Result<Report, String> {
     ))
 }
 
-async fn init(dir: &std::path::Path, from: Option<&std::path::Path>) -> Result<Report, String> {
+async fn init(
+    dir: &std::path::Path,
+    from: Option<&std::path::Path>,
+    with_data: bool,
+) -> Result<Report, String> {
     if dir.join("workspace.toml").exists() {
         return Err(format!("{} ist schon ein Arbeitsbereich", dir.display()));
     }
@@ -430,6 +476,23 @@ async fn init(dir: &std::path::Path, from: Option<&std::path::Path>) -> Result<R
         Some(src) => {
             let ws = Workspace::find(Some(src))?;
             std::fs::copy(ws.schema(), dir.join("schema.surql")).map_err(|e| e.to_string())?;
+            if with_data {
+                for entry in ["manifest.json", "schema.surql"]
+                    .into_iter()
+                    .map(String::from)
+                    .chain(
+                        std::fs::read_dir(ws.data().join("data"))
+                            .map_err(|e| e.to_string())?
+                            .flatten()
+                            .map(|e| format!("data/{}", e.file_name().to_string_lossy())),
+                    )
+                {
+                    let to = dir.join("data").join(&entry);
+                    std::fs::create_dir_all(to.parent().unwrap()).map_err(|e| e.to_string())?;
+                    std::fs::copy(ws.data().join(&entry), &to)
+                        .map_err(|e| format!("{entry}: {e}"))?;
+                }
+            }
             if !ws.layout.methods.is_empty() {
                 std::fs::create_dir_all(dir.join("methods")).map_err(|e| e.to_string())?;
                 toml.push_str("\n[methods]\n");
@@ -449,8 +512,13 @@ async fn init(dir: &std::path::Path, from: Option<&std::path::Path>) -> Result<R
     Store::open(&ws).await?.export(&ws).await?;
     Ok(Report::new(
         format!(
-            "Arbeitsbereich {} angelegt, ohne Daten.\nWeiter: cargo xtask --workspace {} podcast add …",
+            "Arbeitsbereich {} angelegt, {}.\nWeiter: cargo xtask --workspace {} status",
             dir.display(),
+            if with_data {
+                "mit einer Kopie der Daten"
+            } else {
+                "ohne Daten"
+            },
             dir.display()
         ),
         json!({"workspace": dir}),

@@ -173,10 +173,10 @@ DEFINE FIELD IF NOT EXISTS round        ON decision TYPE record<round>;
 DEFINE FIELD IF NOT EXISTS person       ON decision TYPE record<person>;
 DEFINE FIELD IF NOT EXISTS field        ON decision TYPE string COMMENT 'Feld der Einordnung, z. B. evidence oder la';
 DEFINE FIELD IF NOT EXISTS action       ON decision TYPE string ASSERT $value IN ['accept', 'reject', 'edit'];
-DEFINE FIELD IF NOT EXISTS by           ON decision TYPE string ASSERT $value IN ['rule', 'agent', 'human']
-  COMMENT 'rule = mechanische Regel, agent = Begründung des Bearbeiters ohne Markierung, human = Durchsicht';
+DEFINE FIELD IF NOT EXISTS by           ON decision TYPE string ASSERT $value IN ['rule', 'worker', 'agent', 'human']
+  COMMENT 'rule = mechanische Regel, worker = Begründung des Bearbeiters, ohne Markierung übernommen, agent = Durchsicht durch einen Agenten, human = Durchsicht durch einen Menschen';
 DEFINE FIELD IF NOT EXISTS reason       ON decision TYPE string;
-DEFINE FIELD IF NOT EXISTS agent_reason ON decision TYPE option<string> COMMENT 'Begründung des Bearbeiters, wenn jemand anderes entschieden hat';
+DEFINE FIELD IF NOT EXISTS agent_reason ON decision TYPE option<string> COMMENT 'Begründung des Bearbeiters, wenn jemand anderes entschieden hat (by agent oder human)';
 DEFINE FIELD IF NOT EXISTS flags        ON decision TYPE array<string> DEFAULT [] COMMENT 'Warum die Änderung durchgesehen werden musste';
 DEFINE FIELD IF NOT EXISTS decided_at   ON decision TYPE datetime;
 DEFINE INDEX IF NOT EXISTS decision_person ON decision FIELDS person;

@@ -210,7 +210,7 @@ pub async fn files(store: &Store) -> Result<Vec<Entry>, String> {
         if rows.is_empty() && matches!(table, "round" | "decision") {
             continue;
         }
-        rows.sort_by_key(|a| id_str(a));
+        rows.sort_by_key(id_str);
         let mut text = String::new();
         for r in &rows {
             let Value::Object(o) = r else { continue };

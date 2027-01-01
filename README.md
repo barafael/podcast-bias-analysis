@@ -91,21 +91,28 @@ den gespeicherten Belegen, alte Werte verborgen) oder `text` (nur Sprache). Jede
 cargo xtask round new research r12 --goal "Neue Gäste von Alles gesagt? einordnen" \
     --select "SELECT VALUE record::id(id) FROM person WHERE fn::current_standing(id) = NONE AND count(->appeared_in) > 0"
 cargo xtask round batches r12            # Pakete für die Bearbeiter (Subagenten)
-cargo xtask round prompt r12 1           # der vollständige Auftrag für Paket 1
+cargo xtask round prompt r12 1           # der vollständige Auftrag für Paket 1 (--write: alle als Dateien)
 cargo xtask round check r12              # Ergebnisse vollständig und gültig?
 cargo xtask round review r12             # Änderungen sortieren: übernommen oder markiert (review.md)
-cargo xtask round decide r12 ID --accept|--reject|--edit WERT --reason "…"
+cargo xtask round decide r12 ID --accept|--reject|--edit WERT --reason "…"   # ID auch als Muster: 'merz.*', '*.sources'
+cargo xtask round compare r12            # alt gegen neu je Person und Achse, für schon eingeordnete Personen
 cargo xtask round build r12              # neue Einordnungen aus Stand, Regeln, Ergebnissen und Entscheidungen
 cargo xtask round apply r12              # einspielen, Runde und Entscheidungen speichern, exportieren
 cargo xtask publish
 ```
+
+Seltener: `round new … --extra DATEI` (zusätzliche Anleitung nur für diese Runde, z. B. zur Gründlichkeit),
+`round rebase r12` (hat eine andere Runde dieselben Personen inzwischen eingespielt, verweigert `apply`; `rebase`
+nimmt den neuen Stand als Grundlage, frühere Entscheidungen zu diesen Personen verfallen), `round drop r12 --reason
+"…"` (Runde schließen, ohne einzuspielen).
 
 - Die Bearbeiter schreiben zu jeder Änderung `changes` (was und warum) und `unsure` (wo sie abwägen mussten).
 - Eine Änderung ohne Markierung wird mit der Begründung des Bearbeiters übernommen. Markiert werden unter anderem:
   Unsicherheit, fehlende Begründung, verlorene Zahlen, stark gekürzte Texte, entfallene Werte, Änderungen um 0,5 und mehr,
   Vorzeichenwechsel, entfallene Quellen. Markierte Änderungen brauchen eine Entscheidung mit Grund.
 - Mechanisches erledigen Regeln vor den Bearbeitern (`cargo xtask rules`), z. B. `axis-names`; sie erscheinen als
-  Entscheidungen `by: rule`.
+  Entscheidungen `by: rule`. Ohne Markierung übernommene Änderungen stehen als `by: worker`, Durchsichten als
+  `agent` oder `human`.
 - Die Anleitung je Art von Runde steht in `workspace.toml` (`[methods]`) und wird beim Anlegen in die Runde kopiert.
 - Format einer Einordnung: wie in [`INSTRUCTIONS_R10.md`](archive/research/INSTRUCTIONS_R10.md), Abschnitt „Ausgabe“.
   `null` heißt „nicht belegbar“, `0.0` „belegt in der Mitte“; fehlt `ip` oder `ur`, bleibt der bisherige Wert.

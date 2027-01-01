@@ -15,8 +15,9 @@ fragen nie nach und lassen sich gefahrlos wiederholen; was schreibt, prüft vorh
 
 ## Arbeitsweise
 
-- **Bearbeiter sind Subagenten.** Für jedes Paket den Text von `cargo xtask round prompt NAME N` unverändert als Auftrag
-  übergeben, ein Subagent je Paket, parallel. Der Auftrag ist vollständig: Dateien, Format, Regeln, Anleitung. Die
+- **Bearbeiter sind Subagenten.** `cargo xtask round prompt NAME --write` schreibt je Paket eine Auftragsdatei und
+  nennt den kurzen Auftrag, der auf sie verweist; ein Subagent je Paket, parallel (tiefe Webrecherche: nicht mehr als
+  etwa sechs zugleich, sonst greift das Nutzungslimit mitten in der Arbeit). Der Auftrag ist vollständig: Dateien, Format, Regeln, Anleitung. Die
   Bearbeiter sehen nur ihr Paket, nicht das Repository oder die Datenbank.
 - **Inhaltliches gehört in die Dateien, nicht in den Chat.** Was ein Bearbeiter abwägt, steht in `changes` und `unsure`
   seiner Ergebnisse; was du entscheidest, steht mit `--reason` in `decisions.jsonl`.

@@ -90,11 +90,17 @@ impl Workspace {
     }
 }
 
-struct Files(PathBuf);
+/// The export's files, except that the schema is the workspace's: a changed schema applies from the
+/// first command on (and data that no longer fits it fails to load, which is what we want to know).
+struct Files(PathBuf, PathBuf);
 
 impl Source for Files {
     async fn text(&self, path: &str) -> Result<String, String> {
-        let p = self.0.join(path);
+        let p = if path == "schema.surql" {
+            self.1.clone()
+        } else {
+            self.0.join(path)
+        };
         tokio::fs::read_to_string(&p)
             .await
             .map_err(|e| format!("{}: {e}", p.display()))
@@ -117,7 +123,7 @@ impl Store {
             .map_err(|e| format!("{}: {e}", ws.schema().display()))?;
         let data = ws.data();
         if data.join("manifest.json").exists() {
-            db.load(&Files(data), |_| {})
+            db.load(&Files(data, ws.schema()), |_| {})
                 .await
                 .map_err(|e| format!("Export laden: {e}"))?;
         }
@@ -166,11 +172,28 @@ impl Store {
         if stmts.is_empty() {
             return Ok(());
         }
-        self.exec(&format!(
-            "BEGIN TRANSACTION;\n{}\nCOMMIT TRANSACTION;",
-            stmts.join("\n")
-        ))
-        .await
+        let r = self
+            .exec(&format!(
+                "BEGIN TRANSACTION;\n{}\nCOMMIT TRANSACTION;",
+                stmts.join("\n")
+            ))
+            .await;
+        if r.is_ok() {
+            return r;
+        }
+        // The transaction only says that it failed. Find the statement: run them one by one on this
+        // store, which the caller drops on error, so nothing of it reaches the export.
+        for (i, st) in stmts.iter().enumerate() {
+            if let Err(e) = self.exec(st).await {
+                let short: String = st.chars().take(300).collect();
+                return Err(format!(
+                    "Anweisung {} von {} schlägt fehl: {e}\n  {short}",
+                    i + 1,
+                    stmts.len()
+                ));
+            }
+        }
+        r
     }
 
     /// Write the export. Returns its version and the records per table.
