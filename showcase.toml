@@ -1,0 +1,3 @@
+tagline = "A map of the political positions of German podcast guests"
+blurb = "Explore guests of three German podcasts on political axes, with reasoning and sources, and edit the queries in a notebook. Built with Leptos and SurrealDB running as WebAssembly in the browser."
+tags = ["data", "visualization"]
