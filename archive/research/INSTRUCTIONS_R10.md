@@ -115,6 +115,8 @@ Eine Zeile je Person (UTF-8), in der Reihenfolge der Eingabe, nach jeder Person 
 - Jede belegte Taube–Falke-Frage ist eine Position mit `topic` `nato_bundeswehr`, `axis` `hd` und ihrem `item`; andere
   Positionen haben kein `item`.
 - Jede `source` einer Position steht auch in `sources`, ohne Dopplungen.
+- Eine Position mit `axis` braucht einen `value`. Eine Position, die nur den Zusammenhang belegt (keinem Wert
+  zugeordnet), hat `axis` und `value` `null`; „gesucht, nichts gefunden“ gehört in `evidence`, nicht in `stances`.
 - Erlaubte `topic`-Werte: `ukraine_russland`, `usa_trump`, `nato_bundeswehr`, `israel_nahost`, `china`,
   `eu_integration`, `migration`, `innere_sicherheit`, `buergerrechte`, `sozialstaat`, `steuern_finanzen`,
   `wirtschaft_markt`, `klima_energie`, `gesellschaft_identitaet`, `afd_brandmauer`, `sonstiges`.
