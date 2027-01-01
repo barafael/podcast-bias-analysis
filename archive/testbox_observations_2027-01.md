@@ -162,3 +162,23 @@ Legende: **behoben** = gleich im Code geändert, **Idee** = naheliegende nächst
 4. `unsure` mit Stufe (Rundung vs. fehlender Beleg), damit Tiefenrecherche nicht 200 Markierungen erzeugt.
 5. Alte Quellen in die Forschungsansicht (ohne Werte), damit Neurecherche Belege ergänzt statt ersetzt.
 6. `review --json` mit der Liste der Änderungen; Sammelansicht gleicher Begründungen.
+
+## Umsetzung der Vorschläge (Januar 2027)
+
+- **Feeds** aller vier Podcasts mit Herkunft (`podcast.feeds`: url, found_via, checked_at); alle guids der Daten
+  im jeweiligen Feed gefunden. {ungeskriptet} hat guids in CDATA, xtask liest sie richtig.
+- **Blind r17** (Wiederholung von r15, Ansicht nur Identität, Quellen, Positionen ohne Achse/Wert): mittlere
+  Abweichung 0,06–0,23 je Achse (r15 mit Leck: 0,02–0,30), r = 0,97–1,00. Misst die Streuung des Urteils aus
+  denselben Positionen, nicht die der Recherche; dafür ist r12 (Neurecherche, 0,06–0,27) die bessere Zahl.
+  Die früheren Blind-Audits (Kernachsen r10, Ukraine/Israel Dez. 2026) waren sauber: eigene Webrecherche,
+  Eingabe nur Name, Beschreibung, Folgen; ihre „bisher …“-Vermerke entstanden erst danach.
+- **Felder r18** (Wiederholung von r13 mit `--fields identity,affiliation`): 10 Änderungen statt 56, keine
+  Werte, Belege oder Quellen angetastet. Der Bearbeiter wollte Quellen angeben und durfte nicht; jetzt ergänzt eine
+  feldbeschränkte Forschungsrunde `sources` (Vereinigung, nichts entfällt). **Hinweis** Zweifel an unveränderten
+  Feldern erzeugen Markierungen („unverändert; bestätigt …“); das ist eher Protokoll als Frage.
+- **Zweifel mit Stufe**: Schätzung an einer Kopie von r12 (Stufe per Muster nachgetragen): nur 26 von 212 Zweifeln
+  sind Abwägungen zwischen belegten Werten; die meisten betreffen wirklich Belege (Seite nicht geöffnet, nur
+  indirekt, nur Wikipedia). Die Stufe nimmt also wenig Lärm weg, macht die verbleibenden Markierungen aber sicher
+  relevant. Wirkung erst, wenn Bearbeiter `level` selbst setzen.
+- **Unvollständige Zeilen, Mindestquellen**: offline getestet (`complete: false` zählt als offen mit Grund,
+  `--min-sources` warnt).

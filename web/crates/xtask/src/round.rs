@@ -52,6 +52,7 @@ impl Kind {
     pub fn fields(self) -> &'static [&'static str] {
         match self {
             Kind::Text => &["evidence", "note"],
+            // No note: the agent does not see it (it holds the history), so it stays as it was.
             Kind::Rescore => &[
                 "ki",
                 "la",
@@ -60,7 +61,6 @@ impl Kind {
                 "ur",
                 "confidence",
                 "evidence",
-                "note",
                 "stances",
             ],
             Kind::Research => &[
@@ -115,6 +115,12 @@ pub struct Config {
     /// Where instructions.md came from.
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub method: Option<String>,
+    /// `round check` warns about results with fewer sources.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub min_sources: Option<usize>,
+    /// Only these of the kind's fields may change (empty: all of them).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub fields: Vec<String>,
 }
 
 fn yes() -> bool {
@@ -127,6 +133,32 @@ pub struct Round {
 }
 
 impl Round {
+    /// The fields this round may change: the kind's, or the subset named at `round new --fields`.
+    pub fn fields(&self) -> Vec<&'static str> {
+        let all = self.cfg.kind.fields();
+        if self.cfg.fields.is_empty() {
+            all.to_vec()
+        } else {
+            let mut f: Vec<&str> = all
+                .iter()
+                .copied()
+                .filter(|f| self.cfg.fields.iter().any(|g| g == f))
+                .collect();
+            if self.adds_sources() {
+                f.push("sources");
+            }
+            f
+        }
+    }
+
+    /// A research round limited to some fields still needs sources for them: they are added to the
+    /// record's sources, never replace them (the stances refer to the old ones).
+    pub fn adds_sources(&self) -> bool {
+        self.cfg.kind == Kind::Research
+            && !self.cfg.fields.is_empty()
+            && !self.cfg.fields.iter().any(|f| f == "sources")
+    }
+
     pub fn open(ws: &Workspace, name: &str) -> Result<Round, String> {
         let dir = ws.rounds().join(name);
         let p = dir.join("round.toml");
@@ -202,6 +234,8 @@ pub struct NewArgs {
     pub date: Option<String>,
     pub method: Option<PathBuf>,
     pub extra: Option<PathBuf>,
+    pub fields: Vec<String>,
+    pub min_sources: Option<usize>,
 }
 
 pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
@@ -301,6 +335,17 @@ pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
         Some(p) => std::fs::read_to_string(p).map_err(|e| format!("{}: {e}", p.display()))?,
         None => String::new(),
     };
+    if let Some(f) = a
+        .fields
+        .iter()
+        .find(|f| !a.kind.fields().contains(&f.as_str()))
+    {
+        return Err(format!(
+            "--fields: {f} gibt es in einer {}-Runde nicht; möglich: {}",
+            a.kind.as_str(),
+            a.kind.fields().join(", ")
+        ));
+    }
     let cfg = Config {
         name: a.name.clone(),
         kind: a.kind,
@@ -312,6 +357,8 @@ pub async fn new(ws: &Workspace, a: NewArgs) -> Result<Report, String> {
         seed: seed_of(&a.name),
         auto_accept: true,
         method: method_path.as_ref().map(|p| ws.show(p)),
+        fields: a.fields.clone(),
+        min_sources: a.min_sources,
     };
     std::fs::create_dir_all(dir.join("batches")).map_err(|e| e.to_string())?;
     std::fs::create_dir_all(dir.join("results")).map_err(|e| e.to_string())?;
@@ -374,8 +421,9 @@ fn default_method(kind: Kind) -> &'static str {
              Ziel oben etwas anderes verlangt.\n"
         }
         Kind::Rescore => {
-            "Ordne jede Person nur aus den mitgegebenen Belegen neu ein. Keine Websuche, kein eigenes Wissen über die \
-             Personen. Die bisherigen Werte sind entfernt; schätze nicht, wie sie lauteten.\n"
+            "Ordne jede Person nur aus den mitgegebenen Positionen (mit Datum und Quelle) neu ein. Keine Websuche, \
+             kein eigenes Wissen über die Personen. Bisherige Werte und Begründungen sind entfernt; schätze nicht, wie \
+             sie lauteten. Schreibe `evidence` neu aus den Positionen; `note` gibst du nicht zurück.\n"
         }
         Kind::Research => {
             "Recherchiere jede Person im Web und ordne sie ein. Nur Belege mit Quelle.\n"
@@ -394,15 +442,10 @@ fn view(kind: Kind, r: &Value, appearances: &[String]) -> Value {
             o.insert("evidence".into(), r["evidence"].clone());
             o.insert("note".into(), r["note"].clone());
         }
+        // Blind: evidence and note name the old values („bisher +1,5“, „links vom Grünen-Wert“),
+        // so the agent sees only the facts: who, and the positions with their sources.
         Kind::Rescore => {
-            for k in [
-                "identity",
-                "affiliation",
-                "evidence",
-                "note",
-                "verified",
-                "sources",
-            ] {
+            for k in ["identity", "affiliation", "verified", "sources"] {
                 o.insert(k.into(), r[k].clone());
             }
             let st: Vec<Value> = r["stances"]
@@ -424,6 +467,10 @@ fn view(kind: Kind, r: &Value, appearances: &[String]) -> Value {
             o.insert("identity".into(), r["identity"].clone());
             o.insert("affiliation".into(), r["affiliation"].clone());
             o.insert("appearances".into(), json!(appearances));
+            // Only the addresses: what they say and what was concluded stays hidden.
+            if let Some(src) = r["sources"].as_array().filter(|a| !a.is_empty()) {
+                o.insert("known_sources".into(), Value::Array(src.clone()));
+            }
         }
     }
     Value::Object(o)
@@ -491,10 +538,9 @@ pub async fn batches(ws: &Workspace, name: &str, force: bool) -> Result<Report, 
 
 // ------------------------------------------------------------------ prompt
 
-fn result_shape(kind: Kind) -> String {
-    let fields = kind.fields();
+fn result_shape(kind: Kind, fields: &[&str], limited: bool, adds_sources: bool) -> String {
     let example = match kind {
-        Kind::Text => {
+        Kind::Text if !limited => {
             r#"{"name": "…", "evidence": "…", "note": "…", "changes": [...], "unsure": [...]}"#
                 .to_string()
         }
@@ -507,8 +553,26 @@ fn result_shape(kind: Kind) -> String {
                 .join(", ")
         ),
     };
-    let optional = kind.optional();
+    let optional: Vec<&str> = kind
+        .optional()
+        .iter()
+        .copied()
+        .filter(|f| fields.contains(f))
+        .collect();
     let mut s = format!("Jede Zeile ist ein JSON-Objekt:\n\n    {example}\n\n");
+    if limited {
+        s.push_str(&format!(
+            "- **Diese Runde ändert nur {}.** Gib keine anderen Felder zurück, auch wenn dir dort etwas auffällt; \
+             schreib es dann in `unsure`.\n",
+            fields.iter().filter(|f| **f != "sources" || !adds_sources).map(|f| format!("`{f}`")).collect::<Vec<_>>().join(", ")
+        ));
+        if adds_sources {
+            s.push_str(
+                "- `sources`: die Quellen für deine Änderungen (Liste von URLs). Sie werden zu den bisherigen \
+                 ergänzt; keine entfällt.\n",
+            );
+        }
+    }
     s.push_str(&format!(
         "- Pflichtfelder: `name` (genau wie in der Eingabe), {}.\n",
         fields
@@ -528,8 +592,11 @@ fn result_shape(kind: Kind) -> String {
         "- `changes`: für jedes Feld, das du gegenüber der Eingabe änderst oder neu setzt, mindestens ein Eintrag \
          `{\"field\": \"…\", \"what\": \"was sich ändert\", \"why\": \"warum\"}`. Eine Änderung ohne Begründung wird \
          nicht übernommen.\n\
-         - `unsure`: jede Stelle, an der du unsicher warst oder abwägen musstest, als `{\"field\": \"…\", \"why\": \"…\"}`. \
-         Lieber einmal zu viel: diese Stellen sieht sich ein Mensch an. Leer: `[]`.\n",
+         - `unsure`: jede Stelle, an der du unsicher warst oder abwägen musstest, als \
+         `{\"field\": \"…\", \"level\": \"…\", \"why\": \"…\"}`. `level`: `rounding`, wenn du zwischen Werten abgewogen hast, \
+         die beide belegt sind (z. B. −1,0 oder −1,5); `evidence`, wenn ein Beleg fehlt, schwach oder nur aus einer \
+         parteiischen Quelle ist, oder eine Seite sich nicht öffnen ließ. `evidence`-Stellen sieht sich ein Mensch an, \
+         `rounding`-Stellen stehen bei der Begründung. Lieber einmal zu viel. Leer: `[]`.\n",
     );
     s
 }
@@ -548,7 +615,10 @@ pub fn prompt(ws: &Workspace, name: &str, n: usize) -> Result<Report, String> {
         std::fs::read_to_string(round.path("instructions.md")).map_err(|e| e.to_string())?;
     let kind = round.cfg.kind;
     let access = if kind.web() {
-        "Websuche ist erlaubt und nötig. Jeder Wert braucht eine Quelle, die du selbst geöffnet hast."
+        "Websuche ist erlaubt und nötig. Jeder Wert braucht eine Quelle, die du selbst geöffnet hast. \
+         `known_sources` in der Eingabe sind Quellen einer früheren Recherche (nur die Adressen): öffne sie, wo sie \
+         helfen, übernimm in `sources`, was noch trägt, und ergänze eigene. Lässt du eine weg, nenne in `changes` \
+         (field `sources`) den Grund, z. B. nicht mehr erreichbar oder überholt."
     } else {
         "Keine Websuche, kein eigenes Wissen über die Personen: nur, was in der Eingabe steht."
     };
@@ -560,17 +630,32 @@ pub fn prompt(ws: &Workspace, name: &str, n: usize) -> Result<Report, String> {
          - Ausgabe: `{output}` (JSONL, eine Zeile je Person, in der Reihenfolge der Eingabe)\n\n\
          Lies nur die Eingabe und schreibe nur die Ausgabe: kein Zugriff auf andere Dateien, das Repository, die \
          Datenbank oder die Website. {access}\n\n\
-         Schreibe nach jeder Person ihre Zeile (anhängen). Hat die Ausgabe schon Zeilen, mach mit der ersten Person \
-         weiter, die fehlt. Prüfe am Ende mit python3, dass jede Zeile gültiges JSON ist und jede Person der Eingabe \
+         Schreibe nach jeder Person ihre Zeile (anhängen). Musst du eine Person abbrechen (Nutzungslimit, Quellen \
+         nicht erreichbar, zu wenig Zeit), schreib ihre Zeile trotzdem, mit `\"complete\": false` und einem Eintrag \
+         in `unsure` mit `\"field\": \"*\"`, der sagt, was fehlt. Hat die Ausgabe schon Zeilen, arbeite zuerst die \
+         Zeilen mit `\"complete\": false` fertig (ersetze sie, ohne das Feld), dann mach mit der ersten Person weiter, \
+         die fehlt.{min} Prüfe am Ende mit python3, dass jede Zeile gültiges JSON ist und jede Person der Eingabe \
          genau einmal vorkommt. Melde zum Schluss nur, wie viele Personen du bearbeitet hast; alles Inhaltliche gehört \
          in `changes` und `unsure`, nicht in deine Antwort.\n\n\
          ## Ausgabe\n\n{shape}\n\
          ---\n\n{instructions}",
         kind = kind.as_str(),
+        min = round
+            .cfg
+            .min_sources
+            .map(|m| format!(
+                " Jede Person braucht mindestens {m} Quellen, die du selbst geöffnet hast."
+            ))
+            .unwrap_or_default(),
         goal = round.cfg.goal,
         input = batch.display(),
         output = round.result_path(n).display(),
-        shape = result_shape(kind),
+        shape = result_shape(
+            kind,
+            &round.fields(),
+            !round.cfg.fields.is_empty(),
+            round.adds_sources()
+        ),
     );
     Ok(Report::new(
         text.clone(),
@@ -584,8 +669,12 @@ struct Checked {
     /// key → result record, as the agent wrote it.
     results: BTreeMap<String, Value>,
     errors: Vec<String>,
-    /// batch number → (people in batch, lines in result)
+    /// batch number → (people in batch, finished lines in result)
     batches: Vec<(usize, usize, usize)>,
+    /// Lines the agent marked `complete: false`: still open, redone when the agent resumes.
+    incomplete: Vec<String>,
+    /// Worth a look, but no error (e.g. fewer sources than the round asks for).
+    warnings: Vec<String>,
 }
 
 fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
@@ -602,6 +691,8 @@ fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
     let mut results = BTreeMap::new();
     let mut errors = vec![];
     let mut batches = vec![];
+    let mut incomplete = vec![];
+    let mut warnings = vec![];
     for (i, b) in round.batch_files("batches").iter().enumerate() {
         let n = i + 1;
         let want: Vec<String> = read_jsonl(b)?
@@ -621,7 +712,7 @@ fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
         } else {
             vec![]
         };
-        batches.push((n, want.len(), got.len()));
+        let mut finished = 0;
         let mut seen = BTreeSet::new();
         for (j, r) in got.iter().enumerate() {
             let who = r["name"].as_str().unwrap_or("?");
@@ -634,9 +725,45 @@ fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
                 errors.push(format!("{at}: doppelt"));
                 continue;
             }
-            for f in kind.fields() {
-                if !kind.optional().contains(f) && r.get(*f).is_none() {
+            if r.get("complete") == Some(&Value::Bool(false)) {
+                let why: Vec<&str> = r["unsure"]
+                    .as_array()
+                    .into_iter()
+                    .flatten()
+                    .filter(|u| u["field"].as_str() == Some("*"))
+                    .filter_map(|u| u["why"].as_str())
+                    .collect();
+                incomplete.push(format!(
+                    "Paket {n}: {who} unvollständig{}",
+                    if why.is_empty() {
+                        String::new()
+                    } else {
+                        format!(": {}", why.join(" "))
+                    }
+                ));
+                continue;
+            }
+            finished += 1;
+            if let Some(min) = round.cfg.min_sources {
+                let got = r["sources"].as_array().map_or(0, Vec::len);
+                if got < min {
+                    warnings.push(format!("{at}: {got} Quellen, verlangt sind {min}"));
+                }
+            }
+            let fields = round.fields();
+            for f in &fields {
+                let optional =
+                    kind.optional().contains(f) || (*f == "sources" && round.adds_sources());
+                if !optional && r.get(*f).is_none() {
                     errors.push(format!("{at}: Feld {f} fehlt"));
+                }
+            }
+            for f in kind.fields() {
+                if !fields.contains(f) && r.get(*f).is_some() {
+                    errors.push(format!(
+                        "{at}: Feld {f} gehört nicht zu dieser Runde (nur {}); weglassen",
+                        fields.join(", ")
+                    ));
                 }
             }
             for f in ["changes", "unsure"] {
@@ -677,10 +804,13 @@ fn check_results(round: &Round, base: &[Value]) -> Result<Checked, String> {
                 }
             }
         }
+        batches.push((n, want.len(), finished));
     }
     Ok(Checked {
         results,
         errors,
+        incomplete,
+        warnings,
         batches,
     })
 }
@@ -716,15 +846,21 @@ pub fn check(ws: &Workspace, name: &str) -> Result<Report, String> {
                 .join(", ")
         ));
     }
+    for e in &c.incomplete {
+        text.push_str(&format!("\n  … {e}"));
+    }
     for e in c.errors.iter().take(60) {
         text.push_str(&format!("\n  X {e}"));
+    }
+    for w in &c.warnings {
+        text.push_str(&format!("\n  ! {w}"));
     }
     if c.errors.is_empty() && missing.is_empty() {
         text.push_str(&format!("\nWeiter: cargo xtask round review {name}"));
     }
     Ok(Report::new(
         text,
-        json!({"complete": done, "batches": c.batches.len(), "people": c.results.len(), "missing": missing, "errors": c.errors}),
+        json!({"complete": done, "batches": c.batches.len(), "people": c.results.len(), "missing": missing, "incomplete": c.incomplete, "errors": c.errors, "warnings": c.warnings}),
     ))
 }
 
@@ -741,7 +877,10 @@ pub struct Item {
     /// What the agent said about this field.
     pub what: Vec<String>,
     pub why: Vec<String>,
+    /// Doubts about the evidence (`level: evidence`, or no level): these flag the change.
     pub unsure: Vec<String>,
+    /// Choices within a supported range (`level: rounding`): shown and kept with the reason, no flag.
+    pub weighed: Vec<String>,
     /// Why this item needs a decision; empty = accepted with the agent's reason.
     pub flags: Vec<String>,
 }
@@ -753,12 +892,21 @@ fn prepared(round: &Round, base: &Value) -> Result<(Value, Vec<(String, &'static
 }
 
 /// The agent's record merged onto the prepared base: only the kind's fields change.
-fn merged(kind: Kind, prep: &Value, result: &Value) -> Value {
+fn merged(fields: &[&str], add_sources: bool, prep: &Value, result: &Value) -> Value {
     let mut out = prep.clone();
-    for f in kind.fields() {
+    for f in fields {
         if let Some(v) = result.get(*f) {
             out[*f] = v.clone();
         }
+    }
+    if add_sources {
+        let mut src: Vec<Value> = prep["sources"].as_array().cloned().unwrap_or_default();
+        for s in result["sources"].as_array().into_iter().flatten() {
+            if !src.contains(s) {
+                src.push(s.clone());
+            }
+        }
+        out["sources"] = Value::Array(src);
     }
     normalize_keep(&out)
 }
@@ -854,7 +1002,7 @@ fn review_data(round: &Round) -> Result<Review, String> {
             missing += 1;
             continue;
         };
-        let m = merged(kind, &prep, res);
+        let m = merged(&round.fields(), round.adds_sources(), &prep, res);
         let notes = |list: &str, field: &str, part: &str| -> Vec<String> {
             res[list]
                 .as_array()
@@ -864,9 +1012,23 @@ fn review_data(round: &Round) -> Result<Review, String> {
                 .filter_map(|c| c[part].as_str().map(String::from))
                 .collect()
         };
-        for f in kind.fields() {
+        // `unsure` split by level: rounding is a choice within a supported range, everything else
+        // (evidence, or no level) a doubt about the evidence.
+        let doubts = |field: &str, rounding: bool| -> Vec<String> {
+            res["unsure"]
+                .as_array()
+                .into_iter()
+                .flatten()
+                .filter(|c| c["field"].as_str() == Some(field))
+                .filter(|c| (c["level"].as_str() == Some("rounding")) == rounding)
+                .filter_map(|c| c["why"].as_str().map(String::from))
+                .collect()
+        };
+        let fields = round.fields();
+        for f in &fields {
             let (before, after) = (&prep[*f], &m[*f]);
-            let unsure = notes("unsure", f, "why");
+            let unsure = doubts(f, false);
+            let weighed = doubts(f, true);
             if before == after && unsure.is_empty() {
                 continue;
             }
@@ -883,6 +1045,10 @@ fn review_data(round: &Round) -> Result<Review, String> {
             if before != after && why.is_empty() && !self_explaining {
                 fl.push("Änderung ohne Begründung".into());
             }
+            // Dropped sources are a question; a reason for dropping them is the answer.
+            if *f == "sources" && !why.is_empty() {
+                fl.retain(|x| !x.ends_with("Quelle(n) entfallen"));
+            }
             if !unsure.is_empty() {
                 fl.push("Bearbeiter unsicher".into());
             }
@@ -890,7 +1056,7 @@ fn review_data(round: &Round) -> Result<Review, String> {
                 fl.push("Stand hat sich während der Runde geändert".into());
             }
             if let Some(errs) = Some(record::validate(&strip_private(&m))).filter(|e| !e.is_empty())
-                && f == &kind.fields()[0]
+                && f == &fields[0]
             {
                 fl.push(format!("Datensatz ungültig: {}", errs.join("; ")));
             }
@@ -904,6 +1070,7 @@ fn review_data(round: &Round) -> Result<Review, String> {
                 what: notes("changes", f, "what"),
                 why,
                 unsure,
+                weighed,
                 flags: fl,
             });
         }
@@ -924,6 +1091,7 @@ fn review_data(round: &Round) -> Result<Review, String> {
                 what: vec![],
                 why: vec![],
                 unsure: vec![],
+                weighed: vec![],
                 flags: vec![format!("Datensatz ungültig: {}", errs.join("; "))],
             });
         }
@@ -1038,6 +1206,7 @@ pub fn review(ws: &Workspace, name: &str) -> Result<Report, String> {
             ("Änderung", &i.what),
             ("Begründung", &i.why),
             ("Unsicher", &i.unsure),
+            ("Abgewogen", &i.weighed),
         ] {
             for x in list {
                 md.push_str(&format!("- {label}: {x}\n"));
@@ -1079,7 +1248,7 @@ pub fn review(ws: &Workspace, name: &str) -> Result<Report, String> {
     });
     Ok(Report::new(
         text,
-        json!({"items": r.items.len(), "flagged": flagged.len(), "pending": pending.iter().map(|i| &i.id).collect::<Vec<_>>(), "flags": counts, "file": path}),
+        json!({"items": r.items.len(), "flagged": flagged.len(), "pending": pending.iter().map(|i| &i.id).collect::<Vec<_>>(), "flags": counts, "file": path, "changes": r.items}),
     ))
 }
 
@@ -1272,15 +1441,17 @@ fn build_data(round: &Round) -> Result<Built, String> {
                 d["reason"].as_str().unwrap_or("").to_string(),
             ),
             None if i.before == i.after => continue,
-            None => (
-                "accept".into(),
-                "worker".into(),
-                if i.why.is_empty() {
+            None => ("accept".into(), "worker".into(), {
+                let mut r = if i.why.is_empty() {
                     "Beleg der neuen Einordnung, mit ihren Werten übernommen".to_string()
                 } else {
                     i.why.join(" ")
-                },
-            ),
+                };
+                if !i.weighed.is_empty() {
+                    r.push_str(&format!(" Abgewogen: {}", i.weighed.join(" ")));
+                }
+                r
+            }),
         };
         match action.as_str() {
             "accept" => rec[&i.field] = i.after.clone(),
@@ -1824,4 +1995,58 @@ pub fn drop_round(ws: &Workspace, name: &str, reason: &str) -> Result<Report, St
         ),
         json!({"dropped": d}),
     ))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn rescore_view_is_blind() {
+        let r = json!({
+            "name": "A B", "identity": "x", "affiliation": "y", "verified": "2026-12", "sources": ["https://s"],
+            "ki": -1.0, "la": 0.5, "hd": 1.2, "confidence": "hoch",
+            "evidence": "leicht links vom Grünen-Wert, bisher +1,5", "note": "Blind-Audit: bisher −1,0",
+            "stances": [{"topic": "sozialstaat", "axis": "ki", "value": -1.0, "position": "p", "source": "https://s"},
+                        {"topic": "nato_bundeswehr", "axis": "hd", "item": "service", "value": 1.0, "position": "q"}]
+        });
+        let v = view(Kind::Rescore, &r, &[]);
+        let text = v.to_string();
+        for leak in [
+            "evidence",
+            "note",
+            "bisher",
+            "Grünen-Wert",
+            "confidence",
+            "\"ki\"",
+            "-1.0",
+            "1.2",
+        ] {
+            assert!(!text.contains(leak), "{leak} in {text}");
+        }
+        assert_eq!(v["stances"][1]["item"], "service");
+        assert!(v["stances"][0]["axis"].is_null() && v["stances"][0]["value"].is_null());
+    }
+}
+
+#[cfg(test)]
+mod tests_research {
+    use super::*;
+
+    #[test]
+    fn research_view_has_sources_not_conclusions() {
+        let r = json!({"name": "A", "identity": "x", "affiliation": "y", "sources": ["https://s"],
+            "ki": 0.5, "evidence": "bisher +0,5", "stances": [{"position": "p", "value": 0.5}]});
+        let v = view(Kind::Research, &r, &["Folge".into()]);
+        assert_eq!(v["known_sources"], json!(["https://s"]));
+        let t = v.to_string();
+        for leak in ["evidence", "bisher", "stances", "\"ki\""] {
+            assert!(!t.contains(leak), "{leak}");
+        }
+        assert!(
+            view(Kind::Research, &json!({"name": "B", "sources": []}), &[])
+                .get("known_sources")
+                .is_none()
+        );
+    }
 }

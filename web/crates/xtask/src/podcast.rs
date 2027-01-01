@@ -206,7 +206,10 @@ async fn add(
     p.insert("position".into(), json!(position));
     p.insert("feed_url".into(), json!(feed));
     if let Some(f) = &feed {
-        p.insert("feeds".into(), json!([{"url": f, "found_via": found_via.as_deref().unwrap_or("").trim()}]));
+        p.insert(
+            "feeds".into(),
+            json!([{"url": f, "found_via": found_via.as_deref().unwrap_or("").trim()}]),
+        );
     }
     p.insert("description".into(), json!(description));
     let mut stmts = vec![create("podcast", &p)];
@@ -497,11 +500,18 @@ async fn fetch(
     // A fetch from the web marks the feed as checked today (and adds it to the list if it is new).
     if !dry_run && let Some(u) = &used {
         let mut feeds: Vec<Value> = pod["feeds"].as_array().cloned().unwrap_or_default();
-        match feeds.iter_mut().find(|f| f["url"].as_str() == Some(u.as_str())) {
+        match feeds
+            .iter_mut()
+            .find(|f| f["url"].as_str() == Some(u.as_str()))
+        {
             Some(f) => f["checked_at"] = json!(today()),
-            None => feeds.push(json!({"url": u, "found_via": "podcast fetch --url", "checked_at": today()})),
+            None => feeds
+                .push(json!({"url": u, "found_via": "podcast fetch --url", "checked_at": today()})),
         }
-        stmts.push(format!("UPDATE podcast:`{key}` SET feeds = {};", py_json(&json!(feeds))));
+        stmts.push(format!(
+            "UPDATE podcast:`{key}` SET feeds = {};",
+            py_json(&json!(feeds))
+        ));
     }
     if dry_run || stmts.is_empty() {
         return Ok(Report::new(
@@ -1081,9 +1091,13 @@ async fn set_feed(ws: &Workspace, key: &str, url: &str, found_via: &str) -> Resu
         return Err("--found-via: wie wurde der Feed gefunden?".into());
     }
     let store = Store::open(ws).await?;
-    let pod = store.select(&format!("SELECT * FROM podcast:`{key}`;")).await?;
+    let pod = store
+        .select(&format!("SELECT * FROM podcast:`{key}`;"))
+        .await?;
     let Some(pod) = pod.first() else {
-        return Err(format!("Podcast {key} gibt es nicht (cargo xtask podcast add)"));
+        return Err(format!(
+            "Podcast {key} gibt es nicht (cargo xtask podcast add)"
+        ));
     };
     let mut feeds: Vec<Value> = pod["feeds"].as_array().cloned().unwrap_or_default();
     match feeds.iter_mut().find(|f| f["url"].as_str() == Some(url)) {
@@ -1103,7 +1117,9 @@ async fn set_feed(ws: &Workspace, key: &str, url: &str, found_via: &str) -> Resu
         &json!({"at": now(), "event": "feed", "data": {"url": url, "found_via": found_via}}),
     )?;
     Ok(Report::new(
-        format!("Feed für {key}: {url} ({found_via}). Export {version}.\nWeiter: cargo xtask podcast fetch {key} --dry-run"),
+        format!(
+            "Feed für {key}: {url} ({found_via}). Export {version}.\nWeiter: cargo xtask podcast fetch {key} --dry-run"
+        ),
         json!({"podcast": key, "feed_url": url, "feeds": feeds, "next": format!("cargo xtask podcast fetch {key} --dry-run")}),
     ))
 }

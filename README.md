@@ -101,12 +101,18 @@ cargo xtask round apply r12              # einspielen, Runde und Entscheidungen 
 cargo xtask publish
 ```
 
-Seltener: `round new … --extra DATEI` (zusätzliche Anleitung nur für diese Runde, z. B. zur Gründlichkeit),
+Seltener: `round new … --fields identity,affiliation` (nur diese Felder; eine Forschungsrunde ergänzt dann
+`sources`, ersetzt sie nicht), `round new … --min-sources 5` (`check` warnt bei weniger), `round new … --extra DATEI` (zusätzliche Anleitung nur für diese Runde, z. B. zur Gründlichkeit),
 `round rebase r12` (hat eine andere Runde dieselben Personen inzwischen eingespielt, verweigert `apply`; `rebase`
 nimmt den neuen Stand als Grundlage, frühere Entscheidungen zu diesen Personen verfallen), `round drop r12 --reason
 "…"` (Runde schließen, ohne einzuspielen).
 
-- Die Bearbeiter schreiben zu jeder Änderung `changes` (was und warum) und `unsure` (wo sie abwägen mussten).
+- Die Bearbeiter schreiben zu jeder Änderung `changes` (was und warum) und `unsure` (wo sie abwägen mussten, mit
+  `level`: `rounding` für eine Wahl zwischen belegten Werten, ohne Markierung; `evidence` für Zweifel am Beleg,
+  markiert). Eine abgebrochene Person schreiben sie mit `complete: false`; `check` zählt sie als offen.
+- Neubewertungen (`rescore`) sind verblindet: die Bearbeiter sehen nur Identität, Quellen und Positionen ohne Achse
+  und Wert, keine Begründungstexte. Forschungsrunden zeigen bei schon eingeordneten Personen die bisherigen Quellen
+  (`known_sources`, nur die Adressen).
 - Eine Änderung ohne Markierung wird mit der Begründung des Bearbeiters übernommen. Markiert werden unter anderem:
   Unsicherheit, fehlende Begründung, verlorene Zahlen, stark gekürzte Texte, entfallene Werte, Änderungen um 0,5 und mehr,
   Vorzeichenwechsel, entfallene Quellen. Markierte Änderungen brauchen eine Entscheidung mit Grund.

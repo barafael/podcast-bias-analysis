@@ -122,6 +122,12 @@ enum RoundCmd {
         /// Extra instructions for this round only, placed before the method (e.g. how deep to research).
         #[arg(long)]
         extra: Option<PathBuf>,
+        /// Only these fields may change, comma-separated (e.g. identity,affiliation for an offices update).
+        #[arg(long, value_delimiter = ',')]
+        fields: Vec<String>,
+        /// `round check` warns about results with fewer sources (research).
+        #[arg(long)]
+        min_sources: Option<usize>,
     },
     /// Write the batches the agents work on.
     Batches {
@@ -310,6 +316,8 @@ async fn round_cmd(ws: &Workspace, c: RoundCmd) -> Result<Report, String> {
             date,
             method,
             extra,
+            fields,
+            min_sources,
         } => {
             if let Some(f) = people_file {
                 let t = std::fs::read_to_string(&f).map_err(|e| format!("{}: {e}", f.display()))?;
@@ -333,6 +341,8 @@ async fn round_cmd(ws: &Workspace, c: RoundCmd) -> Result<Report, String> {
                     date,
                     method,
                     extra,
+                    fields,
+                    min_sources,
                 },
             )
             .await
