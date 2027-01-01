@@ -1,0 +1,19 @@
+Anne Brorhilker              ki -0.6 → -0.5  (Konfidenz niedrig → niedrig)
+Friedrich Merz               ki +0.7 → +0.9, la +0.9 → +1.0, hd +1.6 → +1.4, ip – → +1.2, ur +1.6 → +1.8  (Konfidenz hoch → hoch)
+Katherina Reiche             ki +0.9 → +1.0, la +0.6 → +0.6, hd +1.0 → +0.8, ip – → +0.5, ur – → +1.5  (Konfidenz mittel → hoch)
+Katja Hoyer                  hd – → +0.8, ur – → +1.0  (Konfidenz – → niedrig)
+Lars Klingbeil               ki -0.5 → -0.5, la -0.4 → -0.4, hd +0.8 → +0.8, ip – → +0.5, ur +1.5 → +1.5  (Konfidenz hoch → hoch)
+Mariam Lau                   la +0.6 → +0.3, hd – → +0.5, ur – → +1.5  (Konfidenz niedrig → niedrig)
+Olaf Scholz                  ki -0.5 → -0.5, la +0.0 → -0.2, hd +0.5 → +0.8, ip – → +1.5, ur – → +1.5  (Konfidenz hoch → hoch)
+Robert Habeck                ki -0.7 → -0.7, la -1.1 → -1.0, hd +1.2 → +1.1, ip – → +1.0, ur – → +2.0  (Konfidenz hoch → hoch)
+Sahra Wagenknecht            ki -1.0 → -1.0, la +1.0 → +0.8, hd -1.7 → -1.9, ip – → -1.0, ur -1.6 → -1.0  (Konfidenz hoch → hoch)
+Wolfram Weimer               ki +0.7 → +0.8, la +1.0 → +1.0, hd – → -0.5, ip – → +1.5, ur – → +0.5  (Konfidenz mittel → hoch)
+
+Je Achse (beide mit Wert):
+  hd: n = 6, mittlere Abweichung 0.17, Verschiebung -0.07, r = 0.99
+  ki: n = 8, mittlere Abweichung 0.06, Verschiebung +0.06, r = 1.00
+  la: n = 8, mittlere Abweichung 0.11, Verschiebung -0.06, r = 0.98
+  ur: n = 3, mittlere Abweichung 0.27, Verschiebung +0.27, r = 1.00
+  hd neu: 3
+  ip neu: 7
+  ur neu: 6

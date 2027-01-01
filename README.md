@@ -2,7 +2,7 @@
 
 Eine Datenbank von **Personen** aus deutschen Politik- und Gesellschaftspodcasts. An jeder Person hängen ihre
 politischen Einordnungen mit Begründung und Quellen, belegte Einzelpositionen, Werke, eigene Podcasts und die Folgen,
-in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}** und **Jung & Naiv** im Zeitraum 2025/2026.
+in denen sie zu Gast war. Erfasst sind **RONZHEIMER.**, **{ungeskriptet}**, **Jung & Naiv** und **Alles gesagt?** im Zeitraum 2025/2026.
 
 Eingeordnet wird auf drei kontinuierlichen Kernachsen (`−2.0 … +2.0`): **kollektivistisch–individualistisch**,
 **liberal–autoritär** und **Taube–Falke** (Haltung zu militärischer Gewalt und Abschreckung, seit Runde r10; ersetzt

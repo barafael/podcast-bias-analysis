@@ -1,0 +1,26 @@
+{"item":"81866b8c-6d0/friedrich_merz","action":"reject","reason":"Nur Hörtipp für einen Doku-Podcast über Merz; er ist nicht Gast der Folge.","by":"agent","at":"2027-01-01T15:26:05Z"}
+{"item":"955c0629-b86/david_remnick","action":"reject","reason":"Ankündigungsfolge; Remnick wird nur als Inhalt einer Bonusfolge erwähnt.","by":"agent","at":"2027-01-01T15:26:07Z"}
+{"item":"bb8ef5fd-a34/charles_schumann","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"bbc74910-f7f/andreas_schulz","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"bbc74910-f7f/gundel_jannemann_fischer","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"d1e0d0fa-0e5/alli_neumann","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"e1ddc2c9-23a/markus_gabriel","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"3b81de8e-ef0/joschka_fischer","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"82b81ed3-8fd/joschka_fischer","action":"accept","reason":"Nur der Nachname gleicht einer bekannten Person; Vorname und Beschreibung zeigen eine andere Person.","by":"agent","at":"2027-01-01T15:26:09Z"}
+{"item":"bbc74910-f7f/erwin","action":"reject","reason":"Publikum ohne vollen Namen bzw. Gruppe ohne Namen; nicht als Person recherchierbar.","by":"agent","at":"2027-01-01T15:26:11Z"}
+{"item":"bbc74910-f7f/tom","action":"reject","reason":"Publikum ohne vollen Namen bzw. Gruppe ohne Namen; nicht als Person recherchierbar.","by":"agent","at":"2027-01-01T15:26:11Z"}
+{"item":"14125498-2ce/lektorinnen_von_sebastian_fitzek","action":"reject","reason":"Publikum ohne vollen Namen bzw. Gruppe ohne Namen; nicht als Person recherchierbar.","by":"agent","at":"2027-01-01T15:26:11Z"}
+{"item":"ae624bce-536/brandon_q_morris","action":"edit","reason":"Brandon Q. Morris ist das Pseudonym von Matthias Matting; recherchiert wird die Person unter ihrem Namen.","by":"agent","at":"2027-01-01T15:26:13Z","value":"Matthias Matting"}
+{"item":"42018ea6-e12/thomas_coraghessan_boyle","action":"edit","reason":"Übliche Schreibweise des Autors; so auch in der Quelle.","by":"agent","at":"2027-01-01T15:26:15Z","value":"T. C. Boyle"}
+{"item":"51f882bc-c1e/thomas_coraghessan_boyle","action":"edit","reason":"Übliche Schreibweise des Autors; so auch in der Quelle.","by":"agent","at":"2027-01-01T15:26:16Z","value":"T. C. Boyle"}
+{"item":"51dfed50-1aa/hape_kerkeling","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/nora_tschirner","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/daniel_kehlmann","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/eva_menasse","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/sophie_passmann","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/cornelia_funke","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/doris_doerrie","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/wim_wenders","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/charles_schumann","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"51dfed50-1aa/friedrich_merz","action":"reject","reason":"Sonderfolge aus Archivausschnitten früherer Folgen; kein Gast dieser Folge.","by":"agent","at":"2027-01-01T15:26:18Z"}
+{"item":"f7a9d03a-cba/maria_lorenz_bokelberg","action":"reject","reason":"Sprang als Gastgeberin ein; Hosts zählen nicht als Gäste.","by":"agent","at":"2027-01-01T15:26:20Z"}

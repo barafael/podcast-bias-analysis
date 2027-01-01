@@ -1,0 +1,9 @@
+name = "r12"
+kind = "research"
+goal = "Alle Gäste von „Alles gesagt?“ (2025–2026) gründlich recherchieren und einordnen, auch die schon bekannten, deren neue Einordnung zugleich als unabhängige Gegenprobe dient"
+created = "2027-01-01"
+rules = []
+batch_size = 3
+seed = 763927593849857210
+auto_accept = true
+method = "methods/INSTRUCTIONS_R10.md"

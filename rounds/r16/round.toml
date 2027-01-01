@@ -1,0 +1,9 @@
+name = "r16"
+kind = "research"
+goal = "Nacharbeit r12: sieben Gäste, deren Recherche das Nutzungslimit abgebrochen hat, in voller Tiefe neu recherchieren"
+created = "2027-01-01"
+rules = []
+batch_size = 3
+seed = 763923195803344366
+auto_accept = true
+method = "methods/INSTRUCTIONS_R10.md"

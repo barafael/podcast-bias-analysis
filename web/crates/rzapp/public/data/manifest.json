@@ -1,6 +1,6 @@
 {
  "format": 2,
- "version": "06cd3324904a7f9a",
+ "version": "15091464991f75e6",
  "as_of": "2027-01-01",
  "podcasts": [
   {
@@ -14,6 +14,10 @@
   {
    "key": "jungundnaiv",
    "name": "Jung & Naiv"
+  },
+  {
+   "key": "allesgesagt",
+   "name": "Alles gesagt?"
   }
  ],
  "files": [
@@ -24,23 +28,23 @@
   },
   {
    "path": "data/round.surql",
-   "bytes": 2394,
-   "records": 11
+   "bytes": 3158,
+   "records": 14
   },
   {
    "path": "data/podcast.surql",
-   "bytes": 1348,
-   "records": 3
+   "bytes": 1809,
+   "records": 4
   },
   {
    "path": "data/person.surql",
-   "bytes": 214641,
-   "records": 620
+   "bytes": 241411,
+   "records": 665
   },
   {
    "path": "data/episode.surql",
-   "bytes": 1969486,
-   "records": 1120
+   "bytes": 2137783,
+   "records": 1174
   },
   {
    "path": "data/publication.surql",
@@ -49,13 +53,13 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 4958695,
-   "records": 2326
+   "bytes": 5203849,
+   "records": 2386
   },
   {
    "path": "data/stance.surql",
-   "bytes": 3592062,
-   "records": 7128
+   "bytes": 3745339,
+   "records": 7425
   },
   {
    "path": "data/audit.surql",
@@ -63,14 +67,19 @@
    "records": 698
   },
   {
+   "path": "data/decision.surql",
+   "bytes": 276933,
+   "records": 655
+  },
+  {
    "path": "data/appeared_in.surql",
-   "bytes": 139828,
-   "records": 1029
+   "bytes": 148594,
+   "records": 1088
   },
   {
    "path": "data/hosts.surql",
-   "bytes": 348,
-   "records": 4
+   "bytes": 532,
+   "records": 6
   },
   {
    "path": "data/wrote.surql",

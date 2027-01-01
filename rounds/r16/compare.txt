@@ -1,0 +1,17 @@
+Andreas Schulz                 (Konfidenz – → –)
+Heino Falcke                   (Konfidenz – → –)
+Katherina Reiche             ki +1.0 → +1.0, la +0.6 → +0.7, hd +0.8 → +1.0, ip +0.5 → +1.0, ur +1.5 → +1.5  (Konfidenz hoch → hoch)
+Mariam Lau                   la +0.3 → +0.5, hd +0.5 → –, ur +1.5 → –  (Konfidenz niedrig → niedrig)
+Saba-Nur Cheema              la -1.0 → -1.0, ip +0.0 → +0.0  (Konfidenz niedrig → mittel)
+Thomas Ostermeier            ki -1.0 → -0.7, la -1.0 → -1.0  (Konfidenz niedrig → niedrig)
+Wim Wenders                  la – → -0.5  (Konfidenz – → niedrig)
+
+Je Achse (beide mit Wert):
+  hd: n = 1, mittlere Abweichung 0.20, Verschiebung +0.20, r = –
+  ip: n = 2, mittlere Abweichung 0.25, Verschiebung +0.25, r = –
+  ki: n = 2, mittlere Abweichung 0.15, Verschiebung +0.15, r = –
+  la: n = 4, mittlere Abweichung 0.07, Verschiebung +0.07, r = 1.00
+  ur: n = 1, mittlere Abweichung 0.00, Verschiebung +0.00, r = –
+  hd entfällt: 1
+  la neu: 1
+  ur entfällt: 1
