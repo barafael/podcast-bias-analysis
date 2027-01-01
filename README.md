@@ -32,7 +32,9 @@ frühere bleiben als Verlauf erhalten. Keine Einordnung (`NONE`) heißt „noch 
 ## Inhalt
 
 - `schema.surql` — Datenbankschema
-- `db.py` — das eine Werkzeug für die Datenbank: Export, Wiederherstellung, Import, Podcasts, Werke
+- `workspace.toml`, `cargo xtask` — das Werkzeug für die Daten: Podcasts, Gästelisten, Runden mit Entscheidungen, Export
+  (Code in `web/crates/xtask/`, Anleitung für Agenten in [`AGENTS.md`](AGENTS.md))
+- `rounds/` — eine Runde je Verzeichnis: Anleitung, Pakete, Ergebnisse, Entscheidungen
 - `web/` — Website, Abfragen und nativer Check ([`web/README.md`](web/README.md));
   der Datenbank-Export liegt in `web/crates/rzapp/public/data/`
 - `archive/research/` — Rohdaten der Recherche, Anleitungen und Blind-Audits je Podcast
@@ -42,109 +44,89 @@ frühere bleiben als Verlauf erhalten. Keine Einordnung (`NONE`) heißt „noch 
   aktuelle Anleitung für neue Gäste und Runden: [`INSTRUCTIONS_R10.md`](archive/research/INSTRUCTIONS_R10.md), mit
   Bezugspunkten aus dem Chapel Hill Expert Survey 2024 und den fünf Fragen zu Taube–Falke)
 - `archive/publications/` — übernommene Werke und was weggelassen wurde
-- `archive/importers/`, `archive/r1/`, `archive/migrate_people_first.py` — frühere Skripte, nicht mehr in Gebrauch
+- `archive/importers/`, `archive/r1/`, `archive/migrate_people_first.py`, `archive/db.py` — frühere Skripte, nicht mehr in
+  Gebrauch (`db.py` brauchte einen SurrealDB-Server; seine Befehle `publications` und `audit` hat xtask noch nicht)
+- `archive/process_review_2027-01.md` — warum die Runden seit Januar 2027 über xtask laufen
 
-## Mit der Datenbank arbeiten
+## Mit den Daten arbeiten
 
-Für Menschen und Coding-Agenten (opencode, Claude Code …). Maßgeblich ist die SurrealDB-Datenbank; Git enthält davon einen
-vollständigen Text-Export, den die Website ausliefert. Alles läuft über `python3 db.py` im Hauptverzeichnis (nur
-Standardbibliothek, `--help` zeigt alle Befehle).
+Für Menschen und Coding-Agenten. Maßgeblich ist der Text-Export in Git (`web/crates/rzapp/public/data/`). Jeder Befehl
+lädt ihn in ein eingebettetes SurrealDB 3.3, dieselbe Datenbank, die auf der Website läuft, arbeitet dort und schreibt
+den Export zurück. Es braucht keinen Datenbank-Server, keinen Container und keine Zugangsdaten.
+
+```bash
+cargo xtask status        # Stand der Daten und jeder Runde, und der nächste Befehl
+cargo xtask --help        # alle Befehle; --json bei jedem Befehl für maschinenlesbare Ausgabe
+```
 
 **Regeln**
 
-- Daten nie direkt in `web/crates/rzapp/public/data/` ändern: Der nächste Export überschreibt das.
-- Nach jeder Änderung `python3 db.py export` ausführen und den Export mit committen. Ein Push auf `main` veröffentlicht die Seite.
-- Einordnungen nicht per `UPDATE` ändern, sondern als neue Runde importieren, damit der Verlauf erhalten bleibt.
-- `.surreal-credentials` enthält das Passwort: nicht ausgeben, nicht committen.
-- Die Datenbank `gaeste` ist der Stand vor dem Umbau. Nur `personen` benutzen.
-
-### Verbinden
-
-```bash
-docker start ronzheimer-surrealdb        # SurrealDB auf 127.0.0.1:8000, Daten in db/
-python3 db.py export --check             # Verbindung in Ordnung, Export aktuell?
-```
-
-`.surreal-credentials` liegt im Hauptverzeichnis und hat die Zeilen `SURREAL_URL`, `SURREAL_USER`, `SURREAL_PASS`,
-`SURREAL_NS=ronzheimer` und `SURREAL_DB=personen`. `python3 db.py --db NAME …` benutzt eine andere Datenbank, zum Beispiel
-zum Ausprobieren.
+- Daten nie direkt in `web/crates/rzapp/public/data/` ändern. Änderungen laufen über eine Runde, damit jede Änderung
+  eine Begründung hat (Tabelle `decision`).
+- Einordnungen werden nicht überschrieben: jede Runde schreibt neue, frühere bleiben als Verlauf.
+- Vor dem Commit `cargo xtask publish` (Export aktuell, Prüfung der Website, was sich in Git ändert). Ein Push auf `main`
+  veröffentlicht die Seite.
 
 ### Abfragen
 
-`query` führt beliebiges SurrealQL aus, auch schreibendes, und gibt je Anweisung ein Ergebnis als JSON aus. Schlüssel einer
+`query` führt SurrealQL auf den geladenen Daten aus; Änderungen werden verworfen (außer mit `--write`). Schlüssel einer
 Person ist ihr Name klein, ohne Umlaute, mit Unterstrichen: `person:jana_hensel`.
 
 ```bash
-# Person suchen, mit aktueller Einordnung
-python3 db.py query 'SELECT id, name, fn::current_standing(id).{ki, la, hd, ip, ur, status, confidence} AS s
-                     FROM person WHERE string::lowercase(name) CONTAINS "gysi";'
-
-# Alle Einordnungen einer Person, neueste zuerst, und ihre belegten Einzelpositionen
-python3 db.py query 'SELECT * FROM standing WHERE person = person:gregor_gysi ORDER BY assessed_at DESC;
-                     SELECT topic, axis, value, position, source, standing.round AS runde FROM stance WHERE person = person:gregor_gysi;'
-
-# Auftritte und Werke
-python3 db.py query 'SELECT out.date AS datum, out.title AS folge, out.podcast.name AS podcast
-                     FROM appeared_in WHERE in = person:jana_hensel ORDER BY datum;
-                     SELECT VALUE ->wrote->publication.{title, year} FROM person:jana_hensel;'
+cargo xtask query 'SELECT id, name, fn::current_standing(id).{ki, la, hd, ip, ur, status, confidence} AS s
+                   FROM person WHERE string::lowercase(name) CONTAINS "gysi";'
+cargo xtask query 'SELECT * FROM decision WHERE person = person:ahmad_mansour;'   # warum sich etwas änderte
+cargo xtask query 'SELECT * FROM round ORDER BY applied_at;'                      # alle Runden mit Ziel und Methode
 ```
 
 Weitere Beispiele stehen in `web/crates/rzcore/src/gallery.rs`, die Abfragen der Website in
 `web/crates/rzcore/src/queries.rs`.
 
-### Einordnungen ergänzen oder ändern
+### Eine Runde
 
-Eine Datei mit einem JSON-Objekt je Zeile und Person. Alle Felder außer `ip`, `ur` und `identity_uncertain` sind Pflicht (`lr` wird seit r10 nicht mehr erhoben):
-
-```json
-{
-  "name": "…",
-  "identity": "…",
-  "affiliation": null,
-  "ki": null,
-  "la": -0.8,
-  "hd": -1.2,
-  "ip": null,
-  "confidence": "mittel",
-  "evidence": "Begründung der Werte",
-  "note": "",
-  "verified": ["geprüfter Fakt"],
-  "sources": ["https://…"],
-  "stances": [
-    {
-      "topic": "migration",
-      "axis": "la",
-      "value": -0.8,
-      "position": "Ein Satz.",
-      "quote": null,
-      "date": "2026-03",
-      "source": "https://…"
-    }
-  ]
-}
-```
+Eine Runde ändert Einordnungen: `research` (Webrecherche, neue oder bekannte Personen), `rescore` (neu einordnen nur aus
+den gespeicherten Belegen, alte Werte verborgen) oder `text` (nur Sprache). Jede hat ein Verzeichnis `rounds/NAME/`.
 
 ```bash
-python3 db.py import --round r4 --guests guests.jsonl --changed-only --dry-run   # nur prüfen
-python3 db.py import --round r4 --guests guests.jsonl --changed-only
-python3 db.py export
+cargo xtask round new research r12 --goal "Neue Gäste von Alles gesagt? einordnen" \
+    --select "SELECT VALUE record::id(id) FROM person WHERE fn::current_standing(id) = NONE AND count(->appeared_in) > 0"
+cargo xtask round batches r12            # Pakete für die Bearbeiter (Subagenten)
+cargo xtask round prompt r12 1           # der vollständige Auftrag für Paket 1
+cargo xtask round check r12              # Ergebnisse vollständig und gültig?
+cargo xtask round review r12             # Änderungen sortieren: übernommen oder markiert (review.md)
+cargo xtask round decide r12 ID --accept|--reject|--edit WERT --reason "…"
+cargo xtask round build r12              # neue Einordnungen aus Stand, Regeln, Ergebnissen und Entscheidungen
+cargo xtask round apply r12              # einspielen, Runde und Entscheidungen speichern, exportieren
+cargo xtask publish
 ```
 
-- Immer den vollständigen Datensatz angeben; die neue Runde ersetzt die bisherige als aktuelle Einordnung.
-- `null` heißt „nicht belegbar“, `0.0` heißt „belegt in der Mitte“. `confidence` ist genau dann gesetzt, wenn `ki`, `la` oder
-  `hd` gesetzt ist. Positionen mit `axis` `hd` brauchen ein `item` (`spending`, `service`, `arms`, `deterrence`,
-  `deployment`), andere keins. Jede `source` einer Position muss auch in `sources` stehen.
-- Fehlt `ip` oder `ur`, bleibt der bisherige Wert stehen; `null` entfernt ihn.
-- Der Import prüft alles und lädt entweder die ganze Datei oder nichts. Eine Person kann je Runde nur einmal vorkommen.
+- Die Bearbeiter schreiben zu jeder Änderung `changes` (was und warum) und `unsure` (wo sie abwägen mussten).
+- Eine Änderung ohne Markierung wird mit der Begründung des Bearbeiters übernommen. Markiert werden unter anderem:
+  Unsicherheit, fehlende Begründung, verlorene Zahlen, stark gekürzte Texte, entfallene Werte, Änderungen um 0,5 und mehr,
+  Vorzeichenwechsel, entfallene Quellen. Markierte Änderungen brauchen eine Entscheidung mit Grund.
+- Mechanisches erledigen Regeln vor den Bearbeitern (`cargo xtask rules`), z. B. `axis-names`; sie erscheinen als
+  Entscheidungen `by: rule`.
+- Die Anleitung je Art von Runde steht in `workspace.toml` (`[methods]`) und wird beim Anlegen in die Runde kopiert.
+- Format einer Einordnung: wie in [`INSTRUCTIONS_R10.md`](archive/research/INSTRUCTIONS_R10.md), Abschnitt „Ausgabe“.
+  `null` heißt „nicht belegbar“, `0.0` „belegt in der Mitte“; fehlt `ip` oder `ur`, bleibt der bisherige Wert.
 
-### Podcasts, Folgen, Werke, Wiederherstellung
+### Podcasts und Gästelisten
 
 ```bash
-python3 db.py add-podcast KEY "Name" --host "Name"
-python3 db.py import --round r5 --guests guests.jsonl --podcast KEY --episodes episodes.json
-                                         # episodes.json: [{guid, date, title, url, description, guests: [{name}]}]
-python3 db.py publications FILE.json     # [{title, kind, year, publisher, url, authors: [Personenschlüssel]}]
-python3 db.py restore                    # Export -> leere Datenbank (überschreibt nichts)
+cargo xtask podcast add allesgesagt "Alles gesagt?" --host "Christoph Amend" --host "Jochen Wegner"
+cargo xtask podcast fetch allesgesagt --url FEED --since 2025-01-01      # Folgen aus dem RSS-Feed
+cargo xtask podcast guests batches allesgesagt                          # Folgen ohne Gästeliste, für Bearbeiter
+cargo xtask podcast guests prompt allesgesagt 1
+cargo xtask podcast guests check allesgesagt                            # unsichere und ähnliche Namen
+cargo xtask podcast guests decide allesgesagt ID --accept --reason "…"
+cargo xtask podcast guests apply allesgesagt --round g1                 # Personen und Auftritte, mit Begründung
+```
+
+### Ausprobieren ohne die echten Daten
+
+```bash
+cargo xtask init /tmp/probe --from .     # leerer Arbeitsbereich mit Schema und Anleitungen
+cargo xtask --workspace /tmp/probe status
 ```
 
 ## Website bauen

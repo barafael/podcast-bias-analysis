@@ -23,7 +23,7 @@ web/
     │   ├── src/notebook.rs     Notizbuch
     │   ├── plot3d.js           Plotly-Brücke
     │   ├── rzworker_loader.js  lädt Engine und Datensatz, siehe „Laden“
-    │   └── public/data/        Export der Datenbank (`python3 db.py export`)
+    │   └── public/data/        Export der Daten (`cargo xtask export`)
     └── rzcheck/                nativer Check: laden, alle Abfragen, Schreibschutz
 ```
 

@@ -1,0 +1,3 @@
+[alias]
+# cargo xtask also works from the repository root.
+xtask = "run -q --manifest-path web/Cargo.toml -p xtask --profile xtask --"

@@ -1,0 +1,11 @@
+CREATE round:`r1` CONTENT { applied_at: d"2026-12-06T12:58:57Z", goal: "Erste Web-Recherche der RONZHEIMER.-Gäste; Außenpolitik nur als Kontext, ganzzahlige Werte", kind: "research", method: "archive/r1", people: 307 };
+CREATE round:`r10` CONTENT { applied_at: d"2026-12-27T00:00:00Z", goal: "Achse Taube–Falke recherchiert (fünf Fragen); links–rechts entfällt", kind: "research", method: "archive/hd_axis", people: 354 };
+CREATE round:`r11` CONTENT { applied_at: d"2027-01-01T00:00:00Z", goal: "Begründungen ohne Achsenkürzel und ohne links–rechts, nur Sprache", kind: "text", method: "archive/text_round_r11", people: 375 };
+CREATE round:`r2` CONTENT { applied_at: d"2026-12-14T07:19:25Z", goal: "Zweite Web-Recherche: Außenpolitik fließt in die Achsen ein", kind: "research", method: "archive/research", people: 307 };
+CREATE round:`r3` CONTENT { applied_at: d"2026-12-15T05:40:54Z", goal: "Werte als Kommazahlen, belegte Einzelpositionen; {ungeskriptet} und Jung & Naiv ergänzt, Blind-Audit", kind: "research", method: "archive/research", people: 617 };
+CREATE round:`r4` CONTENT { applied_at: d"2026-12-17T00:00:00Z", goal: "Achse Israel/Palästina aus den erfassten Positionen zu israel_nahost, ohne neue Recherche", kind: "rescore", method: "archive/ip_axis", people: 10 };
+CREATE round:`r5` CONTENT { applied_at: d"2026-12-17T20:00:00Z", goal: "Jung & Naiv: Ergebnisse des zweiten Blind-Audits übernommen", kind: "research", method: "archive/research/jungundnaiv", people: 9 };
+CREATE round:`r6` CONTENT { applied_at: d"2026-12-17T21:00:00Z", goal: "Israel/Palästina: zweites Blind-Audit, sechs Werte übernommen", kind: "audit", method: "archive/ip_axis", people: 6 };
+CREATE round:`r7` CONTENT { applied_at: d"2026-12-18T13:00:00Z", goal: "Blind-Audit der Achsen Ukraine/Russland und Israel/Palästina, übernommene Werte", kind: "audit", method: "archive/topic_audit_2026-12-18", people: 26 };
+CREATE round:`r8` CONTENT { applied_at: d"2026-12-18T18:30:00Z", goal: "Nachprüfung der 13 Fälle ohne Prüfwert aus r7", kind: "audit", method: "archive/topic_audit_2026-12-18/nachpruefung", people: 6 };
+CREATE round:`r9` CONTENT { applied_at: d"2026-12-20T11:01:32Z", goal: "Kernachsen an den Parteiwerten des Chapel Hill Expert Survey 2024 neu kalibriert, nur aus den gespeicherten Belegen", kind: "rescore", method: "archive/recalibration_2026-12-20", people: 309 };

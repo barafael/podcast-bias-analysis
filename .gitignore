@@ -2,11 +2,13 @@
 __pycache__/
 *.pyc
 
-# Binärdaten der lokalen SurrealDB. Der Inhalt liegt als diffbarer Klartext unter
-# web/crates/rzapp/public/data/ (python3 db.py export) und lässt sich daraus mit
-# python3 db.py restore wiederherstellen.
+# Binärdaten der früheren lokalen SurrealDB (bis Januar 2027, archive/db.py). Maßgeblich ist
+# der Text-Export unter web/crates/rzapp/public/data/ (cargo xtask export).
 db/ronzheimer.db/
 
 # Zwischenspeicher der abgeordnetenwatch-API (lässt sich mit den Skripten neu laden)
 archive/validation_2026-12-19/aw_cache/
 archive/source_check_2026-12/cache/
+
+# Heruntergeladene Feed-Seiten (cargo xtask podcast fetch lädt sie neu)
+podcasts/*/feed/

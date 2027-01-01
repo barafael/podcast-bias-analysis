@@ -5,6 +5,8 @@
 --   person -wrote-> publication
 --   standing.person -> person          eine Einordnung je Person und Runde (Historie bleibt erhalten)
 --   stance.person, stance.standing     eine belegte Einzelposition aus dieser Einordnung
+--   round (record::id = standing.round) eine Runde mit Ziel und Methode
+--   decision.round, decision.person    warum eine Änderung einer Runde übernommen wurde
 --
 -- Drei Kernachsen und zwei optionale, jeweils -2.0 … +2.0 (NONE = nicht belegbar)
 --   ki  kollektivistisch (-2) … individualistisch (+2)          (Wirtschaft/Soziales)
@@ -154,6 +156,31 @@ DEFINE FIELD IF NOT EXISTS evidence[*].page_opened ON audit TYPE bool COMMENT 'S
 DEFINE FIELD IF NOT EXISTS evidence[*].direction   ON audit TYPE option<string> ASSERT $value = NONE OR $value IN ['+', '-', '0'];
 DEFINE INDEX IF NOT EXISTS audit_person ON audit FIELDS person;
 DEFINE INDEX IF NOT EXISTS audit_unique ON audit FIELDS person, axis, round UNIQUE;
+
+DEFINE TABLE IF NOT EXISTS round SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'Eine Runde: Recherche, Neueinordnung oder Textrunde. record::id(id) = standing.round';
+DEFINE FIELD IF NOT EXISTS kind       ON round TYPE string ASSERT $value IN ['research', 'rescore', 'text', 'audit', 'import'];
+DEFINE FIELD IF NOT EXISTS goal       ON round TYPE string COMMENT 'Wozu die Runde diente, in einem Satz';
+DEFINE FIELD IF NOT EXISTS method     ON round TYPE option<string> COMMENT 'Verzeichnis mit Anleitung, Paketen, Ergebnissen und Entscheidungen';
+DEFINE FIELD IF NOT EXISTS applied_at ON round TYPE datetime;
+DEFINE FIELD IF NOT EXISTS people     ON round TYPE option<int> COMMENT 'Einordnungen, die die Runde geschrieben hat';
+
+DEFINE TABLE IF NOT EXISTS decision SCHEMAFULL
+  PERMISSIONS FOR select FULL
+  COMMENT 'Warum eine Änderung einer Runde übernommen, verworfen oder angepasst wurde';
+DEFINE FIELD IF NOT EXISTS round        ON decision TYPE record<round>;
+DEFINE FIELD IF NOT EXISTS person       ON decision TYPE record<person>;
+DEFINE FIELD IF NOT EXISTS field        ON decision TYPE string COMMENT 'Feld der Einordnung, z. B. evidence oder la';
+DEFINE FIELD IF NOT EXISTS action       ON decision TYPE string ASSERT $value IN ['accept', 'reject', 'edit'];
+DEFINE FIELD IF NOT EXISTS by           ON decision TYPE string ASSERT $value IN ['rule', 'agent', 'human']
+  COMMENT 'rule = mechanische Regel, agent = Begründung des Bearbeiters ohne Markierung, human = Durchsicht';
+DEFINE FIELD IF NOT EXISTS reason       ON decision TYPE string;
+DEFINE FIELD IF NOT EXISTS agent_reason ON decision TYPE option<string> COMMENT 'Begründung des Bearbeiters, wenn jemand anderes entschieden hat';
+DEFINE FIELD IF NOT EXISTS flags        ON decision TYPE array<string> DEFAULT [] COMMENT 'Warum die Änderung durchgesehen werden musste';
+DEFINE FIELD IF NOT EXISTS decided_at   ON decision TYPE datetime;
+DEFINE INDEX IF NOT EXISTS decision_person ON decision FIELDS person;
+DEFINE INDEX IF NOT EXISTS decision_round ON decision FIELDS round;
 
 DEFINE FUNCTION IF NOT EXISTS fn::current_standing($person: record<person>) {
   RETURN (SELECT * FROM standing WHERE person = $person ORDER BY assessed_at DESC LIMIT 1)[0];

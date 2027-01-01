@@ -20,7 +20,9 @@ const NS: &str = "gaestekarte";
 const DB: &str = "personen";
 
 /// The tables the corpus defines; counted once after loading.
-pub const TABLES: [&str; 10] = [
+pub const TABLES: [&str; 12] = [
+    "round",
+    "decision",
     "person",
     "standing",
     "stance",
@@ -34,7 +36,7 @@ pub const TABLES: [&str; 10] = [
 ];
 
 /// Loaded after everything else, because the maps do not need them.
-const DETAILS: [&str; 4] = ["publication", "stance", "audit", "wrote"];
+const DETAILS: [&str; 5] = ["publication", "stance", "audit", "decision", "wrote"];
 
 /// Records per request while loading the data files (one `CREATE` or `RELATE` per line).
 const LINES_PER_BATCH: usize = 50;
@@ -149,41 +151,46 @@ impl Kb {
 
     /// Run a visitor's query (any number of statements).
     pub async fn query(&self, q: &str) -> QueryResult {
-        let t0 = Instant::now();
-        let mut r = match self.db.query(q).await {
-            Ok(r) => r,
-            Err(e) => {
-                return QueryResult {
-                    ms: ms_since(t0),
-                    ..QueryResult::failed(e.to_string())
-                };
-            }
-        };
-        let n = r.num_statements();
-        let mut errors = r.take_errors();
-        let statements = (0..n)
-            .map(|i| {
-                let result = match errors.remove(&i) {
-                    Some(e) => Err(e),
-                    None => r.take::<Value>(i),
-                };
-                match result {
-                    Ok(v) => StatementResult {
-                        result: v.into_json_value(),
-                        error: None,
-                    },
-                    Err(e) => StatementResult {
-                        result: serde_json::Value::Null,
-                        error: Some(e.to_string()),
-                    },
-                }
-            })
-            .collect();
-        QueryResult {
-            ms: ms_since(t0),
-            statements,
-            error: None,
+        run(&self.db, q).await
+    }
+}
+
+/// Any number of statements, each with its result or error.
+async fn run(db: &Surreal<Db>, q: &str) -> QueryResult {
+    let t0 = Instant::now();
+    let mut r = match db.query(q).await {
+        Ok(r) => r,
+        Err(e) => {
+            return QueryResult {
+                ms: ms_since(t0),
+                ..QueryResult::failed(e.to_string())
+            };
         }
+    };
+    let n = r.num_statements();
+    let mut errors = r.take_errors();
+    let statements = (0..n)
+        .map(|i| {
+            let result = match errors.remove(&i) {
+                Some(e) => Err(e),
+                None => r.take::<Value>(i),
+            };
+            match result {
+                Ok(v) => StatementResult {
+                    result: v.into_json_value(),
+                    error: None,
+                },
+                Err(e) => StatementResult {
+                    result: serde_json::Value::Null,
+                    error: Some(e.to_string()),
+                },
+            }
+        })
+        .collect();
+    QueryResult {
+        ms: ms_since(t0),
+        statements,
+        error: None,
     }
 }
 
@@ -192,7 +199,7 @@ impl Loader {
     /// [`Phase::Details`]: from its first report on, every query that does not use them gives its
     /// final result.
     pub async fn load<S: Source>(
-        self,
+        &self,
         src: &S,
         mut progress: impl FnMut(Progress),
     ) -> Result<(Manifest, Tables), Error> {
@@ -250,7 +257,11 @@ impl Loader {
                 .db
                 .query(format!("SELECT count() AS n FROM `{t}` GROUP ALL;"))
                 .await?;
-            let json = r.take::<Value>(0)?.into_json_value();
+            // A table that an older export does not define yet counts as empty.
+            let json = r
+                .take::<Value>(0)
+                .map(Value::into_json_value)
+                .unwrap_or_default();
             let n = json
                 .as_array()
                 .and_then(|a| a.first())
@@ -260,6 +271,12 @@ impl Loader {
             tables.insert(t.to_string(), n);
         }
         Ok((manifest, tables))
+    }
+
+    /// Run statements as root. Native tools (xtask) keep the loader to change the data; the
+    /// browser drops it after loading.
+    pub async fn query(&self, q: &str) -> QueryResult {
+        run(&self.db, q).await
     }
 
     async fn exec(&self, q: &str) -> Result<(), Error> {

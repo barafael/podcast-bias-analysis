@@ -1,0 +1,9 @@
+# Arbeitsbereich für cargo xtask. Pfade relativ zu dieser Datei.
+data = "web/crates/rzapp/public/data"
+schema = "schema.surql"
+rounds = "rounds"
+
+# Anleitung je Art von Runde; cargo xtask round new kopiert sie in die Runde.
+[methods]
+research = "archive/research/INSTRUCTIONS_R10.md"
+rescore = "archive/research/INSTRUCTIONS_R10.md"

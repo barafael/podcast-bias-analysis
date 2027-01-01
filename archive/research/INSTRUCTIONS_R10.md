@@ -85,7 +85,7 @@ pro-ukrainisch). Sie zählen nicht für Status und Konfidenz.
 ## 4. Ausgabe
 
 Eine Zeile je Person (UTF-8), in der Reihenfolge der Eingabe, nach jeder Person anhängen. Das ist das Format von
-`python3 db.py import`:
+`cargo xtask round` (früher `python3 db.py import`):
 
 ```json
 {
@@ -119,4 +119,4 @@ Eine Zeile je Person (UTF-8), in der Reihenfolge der Eingabe, nach jeder Person 
   `eu_integration`, `migration`, `innere_sicherheit`, `buergerrechte`, `sozialstaat`, `steuern_finanzen`,
   `wirtschaft_markt`, `klima_energie`, `gesellschaft_identitaet`, `afd_brandmauer`, `sonstiges`.
 - Zahlen mit einer Nachkommastelle. Am Ende prüfen, dass die Datei sich lesen lässt und jede Person genau einmal
-  enthält; dann `python3 db.py import --round … --guests … --dry-run`.
+  enthält.
