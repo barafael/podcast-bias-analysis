@@ -2,6 +2,7 @@
 //!
 //! ```text
 //! podcast add KEY NAME --host NAME      the podcast and its hosts
+//! podcast feed KEY --url URL --found-via "…"  the feed, and how it was found
 //! podcast fetch KEY --url URL|--file F  episodes from the RSS feed (facts, no judgement: written at once)
 //! podcast guests batches KEY            episodes without a guest list, for agents
 //! podcast guests prompt KEY N           the agent's prompt
@@ -36,8 +37,19 @@ pub enum Cmd {
         hosts: Vec<String>,
         #[arg(long)]
         feed: Option<String>,
+        /// How the feed was found (e.g. "Apple iTunes-Suche, Treffer RONZHEIMER."); required with --feed.
+        #[arg(long)]
+        found_via: Option<String>,
         #[arg(long)]
         description: Option<String>,
+    },
+    /// Set the feed `fetch` reads, and record how it was found. Earlier feeds stay in the list.
+    Feed {
+        key: String,
+        #[arg(long)]
+        url: String,
+        #[arg(long)]
+        found_via: String,
     },
     /// Episodes from the RSS feed; existing ones (by guid) are kept as they are.
     Fetch {
@@ -112,8 +124,14 @@ pub async fn run(ws: &Workspace, c: Cmd) -> Result<Report, String> {
             name,
             hosts,
             feed,
+            found_via,
             description,
-        } => add(ws, &key, &name, &hosts, feed, description).await,
+        } => add(ws, &key, &name, &hosts, feed, found_via, description).await,
+        Cmd::Feed {
+            key,
+            url,
+            found_via,
+        } => set_feed(ws, &key, &url, &found_via).await,
         Cmd::Fetch {
             key,
             url,
@@ -161,10 +179,14 @@ async fn add(
     name: &str,
     hosts: &[String],
     feed: Option<String>,
+    found_via: Option<String>,
     description: Option<String>,
 ) -> Result<Report, String> {
     check_key(key)?;
     let has_feed = feed.is_some();
+    if has_feed && found_via.as_deref().is_none_or(|f| f.trim().is_empty()) {
+        return Err("--feed braucht --found-via: wie wurde der Feed gefunden?".into());
+    }
     let store = Store::open(ws).await?;
     if !store
         .select(&format!("SELECT VALUE id FROM podcast:`{key}`;"))
@@ -183,6 +205,9 @@ async fn add(
     p.insert("name".into(), json!(name));
     p.insert("position".into(), json!(position));
     p.insert("feed_url".into(), json!(feed));
+    if let Some(f) = &feed {
+        p.insert("feeds".into(), json!([{"url": f, "found_via": found_via.as_deref().unwrap_or("").trim()}]));
+    }
     p.insert("description".into(), json!(description));
     let mut stmts = vec![create("podcast", &p)];
     for h in hosts {
@@ -390,6 +415,7 @@ async fn fetch(
     };
     let mut episodes = vec![];
     let mut pages = 0;
+    let mut used: Option<String> = None;
     if let Some(f) = &file {
         let xml = std::fs::read_to_string(f).map_err(|e| format!("{}: {e}", f.display()))?;
         episodes = parse_feed(&xml).0;
@@ -403,6 +429,7 @@ async fn fetch(
                 "kein Feed: --url URL oder --file DATEI (oder feed_url beim Podcast)".into(),
             );
         }
+        used = next.clone();
         let mut seen = BTreeSet::new();
         while let Some(u) = next.take() {
             if !seen.insert(u.clone()) || pages >= 200 {
@@ -467,7 +494,16 @@ async fn fetch(
         "{total} Folgen im Feed ({pages} Seite(n)), {} im Zeitraum, {added} neu.",
         episodes.len()
     );
-    if dry_run || added == 0 {
+    // A fetch from the web marks the feed as checked today (and adds it to the list if it is new).
+    if !dry_run && let Some(u) = &used {
+        let mut feeds: Vec<Value> = pod["feeds"].as_array().cloned().unwrap_or_default();
+        match feeds.iter_mut().find(|f| f["url"].as_str() == Some(u.as_str())) {
+            Some(f) => f["checked_at"] = json!(today()),
+            None => feeds.push(json!({"url": u, "found_via": "podcast fetch --url", "checked_at": today()})),
+        }
+        stmts.push(format!("UPDATE podcast:`{key}` SET feeds = {};", py_json(&json!(feeds))));
+    }
+    if dry_run || stmts.is_empty() {
         return Ok(Report::new(
             format!("{msg}{}", if dry_run { " Probelauf." } else { "" }),
             json!({"in_feed": total, "in_range": episodes.len(), "added": added, "dry_run": dry_run}),
@@ -477,7 +513,7 @@ async fn fetch(
     let (version, _) = store.export(ws).await?;
     append_jsonl(
         &ws.podcasts().join(key).join("log.jsonl"),
-        &json!({"at": now(), "event": "fetch", "data": {"added": added, "url": url, "file": file, "since": since, "until": until}}),
+        &json!({"at": now(), "event": "fetch", "data": {"added": added, "url": used, "file": file, "since": since, "until": until}}),
     )?;
     Ok(Report::new(
         format!("{msg} Export {version}.\nWeiter: cargo xtask podcast guests batches {key}"),
@@ -1038,4 +1074,36 @@ mod tests {
         assert_eq!(e[0].description.as_deref(), Some("Zu Gast: A B"));
         assert_eq!(next.as_deref(), Some("https://x/feed?page=2"));
     }
+}
+
+async fn set_feed(ws: &Workspace, key: &str, url: &str, found_via: &str) -> Result<Report, String> {
+    if found_via.trim().is_empty() {
+        return Err("--found-via: wie wurde der Feed gefunden?".into());
+    }
+    let store = Store::open(ws).await?;
+    let pod = store.select(&format!("SELECT * FROM podcast:`{key}`;")).await?;
+    let Some(pod) = pod.first() else {
+        return Err(format!("Podcast {key} gibt es nicht (cargo xtask podcast add)"));
+    };
+    let mut feeds: Vec<Value> = pod["feeds"].as_array().cloned().unwrap_or_default();
+    match feeds.iter_mut().find(|f| f["url"].as_str() == Some(url)) {
+        Some(f) => f["found_via"] = json!(found_via.trim()),
+        None => feeds.push(json!({"url": url, "found_via": found_via.trim()})),
+    }
+    store
+        .transaction(&[format!(
+            "UPDATE podcast:`{key}` SET feed_url = {}, feeds = {};",
+            py_json(&json!(url)),
+            py_json(&json!(feeds))
+        )])
+        .await?;
+    let (version, _) = store.export(ws).await?;
+    append_jsonl(
+        &ws.podcasts().join(key).join("log.jsonl"),
+        &json!({"at": now(), "event": "feed", "data": {"url": url, "found_via": found_via}}),
+    )?;
+    Ok(Report::new(
+        format!("Feed für {key}: {url} ({found_via}). Export {version}.\nWeiter: cargo xtask podcast fetch {key} --dry-run"),
+        json!({"podcast": key, "feed_url": url, "feeds": feeds, "next": format!("cargo xtask podcast fetch {key} --dry-run")}),
+    ))
 }

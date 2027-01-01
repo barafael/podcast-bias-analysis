@@ -37,7 +37,13 @@ DEFINE TABLE IF NOT EXISTS podcast SCHEMAFULL
   PERMISSIONS FOR select FULL;
 DEFINE FIELD IF NOT EXISTS name        ON podcast TYPE string;
 DEFINE FIELD IF NOT EXISTS description ON podcast TYPE option<string>;
-DEFINE FIELD IF NOT EXISTS feed_url    ON podcast TYPE option<string>;
+DEFINE FIELD IF NOT EXISTS feed_url    ON podcast TYPE option<string>
+  COMMENT 'Der Feed, aus dem podcast fetch liest';
+DEFINE FIELD IF NOT EXISTS feeds       ON podcast TYPE array<object> DEFAULT []
+  COMMENT 'Woher die Feeds stammen: url, found_via (wie gefunden), checked_at (letzter Abruf, YYYY-MM-DD)';
+DEFINE FIELD IF NOT EXISTS feeds[*].url        ON podcast TYPE string;
+DEFINE FIELD IF NOT EXISTS feeds[*].found_via  ON podcast TYPE string;
+DEFINE FIELD IF NOT EXISTS feeds[*].checked_at ON podcast TYPE option<string>;
 DEFINE FIELD IF NOT EXISTS position    ON podcast TYPE int
   COMMENT 'Reihenfolge der Tabs';
 

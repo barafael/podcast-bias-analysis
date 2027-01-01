@@ -121,7 +121,8 @@ nimmt den neuen Stand als Grundlage, frühere Entscheidungen zu diesen Personen 
 
 ```bash
 cargo xtask podcast add allesgesagt "Alles gesagt?" --host "Christoph Amend" --host "Jochen Wegner"
-cargo xtask podcast fetch allesgesagt --url FEED --since 2025-01-01      # Folgen aus dem RSS-Feed
+cargo xtask podcast feed allesgesagt --url FEED --found-via "Apple iTunes-Suche …"   # Feed und wie er gefunden wurde
+cargo xtask podcast fetch allesgesagt --since 2025-01-01                  # Folgen aus dem RSS-Feed
 cargo xtask podcast guests batches allesgesagt                          # Folgen ohne Gästeliste, für Bearbeiter
 cargo xtask podcast guests prompt allesgesagt 1
 cargo xtask podcast guests check allesgesagt                            # unsichere und ähnliche Namen

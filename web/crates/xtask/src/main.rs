@@ -410,7 +410,7 @@ async fn status(ws: &Workspace) -> Result<Report, String> {
         .into_iter()
         .filter_map(|v| v.as_str().map(String::from))
         .collect();
-    let podcasts = store.select("SELECT record::id(id) AS key, name, count(<-hosts) AS hosts, (SELECT count() AS n FROM episode WHERE podcast = $parent.id GROUP ALL)[0].n AS episodes FROM podcast ORDER BY position;").await?;
+    let podcasts = store.select("SELECT record::id(id) AS key, name, count(<-hosts) AS hosts, feed_url, (SELECT count() AS n FROM episode WHERE podcast = $parent.id GROUP ALL)[0].n AS episodes FROM podcast ORDER BY position;").await?;
     let applied = applied_rounds(&store).await?;
     let mut rounds = vec![];
     for name in round::all(ws) {
@@ -425,10 +425,18 @@ async fn status(ws: &Workspace) -> Result<Report, String> {
     ));
     for p in &podcasts {
         text.push_str(&format!(
-            "  Podcast {} ({}): {} Folgen\n",
+            "  Podcast {} ({}): {} Folgen{}\n",
             p["name"].as_str().unwrap_or(""),
             p["key"].as_str().unwrap_or(""),
-            p["episodes"].as_u64().unwrap_or(0)
+            p["episodes"].as_u64().unwrap_or(0),
+            if p["feed_url"].is_string() {
+                String::new()
+            } else {
+                format!(
+                    ", kein Feed (cargo xtask podcast feed {} --url URL --found-via \"…\")",
+                    p["key"].as_str().unwrap_or("")
+                )
+            }
         ));
     }
     if !stale.is_empty() {
