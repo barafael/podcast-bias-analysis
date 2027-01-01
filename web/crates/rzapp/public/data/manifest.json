@@ -1,7 +1,7 @@
 {
  "format": 2,
- "version": "072a539abb81b278",
- "as_of": "2026-12-27",
+ "version": "6af63e4524c9831c",
+ "as_of": "2027-01-01",
  "podcasts": [
   {
    "key": "ronzheimer",
@@ -44,13 +44,13 @@
   },
   {
    "path": "data/standing.surql",
-   "bytes": 3881721,
-   "records": 1951
+   "bytes": 4958695,
+   "records": 2326
   },
   {
    "path": "data/stance.surql",
-   "bytes": 2668449,
-   "records": 5290
+   "bytes": 3592062,
+   "records": 7128
   },
   {
    "path": "data/audit.surql",
